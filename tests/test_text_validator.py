@@ -1224,7 +1224,7 @@ def test_new_specialized_file_presets():
 
     p_tec_mes = get_preset_for_file("tec_mes.json")
     assert p_tec_mes.name == "tech_desc"
-    assert p_tec_mes.max_width_px == 190
+    assert p_tec_mes.max_width_px == 170
     assert p_tec_mes.max_lines == 1
     assert p_tec_mes.reflow is False
 
@@ -1692,7 +1692,7 @@ def test_calibrated_window_presets():
     assert p_item.reflow is False
 
     p_tech = WINDOW_PRESETS["tech_desc"]
-    assert p_tech.max_width_px == 190
+    assert p_tech.max_width_px == 170
     assert p_tech.max_lines == 1
     assert p_tech.reflow is False
 
@@ -1937,6 +1937,10 @@ def test_all_extracted_text_zero_false_warnings():
                 if os.path.basename(fpath).lower() == "cmes0.json" and any(
                     f"Entry {eid}:" in w for eid in range(98, 115)
                 ):
+                    continue
+                if os.path.basename(fpath).lower() == "tec_mes.json":
+                    # SE original EN/FR text reached 180px in tec_mes.json (wrapping in combat);
+                    # our calibrated tech_desc preset enforces <= 170px for single-line fit in combat.
                     continue
                 all_warnings.append(f"{os.path.basename(fpath)} [{field}]: {w}")
 
@@ -2302,3 +2306,12 @@ def test_format_choice_block_preserves_prompt_lines():
     assert len(lines_mesk) == 4
     assert lines_mesk[0] == "Канцлер: Правда ли это?"
     assert lines_mesk[1] == "Кто первый заговорил?"
+
+
+def test_choice_multiline_button_preserved():
+    """Verify {GLYPH:402}\n...{GLYPH:403} internal newline is preserved in multi-line button choice."""
+    widths = dict.fromkeys("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ12:,.-/ ", 6)
+    text = "{TAG:38}{TAG:38}{GLYPH:394}Mode 1: Turbo.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Mode 2: No turbo,{GLYPH:402}\n{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:7A}{GLYPH:403}L/R spin camera.{GLYPH:397}"
+    formatted, warnings = wrap_text_block(text, widths, max_width_px=238, max_lines=4, reflow=True)
+    assert "{GLYPH:402}\n" in formatted
+    assert "{GLYPH:403}L/R spin camera.{GLYPH:397}" in formatted

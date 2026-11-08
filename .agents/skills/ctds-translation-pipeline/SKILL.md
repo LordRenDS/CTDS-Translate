@@ -184,7 +184,7 @@ python src/cli.py roundtrip --nds "rom/Chrono Trigger (Europe) (En,Fr).nds"
 | `item_sub` | **110** | **2** | `False` | `big` | `item_sub.json` |
 | `item_name` | **105** | **1** | `False` | `big` | `item.json`, `ex_item.json` |
 | `tech_name` | **80** | **1** | `False` | `big` | `tech.json` |
-| `tech_desc` | **190** | **1** | `False` | `big` | `tec_mes.json` |
+| `tech_desc` | **170** | **1** | `False` | `big` | `tec_mes.json` |
 | `monster_name` | **85** | **1** | `False` | `big` | `monster.json`, `wireless_mon*.json` |
 | `map_location` | **140** | **1** | `False` | `big` | `map.json`, `w_map.json` |
 | `bgm_name` | **145** | **1** | `False` | `big` | `bgm.json` |

@@ -92,6 +92,13 @@ Every modification to code, fonts, graphics, or dialogue scripts must be verifie
 - The base ROM dump located at `rom/Chrono Trigger (Europe) (En,Fr).nds` must remain untouched and pristine.
 - Modified ROMs are generated strictly to target destinations (e.g., `rom/Chrono Trigger (Russian).nds`).
 
+### 3.4. Defect Remediation & Static Audit Invariant
+- Every defect pattern reported during playtesting must be permanently codified in `scripts/audit_script_translations.py` and covered by an automated test in `tests/test_script_auditor.py`.
+- Ephemeral scratch scripts in `<brain-dir>/scratch/` must never substitute permanent tooling.
+- Before committing fixes for any reported issue, the agent must run:
+  1. `python src/cli.py audit-scripts --json-dir "ai translated text"` (must return 0 violations).
+  2. Full test suite via `pytest` (100% pass rate).
+
 ---
 
 ## 4. Graphics & Asset Integrity
@@ -144,7 +151,7 @@ The script validator enforces line width and vertical page limits defined in `WI
 | `item_sub` | **110** | **2** | `False` | `big` | Item additional details / stats (`item_sub.json`) |
 | `item_name` | **105** | **1** | `False` | `big` | Inventory item names (`item.json`, `ex_item.json`) |
 | `tech_name` | **80** | **1** | `False` | `big` | Tech and magic spell names (`tech.json`) |
-| `tech_desc` | **190** | **1** | `False` | `big` | Tech effect descriptions (`tec_mes.json`) |
+| `tech_desc` | **170** | **1** | `False` | `big` | Tech effect descriptions (`tec_mes.json`) |
 | `monster_name` | **85** | **1** | `False` | `big` | Enemy combatant names (`monster.json`) |
 | `map_location` | **140** | **1** | `False` | `big` | Location name banners (`map.json`, `w_map.json`) |
 | `bgm_name` | **145** | **1** | `False` | `big` | Sound test track titles (`bgm.json`) |

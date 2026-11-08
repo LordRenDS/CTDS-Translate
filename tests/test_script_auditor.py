@@ -71,6 +71,14 @@ def test_detects_choice_tag_violations() -> None:
     }
     assert len(audit_script_entry(entry_clean)) == 0
 
+    # 3. Multi-line choice option containing {GLYPH:402}\n...{GLYPH:403} matching original_en is allowed
+    entry_multiline_button = {
+        "id": 108,
+        "original_en": "Choice?\n{TAG:38}{TAG:38}{GLYPH:394}Opt1.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Opt2,{GLYPH:402}\n{TAG:38}{TAG:7A}{GLYPH:403}subline.{GLYPH:397}",
+        "translation": "Выбор?\n{TAG:38}{TAG:38}{GLYPH:394}Опц1.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Опц2,{GLYPH:402}\n{TAG:38}{TAG:7A}{GLYPH:403}подстрока.{GLYPH:397}",
+    }
+    assert len(audit_script_entry(entry_multiline_button)) == 0
+
 
 def test_detects_subpage_line_overflow() -> None:
     """Flags sub-pages between {WAIT_KEY} having > 3 lines for dialogue presets."""

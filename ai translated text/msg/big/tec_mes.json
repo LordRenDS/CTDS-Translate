@@ -15,7 +15,7 @@
     "id": 2,
     "original_en": "Slash enemies with wind gusts. »",
     "original_fr": "Projeter une puissante onde de choc. »",
-    "translation": "Разрубить врагов порывами ветра. »"
+    "translation": "Рассечь врагов порывами ветра. »"
   },
   {
     "id": 3,
@@ -75,7 +75,7 @@
     "id": 12,
     "original_en": "Restore moderate HP to an ally.",
     "original_fr": "Rendre beaucoup de PV {TAG:3C} un allié.",
-    "translation": "Восстановить достаточно ОЗ союзнику."
+    "translation": "Восполнить часть ОЗ союзнику."
   },
   {
     "id": 13,
@@ -183,7 +183,7 @@
     "id": 30,
     "original_en": "Barrage enemy with rocket punches.",
     "original_fr": "Marteler un ennemi de coups rapides.",
-    "translation": "Нанести врагу серию быстрых ударов."
+    "translation": "Шквал ракетных ударов по врагу."
   },
   {
     "id": 31,
@@ -195,7 +195,7 @@
     "id": 32,
     "original_en": "Zap all enemies with electricity. »",
     "original_fr": "îlectrocuter tous les ennemis. »",
-    "translation": "Поразить врагов электро-разрядом. »"
+    "translation": "Поразить врагов разрядом тока. »"
   },
   {
     "id": 33,
@@ -219,7 +219,7 @@
     "id": 36,
     "original_en": "Restore moderate HP to all allies.",
     "original_fr": "Rendre beaucoup de PV aux alliés.",
-    "translation": "Восстановить достаточно ОЗ союзникам."
+    "translation": "Восполнить часть ОЗ союзникам."
   },
   {
     "id": 37,
@@ -243,7 +243,7 @@
     "id": 40,
     "original_en": "Hit all foes. Damage higher when HP is low.",
     "original_fr": "Dég{TAG:4A}ts aux ennemis suivant les PV perdus.",
-    "translation": "Атаковать всех. Урон выше при низких ОЗ."
+    "translation": "Урон всем; выше при малых ОЗ."
   },
   {
     "id": 41,
@@ -261,7 +261,7 @@
     "id": 43,
     "original_en": "Savagely claw an enemy.",
     "original_fr": "Griffer et mordre sauvagement un ennemi.",
-    "translation": "Жестоко поцарапать и покусать врага."
+    "translation": "Яростно разодрать врага когтями."
   },
   {
     "id": 44,
@@ -273,7 +273,7 @@
     "id": 45,
     "original_en": "Seduce enemy to obtain an item.",
     "original_fr": "Séduire un ennemi pour obtenir un objet.",
-    "translation": "Очаровать врага и получить предмет."
+    "translation": "Очаровать врага и взять предмет."
   },
   {
     "id": 46,
@@ -285,7 +285,7 @@
     "id": 47,
     "original_en": "Hit all foes. Damage higher when HP is low.",
     "original_fr": "Dég{TAG:4A}ts aux ennemis suivant les PV perdus.",
-    "translation": "Атаковать всех. Урон выше при низких ОЗ."
+    "translation": "Урон всем; выше при малых ОЗ."
   },
   {
     "id": 48,
@@ -321,7 +321,7 @@
     "id": 53,
     "original_en": "Boost ally's Magic Defense.",
     "original_fr": "Augmenter la défense magique d'un allié.",
-    "translation": "Повысить магическую защиту союзника."
+    "translation": "Повысить маг. защиту союзника."
   },
   {
     "id": 54,
@@ -357,13 +357,13 @@
     "id": 59,
     "original_en": "Hit all foes in circle with spellblade. œ",
     "original_fr": "Infliger des dég{TAG:4A}ts de zone. œ",
-    "translation": "Атаковать окружающих волш. клинком. œ"
+    "translation": "Круговой удар волш. клинком. œ"
   },
   {
     "id": 60,
     "original_en": "Attack all enemies in circle with fire. Œ",
     "original_fr": "Infliger des dég{TAG:4A}ts de zone. Œ",
-    "translation": "Атаковать окружающих врагов огнём. Œ"
+    "translation": "Круговой удар огнём по врагам. Œ"
   },
   {
     "id": 61,
@@ -375,7 +375,7 @@
     "id": 62,
     "original_en": "Hit all foes in circle with spellblade. Œ",
     "original_fr": "Infliger des dég{TAG:4A}ts de zone. Œ",
-    "translation": "Атаковать окружающих волш. клинком. Œ"
+    "translation": "Круговой удар волш. клинком. Œ"
   },
   {
     "id": 63,
@@ -393,7 +393,7 @@
     "id": 65,
     "original_en": "Attack all enemies with electricity. »",
     "original_fr": "îlectrocuter et foudroyer les ennemis. »",
-    "translation": "Атаковать врагов электричеством. »"
+    "translation": "Поразить всех врагов молнией. »"
   },
   {
     "id": 66,
@@ -435,19 +435,19 @@
     "id": 72,
     "original_en": "Hit enemies in circle with fire and ice. «",
     "original_fr": "Infliger des dég{TAG:4A}ts de zone. «",
-    "translation": "Атаковать окружающих огнём и льдом. «"
+    "translation": "Круговой удар огнём и льдом. «"
   },
   {
     "id": 73,
     "original_en": "Hit enemies in circle with fire and ice. «",
     "original_fr": "Infliger de gros dég{TAG:4A}ts de zone. «",
-    "translation": "Атаковать окружающих огнём и льдом. «"
+    "translation": "Круговой удар огнём и льдом. «"
   },
   {
     "id": 74,
     "original_en": "Hit all enemies with fire and ice. «",
     "original_fr": "Infliger d'énormes dég{TAG:4A}ts aux ennemis. «",
-    "translation": "Атаковать всех врагов огнём и льдом. «"
+    "translation": "Сжечь и заморозить всех врагов. «"
   },
   {
     "id": 75,
@@ -459,7 +459,7 @@
     "id": 76,
     "original_en": "Attack enemy with glacial ice. œ",
     "original_fr": "Tacler et glacer un ennemi. œ",
-    "translation": "Атаковать врага и заморозить его. œ"
+    "translation": "Поразить врага вечным льдом. œ"
   },
   {
     "id": 77,
@@ -471,7 +471,7 @@
     "id": 78,
     "original_en": "Bathe all enemies in an icy shower. œ",
     "original_fr": "Geler tous les ennemis. œ",
-    "translation": "Облить всех врагов ледяным душем. œ"
+    "translation": "Окатить врагов ледяным душем. œ"
   },
   {
     "id": 79,
@@ -483,7 +483,7 @@
     "id": 80,
     "original_en": "Fully restore all allies' HP and status.",
     "original_fr": "Restaurer les PV et l'état des alliés.",
-    "translation": "Исцелить все ОЗ и нег-ые эффекты союзн."
+    "translation": "Полное исцеление ОЗ и сил отряда."
   },
   {
     "id": 81,
@@ -501,13 +501,13 @@
     "id": 83,
     "original_en": "Lob iceberg to hit foes in a circle. œ",
     "original_fr": "Infliger de gros dég{TAG:4A}ts de zone. œ",
-    "translation": "Брось айсберг в окружающих врагов. œ"
+    "translation": "Бросить айсберг в группу врагов. œ"
   },
   {
     "id": 84,
     "original_en": "Burn foes in circle with fiery punch. Œ",
     "original_fr": "Infliger des dég{TAG:4A}ts de zone. Œ",
-    "translation": "Сжечь огненным ударом окружающих. Œ"
+    "translation": "Сжечь окружающих ударом огня. Œ"
   },
   {
     "id": 85,
@@ -525,25 +525,25 @@
     "id": 87,
     "original_en": "Strike enemy with a fiery kick. Œ",
     "original_fr": "Donner un coup de pied enflammé. Œ",
-    "translation": "Нанести врагу яростный удар ногой. Œ"
+    "translation": "Ударить врага пылающей ногой. Œ"
   },
   {
     "id": 88,
     "original_en": "Engulf all enemies in whirling flame. Œ",
     "original_fr": "Calciner tous les ennemis. Œ",
-    "translation": "Окутать всех врагов вихрем пламени. Œ"
+    "translation": "Испепелить врагов вихрем огня. Œ"
   },
   {
     "id": 89,
     "original_en": "Strike enemy with a fiery triple kick. Œ",
     "original_fr": "Rouer un ennemi de coups enflammés. Œ",
-    "translation": "Обрушить на врага град огн-х ударов. Œ"
+    "translation": "Тройной огненный удар по врагу. Œ"
   },
   {
     "id": 90,
     "original_en": "Launch {FROG} to strike an enemy.",
     "original_fr": "Transpercer les ennemis en ligne droite.",
-    "translation": "{FROG} летит во врагов живым снарядом."
+    "translation": "{FROG} таранит врага в полёте."
   },
   {
     "id": 91,
@@ -567,13 +567,13 @@
     "id": 94,
     "original_en": "Hit enemy with a spinning kick.",
     "original_fr": "Lancer {AYLA} sur un ennemi.",
-    "translation": "{AYLA} летит во врагов живым снарядом."
+    "translation": "Ударить врага ногой в кувырке."
   },
   {
     "id": 95,
     "original_en": "Throw an enemy around.",
     "original_fr": "Se passer un ennemi et le catapulter.",
-    "translation": "Проскочить мимо врага и отбросить его."
+    "translation": "Схватить и швырнуть врага."
   },
   {
     "id": 96,
@@ -585,7 +585,7 @@
     "id": 97,
     "original_en": "Drop {AYLA} on an enemy.",
     "original_fr": "Faire tomber {AYLA} sur un ennemi.",
-    "translation": "{AYLA} обрушивается сверху на врага."
+    "translation": "{AYLA} падает на врага сверху."
   },
   {
     "id": 98,
@@ -615,13 +615,13 @@
     "id": 102,
     "original_en": "Hit all foes with an elemental blast. «",
     "original_fr": "Puissante combinaison élémentaire. «",
-    "translation": "Поразить врагов стихийным взрывом. «"
+    "translation": "Стихийный взрыв по всем врагам. «"
   },
   {
     "id": 103,
     "original_en": "Grant all allies a one-time auto-revive.",
     "original_fr": "Sort autom. chaque allié du Coma une fois.",
-    "translation": "Дать союзникам одно авто-возрождение."
+    "translation": "Дать отряду автовозрождение."
   },
   {
     "id": 104,
@@ -633,7 +633,7 @@
     "id": 105,
     "original_en": "Strike foe with an elemental kick. «",
     "original_fr": "Donner un triple coup de pied magique. «",
-    "translation": "Ударить врага стихийным ударом. «"
+    "translation": "Стихийный удар ногой по врагу. «"
   },
   {
     "id": 106,
@@ -645,13 +645,13 @@
     "id": 107,
     "original_en": "Hit all foes with an elemental blast. «",
     "original_fr": "Puissante combinaison élémentaire. «",
-    "translation": "Поразить врагов стихийным взрывом. «"
+    "translation": "Стихийный взрыв по всем врагам. «"
   },
   {
     "id": 108,
     "original_en": "Strike foe with an elemental kick. «",
     "original_fr": "Mitrailler un ennemi de coups. «",
-    "translation": "Ударить врага стихийным ударом. «"
+    "translation": "Стихийный удар ногой по врагу. «"
   },
   {
     "id": 109,
@@ -663,7 +663,7 @@
     "id": 110,
     "original_en": "Hit all foes with whirling tornado. «",
     "original_fr": "Cingler les ennemis d'une tornade. «",
-    "translation": "Поразить врагов вихревым торнадо. «"
+    "translation": "Поразить всех врагов торнадо. «"
   },
   {
     "id": 111,
@@ -675,13 +675,13 @@
     "id": 112,
     "original_en": "Attack all enemies with darkness. «",
     "original_fr": "Bombarder les ennemis de ténèbres. «",
-    "translation": "Нанести удар тьмой по всем врагам. «"
+    "translation": "Поразить всех врагов тьмой. «"
   },
   {
     "id": 113,
     "original_en": "Hit all foes with amplified laser. «",
     "original_fr": "Balayer les ennemis d'un super-laser. «",
-    "translation": "Поразить врагов усиленным лазером. «"
+    "translation": "Сжечь всех усиленным лазером. «"
   },
   {
     "id": 114,
@@ -693,7 +693,7 @@
     "id": 115,
     "original_en": "Confuse all enemies and hit with ??? magic.",
     "original_fr": "Infliger Confusion et dég{TAG:4A}ts aux ennemis.",
-    "translation": "Конфузить врагов и ударить магией ???."
+    "translation": "Одурманить врагов и ударить ???."
   },
   {
     "id": 116,

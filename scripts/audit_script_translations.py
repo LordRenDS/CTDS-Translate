@@ -220,6 +220,10 @@ def audit_script_entry(
         for pm in pair_pat.finditer(text):
             inner = pm.group(1)
             if "\n" in inner or "\r" in inner or "{LINE}" in inner:
+                if "{GLYPH:402}" in inner and "{GLYPH:403}" in inner:
+                    orig_en = entry.get("original_en")
+                    if isinstance(orig_en, str) and ("{GLYPH:402}\n" in orig_en or "{GLYPH:402}\r\n" in orig_en):
+                        continue
                 violations.append(
                     f"Choice option {{GLYPH:{open_id}}} contains internal newline: '{inner.strip()}'"
                 )

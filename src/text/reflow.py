@@ -495,6 +495,28 @@ def format_choice_block(
         else:
             open_tag, close_tag, inner = "402", "403", m.group("c402")
 
+        if "{GLYPH:402}" in inner and "{GLYPH:403}" in inner:
+            m_split = re.search(r"(\{GLYPH:402\})(.*?)(\{GLYPH:403\})", inner, re.DOTALL)
+            if m_split and ("\n" in m_split.group(2) or "\r" in m_split.group(2)):
+                part1 = inner[: m_split.start(1)] + "{GLYPH:402}"
+                between = m_split.group(2)
+                part2 = "{GLYPH:403}" + inner[m_split.end(3) :]
+                p1_clean = re.sub(
+                    r" +",
+                    " ",
+                    collapse_hyphenated_breaks(re.sub(r"\r?\n|\{LINE\}", " ", part1)),
+                ).strip()
+                p2_clean = re.sub(
+                    r" +",
+                    " ",
+                    collapse_hyphenated_breaks(re.sub(r"\r?\n|\{LINE\}", " ", part2)),
+                ).strip()
+                clean_between = re.sub(r"\r?\n", "\n", between)
+                choice_lines.append(
+                    f"{indent}{{GLYPH:{open_tag}}}{p1_clean}{clean_between}{p2_clean}{{GLYPH:{close_tag}}}"
+                )
+                continue
+
         clean_inner = collapse_hyphenated_breaks(inner)
         clean_inner = re.sub(r"\r?\n|\{LINE\}", " ", clean_inner)
         clean_inner = re.sub(r" +", " ", clean_inner).strip()

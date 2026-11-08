@@ -111,7 +111,7 @@
     "id": 18,
     "original_en": "This is an Enertron.\nYou get a full night's sleep in a few seconds,\nbut it won't do a thing for your hunger.",
     "original_fr": "Cette machine est un énergiseur. Elle permet de\nprendre une nuit de repos en quelques instants,\nmais elle n'assouvit pas la faim.",
-    "translation": "Это энертрон. В нём можно выспаться за пару\nсекунд, но вот голод он ни капли не утолит."
+    "translation": "Это Энертрон. В нём можно выспаться за пару\nсекунд, но вот голод он ни капли не утолит."
   },
   {
     "id": 19,
@@ -129,7 +129,7 @@
     "id": 21,
     "original_en": "Rest in the Enertron?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous reposer dans l'énergiseur ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отдохнуть в энертроне?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отдохнуть в Энертроне?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 22,
@@ -543,7 +543,7 @@
     "id": 90,
     "original_en": "{LUCCA}: You don't know how long that Enertron'll\nhold out. That seed might be your only hope.",
     "original_fr": "{LUCCA} : Qui sait pour combien de temps encore\nl'énergiseur fonctionnera ? Plantez ces graines,\nd'accord ?",
-    "translation": "{LUCCA}: Неизвестно, сколько ещё прослужит\nэнертрон. Это семя может стать вашей\nединственной надеждой на выживание."
+    "translation": "{LUCCA}: Неизвестно, сколько ещё прослужит\nЭнертрон. Это семя может стать вашей\nединственной надеждой на выживание."
   },
   {
     "id": 91,

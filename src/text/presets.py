@@ -162,7 +162,7 @@ WINDOW_PRESETS: dict[str, TextWindowPreset] = {
     ),
     "tech_desc": TextWindowPreset(
         name="tech_desc",
-        max_width_px=190,
+        max_width_px=170,
         max_lines=1,
         reflow=False,
         font_type="big",
