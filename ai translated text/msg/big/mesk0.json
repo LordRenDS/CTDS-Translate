@@ -327,7 +327,7 @@
     "id": 54,
     "original_en": "This Kingdom's been through some hard times, like\nthe war against the Fiendlord four hundred years ago.{WAIT_KEY}\nYou should be thankful things are so peaceful now.",
     "original_fr": "Quand on y pense, il s'en est passé des choses dans ce\nroyaume... La guerre contre l'armée de {MAGUS} il y a\n400 ans, par exemple...{WAIT_KEY}\nNous devrions tous être reconnaissants de la paix qui\nrègne aujourd'hui.",
-    "translation": "Королевство пережило тяжкие времена — взять\nхотя бы войну с Владыкой демонов 400 лет назад.{WAIT_KEY}Нужно быть благодарными за нынешний мир."
+    "translation": "Королевство пережило тяжкие времена — взять\nхотя бы войну с Повелителем демонов 400 лет\nназад.{WAIT_KEY}Нужно быть благодарными за нынешний мир."
   },
   {
     "id": 55,
@@ -351,7 +351,7 @@
     "id": 58,
     "original_en": "There was a big war hundreds of years ago against\nthe Fiendlord's armies. My mom said if we'd lost,\nwe wouldn't be having a fair like this today!",
     "original_fr": "Ma mère m'a raconté que notre royaume a combattu\nl'armée du Magistère il y a des centaines d'années.{WAIT_KEY}\nElle dit que si on avait perdu, il n'y aurait pas de foire\naujourd'hui.",
-    "translation": "В древности шла война с ордами демонов. Мама\nговорит, проиграй мы тогда — никакой ярмарки у\nнас бы сегодня не было!"
+    "translation": "Сотни лет назад шла большая война с войсками\nПовелителя демонов. Мама говорит, проиграй мы —\nи никакой ярмарки сегодня бы не было!"
   },
   {
     "id": 59,
@@ -441,7 +441,7 @@
     "id": 73,
     "original_en": "Let me see how many Silver Points you have\non your card... Looks like you've got {GLYPH:367}.{WAIT_KEY}\nWould you like to exchange 10 Silver Points\nfor 50 G?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Vous avez actuellement {GLYPH:367} point(s) d'argent.{WAIT_KEY}\nVoulez-vous échanger 10 points d'argent contre\n50 G ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Посмотрим, сколько Серебряных очков у тебя на\nкарточке... Всего {GLYPH:367}.{WAIT_KEY}\nХочешь обменять 10 Серебряных очков\nна 50 З?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Посмотрим, сколько Серебряных очков у тебя на\nкарточке... Всего {GLYPH:367}.{WAIT_KEY}Хочешь обменять 10 Серебряных очков\nна 50 З?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 74,
@@ -873,7 +873,7 @@
     "id": 145,
     "original_en": "Chancellor: Several other acts have also\nbeen brought to my attention that call the\ndefendant's character into question.",
     "original_fr": "Chancelier : J'ai en ma possession plusieurs faits qui\nmettent en cause l'intégrité de l'accusé.",
-    "translation": "Канцлер: Мне также стало известно о других\nпоступках, ставящих благонадёжность\nподсудимого под большое сомнение."
+    "translation": "Канцлер: Мне также стало известно о других\nпоступках, ставящих благонадёжность подсуди-\nмого под большое сомнение."
   },
   {
     "id": 146,
@@ -993,7 +993,7 @@
     "id": 165,
     "original_en": "Chancellor: Pardon me, but I believe the motive\nwas quite clear: greed.{WAIT_KEY}\nHer fortune did tempt you, did it not,\n{CRONO}?\n{TAG:38}{TAG:38}{GLYPH:394}No.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Yes.{GLYPH:397}",
     "original_fr": "Chancelier : Désolé de vous contredire, mais...\nEt si le motif était sa fortune ?{WAIT_KEY}\nTu en voulais {TAG:3C} ses richesses, n'est-ce pas,\n{CRONO} ?\n       {GLYPH:394}Non{GLYPH:395}\n       {GLYPH:396}Oui{GLYPH:397}",
-    "translation": "Канцлер: Прошу прощения, но мотив налицо:\nалчность!{WAIT_KEY}\nЕё богатства манили тебя,\nверно, {CRONO}?\n{TAG:38}{TAG:38}{GLYPH:394}Нет.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Да.{GLYPH:397}"
+    "translation": "Канцлер: Прошу прощения, но мотив налицо:\nалчность!{WAIT_KEY}Её богатства манили тебя,\nверно, {CRONO}?\n{TAG:38}{TAG:38}{GLYPH:394}Нет.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Да.{GLYPH:397}"
   },
   {
     "id": 166,
@@ -1119,7 +1119,7 @@
     "id": 186,
     "original_en": "The defendant has been found not guilty!{WAIT_KEY}\nBut even if he did not kidnap the Princess,\nthe fact remains that he aided in her flight\nfrom the castle.{WAIT_KEY}\nI sentence the accused to three days of\nsolitary confinement as punishment.",
     "original_fr": "L'accusé est déclaré innocent !{WAIT_KEY}\nCependant... Bien qu'il n'ait pas eu l'intention d'enlever\nla princesse, il est vrai qu'il était avec elle pendant un\ncertain temps.{WAIT_KEY}\nPour l'inciter {TAG:3C} réfléchir {TAG:3C} la gravité de ses actes, je le\ncondamne {TAG:3C} passer trois jours en prison !",
-    "translation": "Подсудимый признан невиновным!{WAIT_KEY}Но пусть он не похищал Принцессу, он\nспособствовал её побегу из замка.{WAIT_KEY}Я приговариваю его к трём суткам одиночного\nзаключения в назидание."
+    "translation": "Подсудимый признан невиновным!{WAIT_KEY}Но пусть он не похищал Принцессу, он способство-\nвал её побегу из замка.{WAIT_KEY}Я приговариваю его к трём суткам одиночного\nзаключения в назидание."
   },
   {
     "id": 187,
@@ -1173,7 +1173,7 @@
     "id": 195,
     "original_en": "The Badge...\nThe Hero's...Badge.",
     "original_fr": "La médaille...\n...\nLa médaille... du héros...",
-    "translation": "Значок... Значок... Героя."
+    "translation": "Знак... Знак... героя."
   },
   {
     "id": 196,
@@ -1191,13 +1191,13 @@
     "id": 198,
     "original_en": "{FROG}: Henceforth, I claim them as my own!\nI shall slay the Fiendlord {MAGUS} and restore our\nhonor!",
     "original_fr": "{FROG} : Je me vengerai de {MAGUS} !",
-    "translation": "{FROG}: Отныне они пребудут со мной! Падёт от\nмоей руки Владыка демонов {MAGUS}, и честь наша\nбудет восстановлена!"
+    "translation": "{FROG}: Отныне они пребудут со мной! Падёт от\nмоей руки Повелитель демонов {MAGUS}, и честь наша\nбудет восстановлена!"
   },
   {
     "id": 199,
     "original_en": "{GLYPH:384}\nA message is scrawled in blood here.{WAIT_KEY}{GLYPH:384}\n\"Beware the jugglers in the Fiendlord's keep!\nStrike them, and they tighten their defense\nagainst blows. Cast spells upon them, and they\nstrengthen their defense against magic.\"",
     "original_fr": "{GLYPH:384}\nIl a écrit un message avec son propre sang...{WAIT_KEY}\n{TAG:64} Les jongleurs du palais du Magistère deviennent\nplus résistants {TAG:3C} chaque coup qu'on leur porte... {TAG:65}",
-    "translation": "{GLYPH:384} Здесь кровью нацарапано послание...{WAIT_KEY}{GLYPH:384} «Опасайтесь жонглёров в замке Владыки! Бейте\nих — окрепнет защита от ударов. Бейте магией —\nокрепнет защита от магии!»"
+    "translation": "{GLYPH:384} Здесь кровью нацарапано послание...{WAIT_KEY}{GLYPH:384} «Опасайтесь жонглёров в замке Повелителя\nдемонов! Бейте их — окрепнет защита от ударов.\nБейте магией — окрепнет защита от магии!»"
   },
   {
     "id": 200,

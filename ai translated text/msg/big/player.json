@@ -63,7 +63,7 @@
     "id": 10,
     "original_en": "{CRONO}'s childhood friend.\nA passionate inventor, she\nhas a gift for building and\nrepairing all things mechanical.",
     "original_fr": "L'amie d'enfance de\n{CRONO}. C'est une\ninventrice experte dans la\nfabrication et la réparation\nde machines.",
-    "translation": "Подруга детства {CRONO}.\nТалантливая\nизобретательница,\nспособная починить любой\nмеханизм."
+    "translation": "Подруга детства {CRONO}.\nТалантливая изобретатель-\nница, способная починить\nлюбой механизм."
   },
   {
     "id": 11,
@@ -87,12 +87,12 @@
     "id": 14,
     "original_en": "The once-prince of ancient\nZeal. Thrust into the Middle\nAges by Lavos's power, the\nmighty sorcerer soon donned\nthe darker mantle of Fiendlord.",
     "original_fr": "Le prince de Zhyle. Propulsé\njusqu'au Moyen-{TAG:5F}ge par\nLavos, il y est devenu le\nMagistère. C'est un mage\npuissant, mais solitaire.",
-    "translation": "Принц древнего Зил. Попав в\nСредние века, могучий маг\nстал зваться Владыкой\nтьмы."
+    "translation": "Принц древнего Зил. Попав в\nСредние века, могучий маг\nстал зваться Повелителем\nдемонов."
   },
   {
     "id": 15,
     "original_en": "A machine whose wings span\ntime itself. Its completion\nculminated the life work of\nBalthasar, one of the three\nGurus of antiquity.",
     "original_fr": "Une machine qui permet de\nvoler {TAG:3C} travers le temps.\nGasch, l'un des trois sages\nde l'Antiquité, a consacré sa\nvie entière {TAG:3C} sa conception.",
-    "translation": "Крылатая машина времени.\nВенец трудов Бельтазара —\nМудреца древности."
+    "translation": "Крылатая машина времени.\nВенец трудов Бальтазара,\nМудреца древности."
   }
 ]

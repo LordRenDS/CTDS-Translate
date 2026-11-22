@@ -45,7 +45,7 @@
     "id": 7,
     "original_en": "{ROBO}: My time gyro cannot acquire a stable\nreading for time or locale.",
     "original_fr": "{ROBO} : Mon gyroscope spatio-temporel est\ndéréglé ! Il m'est impossible de déterminer\nl'endroit ou l'époque où nous sommes !",
-    "translation": "{ROBO}: Мой темпоральный гироскоп не может\nопределить ни координаты времени, ни\nместоположение."
+    "translation": "{ROBO}: Мой темпоральный гироскоп не может\nопределить ни координаты времени, ни местополо-\nжение."
   },
   {
     "id": 8,
@@ -273,7 +273,7 @@
     "id": 45,
     "original_en": "{GLYPH:384}\nLOCK RELEASE COMMAND EXECUTED BY\nUNREGISTERED ADMINISTRATOR.{WAIT_KEY}{GLYPH:384}\n\nINITIATING CONTAINMENT LOCKDOWN.",
     "original_fr": "{GLYPH:384}\nCommande saisie par un administrateur non enregistré.\nVerrouillage activé.",
-    "translation": "{GLYPH:384} КОМАНДА РАЗБЛОКИРОВКИ ВЫПОЛНЕНА\nНЕЗАРЕГИСТРИРОВАННЫМ АДМИНИСТРАТОРОМ.{WAIT_KEY}{GLYPH:384} АКТИВАЦИЯ АВАРИЙНОЙ ИЗОЛЯЦИИ."
+    "translation": "{GLYPH:384} КОМАНДА РАЗБЛОКИРОВКИ ВЫПОЛНЕНА НЕЗАРЕГИСТ-\nРИРОВАННЫМ АДМИНИСТРАТОРОМ.{WAIT_KEY}{GLYPH:384} АКТИВАЦИЯ АВАРИЙНОЙ ИЗОЛЯЦИИ."
   },
   {
     "id": 46,
@@ -297,7 +297,7 @@
     "id": 49,
     "original_en": "{ROBO}: The door lock has been activated.\nIt appears we are trapped.",
     "original_fr": "{ROBO} : La porte est verrouillée. Il semble que\nnous sommes coincés ici.",
-    "translation": "{ROBO}: Замок активирован. Похоже, мы\nзаблокированы."
+    "translation": "{ROBO}: Замок активирован. Похоже, мы заблокиро-\nваны."
   },
   {
     "id": 50,
@@ -315,7 +315,7 @@
     "id": 52,
     "original_en": "{MAGUS}: What now?\nWe'd best do something, unless it is your\nplan to wait out our deaths here.",
     "original_fr": "{MAGUS} : Qu'allons-nous faire ? Devrons-nous\nattendre notre mort en cet endroit ?",
-    "translation": "{MAGUS}: И что теперь? Лучше бы что-то\nпредпринять, если только в ваши планы не входит\nпокорно дожидаться смерти."
+    "translation": "{MAGUS}: И что теперь? Лучше бы что-то предпри-\nнять, если только в ваши планы не входит покорно\nдожидаться смерти."
   },
   {
     "id": 53,
@@ -651,61 +651,61 @@
     "id": 108,
     "original_en": "{LUCCA}: Dalton!\nYou survived!",
     "original_fr": "{LUCCA} : Dalton ! Tu as survécu !",
-    "translation": "{LUCCA}: Далтон! Ты выжил?!"
+    "translation": "{LUCCA}: Дальтон! Ты выжил?!"
   },
   {
     "id": 109,
     "original_en": "{MARLE}: Dalton!\nYou're still alive!",
     "original_fr": "{MARLE} : Dalton ! Tu es encore en vie !",
-    "translation": "{MARLE}: Далтон! Ты всё ещё жив?!"
+    "translation": "{MARLE}: Дальтон! Ты всё ещё жив?!"
   },
   {
     "id": 110,
     "original_en": "{MAGUS}: Dalton!\nSo, you still live.",
     "original_fr": "{MAGUS} : Dalton ! Tu es toujours vivant...?",
-    "translation": "{MAGUS}: Далтон... Значит, ты ещё жив."
+    "translation": "{MAGUS}: Дальтон... Значит, ты ещё жив."
   },
   {
     "id": 111,
     "original_en": "{AYLA}: Dalton!\nDalton not die?",
     "original_fr": "{AYLA} : Dalton ! Pas être mort ?",
-    "translation": "{AYLA}: Далтон! Далтон не умереть?"
+    "translation": "{AYLA}: Дальтон! Дальтон не умереть?"
   },
   {
     "id": 112,
     "original_en": "{ROBO}: Dalton!\nYou are still alive.",
     "original_fr": "{ROBO} : Dalton ! Tu es donc encore en vie.",
-    "translation": "{ROBO}: Далтон! Вы всё ещё функционируете."
+    "translation": "{ROBO}: Дальтон! Вы всё ещё функционируете."
   },
   {
     "id": 113,
     "original_en": "Dalton: It's been quite some time, hasn't it?\nDid I startle you with my brilliant reappearance?",
     "original_fr": "Dalton : Il y a fort longtemps que nous ne nous sommes\npas vus !  Alors, est-ce que ma magnifique résurrection\nvous surprend ?",
-    "translation": "Далтон: Давненько не виделись, а? Что,\nостолбенели от моего блестящего появления?"
+    "translation": "Дальтон: Давненько не виделись, а? Что,\nостолбенели от моего блестящего появления?"
   },
   {
     "id": 114,
     "original_en": "Dalton: Not even a little!?\nWell, who asked you?",
     "original_fr": "Dalton : ...\nApparemment pas plus que ça, hein ? Vous êtes toujours\naussi rabat-joie !",
-    "translation": "Далтон: Что, ни капельки?! Да кто вообще вас\nспрашивал?!"
+    "translation": "Дальтон: Что, ни капельки?! Да кто вообще вас\nспрашивал?!"
   },
   {
     "id": 115,
     "original_en": "Dalton: If it weren't for you, I'd have been the ruler\nof an age all my own!{WAIT_KEY}\nYou robbed me of everything I'd worked so hard for!\nMy wealth, my home, my loyal underlings...\nYou took it all away!\nIt's unforgivable!{WAIT_KEY}\nSo come on! Have a taste of the suffering I've\nendured because of you!",
     "original_fr": "Dalton : Sans vous, j'aurais pu régner sur le monde\nentier !{WAIT_KEY}\nMais vous m'avez dépouillé de tout : ma position,\nma fortune et mon royaume !{WAIT_KEY}\nJamais je ne vous le pardonnerai ! Je vais vous faire\npartager ma souffrance !",
-    "translation": "Далтон: Если бы не вы, я стал бы владыкой\nсобственной эпохи!{WAIT_KEY}Вы отняли у меня всё, что я нажил непосильным\nтрудом! Моё богатство, мой дворец, моих верных\nслуг... Вы всё отняли! Этому нет прощения!{WAIT_KEY}Ну давайте же! Изведайте те страдания, что я\nпретерпел из-за вас!"
+    "translation": "Дальтон: Если бы не вы, я стал бы владыкой\nсобственной эпохи!{WAIT_KEY}Вы отняли у меня всё, что я нажил непосильным\nтрудом! Моё богатство, мой дворец, моих верных\nслуг... Вы всё отняли! Этому нет прощения!{WAIT_KEY}Ну давайте же! Изведайте те страдания, что я\nпретерпел из-за вас!"
   },
   {
     "id": 116,
     "original_en": "Dalton: Hmph, I think that's enough for today.\nBut don't you dare think this is settled!\nJust you wait, {CRONO}!{WAIT_KEY}\nI'll raise the greatest army the world has ever seen in\nPorre, and use it to wipe your pitiful little kingdom off\nthe map!",
     "original_fr": "Dalton : Hum, ça suffit pour aujourd'hui, mais n'allez pas\npenser que ça se terminera ainsi !{WAIT_KEY}\nJe formerai la grande armée de Palpori et un jour, je\ndétruirai votre royaume ! Ne l'oublie pas, {CRONO} !",
-    "translation": "Далтон: Хмф, на сегодня с вас хватит. Но даже не\nдумайте, что мы в расчёте! Ты ещё пожалеешь,\n{CRONO}!{WAIT_KEY}Я создам в Порре величайшую армию в истории и\nсотру ваше жалкое королевство с лица земли!"
+    "translation": "Дальтон: Хмф, на сегодня с вас хватит. Но даже не\nдумайте, что мы в расчёте! Ты ещё пожалеешь,\n{CRONO}!{WAIT_KEY}Я создам в Порре величайшую армию в истории и\nсотру ваше жалкое королевство с лица земли!"
   },
   {
     "id": 117,
     "original_en": "Dalton: Hmph, I think that's enough for today.\nBut don't you dare think this is settled!\nJust you wait!{WAIT_KEY}\nI'll raise the greatest army the world has ever seen in\nPorre, and use it to wipe your pitiful little kingdom off\nthe map!",
     "original_fr": "Dalton : Hum, ça suffit pour aujourd'hui, mais n'allez pas\npenser que ça se terminera ainsi !{WAIT_KEY}\nJe formerai la grande armée de Palpori et un jour,\nje détruirai votre royaume ! Ne l'oubliez pas !",
-    "translation": "Далтон: Хмф, на сегодня с вас хватит. Но даже не\nдумайте, что мы в расчёте! Погодите у меня!{WAIT_KEY}Я создам в Порре величайшую армию в истории и\nсотру ваше жалкое королевство с лица земли!"
+    "translation": "Дальтон: Хмф, на сегодня с вас хватит. Но даже не\nдумайте, что мы в расчёте! Погодите у меня!{WAIT_KEY}Я создам в Порре величайшую армию в истории и\nсотру ваше жалкое королевство с лица земли!"
   },
   {
     "id": 118,
@@ -957,7 +957,7 @@
     "id": 159,
     "original_en": "{AYLA}: Two {CRONO}!?",
     "original_fr": "{AYLA} : Deux {GLYPH:392} ?!",
-    "translation": "{AYLA}: Две {CRONO}?!"
+    "translation": "{AYLA}: Два {CRONO}?!"
   },
   {
     "id": 160,
@@ -1071,7 +1071,7 @@
     "id": 178,
     "original_en": "Dalton: Farewell!",
     "original_fr": "Dalton : Adieu !",
-    "translation": "Далтон: Бывайте!"
+    "translation": "Дальтон: Бывайте!"
   },
   {
     "id": 179,

@@ -9,7 +9,7 @@
     "id": 1,
     "original_en": "Cyrus: I am. It's long past time we reclaimed the Badge\nfrom the Frog King.{WAIT_KEY}\nAnd I need to see that sword with my own eyes.",
     "original_fr": "Cyrus : Oui, Votre Majesté. Je crois qu'il est grand\ntemps que quelqu'un aille récupérer la médaille qu'a\nvolée cette grenouille dorée de malheur...{WAIT_KEY}\nEn outre, je veux essayer de confirmer moi-même\nl'existence de cette épée légendaire...",
-    "translation": "Сайрус: Да, Ваше Величество. Пора нам вернуть\nЗначок Героя у Короля Лягушек.{WAIT_KEY}К тому же я должен воочию узреть тот\nлегендарный меч."
+    "translation": "Сайрус: Да, Ваше Величество. Пора нам вернуть\nЗнак героя у Короля Лягушек.{WAIT_KEY}К тому же я должен воочию узреть тот легендар-\nный меч."
   },
   {
     "id": 2,
@@ -69,7 +69,7 @@
     "id": 11,
     "original_en": "So! You seek the Hero's Badge, knight of the kingdom\nof men? Come and take it, then—if you can!\nCROAK!",
     "original_fr": "Si tu veux la médaille du héros, tu devras l'obtenir par la\nforce, chevalier ! Ga, ha, ha, ha !",
-    "translation": "Ах вот как! Ты пришёл за Значком Героя, рыцарь\nлюдского рода? Ну так попробуй отнять — если\nсможешь! КВА!"
+    "translation": "Ах вот как! Ты пришёл за Знаком героя, рыцарь\nлюдского рода? Ну так попробуй отнять — если\nсможешь! КВА!"
   },
   {
     "id": 12,
@@ -81,7 +81,7 @@
     "id": 13,
     "original_en": "GRAAAACK!\nI... I'm beaten!{WAIT_KEY}\nPfft! Filthy badge!\nDo not think I'll forget this!",
     "original_fr": "Hagyaaa...!! Haaa... Haaa... Comment oses-tu ?!{WAIT_KEY}\nCette médaille n'en vaut pas la peine ! Tu me le paieras !",
-    "translation": "КВА-А-А-АК! Я... побеждён!{WAIT_KEY}Тьфу! Сдался мне этот грязный значок! Не думай,\nчто я это забуду!"
+    "translation": "КВА-А-А-АК! Я... побеждён!{WAIT_KEY}Тьфу! Сдался мне этот грязный знак! Не думай, что\nя это забуду!"
   },
   {
     "id": 14,
@@ -303,7 +303,7 @@
     "id": 50,
     "original_en": "Somewhere within this complex, there's a shrine to\nthe Fiendlord. I heard there's treasure to be found\nthere as well.",
     "original_fr": "Il para¡t que quelque part dans cette abbaye, il y a\nune salle dédiée au culte de cet abominable Magistère,\n{MAGUS}. On dit qu'elle recèle des trésors.",
-    "translation": "Где-то в этих стенах есть тайное святилище\nВладыки демонов. Слыхал я, там спрятаны\nнесметные сокровища."
+    "translation": "Где-то в этих стенах есть тайное святилище\nПовелителя демонов. Слыхал я, там спрятаны\nнесметные сокровища."
   },
   {
     "id": 51,
@@ -345,7 +345,7 @@
     "id": 57,
     "original_en": "All right, think I'll pay my respects to the\nFiendlord's statue before my shift starts.",
     "original_fr": "Je vais aller faire une petite prière au pied de la statue\ndu Magistère avant de reprendre mon poste.",
-    "translation": "Ладно, пойду воздам почести статуе Владыки\nдемонов перед заступлением на пост."
+    "translation": "Ладно, пойду воздам почести статуе Повелителя\nдемонов перед заступлением на пост."
   },
   {
     "id": 58,
@@ -363,7 +363,7 @@
     "id": 60,
     "original_en": "Oh, how good of you to come.\nI'm sure Yakra will be pleased.{WAIT_KEY}\nPlease, pass the time in here with us until he has\na chance to come and greet you properly.",
     "original_fr": "Bienvenue. Yakra, notre ma¡tre, sera sans doute\nheureux de vous voir.{WAIT_KEY}\nVous devriez vous reposer tranquillement dans cette\npièce jusqu'{TAG:3C} ce qu'il puisse vous recevoir.",
-    "translation": "О, как мило, что вы пришли. Господин Якра будет\nочень рад.{WAIT_KEY}Погодите здесь, покуда он не сможет\nпоприветствовать вас как подобает."
+    "translation": "О, как мило, что вы пришли. Господин Якра будет\nочень рад.{WAIT_KEY}Погодите здесь, покуда он не сможет поприветст-\nвовать вас как подобает."
   },
   {
     "id": 61,
@@ -387,13 +387,13 @@
     "id": 64,
     "original_en": "Oh great {MAGUS}, {MAGUS} the Great Ê\nYour eyes are brighter than the stars Ê\nYour flowing hair, like waves atop the sea Ê{WAIT_KEY}\nEven those miserable sunny days abate Ê\nWhen we feel your seething hate Ê\nEven brightened halls hold no fear Ê\nJust so long as you are near Ê",
     "original_fr": "Ah, {MAGUS}, notre seigneur ! Ê\nAvec tes yeux scintillants Ê\nEt tes cheveux qui flottent dans le vent ! Ê{WAIT_KEY}\nPlus grand que les monts culminants Ê\nEt plus profond que l'océan Ê\nEst notre dévouement ! Ê{WAIT_KEY}\nPar tous temps, {TAG:3C} toute heure, Ê\nTu fais notre bonheur ! Ê\nMême dans les endroits tristes sans noirceur, Ê\nLorsque tu es l{TAG:3C}, nous n'avons jamais peur ! Ê",
-    "translation": "О великий {MAGUS}! О владыка {MAGUS}! Ê Твои очи\nярче полуночных звёзд, Ê Власы струятся, точно\nволны морские! Ê{WAIT_KEY}Пред тобой меркнет солнце, коль пылает гнев! Ê В\nсветлых залах нам неведом страх, Ê Покуда ты\nрядом с нами! Ê"
+    "translation": "О великий {MAGUS}! О владыка {MAGUS}! Ê Твои очи\nярче полуночных звёзд, Ê Власы струятся, точно\nволны морские! Ê{WAIT_KEY}Тускнеет скучный солнца свет, Ê Лишь вспыхнет\nгнев твой, бед и нет! Ê И в светлых залах страх\nмолчит, Ê Пока твой взор за нас стоит! Ê"
   },
   {
     "id": 65,
     "original_en": "Chorus: {MAGUS}, oh Lord {MAGUS} Ê\nYou are our Fiendlord and Savior Ê",
     "original_fr": "Ch{TAG:61}ur : Ah, {MAGUS}, notre seigneur ! Ê\n{MAGUS}, notre sauveur ! Ê",
-    "translation": "Хор: {MAGUS}, о владыка {MAGUS}! Ê Ты наш Владыка\nдемонов и Спаситель! Ê"
+    "translation": "Хор: {MAGUS}, о владыка {MAGUS}! Ê Ты наш\nПовелитель демонов и Спаситель! Ê"
   },
   {
     "id": 66,

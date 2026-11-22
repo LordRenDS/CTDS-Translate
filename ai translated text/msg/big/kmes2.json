@@ -129,7 +129,7 @@
     "id": 21,
     "original_en": "Cyrus: Hah... You think overmuch.\nYou've come far, my friend.\nI was never as fine a warrior as you are now.{WAIT_KEY}\nAs {MAGUS}'s fire consumed me, my heart burned\nwith the thoughts of all I'd left unfinished, and\nall I left behind.{WAIT_KEY}\n{MAGUS}...\nKing Guardia...\nQueen Leene...{WAIT_KEY}\nAnd of course you, my dear good friend.",
     "original_fr": "Cyrus : Ha, ha...{WAIT_KEY}\nJe n'étais pas un chevalier aussi remarquable que tu\nl'es maintenant...{WAIT_KEY}\nAlors que les flammes de {MAGUS} dévoraient mon\ncorps, mon c{TAG:61}ur sombrait dans le désarroi. Je pensais\n{TAG:3C} ceux que je laisserais derrière moi...{WAIT_KEY}\nLe roi Gardia...\nLa reine Lynne...\n{MAGUS}...{WAIT_KEY}\nEt toi, mon meilleur ami...",
-    "translation": "Сайрус: Ха... Ты слишком много думаешь. Ты прошёл\nдолгий путь, друг мой. Я никогда не был столь\nдоблестным воином.{WAIT_KEY}Когда {MAGUS} сжигал меня своим пламенем, сердце\nгорело от мыслей обо всём, что я не успел...{WAIT_KEY}{MAGUS}... Король Гардии... Королева Лин...{WAIT_KEY}И конечно же ты, мой верный добрый друг."
+    "translation": "Сайрус: Ха... Ты слишком много думаешь. Ты прошёл\nдолгий путь, друг мой. Я никогда не был столь\nдоблестным воином.{WAIT_KEY}Когда {MAGUS} сжигал меня своим пламенем, сердце\nгорело от мыслей обо всём, что я не успел...{WAIT_KEY}{MAGUS}... Король Гардии... Королева Лина...{WAIT_KEY}И конечно же ты, мой верный добрый друг."
   },
   {
     "id": 22,
@@ -147,7 +147,7 @@
     "id": 24,
     "original_en": "Cyrus: The Queen...\nLook after Queen Leene.{WAIT_KEY}\nFarewell, Glenn...my friend.",
     "original_fr": "Cyrus : La reine...\nPrends soin de la reine...{WAIT_KEY}\nAdieu...{WAIT_KEY}\nGlenn... mon ami...",
-    "translation": "Сайрус: Королева... Береги королеву Лин.{WAIT_KEY}Прощай, Гленн... мой друг."
+    "translation": "Сайрус: Королева... Береги королеву Лину.{WAIT_KEY}Прощай, Гленн... мой друг."
   },
   {
     "id": 25,
@@ -267,7 +267,7 @@
     "id": 44,
     "original_en": "Another dull day...\nMaybe I should go to Guardia's Millennial Fair.",
     "original_fr": "Je m'ennuie... Je devrais peut-être aller {TAG:3C} la foire\nmillénaire du royaume de Gardia, moi aussi.",
-    "translation": "Опять скучный денёк... Может, съездить на Ярмарку\nтысячелетия Гардии?"
+    "translation": "Опять скучный денёк... Может, съездить на Ярмарку\nТысячелетия Гардии?"
   },
   {
     "id": 45,
@@ -345,7 +345,7 @@
     "id": 57,
     "original_en": "All the young 'uns are off at that Millennial Fair.\nKids these days...they're just gluttons for fun.",
     "original_fr": "Les jeunes gens du village sont partis s'amuser {TAG:3C}\nla foire du millénaire de Gardia. Ah, la jeunesse\nd'aujourd'hui...",
-    "translation": "Вся молодёжь уехала на Ярмарку тысячелетия.\nНынешнее племя только и знает, что веселиться."
+    "translation": "Вся молодёжь уехала на Ярмарку Тысячелетия.\nНынешнее племя только и знает, что веселиться."
   },
   {
     "id": 58,
@@ -567,7 +567,7 @@
     "id": 94,
     "original_en": "{GLYPH:384}Here Lies the Great Explorer\nToma Levine\nSixth of Thirdmoon, 634",
     "original_fr": "{GLYPH:384}Ci-g¡t Toma Levine,\nle grand explorateur.\n6 / 3 / 634",
-    "translation": "{GLYPH:384}Здесь покоится великий исследователь Тома\nЛевин Шестой день Третьей луны, 634 год"
+    "translation": "{GLYPH:384}Здесь покоится великий исследователь Тома\nЛевин. Шестой день Третьей луны, 634 год"
   },
   {
     "id": 95,
@@ -603,7 +603,7 @@
     "id": 100,
     "original_en": "Toma: So, {GLYPH:386}, you beat me to the\nRainbow Shell?{WAIT_KEY}\nNo, I'm not upset. It's for the best, really.\nNo doubt I would only have ended up in the belly\nof that beast.{WAIT_KEY}\nAll right. I suppose it's time I began searching\nfor the fabled Sun Stone, then!",
     "original_fr": "Toma : Bonjour, {GLYPH:386} ! J'ai entendu dire que vous\naviez trouvé le coquillage arc-en-ciel ! Zut ! Vous m'avez\ndevancé !{WAIT_KEY}\nCe n'est pas grave. De toute façon, je n'aurais pas été\nde taille contre un dinosaure !{WAIT_KEY}\nProchain défi : trouver la légendaire pierre du soleil !",
-    "translation": "Тома: Выходит, {GLYPH:386}, ты опередил меня с Радужной\nраковиной?{WAIT_KEY}Я не в обиде, так даже лучше. Иначе я точно\nоказался бы в брюхе того чудища.{WAIT_KEY}Что ж! Пожалуй, пора взяться за поиски\nлегендарного Солнечного камня!"
+    "translation": "Тома: Выходит, {GLYPH:386}, ты опередил меня с Радужной\nраковиной?{WAIT_KEY}Я не в обиде, так даже лучше. Иначе я точно\nоказался бы в брюхе того чудища.{WAIT_KEY}Что ж! Пожалуй, пора взяться за поиски легендар-\nного Солнечного камня!"
   },
   {
     "id": 101,
@@ -675,7 +675,7 @@
     "id": 112,
     "original_en": "{ROBO}: What do you think?{WAIT_KEY}\nI could remain here and assist Madam Fiona, and\nyou could come to retrieve me here once my work\nwas complete.{WAIT_KEY}\nIs that all right?\nMay I stay behind and help?\n{TAG:38}{TAG:38}{GLYPH:394}All right.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "{ROBO} : ...{WAIT_KEY}\nJe pourrais rester ici pour aider Fiona. Vous n'aurez\nqu'{TAG:3C} venir me récupérer lorsque le désert sera\nredevenu une forêt.{WAIT_KEY}\nQu'en dites-vous ? Puis-je demeurer ici pour lui prêter\nmain-forte ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "{ROBO}: Как вы на это смотрите?{WAIT_KEY}\nЯ мог бы остаться здесь и помогать госпоже Фионе,\nа вы вернётесь за мной, когда работа завершится.{WAIT_KEY}\nВы не против?\nПозволите мне остаться и помочь?\n{TAG:38}{TAG:38}{GLYPH:394}Да, оставайся.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "{ROBO}: Как вы на это смотрите?{WAIT_KEY}Я мог бы остаться здесь и помогать госпоже Фионе,\nа вы вернётесь за мной, когда работа завершится.{WAIT_KEY}Вы не против?\nПозволите мне остаться и помочь?\n{TAG:38}{TAG:38}{GLYPH:394}Да, оставайся.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 113,
@@ -693,7 +693,7 @@
     "id": 115,
     "original_en": "The remains of the venerable {ROBO} are\nenshrined in the inner sanctum.",
     "original_fr": "Le corps immortel de {ROBO} est exposé au fond du\nsanctuaire.",
-    "translation": "В священных покоях покоятся останки\nмногоуважаемого героя по имени {ROBO}."
+    "translation": "В священных покоях покоятся останки многоуважа-\nемого героя по имени {ROBO}."
   },
   {
     "id": 116,
@@ -921,7 +921,7 @@
     "id": 153,
     "original_en": "{MAGUS}: You are deceived.\nA pitiable plight...\nOne deserving of mercy, at least.",
     "original_fr": "{MAGUS} : Zhyle...\nUne triste femme, captivée par Lavos.{WAIT_KEY}\nPitoyable...",
-    "translation": "{MAGUS}: Ты ослеплена. Жалкая участь...\nЗаслуживающая хотя бы милосердной смерти."
+    "translation": "{MAGUS}: Ты ослеплена. Жалкая участь... Заслужива-\nющая хотя бы милосердной смерти."
   },
   {
     "id": 154,

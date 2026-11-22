@@ -225,7 +225,7 @@
     "id": 37,
     "original_en": "Please select an item and era\nto use for training.",
     "original_fr": "Choisissez un objet et une époque\npour l'entra¡nement.",
-    "translation": "Выберите предмет и эпоху\nдля тренировки питомца."
+    "translation": "Выберите предмет и эпоху для\nтренировки питомца."
   },
   {
     "id": 38,
@@ -345,7 +345,7 @@
     "id": 57,
     "original_en": "G",
     "original_fr": "G",
-    "translation": "G"
+    "translation": "З"
   },
   {
     "id": 58,
@@ -495,7 +495,7 @@
     "id": 82,
     "original_en": "Toggle display of attributes and tech list.",
     "original_fr": "Afficher ou non les caractéristiques.",
-    "translation": "Смена отображения\nхарактеристик и техник."
+    "translation": "Смена отображения характеристик и техник."
   },
   {
     "id": 83,
@@ -537,25 +537,25 @@
     "id": 89,
     "original_en": "Teaches fire techs and may alter affinity.",
     "original_fr": "Confère une comp. / Change parfois l'affinité. Œ",
-    "translation": "Дарует техники огня и\nможет изменить стихию."
+    "translation": "Дарует техники огня и может\nизменить стихию."
   },
   {
     "id": 90,
     "original_en": "Teaches water techs and may alter affinity.",
     "original_fr": "Confère une comp. / Change parfois l'affinité. œ",
-    "translation": "Дарует техники воды и\nможет изменить стихию."
+    "translation": "Дарует техники воды и может\nизменить стихию."
   },
   {
     "id": 91,
     "original_en": "Teaches shadow techs and may alter affinity.",
     "original_fr": "Confère une comp. / Change parfois l'affinité. «",
-    "translation": "Дарует техники тьмы и\nможет изменить стихию."
+    "translation": "Дарует техники тьмы и может\nизменить стихию."
   },
   {
     "id": 92,
     "original_en": "Teaches light techs and may alter affinity.",
     "original_fr": "Confère une comp. / Change parfois l'affinité. »",
-    "translation": "Дарует техники света и\nможет изменить стихию."
+    "translation": "Дарует техники света и может\nизменить стихию."
   },
   {
     "id": 93,

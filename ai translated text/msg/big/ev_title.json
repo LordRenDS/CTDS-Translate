@@ -45,7 +45,7 @@
     "id": 7,
     "original_en": "The End of Time",
     "original_fr": "La Fin des temps",
-    "translation": "Конец Времени"
+    "translation": "Конец Времён"
   },
   {
     "id": 8,
@@ -81,13 +81,13 @@
     "id": 13,
     "original_en": "The Masamune",
     "original_fr": "Â l'attaque, Grandléon !",
-    "translation": "Масамуне"
+    "translation": "Масамунэ"
   },
   {
     "id": 14,
     "original_en": "The Fiendlord's Keep",
     "original_fr": "Le palais du Magistère",
-    "translation": "Крепость Владыки Демонов"
+    "translation": "Замок Повелителя демонов"
   },
   {
     "id": 15,
@@ -117,13 +117,13 @@
     "id": 19,
     "original_en": "The Guru of Woe",
     "original_fr": "Le sage du mt du tourment",
-    "translation": "Мастер Несчастья"
+    "translation": "Мудрец Горы Скорби"
   },
   {
     "id": 20,
     "original_en": "What Lies Beyond",
     "original_fr": "L{TAG:3C}-haut dans le ciel",
-    "translation": "Что Ждет За Пределами"
+    "translation": "Что Ждёт За Пределами"
   },
   {
     "id": 21,

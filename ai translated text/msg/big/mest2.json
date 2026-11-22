@@ -435,7 +435,7 @@
     "id": 72,
     "original_en": "{LUCCA}: Interdimensional travel at warp speed!",
     "original_fr": "{LUCCA} : Il traverse l'espace dimensionnel {TAG:3C} une\nvitesse phénoménale !",
-    "translation": "{LUCCA}: Межпространственный полёт на\nсверхскорости!"
+    "translation": "{LUCCA}: Межпространственный полёт на сверхскоро-\nсти!"
   },
   {
     "id": 73,
@@ -951,7 +951,7 @@
     "id": 158,
     "original_en": "{ROBO}: His offensive capabilities are...{WAIT_KEY}\nIncalculable!\nMy sensors are overheating!",
     "original_fr": "{ROBO} : Sa puissance d'attaque est...{WAIT_KEY}\nAh, impossible {TAG:3C} mesurer ! Mes capteurs s'affolent !",
-    "translation": "{ROBO}: Его наступательный потенциал...{WAIT_KEY}Не поддаётся расчётам! Мои датчики\nперегреваются!"
+    "translation": "{ROBO}: Его наступательный потенциал...{WAIT_KEY}Не поддаётся расчётам! Мои датчики перегрева-\nются!"
   },
   {
     "id": 159,
@@ -1101,7 +1101,7 @@
     "id": 183,
     "original_en": "{FROG}: A vortex has appeared.\nBut why?",
     "original_fr": "{FROG} : Un vortex est soudainement apparu.\nQue se passe-t-il ?",
-    "translation": "{FROG}: Возник пространственный вихрь. Но почему?"
+    "translation": "{FROG}: Возник вихрь измерений. Но почему?"
   },
   {
     "id": 184,

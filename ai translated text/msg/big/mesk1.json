@@ -267,7 +267,7 @@
     "id": 44,
     "original_en": "{MARLE}: To {MARLE}...{WAIT_KEY}\nDearest {MARLE},\n   I know things are not easy with your father.\nBut though it may be hard to realize now, know that\nyou will ever be his daughter.{WAIT_KEY}\nNothing can break the bonds of blood—neither\ndistance, nor words of anger. Someday you will leave\nthe nest and have children of your own. Then you will\nunderstand the truth of what I say.{WAIT_KEY}\nBlood is the sap that flows through the limbs of\na family tree. And come what may in future days,\nwe will forever be joined by that.\n{TAG:38}{TAG:38} -Queen Guardia XXI, Leene.",
     "original_fr": "{MARLE} : {TAG:64} Pour {MARLE} {TAG:65}...?{WAIT_KEY}\n{TAG:64} {MARLE}, ma chérie...\nAs-tu de bons rapports avec ton père ? {TAG:65}{WAIT_KEY}\n{TAG:64} Tu ne le comprendras peut-être pas maintenant,\nmais même si vous vous disputez, même si vous êtes\nséparés, vous resterez toujours père et fille. {TAG:65}{WAIT_KEY}\n{TAG:64} Un jour, tu auras {TAG:3C} quitter le nid de tes parents et\ndevenir une mère {TAG:3C} ton tour. {TAG:65}{WAIT_KEY}\n{TAG:64} Ce sont des choses qui ne changeront jamais, quelle\nque soit la génération. C'est justement pourquoi un lien\nnous unit tous...\n   Lynne, épouse du roi Gardia XXI {TAG:65}",
-    "translation": "{MARLE}: Для {MARLE}...{WAIT_KEY}«Дорогая {MARLE}! Знаю, с отцом сейчас нелегко. Но\nзнай, хоть это и трудно понять, ты навсегда его\nдочь.{WAIT_KEY}Узы крови не разорвать ни расстоянием, ни злыми\nсловами. Однажды ты покинешь родное гнездо и\nродишь дитя. Тогда ты всё поймёшь.{WAIT_KEY}Кровь — древесный сок семейного древа. И что бы\nни сулили грядущие дни, мы навеки едины этим\nначалом. {TAG:38}{TAG:38}— Линн, королева Гардии XXI»."
+    "translation": "{MARLE}: Для {MARLE}...{WAIT_KEY}«Дорогая {MARLE}! Знаю, с отцом сейчас нелегко. Но\nзнай, хоть это и трудно понять, ты навсегда его\nдочь.{WAIT_KEY}Узы крови не разорвать ни расстоянием, ни злыми\nсловами. Однажды ты покинешь родное гнездо и\nродишь дитя. Тогда ты всё поймёшь.{WAIT_KEY}Кровь — древесный сок семейного древа. И что бы\nни сулили грядущие дни, мы навеки едины этим\nначалом. {TAG:38}{TAG:38}— Лина, королева Гардии XXI»."
   },
   {
     "id": 45,
@@ -285,7 +285,7 @@
     "id": 47,
     "original_en": "{FROG}: Queen Leene...{WAIT_KEY}\nTime wastes. Let us finish what we came to do!",
     "original_fr": "{FROG} : Votre Majesté...{WAIT_KEY}\nDépêchons-nous !",
-    "translation": "{FROG}: Королева Линн...{WAIT_KEY}Время не ждёт. Свершим же задуманное!"
+    "translation": "{FROG}: Королева Лина...{WAIT_KEY}Время не ждёт. Свершим же задуманное!"
   },
   {
     "id": 48,
@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "Welcome to Norstein Bekkler's tent of horrors!\nThe spine-tingling show is just about to start!",
     "original_fr": "Bienvenue dans la tente expérimentale de\nNorstein Bekkler ! Le spectacle terrifiant\nva bientôt commencer !",
-    "translation": "Добро пожаловать в шатёр ужасов Норштейна\nБеклера! Леденящее кровь представление вот-вот\nначнётся!"
+    "translation": "Добро пожаловать в шатёр ужасов Норштейна\nБекклера! Леденящее кровь представление вот-вот\nначнётся!"
   },
   {
     "id": 64,

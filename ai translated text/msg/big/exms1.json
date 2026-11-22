@@ -435,7 +435,7 @@
     "id": 72,
     "original_en": "This is the Valor Crest, an ancient treasure of our\nvillage. Please, accept it as a token of our gratitude.\nYou are our saviors.",
     "original_fr": "Voici le meilleur cadeau que nous pouvons vous offrir.\nIl s'agit de l'antique trésor secret du village, le blason\ndes braves !{WAIT_KEY}\nVous nous avez sauvés ! Je vous prie de l'accepter.",
-    "translation": "Это Гребень доблести, древнее сокровище нашей\nдеревни. Примите его как знак нашей\nпризнательности."
+    "translation": "Это Гребень доблести, древнее сокровище нашей\nдеревни. Примите его как знак нашей признательно-\nсти."
   },
   {
     "id": 73,
@@ -453,7 +453,7 @@
     "id": 75,
     "original_en": "Looking for the Golden Hammer, you say? Well, there's\na patch of golden sand in the flower meadow down in\nthe Great Southern Swamp. Guess that's not what\nyou're looking for, though, is it?",
     "original_fr": "Un maillet doré ? Je n'en ai jamais entendu parler.\nPar contre, je sais qu'on peut trouver du sable doré\ndans le champ de fleurs du grand marécage au sud\nd'ici, si ça peut vous aider...",
-    "translation": "Ищете Золотой молот? Что ж, ходит легенда, будто\nодин такой скрыт в Лесу тысячелетий."
+    "translation": "Ищете Золотой молот? На цветочной поляне\nВеликого южного болота есть золотой песок. Но вы\nведь не его ищете, верно?"
   },
   {
     "id": 76,
@@ -465,7 +465,7 @@
     "id": 77,
     "original_en": "Something to feed a Nu? Well, monsters sometimes\ncarry food. Why not hunt some in the woods or\nup in the mountains or somewhere else nearby?\nYou're bound to find something a Nu can eat.",
     "original_fr": "De la nourriture pour un gnu ? Pourquoi ne pas chasser\ndes monstres un peu partout autour du village ?\nVous pourriez trouver toutes sortes de vivres.",
-    "translation": "Чем накормить Ну? Монстры порой носят с собой\nеду. Попробуйте поохотиться на них в\nокрестностях."
+    "translation": "Чем накормить Ню? Монстры порой носят еду.\nПоохотьтесь в лесах, в горах или поблизости —\nобязательно найдёте то, что ест Ню."
   },
   {
     "id": 78,
@@ -621,13 +621,13 @@
     "id": 103,
     "original_en": "The legend of the Golden Hammer? Ah, yes...\nAs I heard it long ago, sprinkling golden sand about\na young sapling will cause it to produce golden wood.\nThe hammer is made from that.",
     "original_fr": "Un maillet doré ? Il y a très longtemps, j'ai entendu dire\nque si on versait du sable doré sur un jeune arbre, il\ndeviendrait un arbre doré.",
-    "translation": "Легенда о Золотом молоте? Да, припоминаю...\nГоворили, его вытесали из древесины золотого\nдерева."
+    "translation": "Легенда о Золотом молоте? Припоминаю... Говорят,\nесли рассыпать золотой песок вокруг саженца,\nвырастет золотое дерево — из него и делают\nмолот."
   },
   {
     "id": 104,
     "original_en": "You need something that will shine in the darkness?\nWell, the Prismastone is said to absorb light.{WAIT_KEY}\nPerhaps if you left a stone like that in the sun on\nsome high peak for a long time, it would absorb\nenough light to shine on its very own.",
     "original_fr": "Une pierre qui peut percer les ténèbres ?{WAIT_KEY}\nOn raconte que les gemmes comme la pierre irisée\npeuvent absorber la lumière.{WAIT_KEY}\nSi on laissait très longtemps une telle pierre dans un\nendroit ensoleillé comme le sommet d'une montagne,\nalors elle pourrait peut-être briller assez...",
-    "translation": "Нужно что-то, что озарит тьму? Говорят, Камень\nпризмы сияет ярче солнца.{WAIT_KEY}Его можно найти на вершине горы."
+    "translation": "Нужно что-то, что озарит тьму? Говорят, Камень\nпризмы впитывает свет.{WAIT_KEY}Если оставить такой камень на солнце на высокой\nвершине надолго, он накопит света и засияет сам."
   },
   {
     "id": 105,
@@ -639,13 +639,13 @@
     "id": 106,
     "original_en": "Through the narrow passage to the west is a cavern\ndark as pitch. Beyond that...well, who could know?\nThe place is so dark you cannot see a thing.\nBut I think there's something hidden there.",
     "original_fr": "Si vous empruntez le passage serpentin situé {TAG:3C} l'ouest\ndu grand marécage, vous atteindrez une autre grotte\nplongée dans les ténèbres.{WAIT_KEY}\nJe crois qu'il y a quelque chose {TAG:3C} l'intérieur,\nmais il y fait si noir qu'on ne peut rien y voir.\nComment pourrait-on l'explorer ?",
-    "translation": "Узкий проход на западе ведёт в пещеру, тёмную\nкак сама смоль. Без света там шагу не ступить."
+    "translation": "Узкий проход на западе ведёт в непроглядно\nтёмную пещеру. Что за ней — неизвестно, там ни\nзги не видно. Но думаю, там что-то скрыто."
   },
   {
     "id": 107,
     "original_en": "Oh, that stone—it shines like the sun!{WAIT_KEY}\nWith that, you should be able to find your way even\nin the deepest darkness! Won't you go and see what\nlies within that darkened cave beyond the Great\nSouthern Swamp?",
     "original_fr": "Oh, cette pierre...! Quel éclat remarquable !{WAIT_KEY}\nAvec elle, vous devriez pouvoir percer même les\nténèbres les plus profondes ! Pourriez-vous aller\nvoir ce qu'il y a au-del{TAG:3C} du passage serpentin {TAG:3C}\nl'ouest du grand marécage ?",
-    "translation": "О, этот камень... Он сияет словно солнце!{WAIT_KEY}С таким сиянием можно смело исследовать ту\nпещеру."
+    "translation": "О, этот камень... Он сияет словно солнце!{WAIT_KEY}С ним вы найдёте путь даже в кромешной тьме!\nЗаглянете в ту тёмную пещеру за Великим южным\nболотом?"
   },
   {
     "id": 108,
@@ -723,7 +723,7 @@
     "id": 120,
     "original_en": "Thank you so much! The village is saved.\nI, um...I don't suppose you've found any new gems?",
     "original_fr": "Vous avez sauvé le village, n'est-ce pas ? Merci.\nEuh, vous n'auriez pas d'autres jolies pierres...?",
-    "translation": "Огромное вам спасибо! Деревня спасена. Я... я и не\nдумал, что обезьяны могут быть такими добрыми."
+    "translation": "Огромное вам спасибо! Деревня спасена. А вы,\nслучайно... не находили новых самоцветов?"
   },
   {
     "id": 121,
@@ -765,7 +765,7 @@
     "id": 127,
     "original_en": "{MAGUS}: Monsters everywhere.\nYet there seem to be no humans...\nAre they all dead?",
     "original_fr": "{MAGUS} : On dirait qu'il n'y a que des monstres\net personne d'autre... Les habitants du village\nabandonné auraient-ils tous péri ?",
-    "translation": "{MAGUS}: Повсюду монстры. И ни следа тех разумных\nсозданий."
+    "translation": "{MAGUS}: Повсюду монстры, а людей не видно...\nНеужели все мертвы?"
   },
   {
     "id": 128,
@@ -963,7 +963,7 @@
     "id": 160,
     "original_en": "{ROBO}: My visual sensors do not function in total\ndarkness. We should go back!",
     "original_fr": "{ROBO} : Nous ne pouvons rien voir.\nFaisons demi-tour.",
-    "translation": "{ROBO}: Мои зрительные сенсоры не способны\nфункционировать в абсолютной тьме."
+    "translation": "{ROBO}: Мои зрительные сенсоры не работают в\nполной тьме. Нам следует вернуться!"
   },
   {
     "id": 161,
@@ -981,7 +981,7 @@
     "id": 163,
     "original_en": "{MARLE}: It's too dark to see anything in here.\nCan we go back? This place is kind of scary.",
     "original_fr": "{MARLE} : Il fait noir et on n'y voit rien.\nJ'ai un peu peur... Faisons demi-tour, d'accord ?",
-    "translation": "{MARLE}: Здесь слишком темно, ничего не видно.\nМожет, вернёмся?"
+    "translation": "{MARLE}: Здесь так темно, ничего не видно. Может,\nвернёмся? Тут как-то жутковато."
   },
   {
     "id": 164,
@@ -1095,7 +1095,7 @@
     "id": 182,
     "original_en": "{MAGUS}: So, they plan to feed upon the villagers.\nYou'll no doubt wish to go and warn them, yes?\nI'd as soon attend to more important matters.",
     "original_fr": "{MAGUS} : Le village est en danger. Ne devrions-nous\npas aller avertir les sauriens ? Il m'importe peu que\nnous le fassions ou non, remarquez.",
-    "translation": "{MAGUS}: Значит, они хотят полакомиться жителями.\nОни горько пожалеют о своей дерзости."
+    "translation": "{MAGUS}: Значит, они хотят сожрать жителей. Вы\nнаверняка поспешите их предупредить, да? А я\nзаймусь более важными делами."
   },
   {
     "id": 183,
@@ -1215,7 +1215,7 @@
     "id": 202,
     "original_en": "Next time I don't lose.\nI train hard. Very hard!\nThen I win.",
     "original_fr": "La prochaine fois, vous ne me battrez pas. Je vais\nm'entra¡ner et m'entra¡ner. Un jour, je triompherai\nde vous.",
-    "translation": "В следующий раз я не проиграть. Буду\nтренироваться. Очень усердно! И тогда победить."
+    "translation": "В следующий раз я не проиграть. Буду трениро-\nваться. Очень усердно! И тогда победить."
   },
   {
     "id": 203,
@@ -1245,7 +1245,7 @@
     "id": 207,
     "original_en": "{LUCCA}: This looks like our problem ladder.\nWhy don't we put the new one next to it?",
     "original_fr": "{LUCCA} : C'est l'échelle qui est endommagée au\nMoyen-{TAG:5F}ge. Installons-en une autre {TAG:3C} côté.",
-    "translation": "{LUCCA}: Похоже, эта та самая сломанная лестница.\nДавайте повесим новую рядом!"
+    "translation": "{LUCCA}: Похоже, это та самая сломанная лестница.\nДавайте повесим новую рядом!"
   },
   {
     "id": 208,
@@ -1587,7 +1587,7 @@
     "id": 264,
     "original_en": "Oh, hello.\nHave you sampled any of our local delicacies?\nMonsters love them, so they sometimes carry them.\nYou should find some and give them a try!",
     "original_fr": "Bonjour ! Avez-vous déj{TAG:3C} entendu parler de ces fruits\njaunes qui sont la spécialité du village ? Les monstres\nen sont très friands, alors certains d'entre eux en\ntransportent peut-être.{WAIT_KEY}\nÇa fait longtemps que je n'en ai pas mangé, mais ils\nsont savoureux !",
-    "translation": "О, привет. Вы уже пробовали наши местные плоды?\nМонстры их просто обожают, так что они быстро\nисчезают."
+    "translation": "О, привет. Пробовали наши местные лакомства?\nМонстры их обожают и порой носят с собой.\nНайдите и обязательно попробуйте!"
   },
   {
     "id": 265,
@@ -1629,31 +1629,31 @@
     "id": 271,
     "original_en": "{MARLE}: Hey, that looks pretty good.\nThat must be what the Nu wanted.",
     "original_fr": "{MARLE} : Ça a l'air délicieux. C'est s{TAG:63}rement ce que\nle gnu veut manger !",
-    "translation": "{MARLE}: Эй, выглядит очень аппетитно. Должно\nбыть, именно этого хотел Ну."
+    "translation": "{MARLE}: Эй, выглядит очень аппетитно. Должно\nбыть, именно этого хотел Ню."
   },
   {
     "id": 272,
     "original_en": "{LUCCA}: That looks tasty enough.\nI wonder if that's the food the Nu wanted.",
     "original_fr": "{LUCCA} : Ça a l'air délicieux. N'est-ce pas ce que le\ngnu veut manger ?",
-    "translation": "{LUCCA}: Выглядит довольно вкусно. Интересно, не\nта ли это еда, о которой просил Ну?"
+    "translation": "{LUCCA}: Выглядит довольно вкусно. Интересно, не\nта ли это еда, о которой просил Ню?"
   },
   {
     "id": 273,
     "original_en": "{FROG}: That looks savory enough.\nMust it not be the food of which the Nu spoke?",
     "original_fr": "{FROG} : Ça a l'air délicieux. N'est-ce pas ce dont le\ngnu nous parlait ?",
-    "translation": "{FROG}: Выглядит весьма сытно. Не та ли сие пища,\nо коей толковал Ну?"
+    "translation": "{FROG}: Выглядит весьма сытно. Не та ли сие пища,\nо коей толковал Ню?"
   },
   {
     "id": 274,
     "original_en": "{ROBO}: I am not capable of ingesting food, but\nthat looks like it would be pleasing to your palates.\nPerhaps that is what that Nu wanted us to bring him.",
     "original_fr": "{ROBO} : Je n'ai pas besoin de manger pour vivre,\nmais ça me semble être délicieux. Est-ce ce que le\ngnu voulait ?",
-    "translation": "{ROBO}: Я не способен потреблять пищу, но этот\nплод выглядит весьма привлекательным."
+    "translation": "{ROBO}: Я не могу принимать пищу, но вам это\nдолжно прийтись по вкусу. Возможно, именно этого\nхотел тот Ню."
   },
   {
     "id": 275,
     "original_en": "{AYLA}: Oh, look good food!\nNu want eat, maybe that!",
     "original_fr": "{AYLA} : Ça avoir l'air délicieux !\nätre nourriture que gnu vouloir manger !\n{AYLA} certaine !",
-    "translation": "{AYLA}: О, вкусная еда! Ну хотеть есть — может,\nэто!"
+    "translation": "{AYLA}: О, вкусная еда! Ню хотеть есть — может,\nэто!"
   },
   {
     "id": 276,
@@ -1665,7 +1665,7 @@
     "id": 277,
     "original_en": "Thank you so much for offering to help!\nThe Prismastone should be at the peak of Mount\nEmerald, east of the Great Southern Swamp.",
     "original_fr": "Merci encore d'avoir accepté de m'aider.{WAIT_KEY}\nOn raconte que la pierre irisée se trouve au sommet du\nmont verdoyant, {TAG:3C} l'est du grand marécage.",
-    "translation": "Спасибо огромное за согласие помочь! Камень\nпризмы должен быть на Изумрудном пике, к\nвостоку от Великого южного болота."
+    "translation": "Спасибо огромное за согласие помочь! Камень\nпризмы должен быть на вершине Изумрудной горы,\nк востоку от Великого южного болота."
   },
   {
     "id": 278,

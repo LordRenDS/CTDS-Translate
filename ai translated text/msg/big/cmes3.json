@@ -93,7 +93,7 @@
     "id": 15,
     "original_en": "Masa: Dreamstone has been used throughout the ages.\nThe Mammon Machine and that pendant were made from\nit, and so was that knife.{WAIT_KEY}\nWe are the embodiment of Melchior's hope,\nsealed within the knife.",
     "original_fr": "Gran : Une pierre rouge a été transmise de génération\nen génération depuis des millénaires...{WAIT_KEY}\nC'est {TAG:3C} partir d'elle qu'ont été créés le pendentif, le\nréceptacle sacré... et ce couteau.{WAIT_KEY}\nNous incarnons l'espoir que Bosch a placé en cette\nlame...",
-    "translation": "Маса: Камень снов передавался сквозь века. Из\nнего созданы Машина, та подвеска и этот кинжал.{WAIT_KEY}Мы — воплощение надежды Мельхиора,\nзаключённое в клинке."
+    "translation": "Маса: Камень снов передавался сквозь века. Из\nнего созданы Машина Маммона, тот кулон и этот\nкинжал.{WAIT_KEY}Мы — воплощение надежды Мельхиора, заключён-\nное в клинке."
   },
   {
     "id": 16,
@@ -213,25 +213,25 @@
     "id": 35,
     "original_en": "{LUCCA}: Where are we?\nIs this the village of the Earthbound Ones?",
     "original_fr": "{LUCCA} : Où sommes-nous ?\nLe village des terriens...?",
-    "translation": "{LUCCA}: Где мы? Это деревня Приземлённых?"
+    "translation": "{LUCCA}: Где мы? Это деревня Земных?"
   },
   {
     "id": 36,
     "original_en": "{ROBO}: Is this the village inhabited by the\nEarthbound?",
     "original_fr": "{ROBO} : Sommes-nous... dans le village des\nterriens ?",
-    "translation": "{ROBO}: Это поселение Приземлённых?"
+    "translation": "{ROBO}: Это поселение Земных?"
   },
   {
     "id": 37,
     "original_en": "{FROG}: Is this the village of the Earthbound Ones?",
     "original_fr": "{FROG} : Nous sommes... dans le village des\nterriens ?",
-    "translation": "{FROG}: Это деревня Приземлённых?"
+    "translation": "{FROG}: Это деревня Земных?"
   },
   {
     "id": 38,
     "original_en": "{AYLA}: Where this place?\nEarthbound village?",
     "original_fr": "{AYLA} : Nous être dans village des terriens ?",
-    "translation": "{AYLA}: Где это место? Деревня Приземлённых?"
+    "translation": "{AYLA}: Где это место? Деревня Земных?"
   },
   {
     "id": 39,
@@ -303,7 +303,7 @@
     "id": 50,
     "original_en": "{ROBO}: A black portal?{WAIT_KEY}\nIt must have been a Gate made by Lavos.",
     "original_fr": "{ROBO} : Une distorsion noire...{WAIT_KEY}\nUn portail créé par Lavos.",
-    "translation": "{ROBO}: Чёрный портал?{WAIT_KEY}Должно быть, это были Врата Времени."
+    "translation": "{ROBO}: Чёрный портал?{WAIT_KEY}Должно быть, эти Врата создал Лавос."
   },
   {
     "id": 51,
@@ -411,7 +411,7 @@
     "id": 68,
     "original_en": "{LUCCA}: If the {EPOCH} is okay, my gut tells\nme that {CRONO} is, too.",
     "original_fr": "{LUCCA} : Si le {EPOCH} n'a rien, alors {CRONO}\nn'a rien, lui non plus, j'en suis certaine !",
-    "translation": "{LUCCA}: Если «{EPOCH}» цела, сердце\nподсказывает мне, что и {CRONO} жив!"
+    "translation": "{LUCCA}: Если «{EPOCH}» цела, сердце подсказы-\nвает мне, что и {CRONO} жив!"
   },
   {
     "id": 69,
@@ -423,7 +423,7 @@
     "id": 70,
     "original_en": "{FROG}: You've lost a dear friend before\nyour very eyes. No words of comfort I could\noffer could possibly suffice.",
     "original_fr": "{FROG} : Un être cher a disparu devant toi...\nMes paroles ne sauraient te consoler...",
-    "translation": "{FROG}: Ты потеряла близкого друга на\nсобственных глазах. Никакие слова не утешат тебя\nсейчас... Но мужайся."
+    "translation": "{FROG}: Ты потеряла близкого друга на собствен-\nных глазах. Никакие слова не утешат тебя сейчас...\nНо мужайся."
   },
   {
     "id": 71,
@@ -447,31 +447,31 @@
     "id": 74,
     "original_en": "{MARLE}: My pendant...\nI'd given it to {CRONO} to hold for me.",
     "original_fr": "{MARLE} : Mon pendentif...{WAIT_KEY}\nJe l'avais confié {TAG:3C} {CRONO}...",
-    "translation": "{MARLE}: Моя подвеска... Я отдала её {CRONO} на\nхранение."
+    "translation": "{MARLE}: Мой кулон... Я отдала его {CRONO} на\nхранение."
   },
   {
     "id": 75,
     "original_en": "{LUCCA}: {MARLE}'s pendant...\nThe one that {CRONO} kept for her.",
     "original_fr": "{LUCCA} : Le pendentif de {MARLE}...{WAIT_KEY}\nElle l'avait confié {TAG:3C} {CRONO}...",
-    "translation": "{LUCCA}: Подвеска {MARLE}... Та самая, что берёг\n{CRONO}."
+    "translation": "{LUCCA}: Кулон {MARLE}... Тот самый, что берёг {CRONO}."
   },
   {
     "id": 76,
     "original_en": "{ROBO}: That is the pendant {CRONO} carried.\nIt belongs to {MARLE}, correct?",
     "original_fr": "{ROBO} : C'est le pendentif que {MARLE} avait\nconfié {TAG:3C} {CRONO}, n'est-ce pas ?",
-    "translation": "{ROBO}: Это подвеска, которую хранил сэр {CRONO}.\nОна принадлежит госпоже {MARLE}."
+    "translation": "{ROBO}: Это кулон, который хранил сэр {CRONO}. Он\nпринадлежит госпоже {MARLE}, верно?"
   },
   {
     "id": 77,
     "original_en": "{FROG}: The pendant {CRONO} carried.",
     "original_fr": "{FROG} : Le pendentif de {MARLE}...{WAIT_KEY}\nElle l'avait confié {TAG:3C} {CRONO}...",
-    "translation": "{FROG}: Подвеска, что была у {CRONO}."
+    "translation": "{FROG}: Кулон, что был у {CRONO}."
   },
   {
     "id": 78,
     "original_en": "{AYLA}: Pendant, {CRONO} have before!",
     "original_fr": "{AYLA} : Oh, pendentif que {MARLE} confier {TAG:3C}\n{GLYPH:392} !",
-    "translation": "{AYLA}: Подвеска, что была у {CRONO}!"
+    "translation": "{AYLA}: Кулон, что был у {CRONO}!"
   },
   {
     "id": 79,
@@ -525,7 +525,7 @@
     "id": 87,
     "original_en": "A few of the Enlightened Ones did survive.\nBut no distinctions remain between the\nEnlightened and the Earthbound now.",
     "original_fr": "Quelques illuminés ont survécu... Il n'y a plus de\ndifférence entre les illuminés et les terriens,\ndésormais.",
-    "translation": "Несколько Просветлённых всё же уцелело. Но теперь\nмежду нами и Приземлёнными нет никакой разницы."
+    "translation": "Несколько Просвещённых всё же уцелело. Но теперь\nмежду нами и Земными нет никакой разницы."
   },
   {
     "id": 88,
@@ -1095,7 +1095,7 @@
     "id": 182,
     "original_en": "The Guru of Life gave me this sapling, but I fear\nthere's no place for it in this desolate world.{WAIT_KEY}\nWhat should I do?\n{TAG:38}{TAG:38}{GLYPH:394}Burn it,{GLYPH:402} {GLYPH:403}it's a mercy.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Plant it, with hope.{GLYPH:397}",
     "original_fr": "Le sage de la vie m'a donné ce jeune arbre, mais il n'a\npeut-être plus aucune utilité dans un monde désolé et\nmourant.{WAIT_KEY}\nOh, que devrais-je faire ?\n       {GLYPH:394}Br{TAG:63}lez-le,{GLYPH:402} {GLYPH:403}s'il ne sert {TAG:3C} rien.{GLYPH:395}\n       {GLYPH:396}Plantez-le quelque part,{GLYPH:402}\n       {GLYPH:403}avec espoir.{GLYPH:397}",
-    "translation": "Гуру Жизни доверил мне этот росток, но боюсь, в\nэтом гиблом мире ему не выжить.{WAIT_KEY}Что мне делать?\n{TAG:38}{TAG:38}{GLYPH:394}Сжечь,{GLYPH:402} {GLYPH:403}из жалости.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Посадить с надеждой.{GLYPH:397}"
+    "translation": "Мудрец Жизни доверил мне этот росток, но боюсь,\nв этом гиблом мире ему не выжить.{WAIT_KEY}Что мне делать?\n{TAG:38}{TAG:38}{GLYPH:394}Сжечь,{GLYPH:402} {GLYPH:403}из жалости.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Посадить с надеждой.{GLYPH:397}"
   },
   {
     "id": 183,

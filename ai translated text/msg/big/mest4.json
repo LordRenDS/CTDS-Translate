@@ -15,7 +15,7 @@
     "id": 2,
     "original_en": "Soldier: I've not seen your face before.\nAnd those outlandish clothes! Wouldn't be\none of the Fiendlord's agents, would we?{WAIT_KEY}\nSoldier: Ha! Fat chance. Look at him!\nThat boy's not built to lift a sword,\nlet alone serve in the Fiendlord's army.{WAIT_KEY}\nSoldier: Heh. Suppose you're right.\nNow run along, boy, before we're forced\nto lock you up in the towers!{WAIT_KEY}\nWoman's Voice: Stop that at once!",
     "original_fr": "Soldat : D'où tu viens, toi ? Ta tête me revient pas !\nQuel accoutrement ridicule ! On te prendrait presque\npour un soldat de l'armée du Magistère...{WAIT_KEY}\nSoldat : ... S'il était pas aussi chétif !{WAIT_KEY}\nSoldat : Allez, déguerpis ! Si on te voit tra¡ner dans le\ncoin, on te jette au cachot !{WAIT_KEY}\nAssez !",
-    "translation": "Стражник: Я раньше не видел твоего лица. Да и эти\nнелепые лохмотья! Уж не лазутчик ли ты Владыки\nмистиков?{WAIT_KEY}Стражник: Ха! Да брось. Ты только погляди на него!\nЭтот сопляк и меч-то едва поднимет, куда ему\nслужить в войске Владыки мистиков!{WAIT_KEY}Стражник: Хех. Пожалуй, ты прав. А ну проваливай\nотсюда, малец, пока мы не заперли тебя в темнице\nзамка!{WAIT_KEY}Женский голос: Немедленно прекратите!"
+    "translation": "Стражник: Я раньше не видел твоего лица. Да и эти\nнелепые лохмотья! Уж не лазутчик ли ты\nПовелителя демонов?{WAIT_KEY}Стражник: Ха! Да брось. Ты только погляди на него!\nЭтот сопляк и меч-то едва поднимет, куда ему\nслужить в войске Повелителя демонов!{WAIT_KEY}Стражник: Хех. Пожалуй, ты прав. А ну проваливай\nотсюда, малец, пока мы не заперли тебя в темнице\nзамка!{WAIT_KEY}Женский голос: Немедленно прекратите!"
   },
   {
     "id": 3,
@@ -291,7 +291,7 @@
     "id": 48,
     "original_en": "The Fiendlord's troops had better watch out for us!",
     "original_fr": "Nous prenons des forces pour mieux écraser l'armée du\nMagistère !",
-    "translation": "Войскам Владыки мистиков лучше не вставать у\nнас на пути!"
+    "translation": "Войскам Повелителя демонов лучше не вставать у\nнас на пути!"
   },
   {
     "id": 49,
@@ -489,7 +489,7 @@
     "id": 81,
     "original_en": "The Fiendlord's troops are strangely quiet.\nSomething must be afoot.",
     "original_fr": "Il n'y a pas eu d'attaque de l'armée du Magistère depuis\nquelque temps, mais c'est d'autant plus inquiétant.",
-    "translation": "Войска Владыки мистиков подозрительно притихли.\nОпределённо назревает нечто недоброе."
+    "translation": "Войска Повелителя демонов подозрительно\nпритихли. Определённо назревает нечто недоброе."
   },
   {
     "id": 82,
@@ -501,7 +501,7 @@
     "id": 83,
     "original_en": "The only thing I've noticed out of the ordinary\nas of late is that the Queen's personal guard,\nthat froggish creature, has not been around.{WAIT_KEY}\nThey say a curse turned him into a frog, but I\nquestion the truth of that. No doubt he's been\none of the Fiendlord's spies all along!",
     "original_fr": "En parlant de choses bizarres, il y a longtemps qu'on\nn'a pas vu le garde du corps de la reine, cet homme\n{TAG:3C} l'apparence d'une grenouille.{WAIT_KEY}\nOn dit que c'est un mauvais sort qui l'a changé en\nbatracien il y a des années, mais j'ai du mal {TAG:3C} croire\nune histoire pareille. Il était peut-être un espion du\nMagistère...",
-    "translation": "Единственная странность за последнее время —\nисчезновение личного телохранителя Королевы,\nтого лягушкоподобного создания.{WAIT_KEY}Болтают, будто злое проклятие обратило его в\nжабу, но я в эти сказки не верю. Наверняка он всё\nэто время был шпионом Владыки мистиков!"
+    "translation": "Единственная странность за последнее время —\nисчезновение личного телохранителя Королевы,\nтого лягушкоподобного создания.{WAIT_KEY}Болтают, будто злое проклятие обратило его в\nжабу, но я в эти сказки не верю. Наверняка он всё\nэто время был шпионом Повелителя демонов!"
   },
   {
     "id": 84,
@@ -705,7 +705,7 @@
     "id": 117,
     "original_en": "King: Ah, good! You are safe.\nEven to look again now, you are the ghostly image\nof Leene. Your manner, on the other hand...{WAIT_KEY}\nWell, never us mind that.\nYou've done me a great service.\nIf there is aught I might do for you,\nsimply speak it and it will be done.",
     "original_fr": "Je suis heureux de vous voir saine et sauve.\nVous ressemblez {TAG:3C} Lynne, certes, mais votre\npersonnalité est complètement différente...{WAIT_KEY}\nQuoi qu'il en soit, je vous suis tous redevable. Si un jour\nvous en avez besoin, je vous offrirai mon aide.",
-    "translation": "Король: Ах, как славно! Ты невредима. Даже сейчас,\nглядя на тебя, я вижу точнейший образ Лины. Хотя\nтвои манеры, с другой стороны...{WAIT_KEY}Впрочем, не будем об этом. Вы оказали мне\nвеличайшую услугу. Если я могу сделать что-то\nдля вас — лишь скажите, и всё будет исполнено."
+    "translation": "Король: Ах, как славно! Ты невредима. Даже сейчас,\nглядя на тебя, я вижу точнейший образ Лины. Хотя\nтвои манеры, с другой стороны...{WAIT_KEY}Впрочем, не будем об этом. Вы оказали мне\nвеличайшую услугу. Если я могу сделать что-то для\nвас — лишь скажите, и всё будет исполнено."
   },
   {
     "id": 118,
@@ -891,7 +891,7 @@
     "id": 148,
     "original_en": "The Fiendlord's troops threatened to break us,\nbut now the Hero has appeared. We are saved!",
     "original_fr": "L'armée du Magistère était sur le point de nous envahir,\nmais désormais, tout ira bien. Le héros est apparu !",
-    "translation": "Войска Владыки мистиков грозили сокрушить нас,\nно явился Герой! Мы спасены!"
+    "translation": "Войска Повелителя демонов грозили сокрушить нас,\nно явился Герой! Мы спасены!"
   },
   {
     "id": 149,
@@ -921,7 +921,7 @@
     "id": 153,
     "original_en": "Our King fought bravely against the Fiendlord's troops,\nleading charge after charge. Had he not received word\nof the Hero's arrival, he may well have fought to his\ndeath.",
     "original_fr": "Le roi a lui-même combattu contre l'armée du Magistère.{WAIT_KEY}\nS'il n'avait pas reçu la nouvelle de la venue du héros\nlégendaire, il aurait peut-être continué de combattre\nainsi jusqu'{TAG:3C} son dernier souffle.",
-    "translation": "Наш Король храбро сражался с мистиками, лично\nведя воинов в атаку за атакой. Не дойди до него\nвесть о Герое, он стоял бы насмерть до конца."
+    "translation": "Наш Король храбро бился с войсками Повелителя\nдемонов, сам ведя атаки. Не дойди до него весть о\nГерое, он стоял бы насмерть до конца."
   },
   {
     "id": 154,
@@ -939,7 +939,7 @@
     "id": 156,
     "original_en": "King: Oh, {CRONO}...\nHave I grown too old for all this?{WAIT_KEY}\nWith Sir Cyrus nowhere to be found, all our hope\nrests on the shoulder of that boy who bears the\nHero's Badge.{WAIT_KEY}\nHe has gone to the southern continent now, to search\nfor the sword that can slay {MAGUS}.",
     "original_fr": "Oh, {CRONO}... Je crois que je me fais vieux...{WAIT_KEY}\nNous n'avons aucune nouvelle de Cyrus, alors ce jeune\nhomme qui porte la médaille est notre seul espoir...{WAIT_KEY}\nIl est parti sur le continent sud {TAG:3C} la recherche de l'épée\nlégendaire qui pourra vaincre {MAGUS}, le Magistère.",
-    "translation": "Король: Ох, {CRONO}... Неужто я стал слишком стар\nдля ратных дел?{WAIT_KEY}Когда сэр Сайрус сгинул без вести, вся наша\nнадежда легла на плечи того отрока со Знаком\nГероя.{WAIT_KEY}Теперь он отправился на южный континент искать\nклинок, от которого падёт {MAGUS}."
+    "translation": "Король: Ох, {CRONO}... Неужто я стал слишком стар\nдля ратных дел?{WAIT_KEY}Когда сэр Сайрус сгинул без вести, вся наша\nнадежда легла на плечи того отрока со Знаком\nгероя.{WAIT_KEY}Теперь он отправился на южный континент искать\nклинок, от которого падёт {MAGUS}."
   },
   {
     "id": 157,
@@ -975,7 +975,7 @@
     "id": 162,
     "original_en": "The Fiendlord has brought three fearsome generals\nonto the field of battle.",
     "original_fr": "Le Magistère a finalement fait appel {TAG:3C} ses trois fameux\ngénéraux...",
-    "translation": "Владыка мистиков бросил на поле брани трёх\nужасающих генералов."
+    "translation": "Повелитель демонов бросил на поле брани трёх\nужасающих генералов."
   },
   {
     "id": 163,
@@ -1161,7 +1161,7 @@
     "id": 193,
     "original_en": "Now the Commander can concentrate on battling\nthe Fiendlord's troops.",
     "original_fr": "Maintenant, notre capitaine pourra se concentrer sur la\nguerre contre l'armée du Magistère.",
-    "translation": "Теперь Командующий может целиком\nсосредоточиться на битве с войсками Владыки\nмистиков."
+    "translation": "Теперь Командующий может целиком сосредото-\nчиться на битве с войсками Повелителя демонов."
   },
   {
     "id": 194,
@@ -1191,25 +1191,25 @@
     "id": 198,
     "original_en": "Seems the Fiendlord sent Yakra here as well.",
     "original_fr": "Alors, Yakra était aussi {TAG:3C} la solde de l'armée du\nMagistère ?",
-    "translation": "Похоже, Владыка мистиков и Якру заслал сюда."
+    "translation": "Похоже, Повелитель демонов и Якру заслал сюда."
   },
   {
     "id": 199,
     "original_en": "Who would have thought the cathedral their hideout?\nSuch sacrilege!",
     "original_fr": "Quand je pense que l'abbaye était le repaire de\nmonstres...!",
-    "translation": "Кто бы мог подумать, что собор служил\nим логовом?! Какое святотатство!"
+    "translation": "Кто бы мог подумать, что собор служил им\nлоговом?! Какое святотатство!"
   },
   {
     "id": 200,
     "original_en": "Her Majesty's abduction was the work of the Fiendlord's\ntroops as well, it seems.",
     "original_fr": "C'était donc bien l'armée du Magistère qui avait enlevé la\nreine Lynne ?",
-    "translation": "Похищение Её Величества — тоже дело рук\nмистиков, как выяснилось."
+    "translation": "Похищение Её Величества — тоже дело рук войск\nПовелителя демонов, как выяснилось."
   },
   {
     "id": 201,
     "original_en": "I did not know a frog could be so brave.",
     "original_fr": "Qui aurait cru qu'un homme {TAG:3C} l'apparence d'une\ngrenouille pouvait être si courageux ?",
-    "translation": "Я и не знал, что лягушки бывают столь\nдоблестными."
+    "translation": "Я и не знал, что лягушки бывают столь доблест-\nными."
   },
   {
     "id": 202,
@@ -1299,7 +1299,7 @@
     "id": 216,
     "original_en": "What? You want some of my spiced jerky?{WAIT_KEY}\nI'm out of the ingredients right now, unfortunately.\nMine's a tad spicy for most people anyhow.",
     "original_fr": "Oh !{WAIT_KEY}\nQuoi ? Du jambon épicé ?{WAIT_KEY}\nMalheureusement, je n'ai pas les ingrédients...\nDe toute façon, ma recette est un peu trop\népicée pour le commun des mortels.",
-    "translation": "Что? Хочешь отведать моего вяленого мяса со\nспециями?{WAIT_KEY}Увы, у меня как раз закончились приправы. Да и\nостровато оно для большинства желудков."
+    "translation": "Что? Хочешь отведать моего вяленого мяса?{WAIT_KEY}Увы, у меня как раз закончились приправы. Да и\nостровато оно для большинства желудков."
   },
   {
     "id": 217,
@@ -1323,7 +1323,7 @@
     "id": 220,
     "original_en": "Master of Kitchens: You served us victory.\nI but cooked the meal.{WAIT_KEY}\nAnd speaking of cooking, I've a mind to prepare\na victory feast—something truly spectacular to\ncelebrate the Fiendlord's defeat!",
     "original_fr": "Allons, allons ! C'est vous qui avez tout fait. Je me suis\ncontenté de cuisiner.{WAIT_KEY}\nJ'ai eu l'idée d'un nouveau plat pour célébrer notre\nvictoire sur l'armée du Magistère. Il sera sensationnel !",
-    "translation": "Шеф-повар: Вы преподнесли нам победу на блюде. А\nя лишь сварил похлёбку.{WAIT_KEY}Кстати о готовке: я намерен закатить победный\nпир — нечто поистине грандиозное в честь\nразгрома Владыки мистиков!"
+    "translation": "Шеф-повар: Вы преподнесли нам победу на блюде. А\nя лишь сварил похлёбку.{WAIT_KEY}Кстати о готовке: я намерен закатить победный\nпир — нечто поистине грандиозное в честь\nразгрома Повелителя демонов!"
   },
   {
     "id": 221,
@@ -1371,7 +1371,7 @@
     "id": 228,
     "original_en": "I'd feared you did not survive when I heard you never\nemerged from the Fiendlord's keep. But here you are!",
     "original_fr": "J'ai craint le pire quand j'ai entendu dire que vous\nn'étiez pas ressortis du palais du Magistère...",
-    "translation": "Я боялся, что вы погибли, когда вы так и не вышли\nиз цитадели Владыки мистиков. Но вот вы здесь!"
+    "translation": "Я боялся, что вы погибли, когда вы так и не вышли\nиз замка Повелителя демонов. Но вот вы здесь!"
   },
   {
     "id": 229,
@@ -1437,7 +1437,7 @@
     "id": 239,
     "original_en": "King: {FROG}, I offer my thanks to you again.\nThe valor of your deeds is worthy of the name of\nknight.",
     "original_fr": "Bon travail, {FROG}. Tu es vraiment digne de porter\nle titre de chevalier.",
-    "translation": "Король: {FROG}, прими мою искреннюю\nпризнательность вновь. Доблесть твоих деяний\nвоистину достойна звания рыцаря."
+    "translation": "Король: {FROG}, прими мою искреннюю признатель-\nность вновь. Доблесть твоих деяний воистину\nдостойна звания рыцаря."
   },
   {
     "id": 240,

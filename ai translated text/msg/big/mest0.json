@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "{LUCCA}: 1999 A.D.?\nVisual record of the Day of Lavos...",
     "original_fr": "{LUCCA} : L'an 1999 ?\nArchives du {TAG:64} Jour de Lavos {TAG:65}...?",
-    "translation": "{LUCCA}: 1999 год н. э.?\nВидеозапись «Дня Лавоса»..."
+    "translation": "{LUCCA}: 1999 год н. э.? Видеозапись «Дня\nЛавоса»..."
   },
   {
     "id": 64,
@@ -417,7 +417,7 @@
     "id": 69,
     "original_en": "{MARLE}: This can't be the way the world ends...",
     "original_fr": "{MARLE} : Comment cet endroit peut-il être notre\navenir...?",
-    "translation": "{MARLE}: Неужели этому миру суждено\nтак погибнуть?..."
+    "translation": "{MARLE}: Неужели этому миру суждено так\nпогибнуть?..."
   },
   {
     "id": 70,
@@ -543,7 +543,7 @@
     "id": 90,
     "original_en": "{LUCCA}: You don't know how long that Enertron'll\nhold out. That seed might be your only hope.",
     "original_fr": "{LUCCA} : Qui sait pour combien de temps encore\nl'énergiseur fonctionnera ? Plantez ces graines,\nd'accord ?",
-    "translation": "{LUCCA}: Неизвестно, сколько ещё прослужит\nЭнертрон. Это семя может стать вашей\nединственной надеждой на выживание."
+    "translation": "{LUCCA}: Неизвестно, сколько ещё прослужит\nЭнертрон. Это семя может стать вашей единствен-\nной надеждой на выживание."
   },
   {
     "id": 91,
@@ -909,7 +909,7 @@
     "id": 151,
     "original_en": "Go to the Mystic Mountains,\n65,000,000 B.C.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au mont étrange,\nen l'an -65 000 000 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в Горы Мистиков, 65 000 000 год до н.\nэ.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в Мистические горы, 65 000 000 г.\nдо н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 152,
@@ -945,7 +945,7 @@
     "id": 157,
     "original_en": "Go to the Earthbound Isle,\n12,000 B.C.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au continent des terriens,\nen l'an -12 000 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться на Остров Земнородных, 12 000 год до\nн. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться на Остров Земных,\n12 000 год до н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 158,
@@ -1065,25 +1065,25 @@
     "id": 177,
     "original_en": "{MARLE}: We're looking for the Guru of Time.",
     "original_fr": "{MARLE} : Nous sommes {TAG:3C} la recherche du sage du\ntemps...",
-    "translation": "{MARLE}: Мы ищем Гуру Времени."
+    "translation": "{MARLE}: Мы ищем Мудреца Времени."
   },
   {
     "id": 178,
     "original_en": "{MAGUS}: Only the Guru of Time can help us now.",
     "original_fr": "{MAGUS} : Il y a quelque chose que seul le sage du\ntemps pourrait accomplir...",
-    "translation": "{MAGUS}: Теперь нам может помочь лишь Гуру\nВремени."
+    "translation": "{MAGUS}: Теперь нам может помочь лишь Мудрец\nВремени."
   },
   {
     "id": 179,
     "original_en": "{AYLA}: {AYLA} need Time Guru.\nWant meet. Search!",
     "original_fr": "{AYLA} : {AYLA} vouloir rencontrer sage du\ntemps. {AYLA} chercher !",
-    "translation": "{AYLA}: {AYLA} нужен Гуру Время. Хочет найти.\nИскать!"
+    "translation": "{AYLA}: {AYLA} нужен Мудрец Время. Хочет найти.\nИскать!"
   },
   {
     "id": 180,
     "original_en": "{ROBO}: We are looking for an individual\nknown as the Guru of Time.",
     "original_fr": "{ROBO} : Nous sommes {TAG:3C} la recherche d'un individu\nsurnommé le {TAG:64} sage du temps {TAG:65}.",
-    "translation": "{ROBO}: Мы разыскиваем человека, известного как\nГуру Времени."
+    "translation": "{ROBO}: Мы разыскиваем человека, известного как\nМудрец Времени."
   },
   {
     "id": 181,
@@ -1107,7 +1107,7 @@
     "id": 184,
     "original_en": "Old Man: The Guru of Time, you say?{WAIT_KEY}\nI know of him.\nBut what business have you with the Guru of Time?",
     "original_fr": "Vieil homme : Le sage du temps...?{WAIT_KEY}\nOui, j'ai déj{TAG:3C} entendu parler de lui, mais que lui\nvoulez-vous donc ?",
-    "translation": "Старик: Гуру Времени, говорите?{WAIT_KEY}Я слыхал о нём. Но какое дело у вас к Гуру\nВремени?"
+    "translation": "Старик: Мудрец Времени, говорите?{WAIT_KEY}Я слыхал о нём. Но какое дело у вас к Мудрецу\nВремени?"
   },
   {
     "id": 185,
@@ -1125,7 +1125,7 @@
     "id": 187,
     "original_en": "{AYLA}: Time Guru bring back {GLYPH:392}!\nHe strong.",
     "original_fr": "{AYLA} : Sage du temps pouvoir rendre vie {TAG:3C}\n{CRONO}.",
-    "translation": "{AYLA}: Гуру Время вернёт {GLYPH:392}! Он сильный."
+    "translation": "{AYLA}: Мудрец Время вернёт {GLYPH:392}! Он сильный."
   },
   {
     "id": 188,
@@ -1137,7 +1137,7 @@
     "id": 189,
     "original_en": "Old Man: Ah, yes...to break death's hold over one you\nhold dearer still. You are not the first to wish such\na thing, nor will you be the last.{WAIT_KEY}\n{CRONO} must be happy indeed, knowing such dear\nfriends as you.",
     "original_fr": "Vieil homme : Rendre la vie {TAG:3C} ceux qui ont péri...\nCombien de gens ont voulu y arriver jusqu'{TAG:3C}\nmaintenant ?{WAIT_KEY}\n{CRONO} a de la chance...{WAIT_KEY}\nIl a des amis qui tiennent {TAG:3C} lui...",
-    "translation": "Старик: Ах, да... вырвать из цепких лап смерти\nтого, кто дороже самой жизни. Вы не первые, кто\nжаждет подобного, и уж точно не последние.{WAIT_KEY}{CRONO} по- истине счастлив, раз обрёл столь\nпреданных и любящих друзей."
+    "translation": "Старик: Ах, да... вырвать из цепких лап смерти\nтого, кто дороже самой жизни. Вы не первые, кто\nжаждет подобного, и уж точно не последние.{WAIT_KEY}{CRONO} поистине счастлив, раз обрёл столь\nпреданных и любящих друзей."
   },
   {
     "id": 190,
@@ -1185,25 +1185,25 @@
     "id": 197,
     "original_en": "{MARLE}: Wait, then...{WAIT_KEY}\nDoes that mean you're Gaspar?\nThe Guru of Time?",
     "original_fr": "{MARLE} : Alors...{WAIT_KEY}\nC'est vous, Hasch, le sage du temps ?",
-    "translation": "{MARLE}: Погодите, значит...{WAIT_KEY}Вы и есть Гаспар? Гуру Времени?!"
+    "translation": "{MARLE}: Погодите, значит...{WAIT_KEY}Вы и есть Гаспар? Мудрец Времени?!"
   },
   {
     "id": 198,
     "original_en": "{LUCCA}: It's you, isn't it?{WAIT_KEY}\nYou're Gaspar, the Guru of Time!",
     "original_fr": "{LUCCA} : Alors...!{WAIT_KEY}\nVous êtes le sage du temps... Hasch ?!",
-    "translation": "{LUCCA}: Это же вы, верно?!{WAIT_KEY}Вы — Гаспар, Гуру Времени!"
+    "translation": "{LUCCA}: Это же вы, верно?!{WAIT_KEY}Вы — Гаспар, Мудрец Времени!"
   },
   {
     "id": 199,
     "original_en": "{ROBO}: I have arrived at a hypothesis.{WAIT_KEY}\nSir, are you Gaspar, the Guru of Time?",
     "original_fr": "{ROBO} : Ce qui veut dire que...{WAIT_KEY}\nVous êtes Hasch, le sage du temps ?!",
-    "translation": "{ROBO}: Я пришёл к логическому заключению.{WAIT_KEY}Сударь, вы и есть Гаспар, Гуру Времени?"
+    "translation": "{ROBO}: Я пришёл к логическому заключению.{WAIT_KEY}Сударь, вы и есть Гаспар, Мудрец Времени?"
   },
   {
     "id": 200,
     "original_en": "{FROG}: Then...{WAIT_KEY}\nThen, you are Gaspar, the Guru of Time!",
     "original_fr": "{FROG} : Hein ?!{WAIT_KEY}\nCe qui veut dire que...{WAIT_KEY}\nVous êtes Hasch, le sage du temps ?!",
-    "translation": "{FROG}: Значит...{WAIT_KEY}Значит, вы и есть Гаспар, Гуру Времени!"
+    "translation": "{FROG}: Значит...{WAIT_KEY}Значит, вы и есть Гаспар, Мудрец Времени!"
   },
   {
     "id": 201,
@@ -1335,7 +1335,7 @@
     "id": 222,
     "original_en": "An object of legend in the Middle Ages that\nsparkles like a rainbow...",
     "original_fr": "Au Moyen-{TAG:5F}ge, un objet mythique qui brille des couleurs\nde l'arc-en-ciel...",
-    "translation": "Легендарное сокровище Средних веков,\nпереливающееся всеми цветами радуги..."
+    "translation": "Легендарное сокровище Средних веков, переливаю-\nщееся всеми цветами радуги..."
   },
   {
     "id": 223,
@@ -1449,19 +1449,19 @@
     "id": 241,
     "original_en": "{MAGUS}: You speak of the dimensional vortices, no?\nOne appears to have arisen in every age.",
     "original_fr": "{MAGUS} : Des vortex dimensionnels ? Si c'est bien\nce dont vous parlez, il semble effectivement que des\nendroits étranges apparaissent {TAG:3C} chaque époque.",
-    "translation": "{MAGUS}: Ты говоришь о пространственных вихрях?\nКажется, по одному возникло в каждой эпохе."
+    "translation": "{MAGUS}: Ты говоришь о вихрях измерений? Кажется,\nпо одному возникло в каждой эпохе."
   },
   {
     "id": 242,
     "original_en": "{ROBO}: Yes, we have.\nDimensional vortices connecting to a place with\na civilization entirely different from our own.",
     "original_fr": "{ROBO} : Vous voulez dire des vortex\ndimensionnels ?{WAIT_KEY}\nUne civilisation complètement différente de la nôtre les\na développés.",
-    "translation": "{ROBO}: Да, нам довелось наблюдать их.\nПространственные вихри, ведущие в место с\nсовершенно иной цивилизацией."
+    "translation": "{ROBO}: Да, нам довелось наблюдать их. Вихри\nизмерений, ведущие в место с совершенно иной\nцивилизацией."
   },
   {
     "id": 243,
     "original_en": "{LUCCA}: Oh, you mean the dimensional vortices?\nYes, we went inside. It was like an entirely\ndifferent world in there.",
     "original_fr": "{LUCCA} : Vous voulez dire des vortex\ndimensionnels ?{WAIT_KEY}\nNous en avons fait l'expérience. J'ai eu l'impression\nqu'ils menaient {TAG:3C} un monde différent du nôtre.",
-    "translation": "{LUCCA}: А, ты о пространственных вихрях? Да, мы\nзаглядывали внутрь. Там словно совершенно другой\nмир!"
+    "translation": "{LUCCA}: А, ты о вихрях измерений? Да, мы\nзаглядывали внутрь. Там словно совершенно другой\nмир!"
   },
   {
     "id": 244,

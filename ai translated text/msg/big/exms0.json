@@ -63,7 +63,7 @@
     "id": 10,
     "original_en": "{MAGUS}: A new foe has arisen here, in this endless\nexpanse that is Time's Eclipse.{WAIT_KEY}\nIt feasts upon thoughts, dreams, and memories.\n",
     "original_fr": "{MAGUS} : Un nouvel ennemi s'apprête {TAG:3C} na¡tre dans\nles profondeurs des ténèbres du temps qui s'étendent\nau-del{TAG:3C}.{WAIT_KEY}\nIl cherche {TAG:3C} dévorer les souvenirs, les rêves et les\nsentiments des êtres humains...",
-    "translation": "{MAGUS}: В этой бескрайней пустоте, зовущейся\nЗатмением Времени, пробудился новый враг.{WAIT_KEY}Он пожирает мысли, грёзы и воспоминания."
+    "translation": "{MAGUS}: В этой бескрайней пустоте, зовущейся\nЗатмением Времён, пробудился новый враг.{WAIT_KEY}Он пожирает мысли, грёзы и воспоминания."
   },
   {
     "id": 11,
@@ -627,31 +627,31 @@
     "id": 104,
     "original_en": "{MAGUS}: Why not use a Nu?\nThey've strength and stamina enough.",
     "original_fr": "{MAGUS} : Pourquoi ne pas utiliser un gnu ?\nLeur force et leur endurance devraient\nconvenir parfaitement.",
-    "translation": "{MAGUS}: Почему бы не взять Ну? Сил и выносливости\nим не занимать."
+    "translation": "{MAGUS}: Почему бы не взять Ню? Сил и выносливости\nим не занимать."
   },
   {
     "id": 105,
     "original_en": "{AYLA}: Nu strong!\nAsk Nu!",
     "original_fr": "{AYLA} : Gnu avoir force et endurance !\nDemander {TAG:3C} gnu !",
-    "translation": "{AYLA}: Ну сильный! Попросить Ну!"
+    "translation": "{AYLA}: Ню сильный! Попросить Ню!"
   },
   {
     "id": 106,
     "original_en": "{ROBO}: Nu possess great strength and endurance.\nWhy do we not ask that Nu?",
     "original_fr": "{ROBO} : Les gnus ont la force et l'endurance\nnécessaires. Allons demander {TAG:3C} celui que nous\navons rencontré.",
-    "translation": "{ROBO}: Создания Ну обладают огромной\nвыносливостью. Почему бы нам не обратиться к\nтому Ну?"
+    "translation": "{ROBO}: Создания Ню обладают огромной\nвыносливостью. Почему бы нам не обратиться к\nтому Ню?"
   },
   {
     "id": 107,
     "original_en": "{FROG}: Would that Nu not serve?\nThey've strength and stamina to match.\nWe ought to ask.",
     "original_fr": "{FROG} : Le gnu pourrait le faire, non ? Il aurait\nla force et l'endurance nécessaires. Allons le lui\ndemander pour voir.",
-    "translation": "{FROG}: Не сгодился ли бы тот Ну? Мощи и терпения\nему с лихвой хватит. Нам стоит попросить его."
+    "translation": "{FROG}: Не сгодился ли бы тот Ню? Мощи и терпения\nему с лихвой хватит. Нам стоит попросить его."
   },
   {
     "id": 108,
     "original_en": "{LUCCA}: Couldn't that Nu help?\nThey're incredibly strong.\nLet's ask!",
     "original_fr": "{LUCCA} : Le gnu pourrait s'en charger, non ?\nIl a la force et l'endurance nécessaires.\nAllons le lui demander !",
-    "translation": "{LUCCA}: А разве тот Ну не мог бы помочь? Они ведь\nневероятно сильные. Давайте попросим!"
+    "translation": "{LUCCA}: А разве тот Ню не мог бы помочь? Они ведь\nневероятно сильные. Давайте попросим!"
   },
   {
     "id": 109,
@@ -681,7 +681,7 @@
     "id": 113,
     "original_en": "{FROG}: Do not be deceived by appearances.\nTen men could not match the might of this Nu.",
     "original_fr": "{FROG} : Ne le jugez pas sur son apparence.\nIl est plus fort que dix hommes !",
-    "translation": "{FROG}: Не обманывайтесь обличьем. И десяток\nмужей не сравнятся с мощью сего Ну."
+    "translation": "{FROG}: Не обманывайтесь обличьем. И десяток\nмужей не сравнятся с мощью сего Ню."
   },
   {
     "id": 114,
@@ -735,7 +735,7 @@
     "id": 122,
     "original_en": "What's the matter, Nu!?",
     "original_fr": "Qu'y a-t-il, gnu ?!",
-    "translation": "Что с тобой, Ну?!"
+    "translation": "Что с тобой, Ню?!"
   },
   {
     "id": 123,
@@ -891,7 +891,7 @@
     "id": 148,
     "original_en": "I'll watch over this Nu.\nPlease, hurry back if you can.",
     "original_fr": "Je veillerai sur le gnu. Je compte sur vous !",
-    "translation": "Я присмотрю за Ну. Пожалуйста, возвращайтесь\nскорее, если сможете."
+    "translation": "Я присмотрю за Ню. Пожалуйста, возвращайтесь\nскорее, если сможете."
   },
   {
     "id": 149,
@@ -945,7 +945,7 @@
     "id": 157,
     "original_en": "Nu: All done!",
     "original_fr": "J'ai fini !",
-    "translation": "Ну: Всё готово!"
+    "translation": "Ню: Всё готово!"
   },
   {
     "id": 158,
@@ -1107,7 +1107,7 @@
     "id": 184,
     "original_en": "Oh, dear. This is a problem.\nPlease, I beg you!\nBring this poor Nu something to eat.",
     "original_fr": "Je vous en supplie, apportez-lui de la nourriture !",
-    "translation": "Ох, беда какая. Прошу вас, умоляю! Принесите\nбедному Ну хоть что-то поесть."
+    "translation": "Ох, беда какая. Прошу вас, умоляю! Принесите\nбедному Ню хоть что-то поесть."
   },
   {
     "id": 185,

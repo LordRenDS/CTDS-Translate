@@ -15,13 +15,13 @@
     "id": 2,
     "original_en": "Mother: Dear me! I'd forgotten how beautiful\nLeene's Bell sounds!\n{GLYPH:405}0a{GLYPH:406}{GLYPH:408}",
     "original_fr": "Gina : Ah, le timbre de la cloche de Lynne est si\nagréable !{GLYPH:405}0a{GLYPH:406}{GLYPH:408}",
-    "translation": "Мама: Боже мой! Я уже и забыла, как красиво\nзвучит Колокол Линн! {GLYPH:405}0a{GLYPH:406}{GLYPH:408}"
+    "translation": "Мама: Боже мой! Я уже и забыла, как красиво\nзвучит Колокол Лины! {GLYPH:405}0a{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 3,
     "original_en": "Mother: You must have been so excited about the\nMillennial Fair that you couldn't sleep last night,\ncould you?{GLYPH:405}11{GLYPH:406}{GLYPH:407}\nWell, you'd better not let that giddiness get you into\nany trouble. I want you to behave yourself today!\n{GLYPH:405}0e{GLYPH:406}{GLYPH:408}",
     "original_fr": "Gina : Je parie que tu étais tellement excité {TAG:3C} l'idée\nd'aller {TAG:3C} la fête du millénaire de la fondation du\nroyaume que tu n'arrivais pas {TAG:3C} t'endormir hier\nsoir.{GLYPH:405}11{GLYPH:406}{WAIT_KEY}\nNe laisse pas ton enthousiasme t'attirer des ennuis !\nTu as intérêt {TAG:3C} ne pas faire de bêtises !{GLYPH:405}0e{GLYPH:406}{GLYPH:408}",
-    "translation": "Мама: Ты, наверное, так ждал Ярмарку\nТысячелетия, что не мог уснуть прошлой ночью,\nверно?{GLYPH:405}11{GLYPH:406}{GLYPH:407}Ну, смотри, чтобы это легкомыслие не довело тебя\nдо беды! Веди себя сегодня прилично! {GLYPH:405}0e{GLYPH:406}{GLYPH:408}"
+    "translation": "Мама: Ты, наверное, так ждал Ярмарку Тысячеле-\nтия, что не мог уснуть прошлой ночью, верно?{GLYPH:405}11{GLYPH:406}{GLYPH:407}Ну, смотри, чтобы это легкомыслие не довело тебя\nдо беды! Веди себя сегодня прилично! {GLYPH:405}0e{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 4,
@@ -45,13 +45,13 @@
     "id": 7,
     "original_en": "Mother: Dear me! I'd forgotten how beautiful\nLeene's Bell sounds!{GLYPH:405}0a{GLYPH:406}",
     "original_fr": "Gina : Ah, le timbre de la cloche de Lynne est si\nagréable !",
-    "translation": "Мама: Ах, батюшки! Я и забыла, как прекрасно\nзвучит Колокол Лине!{GLYPH:405}0a{GLYPH:406}"
+    "translation": "Мама: Ах, батюшки! Я и забыла, как прекрасно\nзвучит Колокол Лины!{GLYPH:405}0a{GLYPH:406}"
   },
   {
     "id": 8,
     "original_en": "Mother: You must have been so excited about the\nMillennial Fair that you couldn't sleep last night,\ncould you?{WAIT_KEY}\nWell, you'd better not let that giddiness get you into\nany trouble. I want you to behave yourself today!",
     "original_fr": "Gina : Je parie que tu étais tellement excité {TAG:3C} l'idée\nd'aller {TAG:3C} la fête du millénaire de la fondation du\nroyaume que tu n'arrivais pas {TAG:3C} t'endormir hier\nsoir.{WAIT_KEY}\nNe laisse pas ton enthousiasme t'attirer des ennuis !\nTu as intérêt {TAG:3C} ne pas faire de bêtises !",
-    "translation": "Мама: Ты, наверное, так ждал Ярмарку\nТысячелетия, что не мог уснуть прошлой ночью,\nверно?{WAIT_KEY}Ну, смотри, чтобы это легкомыслие не довело тебя\nдо беды! Веди себя сегодня прилично!"
+    "translation": "Мама: Ты, наверное, так ждал Ярмарку Тысячеле-\nтия, что не мог уснуть прошлой ночью, верно?{WAIT_KEY}Ну, смотри, чтобы это легкомыслие не довело тебя\nдо беды! Веди себя сегодня прилично!"
   },
   {
     "id": 9,
@@ -63,7 +63,7 @@
     "id": 10,
     "original_en": "Mother: It's about time!\nBy the way, you're going to go see—{WAIT_KEY}\nOh dear, what was her name?\nThat young inventress friend of yours...",
     "original_fr": "Gina : Tu es enfin réveillé ! Ah oui, ton amie, euh,\nl'inventrice...{WAIT_KEY}\nOh, je n'arrive pas {TAG:3C} me souvenir de son nom !\nComment s'appelle-t-elle déj{TAG:3C} ?",
-    "translation": "Мама: Уже пора! Кстати, ты собираешься\nувидиться—{WAIT_KEY}Ой, как же её зовут? Та молодая\nизобретательница, твоя подруга..."
+    "translation": "Мама: Уже пора! Кстати, ты собираешься\nувидеться—{WAIT_KEY}Ой, как же её зовут? Та молодая изобретатель-\nница, твоя подруга..."
   },
   {
     "id": 11,
@@ -87,13 +87,13 @@
     "id": 14,
     "original_en": "Rest for a while?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous reposer ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Оттдохнуть немного?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отдохнуть немного?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 15,
     "original_en": "{GLYPH:384}\nObtained Doppel Doll.",
     "original_fr": "{GLYPH:384}\nVous obtenez la poupée clone !",
-    "translation": "{GLYPH:384} Получена Кукла Двойник."
+    "translation": "{GLYPH:384} Получена Кукла-двойник."
   },
   {
     "id": 16,
@@ -117,13 +117,13 @@
     "id": 19,
     "original_en": "{LUCCA}: Yeah...{WAIT_KEY}\n...{WAIT_KEY}\nHe's just...{WAIT_KEY}\nHe's just fine.",
     "original_fr": "{LUCCA} : Oui...{WAIT_KEY}\n...{WAIT_KEY}\nIl va...{WAIT_KEY}\nIl va bien.",
-    "translation": "{LUCCA}: Да...{WAIT_KEY}...{WAIT_KEY}Он просто...{WAIT_KEY}С ним все с порядке."
+    "translation": "{LUCCA}: Да...{WAIT_KEY}...{WAIT_KEY}Он просто...{WAIT_KEY}С ним всё в порядке."
   },
   {
     "id": 20,
     "original_en": "{FROG}: Aye...{WAIT_KEY}\nThe lad is the very...very picture of health.",
     "original_fr": "{FROG} : Ah... Ou-oui !\nIl...{WAIT_KEY}\nIl se porte bien.",
-    "translation": "{FROG} : Ага...{WAIT_KEY}Этот парень просто... воплощение здоровья."
+    "translation": "{FROG}: Ага...{WAIT_KEY}Этот парень просто... воплощение здоровья."
   },
   {
     "id": 21,
@@ -141,19 +141,19 @@
     "id": 23,
     "original_en": "{CRONO}'s Mother: Well, I hope he's not causing\nyou too much trouble.{WAIT_KEY}\nYou tell him I said to behave himself, all right?",
     "original_fr": "Gina : J'espère qu'il ne vous cause pas trop d'ennuis.{WAIT_KEY}\nDites-lui que je lui tirerai les oreilles s'il vous embête !",
-    "translation": "Мама {CRONO}: Ну, надеюсь, он не доставляет тебе\nслишком много хлопот.{WAIT_KEY}Передай ему, чтобы он вел себя прилично, ладно?"
+    "translation": "Мама {CRONO}: Ну, надеюсь, он не доставляет тебе\nслишком много хлопот.{WAIT_KEY}Передай ему, чтобы он вёл себя прилично, ладно?"
   },
   {
     "id": 24,
     "original_en": "{MARLE}: ...{WAIT_KEY}\nListen, um...",
     "original_fr": "{MARLE} : ...{WAIT_KEY}\nEuh...",
-    "translation": "{MARLE}: ...{WAIT_KEY}Послушай, э-э ..."
+    "translation": "{MARLE}: ...{WAIT_KEY}Послушай, э-э..."
   },
   {
     "id": 25,
     "original_en": "{LUCCA}: ...{WAIT_KEY}\nUm, listen, I...uh, I mean...",
     "original_fr": "{LUCCA} : ...{WAIT_KEY}\nEuh...",
-    "translation": "{LUCCA} : ...{WAIT_KEY}Э-э, послушай, я... э-э, я имею в виду..."
+    "translation": "{LUCCA}: ...{WAIT_KEY}Э-э, послушай, я... э-э, я имею в виду..."
   },
   {
     "id": 26,
@@ -237,7 +237,7 @@
     "id": 39,
     "original_en": "Mother: {MARLE}, you say?\nHave we met somewhere before?\nI could swear I recognize you.\nPerhaps it's just my imagination.",
     "original_fr": "Gina : {MARLE} ?\n...{WAIT_KEY}\nC'est étrange, j'ai l'impression de t'avoir déj{TAG:3C}\nrencontrée quelque part...",
-    "translation": "Мама: {MARLE}, говоришь? Мы где-то раньше\nвстречались? Могу поклясться, что узнаю тебя.\nВозможно, это просто мое воображение."
+    "translation": "Мама: {MARLE}, говоришь? Мы где-то раньше\nвстречались? Могу поклясться, что узнаю тебя.\nВозможно, это просто моё воображение."
   },
   {
     "id": 40,
@@ -279,7 +279,7 @@
     "id": 46,
     "original_en": "Mother: My, how polite you are!\nA bit strange-looking, but well enough behaved.\n{CRONO}, you could learn a thing or two from him.",
     "original_fr": "Gina : Comme il est poli ! Son apparence est peut-être\nétrange, mais il ne manque pas de courtoisie !\nTu devrais prendre exemple sur lui, {CRONO} !",
-    "translation": "Мама: Ой, какой же ты вежливый! Выглядишь\nнемного странно, но ведешь себя вполне прилично.\n{CRONO}, тебе стоило бы поучиться у него."
+    "translation": "Мама: Ой, какой же ты вежливый! Выглядишь\nнемного странно, но ведёшь себя вполне прилично.\n{CRONO}, тебе стоило бы поучиться у него."
   },
   {
     "id": 47,
@@ -315,7 +315,7 @@
     "id": 52,
     "original_en": "{FROG}: ...{WAIT_KEY}\nOn second thought, Sir Knight will suffice.",
     "original_fr": "{FROG} : ...{WAIT_KEY}\nLaissez tomber.",
-    "translation": "{FROG}: ...{WAIT_KEY}Если хорошенько подумать, то «сэр рыцарь»\nвполне подойдет."
+    "translation": "{FROG}: ...{WAIT_KEY}Если хорошенько подумать, то «сэр рыцарь»\nвполне подойдёт."
   },
   {
     "id": 53,
@@ -339,13 +339,13 @@
     "id": 56,
     "original_en": "{AYLA}: But, {AYLA} like.",
     "original_fr": "{AYLA} : Mais, {AYLA} aimer...",
-    "translation": "{AYLA}: Но, {AYLA} типа..."
+    "translation": "{AYLA}: Но {AYLA} нравится!"
   },
   {
     "id": 57,
     "original_en": "Mother: No buts! The proper response is, \"Yes, ma'am!\"",
     "original_fr": "Gina : Et ce n'est pas bien de répondre !",
-    "translation": "Мама: Никаких «но»! Правильный ответ — \"Да,\nмадам!\""
+    "translation": "Мама: Никаких «но»! Правильный ответ — «Да,\nмадам!»"
   },
   {
     "id": 58,
@@ -369,13 +369,13 @@
     "id": 61,
     "original_en": "Mother: Cat got your tongue?\nNo need to be shy, dear!",
     "original_fr": "Gina : Vous n'êtes pas bien bavard...\nAllez, ne soyez pas timide !",
-    "translation": "Мама: Язык проглотил? Не нужно стесняться,\nдорогая!"
+    "translation": "Мама: Язык проглотил? Не нужно стесняться,\nдорогой!"
   },
   {
     "id": 62,
     "original_en": "Mother: Ah, such beautiful weather!\nThe Black Omen is sparkling in the sun!{WAIT_KEY}\nWhat a great day for doing laundry!",
     "original_fr": "Gina : Il fait un temps magnifique, aujourd'hui !\nLe Songe obscur brille sous le soleil.{WAIT_KEY}\nC'est le jour parfait pour faire la lessive !",
-    "translation": "Мама: Ах, какая прекрасная погода! Чёрное\nПредзнаменование сияет на солнце!{WAIT_KEY}Какой чудесный день для стирки!"
+    "translation": "Мама: Ах, какая прекрасная погода! Чёрное\nЗнамение сияет на солнце!{WAIT_KEY}Какой чудесный день для стирки!"
   },
   {
     "id": 63,
@@ -387,7 +387,7 @@
     "id": 64,
     "original_en": "{MARLE}: Dear me! I'd forgotten how beautiful\nLeene's Bell sounds!{GLYPH:405}0a{GLYPH:406}{GLYPH:408}",
     "original_fr": "{MARLE} : Ah, le timbre de la cloche de Lynne est si\nagréable !{GLYPH:405}12{GLYPH:406}{GLYPH:408}",
-    "translation": "{MARLE}: Ой-ой! Я совсем забыла, как прекрасно\nзвучит «Колокольчик Лины»!{GLYPH:405}0a{GLYPH:406}{GLYPH:408}"
+    "translation": "{MARLE}: Ой-ой! Я совсем забыла, как прекрасно\nзвучит «Колокол Лины»!{GLYPH:405}0a{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 65,
@@ -405,25 +405,25 @@
     "id": 67,
     "original_en": "Grams of cat food: {GLYPH:367}.",
     "original_fr": "{GLYPH:367} gramme(s) de nourriture pour chat.",
-    "translation": "Грамы кошачьего корма: {GLYPH:367}."
+    "translation": "Граммы кошачьего корма: {GLYPH:367}."
   },
   {
     "id": 68,
     "original_en": "It's hard to believe our kingdom has stood for a\nthousand years now. Our King is the thirty-third\ndescendant to the throne of Guardia.{WAIT_KEY}\nIt's a miracle he can manage to rule the kingdom when\nhe can't even keep his own daughter in hand.{WAIT_KEY}\nShe's probably throwing a fit at the castle this very\nmoment, demanding he let her go to the fair.",
     "original_fr": "Quand je pense que nous célébrons cette année\nle millénaire de la fondation de notre royaume...\nLe roi Gardia est le 33e du nom.{WAIT_KEY}\nIl para¡t que la princesse est un vrai garçon manqué et\nqu'elle lui cause beaucoup de soucis.{WAIT_KEY}\nSi ça se trouve, elle est en ce moment même en train de\nfaire un caprice pour aller {TAG:3C} la foire.",
-    "translation": "Трудно поверить, что наше королевство\nсуществует уже тысячу лет. Наш король —\nтридцать третий последователь престола Гардии.{WAIT_KEY}Это чудо, что ему удаётся править королевством,\nкогда он даже не может удержать под контролем\nсобственную дочь.{WAIT_KEY}Скорее всего, прямо сейчас она устраивает\nистерику в замке, требуя, чтобы он разрешил ей\nпойти на ярмарку"
+    "translation": "Трудно поверить, что наше королевство\nсуществует уже тысячу лет. Наш король —\nтридцать третий последователь престола Гардии.{WAIT_KEY}Это чудо, что ему удаётся править королевством,\nкогда он даже не может удержать под контролем\nсобственную дочь.{WAIT_KEY}Скорее всего, прямо сейчас она устраивает\nистерику в замке, требуя, чтобы он разрешил ей\nпойти на ярмарку."
   },
   {
     "id": 69,
     "original_en": "There was once a great cathedral in the western\nwoods, or so I hear.{WAIT_KEY}\nI wonder what became of it.",
     "original_fr": "Il y a plusieurs centaines d'années, il y avait une\nabbaye dans la forêt {TAG:3C} l'ouest d'ici.{WAIT_KEY}\nJe me demande pourquoi elle n'est plus l{TAG:3C}, aujourd'hui.",
-    "translation": "«Когда-то в западных лесах стоял\nвеличественный собор, по крайней мере, так я\nслышал.{WAIT_KEY}Интересно, что с ним стало»."
+    "translation": "Когда-то в западных лесах стоял величественный\nсобор, по крайней мере, так я слышал.{WAIT_KEY}Интересно, что с ним стало."
   },
   {
     "id": 70,
     "original_en": "Elaine: If only my dear Fritz would return...\nI'd ask for nothing more. He left on a journey,\nand he's not yet returned.",
     "original_fr": "îlaine : Fritz, mon fiancé, n'est toujours pas rentré de\nvoyage... Je donnerais tout pour être {TAG:3C} ses côtés.\nJe n'ai besoin de rien d'autre que lui...",
-    "translation": "Погоди минутку, слышишь? Музыка! Должно быть,\nуже началась Ярмарка тысячелетия!"
+    "translation": "Элейн: Если бы только мой милый Фриц вернулся...\nБольше мне ничего не нужно. Он уехал в путь и до\nсих пор не вернулся."
   },
   {
     "id": 71,
@@ -435,7 +435,7 @@
     "id": 72,
     "original_en": "A mysterious whirlpool sometimes appears near here.\nWhat do you suppose could cause such a thing?",
     "original_fr": "Un tourbillon mystérieux appara¡t parfois au large.\nJe me demande ce qui peut en être la cause...",
-    "translation": "Иногда неподалеку отсюда появляется\nзагадочный водоворот. Как ты думаешь, что\nможет быть причиной такого явления?"
+    "translation": "Иногда неподалёку отсюда появляется\nзагадочный водоворот. Как ты думаешь, что\nможет быть причиной такого явления?"
   },
   {
     "id": 73,
@@ -459,7 +459,7 @@
     "id": 76,
     "original_en": "What!? What are you doing here, then?\nYou'll have to wait a thousand years for\nanother Millennial Fair!{WAIT_KEY}\nThe festivities are in Leene Square, just up north.\nMore tents and stalls than you can shake a stick at!",
     "original_fr": "Comment ?! Dépêchez-vous ! Elle a été organisée pour\ncélébrer le millénaire de la fondation de notre royaume !{WAIT_KEY}\nIl y a tout plein d'échoppes sur la place de Lynne, au\nnord d'ici. Une vraie atmosphère de festival !",
-    "translation": "Что!? А что ты тогда здесь делаешь? Тебе\nпридётся ждать целую тысячу лет, пока снова не\nсостоится Ярмарка тысячелетия!{WAIT_KEY}Праздник проходит на площади Лине, чуть\nсевернее. Там столько палаток и ларьков, что и не\nсосчитать!"
+    "translation": "Что!? А что ты тогда здесь делаешь? Тебе\nпридётся ждать целую тысячу лет, пока снова не\nсостоится Ярмарка Тысячелетия!{WAIT_KEY}Праздник проходит на площади Лины, чуть\nсевернее. Там столько палаток и ларьков, что и не\nсосчитать!"
   },
   {
     "id": 77,
@@ -495,7 +495,7 @@
     "id": 82,
     "original_en": "The soldiers at the castle say the Chancellor's been\nacting strangely these days.",
     "original_fr": "Les soldats du ch{TAG:4A}teau disent que le chancelier agit\nbizarrement ces derniers temps.",
-    "translation": "Солдаты в замке говорят, что канцлер в последнее\nвремя ведет себя странно."
+    "translation": "Солдаты в замке говорят, что канцлер в последнее\nвремя ведёт себя странно."
   },
   {
     "id": 83,
@@ -597,13 +597,13 @@
     "id": 99,
     "original_en": "I can tell you've got potential. You'll learn a number\nof skills, or \"techs,\" as you fight more battles.{WAIT_KEY}\nTechs are special attacks that utilize your\nweapons as well as your own innate potential.\nBut mastering them requires repeated practice\nand training. Keep at it!",
     "original_fr": "Hum... Vous m'avez l'air d'avoir du potentiel. Vous\napprendrez s{TAG:63}rement de nombreuses compétences.{WAIT_KEY}\nMa¡triser de nouvelles attaques spéciales requiert\nbeaucoup de discipline et d'entra¡nement, mais les\noccasions de combattre ne manquent pas, hein ?",
-    "translation": "У тебя есть потенциал. Сражаясь,\nты научишься применять особые\nнавыки — «техники».{WAIT_KEY}Техники — особые атаки, раскрывающие\nтвой дар. Тренируйся упорнее,\nи у тебя всё получится!"
+    "translation": "У тебя есть потенциал. Сражаясь, ты\nнаучишься применять особые навыки —\n«техники».{WAIT_KEY}Техники — особые атаки, раскрывающие\nтвой дар. Тренируйся упорнее, и у тебя всё\nполучится!"
   },
   {
     "id": 100,
     "original_en": "My, my! You've certainly got enthusiasm!\nWhy don't you take this to help you get\nyour equipment in order?{WAIT_KEY}{GLYPH:384}\n\nObtained 300 G!",
     "original_fr": "Ha, ha, ha ! Que d'enthousiasme ! Tenez, ceci vous\naidera {TAG:3C} vous équiper convenablement.{WAIT_KEY}{GLYPH:384}\n\nVous obtenez 300 G !",
-    "translation": "Ого! У тебя действительно есть энтузиазм!\nПочему бы тебе не взять это, чтобы привести\nсвое снаряжение в порядок?{WAIT_KEY}{GLYPH:384} Получено 300 З!"
+    "translation": "Ого! У тебя действительно есть энтузиазм!\nПочему бы тебе не взять это, чтобы привести\nсвоё снаряжение в порядок?{WAIT_KEY}{GLYPH:384} Получено 300 З!"
   },
   {
     "id": 101,
@@ -615,13 +615,13 @@
     "id": 102,
     "original_en": "Shelters are quite useful.\nDo you know about them?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Bien le bonjour {TAG:3C} vous ! Savez-vous {TAG:3C} quoi servent\nles tentes ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Укрытия крайне полезны. Знаете ли вы,\nкак ими пользоваться?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Убежища крайне полезны. Знаете ли вы,\nкак ими пользоваться?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 103,
     "original_en": "You can use shelters at save points, or anywhere on\nthe world map, to completely restore HP and MP.\nThey come in very handy.",
     "original_fr": "Une tente est un objet que vous pouvez utiliser sur un\npoint de sauvegarde ou sur la mappemonde afin de\nrégénérer tous vos PV et vos PM. Utile, n'est-ce pas ?",
-    "translation": "Укрытия восстанавливают здоровье и магию\nв точках сохранения или на карте мира.\nОни вам очень пригодятся!"
+    "translation": "Убежища восстанавливают здоровье и магию\nв точках сохранения или на карте мира. Они\nвам очень пригодятся!"
   },
   {
     "id": 104,
@@ -687,7 +687,7 @@
     "id": 114,
     "original_en": "When your HP is reduced to 0, you'll be KO'd.{WAIT_KEY}\nAthenian water can revive a fallen party member,\nbut if the entire party is KO'd, you're out of luck.\nBe careful!",
     "original_fr": "Quand vos PV sont {TAG:3C} zéro, vous tombez dans le Coma.\nVous pouvez bien s{TAG:63}r vous en sortir en buvant une\ngorgée de nectar d'Athéna.{WAIT_KEY}\nCependant, si tous les membres de votre équipe\ntombent dans le Coma, c'est la fin. Soyez prudent.",
-    "translation": "Когда ваше здоровье падает до 0,\nвы теряете сознание.{WAIT_KEY}Афинская вода может оживить союзника.\nНо если погибнет весь отряд — игра окончена."
+    "translation": "Когда ваше здоровье падает до 0, вы\nтеряете сознание.{WAIT_KEY}Афинская вода может оживить союзника. Но\nесли погибнет весь отряд — игра окончена."
   },
   {
     "id": 115,
@@ -765,7 +765,7 @@
     "id": 127,
     "original_en": "Visit our stall in Leene Square!",
     "original_fr": "Visitez notre kiosque sur la place de Lynne !",
-    "translation": "Посетите наш стенд на Площади Лине!"
+    "translation": "Посетите наш стенд на площади Лины!"
   },
   {
     "id": 128,
@@ -777,7 +777,7 @@
     "id": 129,
     "original_en": "Fritz: Welcome! Come on in and have a—",
     "original_fr": "Fritz : Bienvenue !",
-    "translation": "Фриц: Добро пожаловать! Заходите и\nприсаживайтесь ..."
+    "translation": "Фриц: Добро пожаловать! Заходите и присаживай-\nтесь..."
   },
   {
     "id": 130,
@@ -789,7 +789,7 @@
     "id": 131,
     "original_en": "Fritz: Whew, was I ever in a tight spot...\nI'd gone off on a buying trip, thinking I'd show\nmy dad I didn't need him anymore.{WAIT_KEY}\nThat was all well and good, but then some\nsoldiers showed up at the inn where I was\nstaying to arrest a gang of thieves, and\nmistook me for one of the criminals.{WAIT_KEY}\nThey wouldn't listen to a word I said!\nThey were going to execute me, just like that!\nSo...whew, I owe you one!",
     "original_fr": "Fritz : J'étais dans de beaux draps ! Moi qui pensais\nmontrer {TAG:3C} mon père ce dont j'étais capable en faisant\nun voyage de réapprovisionnement pour le magasin...{WAIT_KEY}\nSur le chemin du retour, une bande de voleurs s'est\nfait arrêter {TAG:3C} l'auberge où je demeurais et on m'a\nemprisonné avec eux !{WAIT_KEY}\nLes soldats n'ont même pas voulu m'écouter et j'ai été\ncondamné {TAG:3C} mort ! Vous m'avez sauvé la vie !",
-    "translation": "Фриц: Уф, ну и в переплёт я попал! Я ходил по делам\nв Порре.{WAIT_KEY}Но в гостинице внезапно появились солдаты и\nарестовали меня как шпиона!{WAIT_KEY}Они даже слушать меня не стали и бросили сюда!\nСпасибо, что спас меня!"
+    "translation": "Фриц: Уф, ну и в переплёт я попал! Отправился за\nтоваром, решив доказать отцу, что справлюсь сам.{WAIT_KEY}А потом в гостиницу нагрянули солдаты ловить\nшайку воров и приняли меня за одного из них.{WAIT_KEY}И слушать ничего не стали — чуть не казнили! Уф... Я\nперед тобой в долгу!"
   },
   {
     "id": 132,
@@ -819,13 +819,13 @@
     "id": 136,
     "original_en": "Fair? Have you gone mad?\nThis is no time for mirth and mummery!",
     "original_fr": "La foire du millénaire de la fondation du royaume ?\nMais qu'est-ce que vous racontez ? Ça n'a aucun sens !",
-    "translation": "Справедливо? Ты что, с ума сошёл? Сейчас не время\nдля веселья и шутовства!"
+    "translation": "Ярмарка? Ты что, с ума сошёл? Сейчас не время для\nвеселья и шутовства!"
   },
   {
     "id": 137,
     "original_en": "Where are you, you say? You some sort of simpleton?\nEven a half-wit should know this land for Guardia!{WAIT_KEY}\nOur kingdom wages war with the Fiendlord's army day\nand night, fighting to restore the realm's peace.",
     "original_fr": "{TAG:64} Où sommes-nous ? {TAG:65} Quelle question stupide !\nDans le royaume de Gardia, pardi !{WAIT_KEY}\nNous nous battons jour et nuit contre l'armée du\nMagistère pour rétablir la paix !",
-    "translation": "Где ты, говоришь? Ты что, какой-то простак? Даже\nполуидиот должен знать, что эта земля — Гардия!{WAIT_KEY}Наше королевство ведёт войну с армией Повелителя\nДемонов день и ночь, сражаясь за восстановление\nмира в королевстве."
+    "translation": "Где ты, говоришь? Ты что, какой-то простак? Даже\nполуидиот должен знать, что эта земля — Гардия!{WAIT_KEY}Наше королевство ведёт войну с армией Повелителя\nдемонов день и ночь, сражаясь за восстановление\nмира в королевстве."
   },
   {
     "id": 138,
@@ -849,7 +849,7 @@
     "id": 141,
     "original_en": "The Fiendlord's army laid waste to Zenan Bridge.\nWe've lost our only road to the southern continent.",
     "original_fr": "L'armée du Magistère a détruit le pont de Zénan.\nIl est impossible d'atteindre le continent sud pour\nle moment.",
-    "translation": "Армия Владыки демонов смела мост Зенан. Мы\nлишились единственной дороги, ведущей на южный\nконтинент."
+    "translation": "Армия Повелителя демонов смела мост Зенан. Мы\nлишились единственной дороги, ведущей на южный\nконтинент."
   },
   {
     "id": 142,
@@ -861,7 +861,7 @@
     "id": 143,
     "original_en": "She must be back at the castle by now, getting\nsome much-needed rest.",
     "original_fr": "Elle doit être soulagée d'être rentrée au ch{TAG:4A}teau.",
-    "translation": "Наверное, она уже вернулась в замок и\nнаслаждается столь необходимым отдыхом."
+    "translation": "Наверное, она уже вернулась в замок и наслажда-\nется столь необходимым отдыхом."
   },
   {
     "id": 144,
@@ -873,13 +873,13 @@
     "id": 145,
     "original_en": "I think our hearts are all a little more at ease now.\nWhen Queen Leene disappeared, it was all the King\ncould think of.{WAIT_KEY}\nHe thought it the Fiendlord's doing, and dispatched\nsoldiers to the four corners of the realm to find her.\nBut she's been found, and that's all that matters!",
     "original_fr": "Oh, nous étions tous si inquiets ! Le roi était\ncomplètement abattu.{WAIT_KEY}\nIl pensait que la reine avait été enlevée par le\nMagistère, alors il nous a envoyés {TAG:3C} sa recherche\n{TAG:3C} travers le royaume. Heureusement que nous\nl'avons retrouvée !",
-    "translation": "Теперь мы все вздохнули с облегчением. Король был\nвне себя от беспокойства.{WAIT_KEY}Он решил, что это дело рук Владыки Зла, и\nотправил солдат на поиски."
+    "translation": "Теперь на душе стало спокойнее. Когда пропала\nкоролева Лина, король места себе не находил.{WAIT_KEY}Он решил, что это дело рук Повелителя демонов, и\nразослал солдат во все концы. Но её нашли — и это\nглавное!"
   },
   {
     "id": 146,
     "original_en": "Toma: You an outsider, too? The name's Toma.\nI'm an explorer. And if you can spare 10 G to\nbuy this round, I'll be a storyteller, too.",
     "original_fr": "Toma : Vous n'êtes pas d'ici, vous non plus ? Je suis\nToma, l'explorateur. Si vous me payez un verre, je vous\nfilerai une bonne info.",
-    "translation": "Тома: Ты тоже чужак? Я исследователь Тома. Если\nищешь королеву, её только что видели в каньоне на\nсевере."
+    "translation": "Тома: Ты тоже чужак? Меня зовут Тома, я\nисследователь. Если не жалко 10 З на выпивку, могу\nещё и историю поведать."
   },
   {
     "id": 147,
@@ -927,13 +927,13 @@
     "id": 154,
     "original_en": "A Millennial Fair? Here? Have you been in your cups?\nOur kingdom is only 600 years old! King Guardia XXI\nstill reigns, last as I checked.",
     "original_fr": "Une foire ? Pour célébrer le millénaire de la fondation\ndu royaume ? Mais qu'est-ce que vous racontez ?\nNous sommes en l'an 600, sous le règne du roi\nGardia XXI.",
-    "translation": "Ярмарка тысячелетия? Здесь? Вы что, перебрали?\nНашему королевству всего 600 лет! Король Гуардия\nXXI по-прежнему правит, насколько я знаю."
+    "translation": "Ярмарка Тысячелетия? Здесь? Вы что, перебрали?\nНашему королевству всего 600 лет! Король Гардия\nXXI по-прежнему правит, насколько я знаю."
   },
   {
     "id": 155,
     "original_en": "I scarce remember the days before the war against\nthe Fiendlord began. The months turn to years.\nWhen will all this end?",
     "original_fr": "Tant d'années se sont écoulées depuis le début de la\nguerre contre l'armée du Magistère... Je me demande\ncombien de temps elle va durer...",
-    "translation": "Я едва помню времена, когда ещё не началась\nвойна против Владыки Зла. Месяцы превращаются\nв годы. Когда же всё это закончится?"
+    "translation": "Я едва помню дни до войны с Повелителем демонов.\nМесяцы превращаются в годы. Когда же всё это\nзакончится?"
   },
   {
     "id": 156,
@@ -945,7 +945,7 @@
     "id": 157,
     "original_en": "The Queen's vanishing act had me wondering if all\nthis work would be for naught. After all, what's the\nbell without the Queen, eh?{WAIT_KEY}\nBut it seems they found her in the canyon up north.\nShe's back at the castle now, and I'm back to work.",
     "original_fr": "Cependant, j'étais si inquiet quand la reine a disparu\nque je ne pouvais pas continuer {TAG:3C} forger la cloche.{WAIT_KEY}\nMaintenant qu'on lui a porté secours et qu'elle est saine\net sauve au ch{TAG:4A}teau, je peux me remettre au travail.",
-    "translation": "Исчезновение королевы напугало меня: неужели\nповторится война с мистиками?{WAIT_KEY}Но её нашли в каньоне на севере, и теперь она\nвернулась в замок."
+    "translation": "Исчезновение королевы напугало меня: неужто все\nтруды напрасны? Кому нужен колокол без неё?{WAIT_KEY}Но её нашли в каньоне на севере. Она вернулась в\nзамок, а я — к работе."
   },
   {
     "id": 158,
@@ -957,7 +957,7 @@
     "id": 159,
     "original_en": "Just as I was preparing to put the finishing touches\non Leene's Bell, our King was wounded by {MAGUS}'s\nfiends in battle. It's enough to make a man lose his\nwill to work.",
     "original_fr": "J'ai presque terminé la cloche, mais... Les forces du\nMagistère ont infligé une défaite écrasante {TAG:3C} notre\narmée et le roi a été blessé. Je n'ai plus le c{TAG:61}ur {TAG:3C}\ntravailler...",
-    "translation": "Я уже почти доделал Колокол Лин, когда мистики,\nкоторыми командует {MAGUS}, ранили в бою Короля.\nПосле такого просто руки опускаются."
+    "translation": "Я уже почти доделал Колокол Лины, когда мистики,\nкоторыми командует {MAGUS}, ранили в бою Короля.\nПосле такого просто руки опускаются."
   },
   {
     "id": 160,
@@ -981,7 +981,7 @@
     "id": 163,
     "original_en": "So, you've a mind to buy some weapons and join the\nfight against the Fiendlord's army, have you?\nWonderful!{WAIT_KEY}\nBut remember to equip the weapons you buy.\nNot much meaning elsewise!",
     "original_fr": "Alors, vous allez affronter l'armée du Magistère, vous\naussi ? Voil{TAG:3C} qui est remarquable !{WAIT_KEY}\nMais il ne suffit pas d'acheter des armes et des\nprotections, vous savez ! Il faut aussi s'en\néquiper !",
-    "translation": "Значит, ты решил купить оружие и присоединиться\nк борьбе против армии Повелителя Зла, да?\nЗамечательно!{WAIT_KEY}Но не забудь экипировать купленное оружие. Иначе\nв этом нет особого смысла!"
+    "translation": "Значит, ты решил купить оружие и присоединиться\nк борьбе против армии Повелителя демонов, да?\nЗамечательно!{WAIT_KEY}Но не забудь экипировать купленное оружие. Иначе\nв этом нет особого смысла!"
   },
   {
     "id": 164,
@@ -1059,13 +1059,13 @@
     "id": 176,
     "original_en": "But Gates are unstable—that's why they appear\nand disappear all the time. So I used the principle\nbehind my Telepod device...",
     "original_fr": "Il est instable, alors j'ai utilisé le même principe que\ncelui de mon téléporteur pour créer...",
-    "translation": "Врата нестабильны — они то появляются, то\nисчезают. Нужно найти стабильные Врата, чтобы\nвернуться домой."
+    "translation": "Но Врата нестабильны — поэтому они то\nпоявляются, то исчезают. И я взяла принцип моего\nТелепода..."
   },
   {
     "id": 177,
     "original_en": "{LUCCA}: ...to create this Gate Key!\nIt's what's locking the Gate in place.",
     "original_fr": "{LUCCA} : ... une clef stabilisatrice !",
-    "translation": "{LUCCA}: ...чтобы создать этот ключ от Врат! Именно\nон удерживает Врата на месте."
+    "translation": "{LUCCA}: ...чтобы создать этот Ключ Врат! Именно он\nудерживает Врата на месте."
   },
   {
     "id": 178,
@@ -1089,13 +1089,13 @@
     "id": 181,
     "original_en": "{LUCCA}: All right!\nComing, {CRONO}?",
     "original_fr": "{LUCCA} : Oui ! Rentrons, {CRONO} !",
-    "translation": "{LUCCA}: Ладно! Идешь, {CRONO}?"
+    "translation": "{LUCCA}: Ладно! Идёшь, {CRONO}?"
   },
   {
     "id": 182,
     "original_en": "Is the talk true? I heard the Fiendlord's army has\nbroken our line and taken the bridge!",
     "original_fr": "J'ai entendu dire que l'armée du Magistère a vaincu\nnotre première ligne et s'est avancée jusqu'au pont !",
-    "translation": "Это правда? Я слышал, что армия Владыки\nДемонов прорвала наши линии и захватила мост!"
+    "translation": "Это правда? Я слышал, что армия Повелителя\nдемонов прорвала наши линии и захватила мост!"
   },
   {
     "id": 183,
@@ -1113,19 +1113,19 @@
     "id": 185,
     "original_en": "Have you heard? He's come at last!\nThe Hero—the legendary Hero!{WAIT_KEY}\nHe's gone to see the King already.\nNow the Fiendlord hasn't a chance!",
     "original_fr": "Vous avez entendu la rumeur ? Il est apparu ! Le héros\nde la légende est apparu !{WAIT_KEY}\nOn dit aussi qu'il est allé au ch{TAG:4A}teau pour demander\naudience au roi. Ah, c'en est fini de l'armée du\nMagistère !",
-    "translation": "Вы слышали? Он наконец-то пришёл! Герой —\nлегендарный Герой!{WAIT_KEY}Он уже отправился к королю. Теперь у Владыки Зла\nнет ни единого шанса!"
+    "translation": "Вы слышали? Он наконец-то пришёл! Герой —\nлегендарный Герой!{WAIT_KEY}Он уже отправился к королю. Теперь у Повелителя\nдемонов нет ни единого шанса!"
   },
   {
     "id": 186,
     "original_en": "There's naught to worry about now, the Hero's come\nto save us. There's no doubting it, he bore the\nHero's Badge!{WAIT_KEY}\nAh... It will be nice to have peace in the realm again!\n",
     "original_fr": "Il n'y a pas de quoi s'inquiéter.{WAIT_KEY}\nLe porteur de la médaille du héros est apparu !\nC'est notre sauveur !{WAIT_KEY}\nLe monde va enfin retrouver la paix. Le ciel soit loué !",
-    "translation": "Теперь не о чем беспокоиться — Герой пришёл наш\nспасти. В этом нет никаких сомнений: на нём был\nзнак Героя!{WAIT_KEY}Ах... Как же будет хорошо, когда в королевстве\nснова воцарится мир!"
+    "translation": "Теперь не о чем беспокоиться — Герой пришёл нас\nспасти. В этом нет никаких сомнений: на нём был\nзнак Героя!{WAIT_KEY}Ах... Как же будет хорошо, когда в королевстве\nснова воцарится мир!"
   },
   {
     "id": 187,
     "original_en": "The runners say the Fiendlord's army has reached\nZenan Bridge. What will happen now, I wonder.",
     "original_fr": "Les rumeurs racontent que l'armée du Magistère a\navancé jusqu'au pont de Zénan. Que va-t-il nous\narriver ?",
-    "translation": "По словам разведчиков, армия Владыки Демонов\nдостигла моста Зенан. Интересно, что же будет\nдальше."
+    "translation": "По словам разведчиков, армия Повелителя демонов\nдостигла моста Зенан. Интересно, что же будет\nдальше."
   },
   {
     "id": 188,
@@ -1137,13 +1137,13 @@
     "id": 189,
     "original_en": "Another mug!",
     "original_fr": "Â boire, patron !",
-    "translation": "Еще одна кружка!"
+    "translation": "Ещё одна кружка!"
   },
   {
     "id": 190,
     "original_en": "The Hero delivered us peace, and I delivered\nthe King his bell. All is well again.{WAIT_KEY}\nHurrah for Guardia!\nA toast, to our kingdom!",
     "original_fr": "Gr{TAG:4A}ce au héros, j'ai pu offrir la cloche de Lynne au roi\net la paix va enfin régner.{WAIT_KEY}\nVive Gardia ! Portons un toast !",
-    "translation": "Герой принёс нам мир, а япередал королю его\nколокол. Всё снова в порядке.{WAIT_KEY}Ура, Гуардия! Поднимь тост за наше королевство!"
+    "translation": "Герой принёс нам мир, а я передал королю его\nколокол. Всё снова в порядке.{WAIT_KEY}Ура, Гардия! Подними тост за наше королевство!"
   },
   {
     "id": 191,
@@ -1167,13 +1167,13 @@
     "id": 194,
     "original_en": "They say it's to be named Leene Square, for\nthe Queen.",
     "original_fr": "On compte l'appeler {TAG:64} place de Lynne {TAG:65}, en l'honneur de\nla reine.",
-    "translation": "Говорят, что площадь назовут Лини-сквер в честь\nкоролевы."
+    "translation": "Говорят, её назовут площадью Лины — в честь\nкоролевы."
   },
   {
     "id": 195,
     "original_en": "A cause for celebration if ever there was one!\nOn a day like today, there's no need for restraint!",
     "original_fr": "Ga, ha, ha, ha, ha ! Aujourd'hui est un jour heureux !\nEt les jours heureux, on boit un coup pour célébrer !",
-    "translation": "Если и есть повод для празднования, то это\nименно он! В такой день, как сегодня, не нужно\nсдерживаться"
+    "translation": "Если и есть повод для празднования, то это\nименно он! В такой день, как сегодня, не нужно\nсдерживаться."
   },
   {
     "id": 196,
@@ -1269,13 +1269,13 @@
     "id": 211,
     "original_en": "{GLYPH:384}\nBlue Vest upgraded!\nObtained Blue Plate!",
     "original_fr": "{GLYPH:384}\nLa veste bleue est devenue plus puissante !\nVous obtenez un plastron bleu !",
-    "translation": "{GLYPH:384} Синий жилет улучшен! Получена синяя пластина!"
+    "translation": "{GLYPH:384} Синий жилет улучшен! Получен Синий панцирь!"
   },
   {
     "id": 212,
     "original_en": "{GLYPH:384}\nObtained Blue Vest!",
     "original_fr": "{GLYPH:384}\nVous obtenez une veste bleue !",
-    "translation": "{GLYPH:384} Получен синий жилет!"
+    "translation": "{GLYPH:384} Получен Синий жилет!"
   },
   {
     "id": 213,
@@ -1305,7 +1305,7 @@
     "id": 217,
     "original_en": "You can run using the +Control Pad. If you want to\nwalk, hold the {GLYPH:410} Button while you move.{WAIT_KEY}\nSet Movement to Walk in the Settings menu and you'll\nwalk without having to press the {GLYPH:410} Button!",
     "original_fr": "Si vous préférez marcher, appuyez sur le bouton {GLYPH:410} tout\nen vous déplaçant avec la manette + !{WAIT_KEY}\nEn sélectionnant {TAG:64} Déplacements {TAG:65}, puis {TAG:64} Marcher {TAG:65} {TAG:3C}\npartir de l'option {TAG:64} Réglages {TAG:65} du menu, vous pouvez\nmarcher sans avoir {TAG:3C} appuyer sur le bouton {GLYPH:410}.",
-    "translation": "Бегать можно с помощью +Control Pad. Если вы\nхотите идти пешком, удерживайте кнопку {GLYPH:410} во\nвремя движения.{WAIT_KEY}Установите в меню «Настройки» режим движения\n«Ходьба», и вы сможете ходить, не нажимая\nкнопку {GLYPH:410}!"
+    "translation": "Бегать можно с помощью +Крестовины. Если вы\nхотите идти пешком, удерживайте кнопку {GLYPH:410} во\nвремя движения.{WAIT_KEY}Установите в меню «Настройки» режим движения\n«Ходьба», и вы сможете ходить, не нажимая\nкнопку {GLYPH:410}!"
   },
   {
     "id": 218,
@@ -1365,13 +1365,13 @@
     "id": 227,
     "original_en": "The report contains two sections.\nWhich would you like to read?\n{TAG:38}{TAG:38}{GLYPH:394}DS Mode.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Classic Mode.{GLYPH:397}",
     "original_fr": "Le rapport est divisé en deux parties.\nQuelle section voulez-vous lire ?\n       {GLYPH:394}Mode DS{GLYPH:395}\n       {GLYPH:396}Mode classique{GLYPH:397}",
-    "translation": "В этом отчете два раздела. Какой из них вы\nхотите прочесть?\n{TAG:38}{TAG:38}{GLYPH:394}Режим DS.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Классика.{GLYPH:397}"
+    "translation": "В этом отчёте два раздела. Какой из них вы\nхотите прочесть?\n{TAG:38}{TAG:38}{GLYPH:394}Режим DS.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Классика.{GLYPH:397}"
   },
   {
     "id": 228,
     "original_en": "DS Mode employs both screens, allowing for convenient\nTouch Screen controls.{WAIT_KEY}\nThe upper screen is left uncluttered, while the lower\nscreen displays useful information and allows for\ncommand input via the stylus.{WAIT_KEY}\nDS Mode is geared towards those who wish to\nexperience the game in a new way, using only the\nTouch Screen to play.",
     "original_fr": "En mode DS, les informations sont affichées sur les\ndeux écrans et les commandes ont été réarrangées\npour offrir une meilleure maniabilité.{WAIT_KEY}\nL'écran supérieur contient moins d'informations et a été\nsimplifié. Vous pouvez sélectionner les commandes en\ntouchant l'écran inférieur.{WAIT_KEY}\nCe mode est recommandé {TAG:3C} ceux qui préfèrent utiliser\nl'écran tactile ou {TAG:3C} ceux qui veulent découvrir une\nnouvelle expérience de jeu.",
-    "translation": "В режиме DS используются оба экрана, что\nобеспечивает удобное управление с помощью\nсенсорного экрана.{WAIT_KEY}Верхний экран остается свободным, а на нижнем\nотображается полезная информация и можно\nвводить команды с помощью стилуса.{WAIT_KEY}Режим DS предназначен для тех, кто хочет\nиспытать игру по-новому, используя для игры\nисключительно сенсорный экран."
+    "translation": "В режиме DS используются оба экрана, что\nобеспечивает удобное управление с помощью\nсенсорного экрана.{WAIT_KEY}Верхний экран остаётся свободным, а на нижнем\nотображается полезная информация и можно\nвводить команды с помощью стилуса.{WAIT_KEY}Режим DS предназначен для тех, кто хочет\nиспытать игру по-новому, используя для игры\nисключительно сенсорный экран."
   },
   {
     "id": 229,

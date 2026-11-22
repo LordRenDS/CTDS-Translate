@@ -21,7 +21,7 @@
     "id": 3,
     "original_en": "{FROG}: The Fiendlord's keep!",
     "original_fr": "{FROG} : C'est le palais du Magistère...!",
-    "translation": "{FROG}: Цитадель Владыки мистиков!"
+    "translation": "{FROG}: Замок Повелителя демонов!"
   },
   {
     "id": 4,
@@ -39,7 +39,7 @@
     "id": 6,
     "original_en": "Ozzie: And all 100 beasts in this keep, of course!",
     "original_fr": "Vinnie : ... les 100 monstres de ce palais !",
-    "translation": "Оззи: И, разумеется, со всеми сотней чудовищ этой\nцитадели!"
+    "translation": "Оззи: И, разумеется, со всей сотней чудовищ этого\nзамка!"
   },
   {
     "id": 7,
@@ -195,7 +195,7 @@
     "id": 32,
     "original_en": "{FROG}: She is a powerful magician.\nDo not lower your guard!\nFlea is not the mere woman she seems.",
     "original_fr": "{FROG} : Restez sur vos gardes ! C'est Mayo, le\nmage du néant ! Ce n'est pas une femme ordinaire.",
-    "translation": "{FROG}: Это могущественный чародей. Не теряйте\nбдительности! Фли вовсе не так проста, как\nкажется."
+    "translation": "{FROG}: Она могущественный маг. Не теряйте\nбдительности! Фли вовсе не та хрупкая женщина,\nкакой кажется."
   },
   {
     "id": 33,
@@ -1023,19 +1023,19 @@
     "id": 170,
     "original_en": "{GLYPH:384}\nSpekkio's special refresher set!{WAIT_KEY}{GLYPH:384}\n\nObtained 1 Magic Capsule and 5 Ethers!",
     "original_fr": "{GLYPH:384}\nVous obtenez l'assortiment rafra¡chissant\nde Specchio !{WAIT_KEY}{GLYPH:384}\n\nUne gélule de magie et cinq éthers !",
-    "translation": "{GLYPH:384} Особый бодрящий набор от Спеккио!{WAIT_KEY}{GLYPH:384}\nПолучено: Капсула магии (1 шт.) и Эфир (5 шт.)!"
+    "translation": "{GLYPH:384} Особый бодрящий набор от Спеккио!{WAIT_KEY}{GLYPH:384} Получено: Капсула магии (1 шт.) и Эфир (5 шт.)!"
   },
   {
     "id": 171,
     "original_en": "{GLYPH:384}\nSpekkio's choice set!{WAIT_KEY}{GLYPH:384}\n\nObtained 1 Magic Capsule and 5 Mid-Ethers!",
     "original_fr": "{GLYPH:384}\nVous obtenez l'assortiment flexible\nde Specchio !{WAIT_KEY}{GLYPH:384}\n\nUne gélule de magie et cinq super-éthers !",
-    "translation": "{GLYPH:384} Фирменный набор от Спеккио!{WAIT_KEY}{GLYPH:384} Получена 1 Магическая капсула и 5 Средних\nэфиров!"
+    "translation": "{GLYPH:384} Фирменный набор от Спеккио!{WAIT_KEY}{GLYPH:384} Получена 1 Капсула магии и 5 Средних эфиров!"
   },
   {
     "id": 172,
     "original_en": "{GLYPH:384}\nSpekkio's healthy choice set!{WAIT_KEY}{GLYPH:384}\n\nObtained 1 Magic Capsule and 5 Hi-Ethers!",
     "original_fr": "{GLYPH:384}\nVous obtenez l'assortiment sain\nde Specchio !{WAIT_KEY}{GLYPH:384}\n\nUne gélule de magie et cinq méga-éthers !",
-    "translation": "{GLYPH:384} Оздоровительный набор от Спеккио!{WAIT_KEY}{GLYPH:384} Получена 1 Магическая капсула и 5 Высших\nэфиров!"
+    "translation": "{GLYPH:384} Оздоровительный набор от Спеккио!{WAIT_KEY}{GLYPH:384} Получена 1 Капсула магии и 5 Больших эфиров!"
   },
   {
     "id": 173,

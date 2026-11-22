@@ -81,7 +81,7 @@
     "id": 13,
     "original_en": "So, you're a believer, too.{WAIT_KEY}\nYes, perhaps it is arrogant to think ourselves\nstrong enough to overturn destiny.",
     "original_fr": "C'est bien ce que je pensais...{WAIT_KEY}\nJe suppose qu'il est impossible pour des êtres humains\nd'aller contre leur destin, après tout...",
-    "translation": "Значит, вы тоже верите...{WAIT_KEY}Да, пожалуй, было бы верхом гордыни думать,\nбудто нам под силу повернуть вспять\nпредначертанное судьбой."
+    "translation": "Значит, вы тоже верите...{WAIT_KEY}Да, пожалуй, было бы верхом гордыни думать,\nбудто нам под силу повернуть вспять предначер-\nтанное судьбой."
   },
   {
     "id": 14,
@@ -99,7 +99,7 @@
     "id": 16,
     "original_en": "The city of Kajar, the high seat of magical research,\nlies on the edge of the western continent.{WAIT_KEY}\nThe airship, the Blackbird, is maintained there as well.\nZzz...",
     "original_fr": "Kajar est la ville située {TAG:3C} l'extrémité du continent ouest.\nOn y étudie la magie.{WAIT_KEY}\nC'est {TAG:3C} cet endroit qu'est arrimé le Cygne noir, le\nvaisseau royal.\nZzz... Zzz...",
-    "translation": "Каджар, обитель магических изысканий, лежит на\nкраю западного материка.{WAIT_KEY}Там же стоит корабль — Чёрный Дрозд. Хр-р-р..."
+    "translation": "Каджар, обитель магических изысканий, лежит на\nкраю западного материка.{WAIT_KEY}Там же стоит корабль — «Чёрный дрозд». Хр-р-р..."
   },
   {
     "id": 17,
@@ -225,7 +225,7 @@
     "id": 37,
     "original_en": "The Guru of Reason is gone.\nDo you want to challenge me?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Le sage de la raison n'est plus ici. Voulez-vous vous\nmesurer {TAG:3C} moi ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Гуру Разума ушёл.\nХотите сразиться со мной?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Мудрец Разума ушёл.\nХотите сразиться со мной?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 38,
@@ -249,19 +249,19 @@
     "id": 41,
     "original_en": "Weaklings.\nNu...",
     "original_fr": "Vous êtes faibles. Gnu...",
-    "translation": "Слабаки. Ну..."
+    "translation": "Слабаки. Ню..."
   },
   {
     "id": 42,
     "original_en": "{GLYPH:384}\nObtained Magic Capsule!{WAIT_KEY}{GLYPH:384}\n\nObtained Speed Capsule!{WAIT_KEY}\nNu...",
     "original_fr": "{GLYPH:384}\nVous obtenez une gélule de magie !{WAIT_KEY}{GLYPH:384}\n\nVous obtenez une gélule de rapidité !{WAIT_KEY}\nGnu...",
-    "translation": "{GLYPH:384} Получена Капсула магии!{WAIT_KEY}{GLYPH:384} Получена Капсула скорости!{WAIT_KEY}Ну..."
+    "translation": "{GLYPH:384} Получена Капсула магии!{WAIT_KEY}{GLYPH:384} Получена Капсула скорости!{WAIT_KEY}Ню..."
   },
   {
     "id": 43,
     "original_en": "The Mystery of Life\nVolume 841, Chapter 26{WAIT_KEY}\nAll life begins and ends with Nu.{WAIT_KEY}\nThis is the undeniable truth, because I believe\nit to be so. At least for the present.",
     "original_fr": "{GLYPH:384}\n{TAG:64} Le mystère de la vie {TAG:65}\nVolume 841, chapitre 26{WAIT_KEY}\n{TAG:64} Toute vie commence avec les gnus et se termine avec\nles gnus... {TAG:65}{WAIT_KEY}\n{TAG:64} Puisque je le dis, cela doit être vrai... Probablement. {TAG:65}",
-    "translation": "«Тайна жизни» Том 841, глава 26{WAIT_KEY}Всякая жизнь начинается и заканчивается с Ну.{WAIT_KEY}Такова непреложная истина, ибо я так считаю. По\nкрайней мере на данный момент."
+    "translation": "«Тайна жизни» Том 841, глава 26{WAIT_KEY}Всякая жизнь начинается и заканчивается с Ню.{WAIT_KEY}Такова непреложная истина, ибо я так считаю. По\nкрайней мере на данный момент."
   },
   {
     "id": 44,
@@ -279,7 +279,7 @@
     "id": 46,
     "original_en": "...{WAIT_KEY}\nThat pendant you carry...\nIs that Schala's pendant?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "...{WAIT_KEY}\nGnu... Est-ce le pendentif de Sarah que vous\navez l{TAG:3C} ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "...{WAIT_KEY}\nЭтот кулон у вас...\nНеужели это кулон Шалы?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "...{WAIT_KEY}Этот кулон у вас...\nНеужели это кулон Шалы?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 47,
@@ -363,7 +363,7 @@
     "id": 60,
     "original_en": "The Gurus of Life, Time, and Reason dwell in Zeal.\nTheir knowledge and skill is without equal.",
     "original_fr": "Trois sages veillent sur le royaume de Zhyle : le sage de\nla vie, le sage du temps et le sage de la raison. Nul ne\nsaurait égaler leur savoir et leur talent.",
-    "translation": "Гуру Жизни, Времени и Разума живут в Зил.\nПознаниям их и мастерству нет равных."
+    "translation": "Мудрецы Жизни, Времени и Разума живут в Зил.\nПознаниям их и мастерству нет равных."
   },
   {
     "id": 61,
@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "I've been working to fashion a capsule that will\nenhance one's magical skill.{WAIT_KEY}\nBut my precious products have been disappearing\nin recent days.{WAIT_KEY}\nIt must be that naughty Nu that took them.\nThey do so love pranks. He's no doubt hidden\nthem all about. How can I work like this?",
     "original_fr": "Nous travaillons sur des gélules qui augmentent les\npouvoirs magiques.{WAIT_KEY}\nCependant, nos précieuses gélules disparaissent\nsouvent depuis quelque temps...{WAIT_KEY}\nJe suis certain que c'est la faute de ce gnu de malheur !\nIl adore jouer des tours. Ce qu'il peut être pénible {TAG:3C} la\nfin !",
-    "translation": "Я создавал капсулу для усиления магии.{WAIT_KEY}Но мои драгоценные творения стали пропадать!{WAIT_KEY}Наверняка их стащил этот проказник Ну. Они так\nлюбят шалости — точно спрятал их вокруг! И как\nмне прикажете работать?"
+    "translation": "Я создавал капсулу для усиления магии.{WAIT_KEY}Но мои драгоценные творения стали пропадать!{WAIT_KEY}Наверняка их стащил этот проказник Ню. Они так\nлюбят шалости — точно спрятал их вокруг! И как\nмне прикажете работать?"
   },
   {
     "id": 64,
@@ -399,19 +399,19 @@
     "id": 66,
     "original_en": "Behold! That out the window is the great Blackbird,\nbuilt by Belthasar, the Guru of Reason.{WAIT_KEY}\nTo see it soar across the sky, you'd think it alive.\nThe Guru is a genius!",
     "original_fr": "Admirez le Cygne noir, cet immense vaisseau conçu par\nGasch, le sage de la raison.{WAIT_KEY}\nIl parcourt le ciel {TAG:3C} sa guise, comme s'il était un oiseau\nvivant. Ma¡tre Gasch est vraiment un génie !",
-    "translation": "Взгляните в окно! Там великий Чёрный Дрозд,\nпостроенный Бальтазаром, Гуру Разума.{WAIT_KEY}Когда он парит в небесах, кажется живым. Гуру —\nистинный гений!"
+    "translation": "Взгляните в окно! Там великий «Чёрный дрозд»,\nпостроенный Бальтазаром, Мудрецом Разума.{WAIT_KEY}Когда он парит в небесах, кажется живым. Мудрец\n— истинный гений!"
   },
   {
     "id": 67,
     "original_en": "Her Majesty Queen Zeal has two children: Lady Schala\nand young Lord Janus.{WAIT_KEY}\nLady Schala's an incredible child with extraordinary\nmagical powers.{WAIT_KEY}\nWith such a gift, her life must be all ease and luxury.",
     "original_fr": "La reine a donné naissance {TAG:3C} deux enfants :\nmademoiselle Sarah et Janus.{WAIT_KEY}\nMademoiselle Sarah est une enfant remarquable aux\npouvoirs magiques extraordinaires.{WAIT_KEY}\nAvec de tels pouvoirs, elle doit avoir une vie facile...",
-    "translation": "У Королевы двое детей: леди Шала и юный Янус.{WAIT_KEY}Леди Шала — дитя с небывалой магической силой.{WAIT_KEY}С таким-то даром её жизнь наверняка сплошная\nнега и роскошь."
+    "translation": "У Королевы двое детей: госпожа Шала и юный Янус.{WAIT_KEY}Госпожа Шала — дитя с небывалой магической\nсилой.{WAIT_KEY}С таким-то даром её жизнь наверняка сплошная\nнега и роскошь."
   },
   {
     "id": 68,
     "original_en": "I heard Lady Schala's powers far surpass\nthose of her mother.{WAIT_KEY}\nThen there's her brother, young Lord Janus.\nHe's of royal blood as well, of course, but\ndoesn't seem to have the faintest trace of\nmagical ability.",
     "original_fr": "Ce n'est qu'une rumeur, mais on dit que les pouvoirs\nmagiques de mademoiselle Sarah surpassent infiniment\nceux de la reine, sa mère.{WAIT_KEY}\nSon frère Janus, par contre... Même s'il est issu de\nla lignée royale, on dirait qu'il n'a pas de pouvoirs\nmagiques du tout.",
-    "translation": "Слыхал я, будто силы леди Шалы далеко\nпревосходят мощь её матери.{WAIT_KEY}А вот её брат, юный Янус... Хоть он и королевской\nкрови, но в нём нет и следа магии."
+    "translation": "Слыхал я, будто силы госпожи Шалы далеко\nпревосходят мощь её матери.{WAIT_KEY}А вот её брат, юный Янус... Хоть он и королевской\nкрови, но в нём нет и следа магии."
   },
   {
     "id": 69,
@@ -423,7 +423,7 @@
     "id": 70,
     "original_en": "A Guru once told me that the Sun Stone once\nheld all the nearly infinite energy of our sun.{WAIT_KEY}\nOver time that energy was slowly depleted, and\nit turned into the lightless Moon Stone.",
     "original_fr": "La pierre du soleil avait absorbé l'énergie infinie\nde notre astre, c'est un des sages qui me l'a dit\nautrefois.{WAIT_KEY}\nCependant, après avoir épuisé toute sa puissance,\nelle a perdu son éclat et s'est transformée en pierre\nobscure.",
-    "translation": "Гуру поведал мне, что Солнечный камень хранил\nпочти бесконечную энергию солнца.{WAIT_KEY}Со временем она истощилась, и камень стал\nбезжизненным Лунным камнем."
+    "translation": "Один Мудрец поведал мне, что Солнечный камень\nхранил почти бесконечную энергию солнца.{WAIT_KEY}Со временем она истощилась, и камень стал\nбезжизненным Лунным камнем."
   },
   {
     "id": 71,
@@ -501,7 +501,7 @@
     "id": 83,
     "original_en": "In ancient times, people crafted wondrous weapons\nand armor by combining shards of a rainbow-colored\nshell with the Sun Stone's power.{WAIT_KEY}\nBut now, only the Guru of Life knows the art of\ncrafting such things. And even if others did, the\nQueen has ordered us to abandon use of the\nsun's power.",
     "original_fr": "J'ai entendu dire qu'en combinant le coquillage\narc-en-ciel qui existait {TAG:3C} l'époque préhistorique\navec la pierre du soleil, on pourrait fabriquer des\narmes et des objets merveilleux.{WAIT_KEY}\nMais de nos jours, seul le sage de la vie possède les\ntechniques nécessaires... En outre, la reine nous a\naussi ordonné d'abandonner le pouvoir du soleil...",
-    "translation": "В древности ковали дивное оружие и броню,\nсоединяя радужную раковину с Солнечным камнем.{WAIT_KEY}Но ныне лишь Гуру Жизни ведомо это ремесло. Да и\nКоролева всё равно повелела отречься от силы\nсолнца."
+    "translation": "В древности ковали дивное оружие и броню,\nсоединяя радужную раковину с Солнечным камнем.{WAIT_KEY}Но ныне лишь Мудрецу Жизни ведомо это ремесло.\nДа и Королева всё равно повелела отречься от\nсилы солнца."
   },
   {
     "id": 84,

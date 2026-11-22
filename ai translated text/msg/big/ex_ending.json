@@ -15,7 +15,7 @@
     "id": 2,
     "original_en": "Defeat Lavos in the Ocean Palace or immediately\nupon starting New Game +.",
     "original_fr": "Au tout début d'une nouvelle partie ™ ou dans le\nsanctuaire sous-marin.",
-    "translation": "Одолейте Лавоса в Подводном Дворце или сразу\nже после начала «Новой игры +»."
+    "translation": "Одолейте Лавоса в Океанском дворце или сразу\nже после начала «Новой игры +»."
   },
   {
     "id": 3,
@@ -75,7 +75,7 @@
     "id": 12,
     "original_en": "Defeat the Dream Devourer beyond Time's Eclipse.",
     "original_fr": "Après avoir vaincu l'onirophage qui se terre dans les\nténèbres du temps.",
-    "translation": "Одолейте Пожирателя снов в Затмении Времени."
+    "translation": "Одолейте Пожирателя снов в Затмении Времён."
   },
   {
     "id": 13,
@@ -141,7 +141,7 @@
     "id": 23,
     "original_en": "Go to face Lavos without entering the Gate at the\nTyranno Lair.",
     "original_fr": "Après l'arrivée de Lavos, sans passer par le cratère\nde Tyrannos.",
-    "translation": "Отправляйтесь на бой с Лавосом, минуя Врата в\nЛогове Тирана."
+    "translation": "Отправляйтесь на бой с Лавосом, минуя Врата в\nЛогове Тиранно."
   },
   {
     "id": 24,
@@ -153,7 +153,7 @@
     "id": 25,
     "original_en": "Use the gate at the End of Time to warp to Time's\nEclipse after clearing the dimensional vortex.",
     "original_fr": "Après avoir terminé le vortex dimensionnel, pénétrez\nles ténèbres du temps {TAG:3C} partir de la Fin des temps.",
-    "translation": "Войдите во Врата Конца Времён, ведущие к\nЗатмению Времени, очистив все вихри."
+    "translation": "Пройдя Вихрь измерений, войдите во Врата в\nКонце Времён, ведущие к Затмению Времён."
   },
   {
     "id": 26,

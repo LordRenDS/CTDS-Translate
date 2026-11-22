@@ -123,7 +123,7 @@
     "id": 20,
     "original_en": "Pit Boss: This must be your first time, no?\nThis is the Pit, where monsters put their training\nto the test.{WAIT_KEY}\nWant to see how strong the one you've raised is?{WAIT_KEY}\nYou can let it fight another one of our monsters\nin a prize match, or set it against an opponent's\nmonster in an interdimensional battle via DS Wireless\nCommunications.",
     "original_fr": "Employé de l'arène : C'est votre première visite ?\nBienvenue {TAG:3C} l'arène, l'endroit où les monstres\ns'affrontent en duel !{WAIT_KEY}\nVous pouvez y mesurer la force de votre monstre !{WAIT_KEY}\nIl existe deux types de batailles. Vous pouvez lui faire\ncombattre les monstres enregistrés {TAG:3C} l'arène dans un\ntournoi.{WAIT_KEY}\nVous pouvez aussi combattre les monstres d'autres\njoueurs gr{TAG:4A}ce {TAG:3C} la communication sans fil !",
-    "translation": "Распорядитель: Вы здесь впервые, верно? Это\nБойцовская яма, где чудища проверяют силы в\nнастоящем бою.{WAIT_KEY}Хотите узнать, насколько силён питомец?{WAIT_KEY}Вы можете выставить его в призовом матче или\nсразиться с другим игроком в битве по\nбеспроводной связи DS."
+    "translation": "Распорядитель: Вы здесь впервые, верно? Это\nБойцовская яма, где чудища проверяют силы в\nнастоящем бою.{WAIT_KEY}Хотите узнать, насколько силён питомец?{WAIT_KEY}Вы можете выставить его в призовом матче или\nсразиться с другим игроком в битве по беспровод-\nной связи DS."
   },
   {
     "id": 21,
@@ -297,7 +297,7 @@
     "id": 49,
     "original_en": "Pit Boss: Changed your mind?\nWell, please come back when you're ready!",
     "original_fr": "Employé de l'arène : Vous avez changé d'avis ?\nAu plaisir de vous revoir bientôt !",
-    "translation": "Распорядитель: Передумали? Что ж,\nвозвращайтесь, когда будете готовы!"
+    "translation": "Распорядитель: Передумали? Что ж, возвращай-\nтесь, когда будете готовы!"
   },
   {
     "id": 50,

@@ -21,7 +21,7 @@
     "id": 3,
     "original_en": "You're absolutely...wrong! Too bad.\nTo the Hall of Punishment with you!",
     "original_fr": "Oh, non ! Puisque vous n'avez pas répondu\ncorrectement, je vais vous conduire dans la\nsalle des punitions !",
-    "translation": "Совершенно... неверно! Какая жалость.\nОтправляйтесь в Зал наказаний!"
+    "translation": "Совершенно... неверно! Какая жалость. Отправляй-\nтесь в Зал наказаний!"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "id": 5,
     "original_en": "To which of the following elements is the Dragon\nTank's head immune?",
     "original_fr": "Selon les plans de l'atelier royal du génie militaire de\nGardia, la tête du dragon d'assaut est protégée contre\nquels éléments ?",
-    "translation": "К какой из следующих стихий невосприимчива\nголова Драконьего Танка?"
+    "translation": "К какой из следующих стихий невосприимчива\nголова Дракона-танка?"
   },
   {
     "id": 6,
@@ -123,13 +123,13 @@
     "id": 20,
     "original_en": "What was the final invention of Belthasar, the Guru of\nReason?",
     "original_fr": "Quelle fut la dernière invention de Gasch, le sage de la\nraison ?",
-    "translation": "Каково последнее творение Бальтазара, Гуру\nРазума?"
+    "translation": "Каково последнее творение Бальтазара, Мудреца\nРазума?"
   },
   {
     "id": 21,
     "original_en": "Who is the Guru of Time?",
     "original_fr": "Quel est le nom du sage du temps ?",
-    "translation": "Кто является Гуру Времени?"
+    "translation": "Кто является Мудрецом Времени?"
   },
   {
     "id": 22,
@@ -153,13 +153,13 @@
     "id": 25,
     "original_en": "Who is your opponent at the Site 32 bike race?",
     "original_fr": "Contre qui faites-vous la course dans les ruines nÎ 32 ?",
-    "translation": "Кто ваш главный соперник в гонках на Трассе 32?"
+    "translation": "Кто ваш соперник в гонках в Зоне 32?"
   },
   {
     "id": 26,
     "original_en": "What is the name of the giant skeletal monster that\nattacks Zenan Bridge in the Middle Ages?",
     "original_fr": "Quel est le nom du squelette géant que vous avez\ncombattu sur le pont de Zénan au Moyen-{TAG:5F}ge ?",
-    "translation": "Как зовут монстра-скелета, атаковавшего\nЗенанский мост в Средние века?"
+    "translation": "Как зовут монстра-скелета, атаковавшего мост\nЗенан в Средние века?"
   },
   {
     "id": 27,
@@ -357,13 +357,13 @@
     "id": 59,
     "original_en": "{TAG:38}{TAG:38}{GLYPH:394}Piette.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Alfador.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}Taban.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}Flea.{GLYPH:401}",
     "original_fr": "       {GLYPH:394}Alphador{GLYPH:395}\n       {GLYPH:396}Alphard{GLYPH:397}\n       {GLYPH:398}Alfador{GLYPH:399}\n       {GLYPH:400}Alfard{GLYPH:401}",
-    "translation": "{TAG:38}{TAG:38}{GLYPH:394}Пьет.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Альфадор.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}Табан.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}Фли.{GLYPH:401}"
+    "translation": "{TAG:38}{TAG:38}{GLYPH:394}Пьетт.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Альфадор.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}Табан.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}Фли.{GLYPH:401}"
   },
   {
     "id": 60,
     "original_en": "{TAG:38}{TAG:38}{GLYPH:394}Gates.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}The Chrono Trigger.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}The {EPOCH}.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}The Nu.{GLYPH:401}",
     "original_fr": "       {GLYPH:394}Les portails{GLYPH:395}\n       {GLYPH:396}Le Chrono Trigger{GLYPH:397}\n       {GLYPH:398}Le {EPOCH}{GLYPH:399}\n       {GLYPH:400}Les gnus{GLYPH:401}",
-    "translation": "{TAG:38}{TAG:38}{GLYPH:394}Врата.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Хроно Триггер.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}{EPOCH}.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}Ну.{GLYPH:401}"
+    "translation": "{TAG:38}{TAG:38}{GLYPH:394}Врата.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Хроно Триггер.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}{EPOCH}.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}Ню.{GLYPH:401}"
   },
   {
     "id": 61,
@@ -429,7 +429,7 @@
     "id": 71,
     "original_en": "{TAG:38}{TAG:38}{GLYPH:394}The Dalton Aero-Cruiser.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}The Dalton Air Chariot.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}The Aero-Dalton Imperial.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}The Daltonian Airthrone.{GLYPH:401}",
     "original_fr": "       {GLYPH:394}Aérochar de Dalton{GLYPH:395}\n       {GLYPH:396}Trône Royal de Dalton{GLYPH:397}\n       {GLYPH:398}Trône Céleste de Dalton{GLYPH:399}\n       {GLYPH:400}Aérotrône de Dalton{GLYPH:401}",
-    "translation": "{TAG:38}{TAG:38}{GLYPH:394}Аэрокрейсер Дальтона.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Колесница Дальтона.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}Имперский Аэро-Дальтон.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}Дальтонианский трон.{GLYPH:401}"
+    "translation": "{TAG:38}{TAG:38}{GLYPH:394}Аэрокрейсер Дальтона.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Колесница Дальтона.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}Аэро-Дальтон Империал.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}Дальтонианский трон.{GLYPH:401}"
   },
   {
     "id": 72,

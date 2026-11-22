@@ -75,7 +75,7 @@
     "id": 12,
     "original_en": "Data is corrupted.",
     "original_fr": "Données corrompues",
-    "translation": "Данные повреждены"
+    "translation": "Данные повреждены."
   },
   {
     "id": 13,
@@ -105,7 +105,7 @@
     "id": 17,
     "original_en": "Please select a file.",
     "original_fr": "Choisissez un fichier.",
-    "translation": "Пожайлуйста, выберите файл."
+    "translation": "Пожалуйста, выберите файл."
   },
   {
     "id": 18,
@@ -177,19 +177,19 @@
     "id": 29,
     "original_en": "Corrupted save file detected.\nPress A Button or touch the Touch Screen\nto delete all corrupted files.",
     "original_fr": "Au moins un fichier est corrompu. Appuyez sur\nle bouton A ou touchez l'écran inférieur pour\nsupprimer tous les fichiers corrompus.",
-    "translation": "Повреждён файл сохранения. Нажмите Кнопку A\nили коснитесь сенсорного экрана, чтобы\nудалить все поврежденные файлы."
+    "translation": "Повреждён файл сохранения. Нажмите Кнопку A\nили коснитесь сенсорного экрана, чтобы\nудалить все повреждённые файлы."
   },
   {
     "id": 30,
     "original_en": "Deleting corrupted files.\nDo not turn the power OFF.",
     "original_fr": "Suppression des fichiers corrompus...\nN'éteignez pas la console.",
-    "translation": "Удаление поврежденных файлов... Не\nвыключайте питание."
+    "translation": "Удаление повреждённых файлов... Не\nвыключайте питание."
   },
   {
     "id": 31,
     "original_en": "Corrupted files deleted.",
     "original_fr": "Suppression réussie.",
-    "translation": "Поврежденные файлы удалены."
+    "translation": "Повреждённые файлы удалены."
   },
   {
     "id": 32,
@@ -207,7 +207,7 @@
     "id": 34,
     "original_en": "Data is corrupted.\nPress A Button or touch the Touch Screen\nto delete all corrupted data.",
     "original_fr": "Des données sont corrompues. Appuyez sur\nle bouton A ou touchez l'écran inférieur pour\nsupprimer toutes les données corrompues.",
-    "translation": "Данные повреждены. Нажмите Кнопку A или\nкоснитесь сенсорного экрана, чтобы удалить\nвсе поврежденные данные."
+    "translation": "Данные повреждены. Нажмите Кнопку A или\nкоснитесь сенсорного экрана, чтобы удалить\nвсе повреждённые данные."
   },
   {
     "id": 35,
@@ -219,7 +219,7 @@
     "id": 36,
     "original_en": "Initializing save file memory.\nDo not turn the power OFF.",
     "original_fr": "Initialisation de la mémoire de sauvegarde...\nN'éteignez pas la console.",
-    "translation": "Иницализация памяти файла сохранения. Не\nвыключайте питание."
+    "translation": "Инициализация памяти файла сохранения. Не\nвыключайте питание."
   },
   {
     "id": 37,
@@ -411,7 +411,7 @@
     "id": 68,
     "original_en": "Issue an open challenge.",
     "original_fr": "Attendre un adversaire.",
-    "translation": "Ошибка принятия вызова."
+    "translation": "Бросить открытый вызов."
   },
   {
     "id": 69,
@@ -465,7 +465,7 @@
     "id": 77,
     "original_en": "DS mode utilizes dual-screen\ndisplay and stylus input in an\neasy-to-use interface.\n\nSelecting this option leaves\nthe upper screen clean and\nuncluttered.",
     "original_fr": "En mode DS, les infos sont\naffichées sur les deux\nécrans et les commandes\npeuvent être sélectionnées\navec le stylet.\nL'affichage sur l'écran\nsupérieur a été simplifié.",
-    "translation": "В режиме DS\nиспользуется второй\nдисплей и управление\nстилусом. Выбор этой\nопции оставляет верхний\nэкран чистым и\nнезагроможденным."
+    "translation": "В режиме DS использу-\nется второй дисплей и\nуправление стилусом.\nВыбор этой опции\nоставляет верхний экран\nчистым и незагромождён-\nным."
   },
   {
     "id": 78,
@@ -567,7 +567,7 @@
     "id": 94,
     "original_en": "Clear count:",
     "original_fr": "Partie(s) finie(s) :",
-    "translation": "Получено:"
+    "translation": "Прохождений:"
   },
   {
     "id": 95,
@@ -663,7 +663,7 @@
     "id": 110,
     "original_en": "You can now visit the Dimensional Vortex!",
     "original_fr": "Des vortex dimensionnels sont apparus !",
-    "translation": "Вы теперь можете посетить\nПространственную Воронку!"
+    "translation": "Теперь вы можете посетить\nВихрь измерений!"
   },
   {
     "id": 111,
@@ -681,7 +681,7 @@
     "id": 113,
     "original_en": "Obtained Dreamseeker!",
     "original_fr": "Vous obtenez Mugen, le sabre fabuleux !",
-    "translation": "Получено Муген!"
+    "translation": "Получен Ловец снов!"
   },
   {
     "id": 114,

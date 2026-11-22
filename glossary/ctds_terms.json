@@ -762,5 +762,467 @@
     "category": "npc",
     "gender": "m",
     "notes": "Millennial Fair footrace competitor No. 4"
+  },
+  {
+    "source": "Leene",
+    "ru": "Лина",
+    "category": "character",
+    "gender": "f",
+    "notes": "Queen Leene of Guardia in 600 A.D. (canon name Лина)"
+  },
+  {
+    "source": "Queen Leene",
+    "ru": "Королева Лина",
+    "category": "character",
+    "gender": "f",
+    "notes": "Queen of Guardia in 600 A.D., ancestor of Marle"
+  },
+  {
+    "source": "Leene Square",
+    "ru": "Площадь Лины",
+    "category": "location",
+    "gender": "f",
+    "notes": "Main square in Truce where the Millennial Fair is held"
+  },
+  {
+    "source": "Leene Bell",
+    "ru": "Колокол Лины",
+    "category": "general",
+    "gender": "m",
+    "notes": "Bell on Leene Square in Truce"
+  },
+  {
+    "source": "Guru",
+    "ru": "Мудрец",
+    "category": "general",
+    "gender": "m",
+    "notes": "Guru title in Zeal (Мудрец, declined by case; never Гуру)"
+  },
+  {
+    "source": "Guru of Time",
+    "ru": "Мудрец Времени",
+    "category": "character",
+    "gender": "m",
+    "notes": "Title of Gaspar at the End of Time"
+  },
+  {
+    "source": "Guru of Reason",
+    "ru": "Мудрец Разума",
+    "category": "character",
+    "gender": "m",
+    "notes": "Title of Belthasar"
+  },
+  {
+    "source": "Guru of Life",
+    "ru": "Мудрец Жизни",
+    "category": "character",
+    "gender": "m",
+    "notes": "Title of Melchior"
+  },
+  {
+    "source": "Fiendlord",
+    "ru": "Повелитель демонов",
+    "category": "character",
+    "gender": "m",
+    "notes": "Title of Magus in the Middle Ages (600 A.D.)"
+  },
+  {
+    "source": "Pendant",
+    "ru": "Кулон",
+    "category": "item",
+    "gender": "m",
+    "notes": "Marle's enchanted necklace pendant"
+  },
+  {
+    "source": "Rainbow Shell",
+    "ru": "Радужная раковина",
+    "category": "item",
+    "gender": "f",
+    "notes": "Rare iridescent shell sought for Melchior's forge"
+  },
+  {
+    "source": "Denadoro",
+    "ru": "Денадоро",
+    "category": "location",
+    "gender": "plural",
+    "notes": "Denadoro Mountains (горы Денадоро, indeclinable)"
+  },
+  {
+    "source": "Gate",
+    "ru": "Врата",
+    "category": "general",
+    "gender": "plural",
+    "notes": "Time Gate (Врата; портал only when EN explicitly uses portal)"
+  },
+  {
+    "source": "Time Gate",
+    "ru": "Врата Времени",
+    "category": "general",
+    "gender": "plural",
+    "notes": "Temporal rift connecting eras"
+  },
+  {
+    "source": "Dimensional Vortex",
+    "ru": "Вихрь измерений",
+    "category": "location",
+    "gender": "m",
+    "notes": "DS bonus dungeon opened after completing the game"
+  },
+  {
+    "source": "Reptites",
+    "ru": "Рептиты",
+    "category": "enemy",
+    "gender": "plural",
+    "notes": "Prehistoric intelligent reptilian race in 65,000,000 B.C."
+  },
+  {
+    "source": "Millennial Fair",
+    "ru": "Ярмарка Тысячелетия",
+    "category": "location",
+    "gender": "f",
+    "notes": "Festival in Truce celebrating 1000 A.D."
+  },
+  {
+    "source": "Time's Eclipse",
+    "ru": "Затмение Времён",
+    "category": "location",
+    "gender": "n",
+    "notes": "DS bonus area where the Dream Devourer resides"
+  },
+  {
+    "source": "Sun Keep",
+    "ru": "Храм Солнца",
+    "category": "location",
+    "gender": "m",
+    "notes": "Ancient shrine used to charge the Moon Stone"
+  },
+  {
+    "source": "Enlightened",
+    "ru": "Просвещённые",
+    "category": "faction",
+    "gender": "plural",
+    "notes": "Magic-using upper caste of the Kingdom of Zeal"
+  },
+  {
+    "source": "Earthbound",
+    "ru": "Земные",
+    "category": "faction",
+    "gender": "plural",
+    "notes": "Non-magic-using surface dwellers in 12,000 B.C."
+  },
+  {
+    "source": "Azala",
+    "ru": "Азала",
+    "category": "character",
+    "gender": "f",
+    "notes": "Leader of the Reptites (female in EN DS and JP canon)"
+  },
+  {
+    "source": "Chancellor",
+    "ru": "Канцлер",
+    "category": "character",
+    "gender": "m",
+    "notes": "Royal minister of Guardia Castle"
+  },
+  {
+    "source": "King Guardia",
+    "ru": "Король Гардия",
+    "category": "character",
+    "gender": "m",
+    "notes": "Monarch of the Kingdom of Guardia"
+  },
+  {
+    "source": "Spekkio",
+    "ru": "Спеккио",
+    "category": "character",
+    "gender": "m",
+    "notes": "Master of War at the End of Time"
+  },
+  {
+    "source": "Master of War",
+    "ru": "Мастер Войны",
+    "category": "character",
+    "gender": "m",
+    "notes": "Title of Spekkio at the End of Time"
+  },
+  {
+    "source": "Nu",
+    "ru": "Ню",
+    "category": "enemy",
+    "gender": "m",
+    "notes": "Mysterious blue creature found across eras"
+  },
+  {
+    "source": "Fiona",
+    "ru": "Фиона",
+    "category": "character",
+    "gender": "f",
+    "notes": "Woman in 600 A.D. striving to restore the forest"
+  },
+  {
+    "source": "Toma",
+    "ru": "Тома",
+    "category": "character",
+    "gender": "m",
+    "notes": "Adventurer and explorer searching for the Rainbow Shell"
+  },
+  {
+    "source": "Johnny",
+    "ru": "Джонни",
+    "category": "character",
+    "gender": "m",
+    "notes": "Jetbike racing leader in 2300 A.D."
+  },
+  {
+    "source": "Gato",
+    "ru": "Гато",
+    "category": "character",
+    "gender": "m",
+    "notes": "Singing combat robot created by Lucca at the Millennial Fair"
+  },
+  {
+    "source": "Tata",
+    "ru": "Тата",
+    "category": "character",
+    "gender": "m",
+    "notes": "Young boy in 600 A.D. briefly mistaken for the Hero"
+  },
+  {
+    "source": "Lara",
+    "ru": "Лара",
+    "category": "character",
+    "gender": "f",
+    "notes": "Lucca's mother and Taban's wife"
+  },
+  {
+    "source": "Masa",
+    "ru": "Маса",
+    "category": "character",
+    "gender": "m",
+    "notes": "Spirit brother of Mune guarding the Masamune"
+  },
+  {
+    "source": "Mune",
+    "ru": "Мунэ",
+    "category": "character",
+    "gender": "m",
+    "notes": "Spirit brother of Masa guarding the Masamune"
+  },
+  {
+    "source": "Fritz",
+    "ru": "Фриц",
+    "category": "character",
+    "gender": "m",
+    "notes": "Shopkeeper in Truce rescued from Guardia prison"
+  },
+  {
+    "source": "Mother Brain",
+    "ru": "Материнский Мозг",
+    "category": "enemy",
+    "gender": "m",
+    "notes": "Rogue AI controlling the Geno Dome in 2300 A.D."
+  },
+  {
+    "source": "Atropos",
+    "ru": "Атропос",
+    "category": "character",
+    "gender": "f",
+    "notes": "Female robot unit Atropos XR in the Geno Dome"
+  },
+  {
+    "source": "Yakra",
+    "ru": "Якра",
+    "category": "enemy",
+    "gender": "m",
+    "notes": "Monster impersonating the Chancellor in 600 A.D."
+  },
+  {
+    "source": "Nizbel",
+    "ru": "Низбель",
+    "category": "enemy",
+    "gender": "m",
+    "notes": "Dinosaur guardian of the Reptite Lair"
+  },
+  {
+    "source": "Mystics",
+    "ru": "Мистики",
+    "category": "faction",
+    "gender": "plural",
+    "notes": "Non-human magical race led by Magus in 600 A.D."
+  },
+  {
+    "source": "Dream Devourer",
+    "ru": "Пожиратель снов",
+    "category": "enemy",
+    "gender": "m",
+    "notes": "DS superboss in Time's Eclipse fused from Schala and Lavos"
+  },
+  {
+    "source": "Guardia Castle",
+    "ru": "Замок Гардии",
+    "category": "location",
+    "gender": "m",
+    "notes": "Royal seat of the Kingdom of Guardia"
+  },
+  {
+    "source": "Zenan Bridge",
+    "ru": "Мост Зенан",
+    "category": "location",
+    "gender": "m",
+    "notes": "Strategic bridge connecting northern and southern Guardia"
+  },
+  {
+    "source": "Magus's Keep",
+    "ru": "Замок Магуса",
+    "category": "location",
+    "gender": "m",
+    "notes": "Fortress of the Fiendlord in 600 A.D."
+  },
+  {
+    "source": "Mount Woe",
+    "ru": "Гора Скорби",
+    "category": "location",
+    "gender": "f",
+    "notes": "Floating mountain prison in 12,000 B.C."
+  },
+  {
+    "source": "Mountain of Woe",
+    "ru": "Гора Скорби",
+    "category": "location",
+    "gender": "f",
+    "notes": "Alternate full name of Mount Woe"
+  },
+  {
+    "source": "Enhasa",
+    "ru": "Энхаса",
+    "category": "location",
+    "gender": "f",
+    "notes": "City of Dreams in the Kingdom of Zeal"
+  },
+  {
+    "source": "Kajar",
+    "ru": "Каджар",
+    "category": "location",
+    "gender": "m",
+    "notes": "Research city in the Kingdom of Zeal"
+  },
+  {
+    "source": "Ioka",
+    "ru": "Иока",
+    "category": "location",
+    "gender": "f",
+    "notes": "Ayla's prehistoric village in 65,000,000 B.C."
+  },
+  {
+    "source": "Laruba",
+    "ru": "Ларуба",
+    "category": "location",
+    "gender": "f",
+    "notes": "Prehistoric village hidden from the Reptites"
+  },
+  {
+    "source": "Bangor Dome",
+    "ru": "Купол Бангор",
+    "category": "location",
+    "gender": "m",
+    "notes": "Ruined dome in 2300 A.D. housing a Time Gate"
+  },
+  {
+    "source": "Trann Dome",
+    "ru": "Купол Транн",
+    "category": "location",
+    "gender": "m",
+    "notes": "Survivor dome in 2300 A.D. containing an Enertron"
+  },
+  {
+    "source": "Arris Dome",
+    "ru": "Купол Аррис",
+    "category": "location",
+    "gender": "m",
+    "notes": "Ruined food-storage dome in 2300 A.D."
+  },
+  {
+    "source": "Proto Dome",
+    "ru": "Купол Прото",
+    "category": "location",
+    "gender": "m",
+    "notes": "Factory dome in 2300 A.D. where Robo is found"
+  },
+  {
+    "source": "Geno Dome",
+    "ru": "Купол Гено",
+    "category": "location",
+    "gender": "m",
+    "notes": "Automated robot facility controlled by Mother Brain"
+  },
+  {
+    "source": "Keeper's Dome",
+    "ru": "Купол Хранителя",
+    "category": "location",
+    "gender": "m",
+    "notes": "Dome in 2300 A.D. housing the Epoch and Belthasar's Nu"
+  },
+  {
+    "source": "Sunken Desert",
+    "ru": "Затонувшая пустыня",
+    "category": "location",
+    "gender": "f",
+    "notes": "Monster-infested desert near Fiona's shrine"
+  },
+  {
+    "source": "Lost Sanctum",
+    "ru": "Забытое Святилище",
+    "category": "location",
+    "gender": "n",
+    "notes": "DS bonus area spanning 65,000,000 B.C. and 600 A.D."
+  },
+  {
+    "source": "Arena of the Ages",
+    "ru": "Арена Веков",
+    "category": "location",
+    "gender": "f",
+    "notes": "DS monster-raising and battle arena mode"
+  },
+  {
+    "source": "Blackbird",
+    "ru": "Чёрный дрозд",
+    "category": "location",
+    "gender": "m",
+    "notes": "Dalton's flying fortress airship in 12,000 B.C."
+  },
+  {
+    "source": "Day of Lavos",
+    "ru": "День Лавоса",
+    "category": "general",
+    "gender": "m",
+    "notes": "1999 A.D. cataclysm caused by Lavos emerging"
+  },
+  {
+    "source": "Enertron",
+    "ru": "Энертрон",
+    "category": "item",
+    "gender": "m",
+    "notes": "Future restoration pod restoring HP and MP"
+  },
+  {
+    "source": "Hero's Badge",
+    "ru": "Знак героя",
+    "category": "item",
+    "gender": "m",
+    "notes": "Emblem proving the Hero's status in 600 A.D."
+  },
+  {
+    "source": "Silver Points",
+    "ru": "Серебряные очки",
+    "category": "item",
+    "gender": "plural",
+    "notes": "Prize currency earned at the Millennial Fair"
+  },
+  {
+    "source": "Spiced Jerky",
+    "ru": "Вяленое мясо",
+    "category": "item",
+    "gender": "n",
+    "notes": "Key food item delivered to the Mayor of Porre or Zenan Bridge"
   }
 ]

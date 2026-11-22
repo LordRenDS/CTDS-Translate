@@ -21,7 +21,7 @@
     "id": 3,
     "original_en": "They call me Gato Ê\nI have metal joints Ê\nIf you can beat me up Ê\nYou'll earn 15 points Ê",
     "original_fr": "Gonzales est mon nom ! Ê\nJe suis un combattant de renom ! Ê\nSi de moi vous triomphez, Ê\n15 points d'argent vous obtiendrez ! Ê",
-    "translation": "Меня зовут Гонзалес, Ê Я сделан из металла. Ê\nКоль победишь меня в бою, Ê Пятнадцать дам\nсначала! Ê"
+    "translation": "Меня зовут Гато, Ê Я сделан из металла, Ê Коль\nпобедишь меня в бою — Ê Пятнадцать очков твои! Ê"
   },
   {
     "id": 4,
@@ -243,7 +243,7 @@
     "id": 40,
     "original_en": "Gran and Gramps went to the Millennial Fair in Truce.\nWe're keeping an eye on the house.",
     "original_fr": "Tout le monde est parti {TAG:3C} la foire du millénaire de\nTruce, même papi et mamie... Nous prenons soin\nde la maison en leur absence.",
-    "translation": "Бабушка и дедушка ушли на Ярмарку века в Трус. А\nмы приглядываем за домом."
+    "translation": "Бабушка и дедушка ушли на Ярмарку Тысячелетия\nв Трус. А мы приглядываем за домом."
   },
   {
     "id": 41,
@@ -285,7 +285,7 @@
     "id": 47,
     "original_en": "With this armor, I can join the fight against the\nFiendlord!",
     "original_fr": "îquipé de cette armure, je vais combattre le Magistère,\nmoi aussi !",
-    "translation": "В этих доспехах я смогу сражаться против\nВеликого Магистра!"
+    "translation": "В этих доспехах я смогу сражаться против\nПовелителя демонов!"
   },
   {
     "id": 48,
@@ -303,7 +303,7 @@
     "id": 50,
     "original_en": "It was the warring of the great Fiendlord that\nkilled off the forest up north.",
     "original_fr": "C'est le Magistère qui a détruit la forêt du nord.",
-    "translation": "Война с Великим Магистром погубила весь северный\nлес."
+    "translation": "Война с Повелителем демонов погубила весь\nсеверный лес."
   },
   {
     "id": 51,
@@ -327,7 +327,7 @@
     "id": 54,
     "original_en": "Tata bears the Hero's Badge.{WAIT_KEY}\nAt first I thought it for a fake,\nbut it's the genuine article.\nHe truly is the Hero of legend!{WAIT_KEY}\nI suspect he's combing the Denadoro Mountains\nto the north even now, searching for the sword\nthe legends speak of.",
     "original_fr": "Tarta possède la médaille du héros !{WAIT_KEY}\nJe croyais d'abord que c'était une copie, mais c'est la\nvraie ! Tarta est réellement le héros !{WAIT_KEY}\nEn ce moment même, il doit être {TAG:3C} la recherche de l'épée\nlégendaire dans les monts Dénadoro au nord d'ici.",
-    "translation": "У Таты Значок Героя!{WAIT_KEY}Сперва я подумал, что это подделка, но знак\nоказался подлинным. Он воистину легендарный\nГерой!{WAIT_KEY}Кажется, сейчас он прочёсывает горы Денадоро на\nсевере в поисках легендарного меча."
+    "translation": "У Таты Знак героя!{WAIT_KEY}Сперва я подумал, что это подделка, но знак\nоказался подлинным. Он воистину легендарный\nГерой!{WAIT_KEY}Кажется, сейчас он прочёсывает горы Денадоро на\nсевере в поисках легендарного меча."
   },
   {
     "id": 55,
@@ -393,13 +393,13 @@
     "id": 65,
     "original_en": "{MARLE}, that is, Princess Nadia, is a descendant\nof Queen Leene.",
     "original_fr": "{MARLE}, c'est-{TAG:3C}-dire la princesse Marledia, est une\ndescendante de la reine de cette époque.",
-    "translation": "{MARLE}, то есть принцесса Надя, — прямой потомок\nкоролевы Линн."
+    "translation": "{MARLE}, то есть принцесса Надя, — прямой потомок\nкоролевы Лины."
   },
   {
     "id": 66,
     "original_en": "Queen Leene was kidnapped, and someone\nwas supposed to have gone and saved her. \nBut now history's been changed!",
     "original_fr": "Cette dernière avait été enlevée, mais quelqu'un était\ncensé l'avoir sauvée par la suite. Cependant, l'histoire\na changé...",
-    "translation": "Королеву Линн похитили, и кто-то должен был\nотправиться её спасать. Но теперь история\nизменилась!"
+    "translation": "Королеву Лину похитили, и кто-то должен был\nотправиться её спасать. Но теперь история\nизменилась!"
   },
   {
     "id": 67,
@@ -423,13 +423,13 @@
     "id": 70,
     "original_en": "Tata: For...forgive me.\nTruth be told, I plucked this badge from the\nfloor of the tavern. Some besotted froggish\nfellow dropped it as he stumbled out.{WAIT_KEY}\nI thought to sell it, see, but then everyone\nstarted calling me the Hero when they saw it,\nand, well...I didn't know what to do but go\nalong with it.",
     "original_fr": "Tarta : Je... Je suis désolé... C'est un homme {TAG:3C}\nl'apparence de grenouille qui l'a laissée tomber\n{TAG:3C} la taverne alors qu'il était saoul.{WAIT_KEY}\nJe pensais que je pourrais la revendre {TAG:3C} prix fort\nen ville, mais tout le monde s'est mis {TAG:3C} me traiter\nen héros, alors j'ai décidé de jouer le jeu...",
-    "translation": "Тата: П-простите меня... Я подобрал этот значок в\nтаверне. Какой-то пьяный лягух обронил его.{WAIT_KEY}Я думал продать его, но меня стали звать Героем.\nНу а я... я просто подыграл."
+    "translation": "Тата: П-простите меня... Я подобрал этот знак в\nтаверне. Какой-то пьяный лягух обронил его.{WAIT_KEY}Я думал продать его, но меня стали звать Героем.\nНу а я... я просто подыграл."
   },
   {
     "id": 71,
     "original_en": "But it's too much for me, this Hero business.\nI've had enough. Here, you can have the badge!",
     "original_fr": "Mais je ne suis pas {TAG:3C} la hauteur... Je n'ai rien d'un héros\nlégendaire. J'en ai assez ! Tenez, je vous donne la\nmédaille !",
-    "translation": "Но эта геройская доля мне не по плечу. С меня\nхватит! Вот, забирайте значок!"
+    "translation": "Но эта геройская доля мне не по плечу. С меня\nхватит! Вот, забирайте знак!"
   },
   {
     "id": 72,
@@ -531,7 +531,7 @@
     "id": 88,
     "original_en": "{GLYPH:384}\nGuardia Castle\nNo trespassing!",
     "original_fr": "{GLYPH:384}\nCh{TAG:4A}teau de Gardia\nEntrée interdite sans permission.",
-    "translation": "{GLYPH:384} Замок Гардия Вход воспрещён!"
+    "translation": "{GLYPH:384} Замок Гардия. Вход воспрещён!"
   },
   {
     "id": 89,
@@ -561,7 +561,7 @@
     "id": 93,
     "original_en": "I've got some spiced jerky, but I've been saving it for\na special occasion.",
     "original_fr": "J'ai du jambon épicé en réserve, mais...",
-    "translation": "У меня есть немного пряного мяса, но я приберёг его\nдля особого случая."
+    "translation": "У меня есть немного вяленого мяса, но я приберёг\nего для особого случая."
   },
   {
     "id": 94,
@@ -645,13 +645,13 @@
     "id": 107,
     "original_en": "If only I had some spiced jerky...\nWhat a wondrous meal I could make!",
     "original_fr": "Si seulement j'avais du jambon épicé, je pourrais\npréparer un repas formidable...",
-    "translation": "Эх, если бы у меня было пряное мясо... Какое\nчудесное блюдо я могла бы приготовить!"
+    "translation": "Эх, если бы у меня было вяленое мясо... Какое\nчудесное блюдо я могла бы приготовить!"
   },
   {
     "id": 108,
     "original_en": "Oh! Is that not spiced jerky you're carrying?",
     "original_fr": "Oh ! Vous avez du jambon épicé ?!",
-    "translation": "О! Уж не пряное ли мясо у вас с собой?!"
+    "translation": "О! Уж не вяленое ли мясо у вас с собой?!"
   },
   {
     "id": 109,
@@ -855,7 +855,7 @@
     "id": 142,
     "original_en": "{GLYPH:384}\nThe enemy dropped a Shelter!",
     "original_fr": "{GLYPH:384}\nLe monstre a laissé tomber une tente !",
-    "translation": "{GLYPH:384} Враг обронил Укрытие!"
+    "translation": "{GLYPH:384} Враг обронил Убежище!"
   },
   {
     "id": 143,

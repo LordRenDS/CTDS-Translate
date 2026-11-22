@@ -183,7 +183,7 @@
     "id": 30,
     "original_en": "Prepare yourself, Queen Leene.\nIt is time you bid farewell to this world.",
     "original_fr": "ätes-vous prête, Votre Majesté ? Le moment est venu\npour vous de dire adieu {TAG:3C} ce monde.",
-    "translation": "Приготовьтесь, королева Линн. Пора вам\nраспрощаться с этим миром."
+    "translation": "Приготовьтесь, королева Лина. Пора вам\nраспрощаться с этим миром."
   },
   {
     "id": 31,
@@ -195,7 +195,7 @@
     "id": 32,
     "original_en": "Leene: {FROG}!",
     "original_fr": "Lynne : {FROG} !",
-    "translation": "Линн: {FROG}!"
+    "translation": "Лина: {FROG}!"
   },
   {
     "id": 33,
@@ -207,7 +207,7 @@
     "id": 34,
     "original_en": "Leene: Be careful!",
     "original_fr": "Lynne : Sois prudent...",
-    "translation": "Линн: Будьте осторожны!"
+    "translation": "Лина: Будьте осторожны!"
   },
   {
     "id": 35,
@@ -237,7 +237,7 @@
     "id": 39,
     "original_en": "Leene: Thank you, {FROG}.\nI knew you'd come to rescue me!",
     "original_fr": "Lynne : Je savais que tu viendrais, {FROG}...",
-    "translation": "Линн: Спасибо, {FROG}. Я знала, что ты придёшь\nспасти меня!"
+    "translation": "Лина: Спасибо, {FROG}. Я знала, что ты придёшь\nспасти меня!"
   },
   {
     "id": 40,
@@ -255,13 +255,13 @@
     "id": 42,
     "original_en": "Leene: And I as well.\nPlease, accompany us to the castle.\nYou will be most welcome guests.",
     "original_fr": "Lynne : Merci beaucoup. Venez au ch{TAG:4A}teau avec nous,\nvous aussi.",
-    "translation": "Линн: И я от всего сердца благодарю вас. Прошу,\nпойдёмте с нами в замок. Вы будете самыми\nжеланными гостями."
+    "translation": "Лина: И я от всего сердца благодарю вас. Прошу,\nпойдёмте с нами в замок. Вы будете самыми\nжеланными гостями."
   },
   {
     "id": 43,
     "original_en": "Leene: Yes, let us be on our way.",
     "original_fr": "Lynne : Bien, retournons au ch{TAG:4A}teau.",
-    "translation": "Линн: Да, идёмте скорее."
+    "translation": "Лина: Да, идёмте скорее."
   },
   {
     "id": 44,
@@ -357,7 +357,7 @@
     "id": 59,
     "original_en": "They say the Fiendlord is a master of the arcane magic\nof old. The cantrips of his fiends are nothing compared\nto what he wields.",
     "original_fr": "Il para¡t que le Magistère utilise la magie oubliée de\nl'Antiquité.{WAIT_KEY}\nOn dit qu'il s'agit de terribles sorts surpassant de loin\nceux des monstres.",
-    "translation": "Говорят, Владыка Демонов владеет древней\nмагией. Мне так страшно..."
+    "translation": "Говорят, Повелитель демонов владеет древней\nтайной магией. Колдовство его слуг — ничто в\nсравнении с тем, что подвластно ему."
   },
   {
     "id": 60,
@@ -393,13 +393,13 @@
     "id": 65,
     "original_en": "{MAGUS}'s keep sits on an island to the east.\nThe sheer cliffs surrounding it make it inaccessible.",
     "original_fr": "Le palais du Magistère est situé {TAG:3C} l'est d'ici, sur une ¡le\nbordée de falaises si escarpées que personne ne peut\nl'atteindre.",
-    "translation": "Замок, где правит {MAGUS}, возвышается на острове\nк востоку. Отвесные скалы делают его\nнеприступным."
+    "translation": "Замок, где правит {MAGUS}, возвышается на острове\nк востоку. Отвесные скалы делают его неприступ-\nным."
   },
   {
     "id": 66,
     "original_en": "It's said only the ancient sword, the Masamune,\ncan slay the Fiendlord. And only the chosen Hero\nof legend can wield the blade.",
     "original_fr": "Selon la légende, seule Grandléon, l'épée antique,\npourrait vaincre {MAGUS}, le Magistère.{WAIT_KEY}\nEn outre, la légende dit aussi que seul l'élu pourra la\nbrandir.",
-    "translation": "Сказывают, лишь древний меч Масамунэ способен\nсразить Владыку Демонов. И только избранный\nлегендарный Герой может им владеть."
+    "translation": "Сказывают, лишь древний меч Масамунэ способен\nсразить Повелителя демонов. И только избранный\nлегендарный Герой может им владеть."
   },
   {
     "id": 67,
@@ -489,7 +489,7 @@
     "id": 81,
     "original_en": "Are the rumors true?\nIs the Fiendlord's army truly closing in?{WAIT_KEY}\nWell, the mythical Hero has appeared, so I'm sure\nwe'll be all right!",
     "original_fr": "Les rumeurs racontent que l'armée du Magistère est sur\nle point de nous envahir. Je me demande si elles disent\nvrai...{WAIT_KEY}\nToutefois, le héros légendaire est apparu alors nous\nn'avons plus rien {TAG:3C} craindre, n'est-ce pas ?",
-    "translation": "Правду ли болтают? Неужто армия Владыки\nДемонов подступает?{WAIT_KEY}Но раз явился легендарный Герой, с нами всё будет\nв порядке!"
+    "translation": "Правду ли болтают? Неужто армия Повелителя\nдемонов подступает?{WAIT_KEY}Но раз явился легендарный Герой, с нами всё будет\nв порядке!"
   },
   {
     "id": 82,
@@ -717,7 +717,7 @@
     "id": 119,
     "original_en": "{FROG}: I see. So you met the lad.\nBut there's not a thing I can do against the Fiendlord.",
     "original_fr": "{FROG} : Je vois... Vous avez donc rencontré ce\njeune garçon. Toutefois, je ne peux plus rien contre\n{MAGUS}...",
-    "translation": "{FROG}: Понимаю. Значит, вы встретили мальчишку.\nНо я бессилен против Владыки Демонов."
+    "translation": "{FROG}: Понимаю. Значит, вы встретили мальчишку.\nНо я бессилен против Повелителя демонов."
   },
   {
     "id": 120,
@@ -897,7 +897,7 @@
     "id": 149,
     "original_en": "Cyrus: Run...run, Glenn.{WAIT_KEY}\nThe Queen...\nTake care of...Queen Leene.\nI...beg...{WAIT_KEY}\n...",
     "original_fr": "Cyrus : Fuis... Glenn...{WAIT_KEY}\nLa reine... Protège... la reine Lynne...\nJe compte sur...{WAIT_KEY}\n...",
-    "translation": "Сайрус: Беги... беги, Гленн.{WAIT_KEY}Королева... Защити... королеву Линн. Я... молю тебя...{WAIT_KEY}..."
+    "translation": "Сайрус: Беги... беги, Гленн.{WAIT_KEY}Королева... Защити... королеву Лину. Я... молю тебя...{WAIT_KEY}..."
   },
   {
     "id": 150,
@@ -1005,7 +1005,7 @@
     "id": 167,
     "original_en": "A strange monster came here drinking not long past,\nmumbling about \"Queen Leene\" this and \"Masamune\"\nthat.",
     "original_fr": "Je me souviens d'une étrange créature qui était venue\nboire ici.{WAIT_KEY}\nElle marmonnait {TAG:3C} propos de la reine Lynne et de\nGrandléon...",
-    "translation": "Не так давно сюда захаживало выпить странное\nчудище, всё бормотало про «королеву Линн» да\nпро «Масамунэ»."
+    "translation": "Не так давно сюда захаживало выпить странное\nчудище, всё бормотало про «королеву Лину» да\nпро «Масамунэ»."
   },
   {
     "id": 168,

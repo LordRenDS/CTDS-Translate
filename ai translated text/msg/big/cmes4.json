@@ -351,7 +351,7 @@
     "id": 58,
     "original_en": "{ROBO}: We can access information on Geno Dome\nvia this terminal.",
     "original_fr": "{ROBO} : Cet ordinateur peut nous fournir des\ninformations au sujet du dôme.",
-    "translation": "{ROBO}: С этого терминала мы можем получить\nданные о Генокуполе."
+    "translation": "{ROBO}: С этого терминала мы можем получить\nданные о Куполе Гено."
   },
   {
     "id": 59,
@@ -393,7 +393,7 @@
     "id": 65,
     "original_en": "The Sentinels protecting the figurines move to\nthwart the progress of any who approach.\nConsequently, allowing two Sentinels to face one\nanother will cause both to short circuit.{WAIT_KEY}\nIn the unfortunate event that this should occur,\nplease deposit the disabled Sentinels in the\nroom upstairs.",
     "original_fr": "Les robots gardiens sont programmés pour bloquer\nle passage {TAG:3C} tout intrus tentant de s'approcher des\npoupées.{WAIT_KEY}\nVeillez cependant {TAG:3C} ne jamais en placer deux face {TAG:3C}\nface afin de ne pas les court-circuiter. Les robots\ndétraqués doivent être entreposés {TAG:3C} l'étage.",
-    "translation": "Стражи кукол преграждают путь любому. Если двое\nСтражей сойдутся лицом к лицу, произойдёт\nкороткое замыкание.{WAIT_KEY}В столь досадном случае переместите\nотключённых Стражей в верхний отсек."
+    "translation": "Стражи кукол преграждают путь любому. Если двое\nСтражей сойдутся лицом к лицу, произойдёт\nкороткое замыкание.{WAIT_KEY}В столь досадном случае переместите отключён-\nных Стражей в верхний отсек."
   },
   {
     "id": 66,
@@ -657,7 +657,7 @@
     "id": 109,
     "original_en": "Atropos: No, I've been upgraded.\nMother remade me to eliminate humans\nmore efficiently!{WAIT_KEY}\nStep aside, Prometheus!",
     "original_fr": "Atropos : C'est exact, j'ai eu une mise {TAG:3C} jour !\nGr{TAG:4A}ce {TAG:3C} Mère, je peux éliminer les humains\nplus facilement !{WAIT_KEY}\nîcarte-toi, Prométhée !",
-    "translation": "Атропос: Нет, меня улучшили. Мать\nперепрограммировала меня, дабы я эффективнее\nуничтожала людей!{WAIT_KEY}Отойди в сторону, Прометей!"
+    "translation": "Атропос: Нет, меня улучшили. Мать перепрограмми-\nровала меня, дабы я эффективнее уничтожала\nлюдей!{WAIT_KEY}Отойди в сторону, Прометей!"
   },
   {
     "id": 110,

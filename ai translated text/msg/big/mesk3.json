@@ -9,7 +9,7 @@
     "id": 1,
     "original_en": "Lara: Oh, hello, {CRONO}.\n{LUCCA}'s off at Leene Square with her father\nTaban, unveiling her new invention.",
     "original_fr": "Lara : Oh, bonjour {CRONO} ! Si c'est {LUCCA} que\ntu cherches, elle est allée {TAG:3C} la place de Lynne avec\nTaban.{WAIT_KEY}\nElle a dit qu'elle y montrerait l'invention du siècle.",
-    "translation": "Лара: О, здравствуй, {CRONO}. {LUCCA} на площади\nЛинн со своим отцом Табаном показывает новое\nизобретение."
+    "translation": "Лара: О, здравствуй, {CRONO}. {LUCCA} на площади\nЛины со своим отцом Табаном показывает новое\nизобретение."
   },
   {
     "id": 2,
@@ -153,7 +153,7 @@
     "id": 25,
     "original_en": "The password to shut down the device is\nthe name of my one true love.\nUse it in an emergency.\n{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}  -Taban",
     "original_fr": "{TAG:64} Le mot de passe pour arrêter la machine en cas\nd'urgence est... le nom de ma bien-aimée.\n       -Taban {TAG:65}",
-    "translation": "Пароль для аварийного отключения устройства —\nимя моей единственной и истинной любви.\nИспользовать в крайнем случае. {TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}— Табан"
+    "translation": "Пароль для аварийного отключения устройства —\nимя моей единственной и истинной любви.\nИспользовать в крайнем случае.\n{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}— Табан"
   },
   {
     "id": 26,
@@ -399,7 +399,7 @@
     "id": 66,
     "original_en": "Chancellor: I hold before you an ancestral\nwill, written by the hand of our own King's\ndistant forebears. If I may...{WAIT_KEY}\n\"Unveil the Rainbow Shell to the people\nat the Millennial Fair, that they might\nenjoy the blessing of our royal treasure.\"",
     "original_fr": "Chancelier : Il s'agit d'un testament rédigé par un des\nancêtres du roi de Gardia.{WAIT_KEY}\n{TAG:64} Présentez au peuple le coquillage arc-en-ciel, notre\ntrésor de famille, lors de la foire du millénaire de la\nfondation du royaume. {TAG:65}",
-    "translation": "Канцлер: Я держу перед вами древнее завещание,\nначертанное рукой предков короля. Позвольте\nпрочесть...{WAIT_KEY}«Явите Радужную раковину народу на Ярмарке\nтысячелетия, дабы люди разделили благословение\nсего сокровища»."
+    "translation": "Канцлер: Я держу перед вами древнее завещание,\nначертанное рукой предков короля. Позвольте\nпрочесть...{WAIT_KEY}«Явите Радужную раковину народу на Ярмарке\nТысячелетия, дабы люди разделили благословение\nсего сокровища»."
   },
   {
     "id": 67,

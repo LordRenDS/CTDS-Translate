@@ -387,7 +387,7 @@
     "id": 64,
     "original_en": "King: Get out!\nDo not show your face here again!",
     "original_fr": "Roi de Gardia : Sors d'ici ! Je ne veux jamais plus te\nrevoir !",
-    "translation": "Король: Вон отсюда! И не смей больше\nпоказываться мне на глаза!"
+    "translation": "Король: Вон отсюда! И не смей больше показы-\nваться мне на глаза!"
   },
   {
     "id": 65,
@@ -429,13 +429,13 @@
     "id": 71,
     "original_en": "Preparations for the Millennial Fair's evening\ncelebration are underway.",
     "original_fr": "Nous nous préparons pour la fête du millénaire.",
-    "translation": "Идёт полным ходом подготовка к вечернему\nпразднеству Ярмарки тысячелетия."
+    "translation": "Идёт полным ходом подготовка к вечернему\nпразднеству Ярмарки Тысячелетия."
   },
   {
     "id": 72,
     "original_en": "The chief cook's ancestor served in the war against\nthe Fiendlord—served food, I mean. As a wise man once\nsaid, \"Can't wage war on an empty stomach!\"",
     "original_fr": "On raconte qu'un ancêtre de la cuisinière a contribué {TAG:3C}\nl'effort de guerre contre {MAGUS}, le Magistère.",
-    "translation": "Предок повара воевал против Владыки мистиков...\nто есть кашеварил. Как говаривал мудрец: «На\nголодный желудок войну не выиграешь!»"
+    "translation": "Предок повара воевал с Повелителем демонов... то\nесть кашеварил. Как говорил мудрец: «На\nголодный желудок войну не выиграешь!»"
   },
   {
     "id": 73,
@@ -519,7 +519,7 @@
     "id": 86,
     "original_en": "The Millennial Fair celebration is set to begin,\nbut with the King in his current state...",
     "original_fr": "Il était prévu de célébrer le millénaire de la fondation du\nroyaume, mais avec le roi dans un tel état...",
-    "translation": "Празднество Ярмарки тысячелетия вот-вот\nначнётся, но в таком состоянии Короля..."
+    "translation": "Празднество Ярмарки Тысячелетия вот-вот\nначнётся, но в таком состоянии Короля..."
   },
   {
     "id": 87,
@@ -681,13 +681,13 @@
     "id": 113,
     "original_en": "Chancellor: Why not give His Grace a gift to soothe\nhis mood?{WAIT_KEY}\nHe seems to have a taste for spiced jerky lately.",
     "original_fr": "Ah, pourquoi ne pas offrir un cadeau au roi ? Son plat\npréféré, par exemple...{WAIT_KEY}\nRécemment, Sa Majesté a un faible pour le jambon épicé.",
-    "translation": "Канцлер: Почему бы не поднести Его Величеству\nугощение, дабы смягчить его гнев?{WAIT_KEY}В последнее время он питал слабость к вяленому\nмясу со специями."
+    "translation": "Канцлер: Почему бы не поднести Его Величеству\nугощение, дабы смягчить его гнев?{WAIT_KEY}В последнее время он питал слабость к вяленому\nмясу."
   },
   {
     "id": 114,
     "original_en": "Spiced jerky?{WAIT_KEY}\nYes, it's an old family recipe, but one I'm\nafraid I don't have. I hear it's quite popular\nin Porre these days.",
     "original_fr": "Du jambon épicé ?{WAIT_KEY}\nAh, un de mes ancêtres en préparait autrefois, mais\nje ne connais pas la recette. De nos jours, c'est une\nspécialité de Palpori.",
-    "translation": "Вяленое мясо со специями?{WAIT_KEY}Да, это старинный семейный рецепт, но у меня его,\nувы, нет. Слыхал я, в Порре оно нынче нарасхват."
+    "translation": "Вяленое мясо?{WAIT_KEY}Да, это старинный семейный рецепт, но у меня его,\nувы, нет. Слыхал я, в Порре оно нынче нарасхват."
   },
   {
     "id": 115,
@@ -849,7 +849,7 @@
     "id": 141,
     "original_en": "This will be the kind of parade to make\nanyone feel like a kid again.",
     "original_fr": "C'est le genre de défilé qui nous ramène tous en\nenfance.",
-    "translation": "На этом параде всякий взрослый снова\nпочувствует себя ребёнком."
+    "translation": "На этом параде всякий взрослый снова почувст-\nвует себя ребёнком."
   },
   {
     "id": 142,

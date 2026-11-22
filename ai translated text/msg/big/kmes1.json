@@ -225,7 +225,7 @@
     "id": 37,
     "original_en": "Elder: Go Tyranno Lair!?\nTyranno Lair, reptite castle!\nDanger. Even {AYLA} danger!\n{AYLA} want die?",
     "original_fr": "Ancien : {AYLA} vouloir aller au fort Tyrannos ?!\nFort Tyrannos être repaire des sauriens ! Dangereux !\n{AYLA} vouloir mourir ?",
-    "translation": "Старейшина: В Логово Тиранно?! В крепость ящеров!\nОпасно! Там даже {AYLA} в опасности! {AYLA}\nумереть хочет?"
+    "translation": "Старейшина: В Логово Тиранно?! В крепость\nрептитов! Опасно! Там даже {AYLA} в опасности!\n{AYLA} умереть хочет?"
   },
   {
     "id": 38,
@@ -321,19 +321,19 @@
     "id": 53,
     "original_en": "We Earthbound Ones were banished from Zeal\nbecause we are possessed of no magical talents.",
     "original_fr": "Nous avons été chassés du royaume empyréen de Zhyle\nparce que nous n'avons pas de pouvoirs magiques.",
-    "translation": "Нас, Земнородных, изгнали из Зил лишь за то, что\nмы не владеем магией."
+    "translation": "Нас, Земных, изгнали из Зил лишь за то, что мы не\nвладеем магией."
   },
   {
     "id": 54,
     "original_en": "The Guru of Life voiced opposition to the Queen's\nplan, and so he was banished to the Mountain of Woe.",
     "original_fr": "Le sage de la vie a été emprisonné sur le mont du\ntourment parce qu'il s'opposait aux plans de la reine.",
-    "translation": "Гуру Жизни воспротивился замыслу Королевы, и за\nэто она заточила его на Горе Скорби."
+    "translation": "Мудрец Жизни воспротивился замыслу Королевы, и\nза это она заточила его на Горе Скорби."
   },
   {
     "id": 55,
     "original_en": "Like as not, Dalton came here using the Skyway\nthat Lady Schala opened.",
     "original_fr": "Dalton est sans doute parvenu jusqu'au village en\nutilisant la voie du ciel que mademoiselle Sarah a\nouverte.",
-    "translation": "Должно быть, Далтон проник сюда через Небесный\nпуть, открытый госпожой Шалой."
+    "translation": "Должно быть, Дальтон проник сюда через Небесный\nпуть, открытый госпожой Шалой."
   },
   {
     "id": 56,
@@ -345,7 +345,7 @@
     "id": 57,
     "original_en": "The Gurus of Time and Reason are missing,\nand Lady Schala along with them.{WAIT_KEY}\nAre there none now who can stop the Queen?",
     "original_fr": "Personne ne sait où sont le sage de la raison et le sage\ndu temps, et maintenant voil{TAG:3C} que mademoiselle Sarah\ns'est fait enlever !{WAIT_KEY}\nEst-il désormais impossible d'arrêter la reine ?",
-    "translation": "Гуру Времени и Гуру Разума пропали без вести, а\nвместе с ними и госпожа Шала.{WAIT_KEY}Неужто некому остановить Королеву?"
+    "translation": "Мудрец Времени и Мудрец Разума пропали без\nвести, а вместе с ними и госпожа Шала.{WAIT_KEY}Неужто некому остановить Королеву?"
   },
   {
     "id": 58,
@@ -369,31 +369,31 @@
     "id": 61,
     "original_en": "This is Algetty, the village of the Earthbound.",
     "original_fr": "Bienvenue {TAG:3C} Alguetti, le village des terriens.",
-    "translation": "Это Альгетти, деревня Земнородных."
+    "translation": "Это Альгетти, деревня Земных."
   },
   {
     "id": 62,
     "original_en": "The Queen has installed the Mammon Machine in\nthe Ocean Palace in an attempt to absorb Lavos's\nenergy, but is there not peril in such a thing?{WAIT_KEY}\nThe Guru of Life said as much, but it only led\nher to imprison him upon the Mountain of Woe.\nI fear there's little we can do.",
     "original_fr": "La reine a installé le réceptacle sacré dans le\nsanctuaire sous-marin pour extraire encore plus\nd'énergie de Lavos... Est-ce vraiment une bonne\nidée ?{WAIT_KEY}\nLe sage de la vie qui a dit que ce serait dangereux\na été emprisonné sur le mont du tourment. Nous ne\npouvons plus rien faire...",
-    "translation": "Королева ставит Машину Маммона в Океанский\nдворец, чтоб черпать мощь Лавоса... Но разве это\nне смертельно опасно?{WAIT_KEY}Гуру Жизни предостерегал её, но она заточила его\nна Горе Скорби. Боюсь, мы бессильны помочь."
+    "translation": "Королева ставит Машину Маммона в Океанский\nдворец, чтоб черпать мощь Лавоса... Но разве это\nне смертельно опасно?{WAIT_KEY}Мудрец Жизни предостерегал её, но она заточила\nего на Горе Скорби. Боюсь, мы бессильны помочь."
   },
   {
     "id": 63,
     "original_en": "Elder: The Guru of Life said that young Lord Janus\npossessed power within him exceeding even that of\nLady Schala.{WAIT_KEY}\nBut then the Queen lost her mind, and the young\nlord grew to hate that power and all the suffering\nit causes Lady Schala. Now he hides it, denies it,\nand shuts it from his thoughts.",
     "original_fr": "Ancien : Selon les sages, Janus recèlerait en lui un\npouvoir magique extraordinaire encore plus grand que\ncelui de mademoiselle Sarah.{WAIT_KEY}\nCependant, il déteste ce pouvoir qui rend la reine folle\net fait souffrir mademoiselle Sarah. C'est pourquoi il le\nrefoule et a fermé son c{TAG:61}ur aux autres.",
-    "translation": "Старейшина: Гуру Жизни говорил, что лорд Янус\nнаделён силой даже большей, чем Шала.{WAIT_KEY}Но Королева сошла с ума, и юный лорд\nвозненавидел свой дар. Теперь он скрывает силу и\nзакрыл своё сердце."
+    "translation": "Старейшина: Мудрец Жизни говорил, что лорд Янус\nнаделён силой даже большей, чем Шала.{WAIT_KEY}Но Королева сошла с ума, и юный лорд возненави-\nдел свой дар. Теперь он скрывает силу и закрыл\nсвоё сердце."
   },
   {
     "id": 64,
     "original_en": "In times past, the Enlightened Ones and we\nEarthbound Ones lived as one.",
     "original_fr": "Autrefois, les illuminés et les terriens vivaient ensemble\net n'étaient qu'un seul et même peuple.",
-    "translation": "В былые времена Просвещённые и Земнородные\nжили как единый народ."
+    "translation": "В былые времена Просвещённые и Земные жили как\nединый народ."
   },
   {
     "id": 65,
     "original_en": "The three Gurus and Lady Schala are near the\nonly ones who do not treat us as inferior.",
     "original_fr": "Seuls les trois sages et mademoiselle Sarah nous\ntraitent comme si nous étions sur un pied d'égalité.",
-    "translation": "Лишь трое Гуру да госпожа Шала не смотрят на нас\nсвысока."
+    "translation": "Лишь трое Мудрецов да госпожа Шала не смотрят\nна нас свысока."
   },
   {
     "id": 66,
@@ -417,25 +417,25 @@
     "id": 69,
     "original_en": "{MARLE}: The Guru of Life is trapped in there.",
     "original_fr": "{MARLE} : C'est ici que le sage de la vie est\nemprisonné...",
-    "translation": "{MARLE}: Гуру Жизни заточен внутри."
+    "translation": "{MARLE}: Мудрец Жизни заточён внутри."
   },
   {
     "id": 70,
     "original_en": "{LUCCA}: The Guru of Life's trapped inside.",
     "original_fr": "{LUCCA} : C'est ici que le sage de la vie est\nemprisonné...",
-    "translation": "{LUCCA}: Гуру Жизни заточён в этом кристалле."
+    "translation": "{LUCCA}: Мудрец Жизни заточён в этом кристалле."
   },
   {
     "id": 71,
     "original_en": "{ROBO}: We have found where the Guru of Life is\nimprisoned.",
     "original_fr": "{ROBO} : C'est ici que le sage de la vie est\nemprisonné.",
-    "translation": "{ROBO}: Мы нашли место, где заточён Гуру Жизни."
+    "translation": "{ROBO}: Мы нашли место, где заточён Мудрец\nЖизни."
   },
   {
     "id": 72,
     "original_en": "{FROG}: So this is the prison that holds the Guru\nof Life.",
     "original_fr": "{FROG} : C'est donc ici qu'est emprisonné le sage de\nla vie...?",
-    "translation": "{FROG}: Так вот темница, что держит Гуру Жизни."
+    "translation": "{FROG}: Так вот темница, что держит Мудреца\nЖизни."
   },
   {
     "id": 73,
@@ -609,25 +609,25 @@
     "id": 101,
     "original_en": "Schala: Dalton!{WAIT_KEY}\nDalton: It would be quite an...inconvenience\nif you failed to activate the machine.",
     "original_fr": "Sarah : Dalton !{WAIT_KEY}\nDalton : Il serait f{TAG:4A}cheux que vous refusiez de faire\nfonctionner le réceptacle sacré, ma chère Sarah.",
-    "translation": "Шала: Далтон!{WAIT_KEY}Далтон: Было бы весьма... прискорбно, если б вы\nотказались запустить машину."
+    "translation": "Шала: Дальтон!{WAIT_KEY}Дальтон: Было бы весьма... прискорбно, если б вы\nотказались запустить машину."
   },
   {
     "id": 102,
     "original_en": "Melchior: Dalton!\nLeave her alone!",
     "original_fr": "Bosch : Dalton ! Je ne te laisserai pas faire !",
-    "translation": "Мельхиор: Далтон! Оставь её в покое!"
+    "translation": "Мельхиор: Дальтон! Оставь её в покое!"
   },
   {
     "id": 103,
     "original_en": "Dalton: Ah! The fossil speaks.",
     "original_fr": "Dalton : Je n'en peux plus de ce vieux rabat-joie !",
-    "translation": "Далтон: О! Ископаемое подало голос."
+    "translation": "Дальтон: О! Ископаемое подало голос."
   },
   {
     "id": 104,
     "original_en": "Dalton: Be silent!",
     "original_fr": "Dalton : Silence !",
-    "translation": "Далтон: Заткнись!"
+    "translation": "Дальтон: Заткнись!"
   },
   {
     "id": 105,
@@ -639,7 +639,7 @@
     "id": 106,
     "original_en": "Dalton: You'll come to the Ocean Palace with me.\nCause any trouble, and your life is—well, I will\nbear no responsibilities.",
     "original_fr": "Dalton : Je vous emmènerai moi-même au sanctuaire\nsous-marin, Votre Altesse. Si vous me faites obstacle,\nvous paierez de votre vie...",
-    "translation": "Далтон: Вы пойдёте со мной в Океанский дворец.\nВздумаете упрямиться — и ваша жизнь... впрочем, я\nответственности не несу."
+    "translation": "Дальтон: Вы пойдёте со мной в Океанский дворец.\nВздумаете упрямиться — и ваша жизнь... впрочем, я\nответственности не несу."
   },
   {
     "id": 107,
@@ -651,19 +651,19 @@
     "id": 108,
     "original_en": "Dalton: None of the Queen's brats know their place,\ndo they?",
     "original_fr": "Dalton : Petite peste ! Les enfants de la reine ont\ndécidément un sale caractère ! C'est inconvenant.",
-    "translation": "Далтон: Ни одно из королевских отродий не знает\nсвоего места, не так ли?"
+    "translation": "Дальтон: Ни одно из королевских отродий не знает\nсвоего места, не так ли?"
   },
   {
     "id": 109,
     "original_en": "Dalton: Oh, let's not be hasty!\nI'd be more than happy to take the life of\nthis little pearl. I do not fear the Queen.",
     "original_fr": "Dalton : Oh, ne vous mêlez pas de ça vous non plus.\nJe n'ai pas peur du tout de la reine ni de quiconque.\nJe peux trancher la tête d'une jeune fille comme elle\nn'importe quand !",
-    "translation": "Далтон: Тихо, не будем спешить! Я с удовольствием\nлишу жизни эту пигалицу. Королевы я ничуть не\nбоюсь."
+    "translation": "Дальтон: Тихо, не спешите! Я с радостью лишу\nжизни эту пигалицу. Королевы я ничуть не боюсь."
   },
   {
     "id": 110,
     "original_en": "Dalton: Shall we be on our way, Schala, dear?\nYour mother is waiting.",
     "original_fr": "Dalton : Eh bien ! Partons, ma chère Sarah.\nVotre tendre mère vous attend avec impatience.",
-    "translation": "Далтон: Не пора ли в путь, дорогая Шала? Ваша\nматушка заждалась."
+    "translation": "Дальтон: Не пора ли в путь, дорогая Шала? Ваша\nматушка заждалась."
   },
   {
     "id": 111,
@@ -843,7 +843,7 @@
     "id": 140,
     "original_en": "You can take the Skyway to pursue Dalton.\nPlease hurry, for Lady Schala's sake!",
     "original_fr": "Vous devriez pouvoir poursuivre Dalton en empruntant\nla voie du ciel. Dépêchez-vous de sauver mademoiselle\nSarah...",
-    "translation": "Вы можете догнать Далтона по Небесному пути.\nПожалуйста, поспешите ради госпожи Шалы!"
+    "translation": "Вы можете догнать Дальтона по Небесному пути.\nПожалуйста, поспешите ради госпожи Шалы!"
   },
   {
     "id": 141,
@@ -921,7 +921,7 @@
     "id": 153,
     "original_en": "Flea: Stand back, great Ozzie, and let me take\ncare of these cretins.",
     "original_fr": "Mayo : Reculez-vous, Votre Excellence. Laissez-moi\nm'en occuper !",
-    "translation": "Блоха: Отойдите, великий Оззи. Позвольте мне\nразобраться с этими кретинами."
+    "translation": "Фли: Отойдите, великий Оззи. Позвольте мне\nразобраться с этими кретинами."
   },
   {
     "id": 154,
@@ -963,7 +963,7 @@
     "id": 160,
     "original_en": "Ozzie: Flea!",
     "original_fr": "Vinnie : Mayo !",
-    "translation": "Оззи: Блоха!"
+    "translation": "Оззи: Фли!"
   },
   {
     "id": 161,
@@ -975,37 +975,37 @@
     "id": 162,
     "original_en": "Flea: You called?",
     "original_fr": "Mayo : Vous m'avez appelé ? ©",
-    "translation": "Блоха: Звали?"
+    "translation": "Фли: Звали?"
   },
   {
     "id": 163,
     "original_en": "Flea: Oh dear me, if it isn't Lord {MAGUS}!\nYou must like shame to have come back here.\nA human-loving traitor like you deserves to be\npunished like the bad, bad boy you are!",
     "original_fr": "Mayo : Tiens donc, {MAGUS}. Quel culot tu as de\nvenir ici ! Je vais punir le tra¡tre qui s'est allié avec\nles humains !",
-    "translation": "Блоха: Батюшки, неужто сам владыка {MAGUS}!\nКакое бесстыдство — явиться сюда. Ты заслужил\nпорку, непослушный мальчишка!"
+    "translation": "Фли: Батюшки, неужто сам владыка {MAGUS}! Какое\nбесстыдство — явиться сюда. Ты заслужил порку,\nнепослушный мальчишка!"
   },
   {
     "id": 164,
     "original_en": "Flea: Oh, long time no see.\nYou know, no girl likes the ones who\ncan't take a hint.",
     "original_fr": "Mayo : Tiens donc, ça fait longtemps ! Vous savez,\nje déteste les gens collants ! ©",
-    "translation": "Блоха: О, сколько лет, сколько зим! Знаете ли,\nдамы терпеть не могут назойливых прилипал."
+    "translation": "Фли: О, сколько лет, сколько зим! Знаете ли, дамы\nтерпеть не могут назойливых прилипал."
   },
   {
     "id": 165,
     "original_en": "Ozzie: Right! I'll, uh, just leave it to you, then, Flea!",
     "original_fr": "Vinnie : Je compte sur toi, Mayo !",
-    "translation": "Оззи: Так! Я, э-э, оставляю их тебе, Блоха!"
+    "translation": "Оззи: Так! Я, э-э, оставляю их тебе, Фли!"
   },
   {
     "id": 166,
     "original_en": "Flea: All right! Time for a good, hard spanking!",
     "original_fr": "Mayo : Vous méritez une bonne fessée ! ©",
-    "translation": "Блоха: Чудно! Пора устроить вам хорошую взбучку!"
+    "translation": "Фли: Чудно! Пора устроить вам хорошую взбучку!"
   },
   {
     "id": 167,
     "original_en": "Flea: Oh, just you wait!\nI'll teach you a lesson next time!",
     "original_fr": "Mayo : Ah ! Comme c'est vexant !\nVous me le paierez !",
-    "translation": "Блоха: Ну погодите у меня! В следующий раз я\nпроучу вас как следует!"
+    "translation": "Фли: Ну погодите у меня! В следующий раз я проучу\nвас как следует!"
   },
   {
     "id": 168,
@@ -1107,7 +1107,7 @@
     "id": 184,
     "original_en": "Flea: Flea Bustier!",
     "original_fr": "Mayo : Par mon bustier !",
-    "translation": "Блоха: Бюстье Блохи!"
+    "translation": "Фли: Бюстье Фли!"
   },
   {
     "id": 185,

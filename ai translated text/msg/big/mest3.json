@@ -465,7 +465,7 @@
     "id": 77,
     "original_en": "{ROBO}: System error!\nCannot read boot sector!\nAbort, retry, fail?\nPlease, help!",
     "original_fr": "{ROBO} : Alerte ! Perte de contrôle !\nDemande assistance immédiate !",
-    "translation": "{ROBO}: Системная ошибка! Сбой чтения\nзагрузочного сектора! Прервать, повторить,\nотмена? Помогите, пожалуйста!"
+    "translation": "{ROBO}: Системная ошибка! Сбой чтения загрузоч-\nного сектора! Прервать, повторить, отмена?\nПомогите, пожалуйста!"
   },
   {
     "id": 78,
@@ -519,7 +519,7 @@
     "id": 86,
     "original_en": "{ROBO}: We can observe the enemy from the\nvantage point of these grates.",
     "original_fr": "{ROBO} : En jetant un coup d'{TAG:61}il ici, nous pourrons\nétablir la position de l'ennemi.",
-    "translation": "{ROBO}: Мы можем вести наблюдение за\nпротивником через эти вентиляционные решётки."
+    "translation": "{ROBO}: Мы можем вести наблюдение за противни-\nком через эти вентиляционные решётки."
   },
   {
     "id": 87,
@@ -549,7 +549,7 @@
     "id": 91,
     "original_en": "Dalton: The world will bow before me!",
     "original_fr": "Dalton : Gr{TAG:4A}ce {TAG:3C} lui, le monde entier sera {TAG:3C} ma merci !",
-    "translation": "Дальтон: Весь мир падет передо мной ниц!"
+    "translation": "Дальтон: Весь мир падёт передо мной ниц!"
   },
   {
     "id": 92,
@@ -675,7 +675,7 @@
     "id": 112,
     "original_en": "Dalton: Aero-Dalton Imperial, prepare for takeoff!",
     "original_fr": "Dalton : Vole, Trône Céleste !",
-    "translation": "Дальтон: «Аэро-Дальтон Империал»,\nприготовиться к взлёту!"
+    "translation": "Дальтон: «Аэро-Дальтон Империал», пригото-\nвиться к взлёту!"
   },
   {
     "id": 113,

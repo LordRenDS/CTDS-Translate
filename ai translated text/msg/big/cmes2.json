@@ -75,7 +75,7 @@
     "id": 12,
     "original_en": "{ROBO}: This female is in a severely agitated state.\nProvocation is inadvisable.",
     "original_fr": "{ROBO} : Ne la provoquez pas. Elle est déj{TAG:3C}\nsurexcitée.",
-    "translation": "{ROBO}: Эта особь крайне возбуждена.\nПровоцировать её не рекомендуется."
+    "translation": "{ROBO}: Эта особь крайне возбуждена. Провоциро-\nвать её не рекомендуется."
   },
   {
     "id": 13,
@@ -495,7 +495,7 @@
     "id": 82,
     "original_en": "{AYLA}: Ioka village fight reptite.\nLeader name Azala. Azala very smart.",
     "original_fr": "{AYLA} : {AYLA} combattre sauriens.\nAzara être chef des sauriens.\nTrès intelligent !",
-    "translation": "{AYLA}: Деревня Иока бить рептитов. Их вождя\nзвать Азала. Азала очень умный."
+    "translation": "{AYLA}: Деревня Иока бить рептитов. Их вождя\nзвать Азала. Азала очень умная."
   },
   {
     "id": 83,
@@ -843,7 +843,7 @@
     "id": 140,
     "original_en": "Where Azala run?",
     "original_fr": "Azara fuir où ?",
-    "translation": "Куда убежал Азала?"
+    "translation": "Куда убежала Азала?"
   },
   {
     "id": 141,
@@ -879,7 +879,7 @@
     "id": 146,
     "original_en": "Azala: Lies! Do you take me for a fool?\nNo one would talk so easily if that were true.\nBut perhaps this might loosen your tongues!",
     "original_fr": "Azara : Menteurs. Personne ne dirait la vérité aussi\nfacilement. Néanmoins, ceci devrait vous aider {TAG:3C} ne\nplus mentir.",
-    "translation": "Азала: Ложь! За дурака меня держите? Никто не\nрасколется так просто, будь это правдой. Но, быть\nможет, это развяжет вам языки!"
+    "translation": "Азала: Ложь! За дуру меня держите? Никто не\nрасколется так просто, будь это правдой. Но, быть\nможет, это развяжет вам языки!"
   },
   {
     "id": 147,

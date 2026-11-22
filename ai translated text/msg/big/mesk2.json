@@ -33,7 +33,7 @@
     "id": 5,
     "original_en": "{FROG}: I must return to the Middle Ages to\nprotect Queen Leene.",
     "original_fr": "{FROG} : Je dois retourner au Moyen-{TAG:5F}ge protéger\nla reine Lynne.",
-    "translation": "{FROG}: Я должен вернуться в Средневековье, дабы\nзащищать королеву Линн."
+    "translation": "{FROG}: Я должен вернуться в Средневековье, дабы\nзащищать королеву Лину."
   },
   {
     "id": 6,
@@ -315,7 +315,7 @@
     "id": 52,
     "original_en": "It's the final night of the Millennial Fair!",
     "original_fr": "Ah ! C'est la dernière nuit de la foire millénaire !",
-    "translation": "Последняя ночь Ярмарки тысячелетия!"
+    "translation": "Последняя ночь Ярмарки Тысячелетия!"
   },
   {
     "id": 53,
@@ -453,7 +453,7 @@
     "id": 75,
     "original_en": "{FROG}: Exuberant folk. And to think,\nwe may all have descended from them!{WAIT_KEY}\nWell, Your Majesty, Queen Leene awaits.\nWe, too, should take our leave.",
     "original_fr": "{FROG} : Ils ont un caractère exubérant ! C'est un\npeu perturbant de se dire qu'ils sont peut-être nos\nancêtres...{WAIT_KEY}\nVenez, Votre Majesté. La reine Lynne vous attend.\nRentrons.",
-    "translation": "{FROG}: Буйный народец. Подумать только, мы все\nпроизошли от них!{WAIT_KEY}Что ж, Ваше Высочество, королева Линн ждёт. Нам\nтоже пора откланяться."
+    "translation": "{FROG}: Буйный народец. Подумать только, мы все\nпроизошли от них!{WAIT_KEY}Что ж, Ваше Высочество, королева Лина ждёт. Нам\nтоже пора откланяться."
   },
   {
     "id": 76,
@@ -801,7 +801,7 @@
     "id": 133,
     "original_en": "{MARLE}: That's—{WAIT_KEY}\nKing: Nadia's Bell. A replacement for Leene's Bell,\nwhich has rung for the last four hundred years. \nHenceforth, Nadia's Bell will ring proudly instead.",
     "original_fr": "{MARLE} : Mais c'est...!{WAIT_KEY}\nRoi de Gardia : C'est la cloche de Marledia !{WAIT_KEY}\nElle remplacera la cloche de Lynne qui a veillé sur notre\nroyaume pendant 400 ans. Désormais, c'est la cloche de\nMarledia qui rythmera les jours paisibles de Gardia.",
-    "translation": "{MARLE}: Это же...{WAIT_KEY}Король: Колокол Нади. Он заменит Колокол Линн,\nзвонивший целых четыреста лет. Отныне над\nземлями будет звучать Колокол Нади."
+    "translation": "{MARLE}: Это же...{WAIT_KEY}Король: Колокол Нади. Он заменит Колокол Лины,\nзвонивший целых четыреста лет. Отныне над\nземлями будет звучать Колокол Нади."
   },
   {
     "id": 134,

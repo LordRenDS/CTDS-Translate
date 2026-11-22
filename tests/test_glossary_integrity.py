@@ -1,19 +1,25 @@
 """Tests for Chrono Trigger DS master glossary integrity and canon adherence."""
 
 import json
-from pathlib import Path
-import pytest
 import sys
-
-# Ensure plugin scripts can be imported
-PLUGIN_SCRIPTS = Path(r"C:\Users\serge\.gemini\config\plugins\game-localization-plugin\scripts")
-if str(PLUGIN_SCRIPTS) not in sys.path:
-    sys.path.insert(0, str(PLUGIN_SCRIPTS))
-
-from glossary_tool import Glossary
+from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 GLOSSARY_PATH = REPO_ROOT / "glossary" / "ctds_terms.json"
+
+# Ensure plugin scripts can be imported
+_PLUGIN_SCRIPT_CANDIDATES = (
+    REPO_ROOT / ".agents" / "plugins" / "game-localization-plugin" / "scripts",
+    Path.home() / ".gemini" / "config" / "plugins" / "game-localization-plugin" / "scripts",
+)
+PLUGIN_SCRIPTS = next(
+    (candidate for candidate in _PLUGIN_SCRIPT_CANDIDATES if candidate.is_dir()),
+    _PLUGIN_SCRIPT_CANDIDATES[0],
+)
+if str(PLUGIN_SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(PLUGIN_SCRIPTS))
+
+from glossary_tool import Glossary  # noqa: E402
 
 
 def test_glossary_file_exists_and_loads():
@@ -106,3 +112,36 @@ def test_fair_racers_in_glossary():
     for en_name, ru_expected in expected_racers.items():
         assert en_name in terms, f"Missing fair racer in glossary: {en_name}"
         assert terms[en_name]["ru"] == ru_expected
+
+
+def test_expanded_canon_glossary_terms():
+    """Verify newly confirmed canonical glossary entries and Azala gender."""
+    with open(GLOSSARY_PATH, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    terms = {t["source"].lower(): t for t in data if isinstance(t, dict)}
+
+    expected_terms = {
+        "leene": "Лина",
+        "guru": "Мудрец",
+        "fiendlord": "Повелитель демонов",
+        "pendant": "Кулон",
+        "rainbow shell": "Радужная раковина",
+        "denadoro": "Денадоро",
+        "enlightened": "Просвещённые",
+        "azala": "Азала",
+        "dimensional vortex": "Вихрь измерений",
+        "reptites": "Рептиты",
+        "time's eclipse": "Затмение Времён",
+        "sun keep": "Храм Солнца",
+    }
+
+    for en_term, ru_expected in expected_terms.items():
+        assert en_term in terms, f"Missing canonical term: {en_term}"
+        assert terms[en_term]["ru"] == ru_expected, (
+            f"Expected '{ru_expected}' for '{en_term}', got: '{terms[en_term]['ru']}'"
+        )
+
+    assert terms["azala"].get("gender") == "f", (
+        f"Expected gender 'f' for Azala, got: {terms['azala'].get('gender')!r}"
+    )

@@ -195,7 +195,7 @@
     "id": 32,
     "original_en": "Are you certain?\nWe've rich rewards to offer you.",
     "original_fr": "Vraiment ? Nous avons pourtant des récompenses\nintéressantes {TAG:3C} vous offrir...",
-    "translation": "Вы уверены? Мы могли бы щедро вас\nотблагодарить."
+    "translation": "Вы уверены? Мы могли бы щедро вас отблагода-\nрить."
   },
   {
     "id": 33,
@@ -213,7 +213,7 @@
     "id": 35,
     "original_en": "{MAGUS}: The Fiendlord, a hero...\nA droll thought.",
     "original_fr": "{MAGUS} : Le Magistère, un héros...?\nHa ! Quelle ironie...",
-    "translation": "{MAGUS}: Владыка тьмы — герой... Какая нелепая\nмысль."
+    "translation": "{MAGUS}: Повелитель демонов — герой... Какая\nнелепая мысль."
   },
   {
     "id": 36,
@@ -1323,7 +1323,7 @@
     "id": 220,
     "original_en": "All right... I understand.\nIf you have a change of heart,\nplease come back and let me know.",
     "original_fr": "Je vois... Si vous changez d'avis, faites-moi signe,\nd'accord ?",
-    "translation": "Что ж... я понимаю. Если передумаете,\nвозвращайтесь!"
+    "translation": "Что ж... я понимаю. Если передумаете, возвращай-\nтесь!"
   },
   {
     "id": 221,

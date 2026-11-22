@@ -267,7 +267,7 @@
     "id": 44,
     "original_en": "Dimensional Vortex",
     "original_fr": "",
-    "translation": "Простр-ая Воронка"
+    "translation": "Вихрь измерений"
   },
   {
     "id": 45,
@@ -279,7 +279,7 @@
     "id": 46,
     "original_en": "Attack",
     "original_fr": "Attaque",
-    "translation": "Аттака"
+    "translation": "Атака"
   },
   {
     "id": 47,
@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "Helms",
     "original_fr": "Tête",
-    "translation": "Шлема"
+    "translation": "Шлемы"
   },
   {
     "id": 64,
@@ -429,7 +429,7 @@
     "id": 71,
     "original_en": "The party has no spare helms.",
     "original_fr": "Vous n'avez pas d'équipement pour la tête.",
-    "translation": "У отряда нет запасных шлемов"
+    "translation": "У отряда нет запасных шлемов."
   },
   {
     "id": 72,
@@ -465,7 +465,7 @@
     "id": 77,
     "original_en": "Attack:",
     "original_fr": "Attaque",
-    "translation": "Аттака:"
+    "translation": "Атака:"
   },
   {
     "id": 78,
@@ -741,25 +741,25 @@
     "id": 123,
     "original_en": "Nothing available.",
     "original_fr": "Aucun objet {TAG:3C} acheter.",
-    "translation": "Товары не доступны."
+    "translation": "Товары недоступны."
   },
   {
     "id": 124,
     "original_en": "Nothing available.",
     "original_fr": "Aucune arme {TAG:3C} acheter.",
-    "translation": "Оружие не доступно."
+    "translation": "Оружие недоступно."
   },
   {
     "id": 125,
     "original_en": "Nothing available.",
     "original_fr": "Aucun équipement pour\nla tête {TAG:3C} acheter.",
-    "translation": "Шлемы не доступны."
+    "translation": "Шлемы недоступны."
   },
   {
     "id": 126,
     "original_en": "Nothing available.",
     "original_fr": "Aucun équipement pour\nle corps {TAG:3C} acheter.",
-    "translation": "Броня не доступна."
+    "translation": "Броня недоступна."
   },
   {
     "id": 127,
@@ -969,7 +969,7 @@
     "id": 161,
     "original_en": "Modify button assignments.",
     "original_fr": "Changer la fonction des boutons.",
-    "translation": "Назначить кнопоки."
+    "translation": "Назначить кнопки."
   },
   {
     "id": 162,
@@ -1011,7 +1011,7 @@
     "id": 168,
     "original_en": "Please select party members.",
     "original_fr": "Choisissez les membres de l'équipe.",
-    "translation": "Выберете членов отряда."
+    "translation": "Выберите членов отряда."
   },
   {
     "id": 169,
@@ -1077,13 +1077,13 @@
     "id": 179,
     "original_en": "{GLYPH:409} Button: Use{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:70}+Control Pad: Move",
     "original_fr": "Bouton {GLYPH:409} : Utiliser / Manette + : Déplacer",
-    "translation": "{GLYPH:409} Кнопка: Применить{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:70}+Крестовина: Переместить"
+    "translation": "{GLYPH:409} Кнопка: Исп.{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:70}+Крестовина: Переместить"
   },
   {
     "id": 180,
     "original_en": "{GLYPH:409} Button: View info{TAG:38}{TAG:38}+Control Pad: Move",
     "original_fr": "Bouton {GLYPH:409} : Infos / Manette + : Déplacer",
-    "translation": "{GLYPH:409} Кнопка: Просмотреть{TAG:38}{TAG:38}+Крестовина: Переместить"
+    "translation": "{GLYPH:409} Кнопка: Инфо{TAG:38}{TAG:38}+Крестовина: Переместить"
   },
   {
     "id": 181,
@@ -1167,6 +1167,6 @@
     "id": 194,
     "original_en": "End of Time",
     "original_fr": "Fin des temps",
-    "translation": "Конец Времени"
+    "translation": "Конец Времён"
   }
 ]

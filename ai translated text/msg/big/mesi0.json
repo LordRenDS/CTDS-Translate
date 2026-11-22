@@ -111,7 +111,7 @@
     "id": 18,
     "original_en": "Old Man: Say!{WAIT_KEY}\nHave you seen my masterpieces?\nThe Ocean Palace and the Blackbird?\nI designed and built them both, you know.\nFine works, wouldn't you say?",
     "original_fr": "Vieil homme : Mais d'abord et avant tout !{WAIT_KEY}\nAvez-vous déj{TAG:3C} vu mes créations ? Le sanctuaire\nsous-marin et le Cygne noir ? Ce sont de véritables\nchefs-d'{TAG:61}uvre ! Ha, ha.",
-    "translation": "Старик: Послушайте!{WAIT_KEY}Видали мои шедевры? Океанский дворец и\n«Чёрного Дрозда»? Я построил их обоих, знаете\nли. Великолепные творения, скажите же?"
+    "translation": "Старик: Послушайте!{WAIT_KEY}Видали мои шедевры? Океанский дворец и\n«Чёрного дрозда»? Я построил их обоих, знаете\nли. Великолепные творения, скажите же?"
   },
   {
     "id": 19,
@@ -195,13 +195,13 @@
     "id": 32,
     "original_en": "{GLYPH:384}\nThe pendant begins to glow.",
     "original_fr": "{GLYPH:384}\nLe pendentif se met {TAG:3C} briller !",
-    "translation": "{GLYPH:384} Подвеска начинает светиться."
+    "translation": "{GLYPH:384} Кулон начинает светиться."
   },
   {
     "id": 33,
     "original_en": "Strange Construct: The final instruction\nsequence the Wise One programmed into me\nwas for his burial.{WAIT_KEY}\nNow I can join him in his eternal rest.{WAIT_KEY}\nBut first...{WAIT_KEY}\nHmm... I am certain there was one more\ntask I was ordered to complete.{WAIT_KEY}\nSomething about the seats...{WAIT_KEY}\n...{WAIT_KEY}\n...{WAIT_KEY}\n...{WAIT_KEY}\nMemory error. I forget.",
     "original_fr": "Créature étrange : Le dernier programme qui m'a été\nintégré fut celui des funérailles du professeur.{WAIT_KEY}\nJe peux ainsi passer l'éternité en sa compagnie.{WAIT_KEY}\nIl me semble que j'avais encore une chose {TAG:3C} faire...{WAIT_KEY}\nQuelque chose au sujet de sièges...{WAIT_KEY}\n...{WAIT_KEY}\nJ'ai oublié...",
-    "translation": "Странное создание: Последняя программа,\nзаложенная в меня Мудрецом, была его\nпогребением.{WAIT_KEY}Теперь я могу разделить с ним вечный покой.{WAIT_KEY}Но сперва...{WAIT_KEY}Хм... я уверен, было ещё одно поручение.{WAIT_KEY}Что-то про сиденья...{WAIT_KEY}...{WAIT_KEY}...{WAIT_KEY}...{WAIT_KEY}Ошибка памяти. Забыл."
+    "translation": "Странное создание: Последняя программа,\nзаложенная в меня Мудрецом, была его погребе-\nнием.{WAIT_KEY}Теперь я могу разделить с ним вечный покой.{WAIT_KEY}Но сперва...{WAIT_KEY}Хм... я уверен, было ещё одно поручение.{WAIT_KEY}Что-то про сиденья...{WAIT_KEY}...{WAIT_KEY}...{WAIT_KEY}...{WAIT_KEY}Ошибка памяти. Забыл."
   },
   {
     "id": 34,
@@ -423,7 +423,7 @@
     "id": 70,
     "original_en": "Azala: No... It can't be!\nCould the heavens truly have sided with the apes?{WAIT_KEY}\nListen, primates, and let it be known for all time.\nWe reptites fought proudly to the bitter end!",
     "original_fr": "Azara : Le ciel aurait-il choisi les primates...?{WAIT_KEY}\nîcoutez-moi et transmettez mes paroles.{WAIT_KEY}\nLes sauriens ont défié leur destin et ont péri la tête\nhaute...!",
-    "translation": "Азала: Нет... Не может быть! Неужто небеса и впрямь\nна стороне обезьян?{WAIT_KEY}Они предпочли вашу глупость нашей гордости?!"
+    "translation": "Азала: Нет... Не может быть! Неужто небеса и впрямь\nна стороне обезьян?{WAIT_KEY}Слушайте, приматы, и запомните навеки: мы,\nрептиты, гордо сражались до самого конца!"
   },
   {
     "id": 71,
@@ -963,7 +963,7 @@
     "id": 160,
     "original_en": "{LUCCA}: Hey, look close!\nHe's really a tricycle!\nNo, thanks!",
     "original_fr": "{LUCCA} : Quoi ? En regardant de plus près, c'est un\ntricycle ! Passons, passons !",
-    "translation": "{LUCCA}: Эй, приглядись получше! Он же\nтрёхколёсный! Нет уж, спасибо!"
+    "translation": "{LUCCA}: Эй, приглядись получше! Он же трёхколёс-\nный! Нет уж, спасибо!"
   },
   {
     "id": 161,
@@ -1071,7 +1071,7 @@
     "id": 178,
     "original_en": "{CRONO}: This is your idea of a nice\nlittle trip down memory lane?",
     "original_fr": "{CRONO} : Quelle sorte de {TAG:64} bilan {TAG:65} êtes-vous donc\nen train de faire ?!",
-    "translation": "{CRONO}: И вы называете это «тёплыми\nвоспоминаниями»?"
+    "translation": "{CRONO}: И вы называете это «тёплыми воспомина-\nниями»?"
   },
   {
     "id": 179,

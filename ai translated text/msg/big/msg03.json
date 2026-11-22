@@ -15,13 +15,13 @@
     "id": 2,
     "original_en": "That door cannot be opened from the outside,\nsave with a powerful magic key like Lady Schala's\npendant.",
     "original_fr": "Il est impossible d'ouvrir cette porte scellée de\nl'extérieur {TAG:3C} moins d'avoir une clef puissante\npour rompre le sort, comme le pendentif de\nmademoiselle Sarah.",
-    "translation": "Эту дверь невозможно открыть снаружи, если\nтолько у вас нет могущественного ключа, вроде\nподвески госпожи Шалы."
+    "translation": "Эту дверь невозможно открыть снаружи, если\nтолько у вас нет могущественного ключа, вроде\nкулона госпожи Шалы."
   },
   {
     "id": 3,
     "original_en": "Your pendant—it looks identical to Lady Schala's!{WAIT_KEY}\nI heard that when Lady Schala communes with the\nMammon Machine, her pendant glows with a strange\nlight.",
     "original_fr": "Oh, ce pendentif... Il ressemble beaucoup {TAG:3C} celui de\nmademoiselle Sarah.{WAIT_KEY}\nJ'ai entendu dire que ce dernier émet une lueur\nmystérieuse quand mademoiselle Sarah communie\navec le réceptacle sacré.",
-    "translation": "Ваша подвеска... точь-в-точь как у госпожи Шалы!{WAIT_KEY}Говорят, когда госпожа Шала соединяется с\nМашиной Маммона, её подвеска сияет загадочным\nсветом."
+    "translation": "Ваш кулон... точь-в-точь как у госпожи Шалы!{WAIT_KEY}Говорят, когда госпожа Шала соединяется с\nМашиной Маммона, её кулон сияет загадочным\nсветом."
   },
   {
     "id": 4,
@@ -57,13 +57,13 @@
     "id": 9,
     "original_en": "You're right.\nI must obey Her Majesty's orders, mustn't I?",
     "original_fr": "Bien... Après tout, si c'est l'ordre de la reine...",
-    "translation": "Ты прав. Я должна повиноваться приказам Её\nВеличества, да?"
+    "translation": "Верно. Я должна повиноваться приказам Её\nВеличества, да?"
   },
   {
     "id": 10,
     "original_en": "You're right!\nQueen's orders though they may be, it wouldn't\ndo to burn a gift from the Guru of Life.{WAIT_KEY}\nVery well, then. I'll care for it somewhere\nsafe and secret. Someday it just may help\nsomeone else who loves the earth and trees.",
     "original_fr": "Vous avez raison ! Même si la reine me l'ordonne, je ne\npeux pas br{TAG:63}ler quelque chose que m'a donné le sage\nde la vie...{WAIT_KEY}\nJe vais planter ce jeune arbre quelque part et en\nprendre grand soin.{WAIT_KEY}\nIl sera peut-être utile un jour {TAG:3C} quelqu'un qui voudra\nprotéger l'environnement.",
-    "translation": "Ты прав! Пусть это приказ Королевы, но сжигать\nдар Мудреца Жизни было бы преступлением.{WAIT_KEY}Что ж, я тайно сберегу его. Быть может, однажды\nон поможет тому, кто любит землю и деревья так\nже, как я."
+    "translation": "Верно! Пусть это приказ Королевы, но сжигать дар\nМудреца Жизни было бы преступлением.{WAIT_KEY}Что ж, я тайно сберегу его. Быть может, однажды\nон поможет тому, кто любит землю и деревья так\nже, как я."
   },
   {
     "id": 11,
@@ -93,7 +93,7 @@
     "id": 15,
     "original_en": "That man appeared only recently, but he earned the\nQueen's trust quickly with his startlingly accurate\npredictions.{WAIT_KEY}\nHis origins are a mystery. He's not one of us\nEnlightened Ones, but nor is he an Earthbound\nOne. From where could such a man have come?",
     "original_fr": "Ce prophète est arrivé au palais il y a peu de temps et a\nacquis la confiance de la reine par des prédictions qui\nse sont avérées justes.{WAIT_KEY}\nPersonne ne sait d'où il vient. Il n'est pas un illuminé\ncomme nous et il va sans dire qu'il n'est pas un terrien\nnon plus... Hum...",
-    "translation": "Этот пророк недавно появился, но быстро заслужил\nдоверие Королевы предсказаниями.{WAIT_KEY}Он не Просветлённый и не Приземлённый. Откуда же\nон явился?"
+    "translation": "Этот пророк недавно появился, но быстро заслужил\nдоверие Королевы предсказаниями.{WAIT_KEY}Он не Просвещённый и не Земной. Откуда же он\nявился?"
   },
   {
     "id": 16,
@@ -165,7 +165,7 @@
     "id": 27,
     "original_en": "Oh, you will someday—if you try hard enough.",
     "original_fr": "Tu le seras un jour, j'en suis certain, frérot...",
-    "translation": "Обязательно станешь, если хорошенько\nпостараешься!"
+    "translation": "Обязательно станешь, если хорошенько постара-\nешься!"
   },
   {
     "id": 28,
@@ -225,19 +225,19 @@
     "id": 37,
     "original_en": "{GLYPH:384}\nDiscovered the Nu's scratching spot!",
     "original_fr": "{GLYPH:384}\nVous avez découvert le point sensible du gnu !",
-    "translation": "{GLYPH:384} Найдено самое чесоточное место Ну!"
+    "translation": "{GLYPH:384} Найдено самое чесоточное место Ню!"
   },
   {
     "id": 38,
     "original_en": "That pendant of yours...{WAIT_KEY}\nIt looks like Lady Schala's, but it doesn't glow like hers.",
     "original_fr": "Oh, ce pendentif que vous portez...{WAIT_KEY}\nIl ressemble beaucoup {TAG:3C} celui de mademoiselle\nSarah.{WAIT_KEY}\nCependant, il n'en a pas l'éclat mystérieux.",
-    "translation": "Ваша подвеска...{WAIT_KEY}Она точь-в-точь как у госпожи Шалы, но почему-то\nне светится."
+    "translation": "Ваш кулон...{WAIT_KEY}Он точь-в-точь как у госпожи Шалы, но почему-то\nне светится."
   },
   {
     "id": 39,
     "original_en": "Lady Schala's pendant was made from the\nsame red stone as the Mammon Machine.{WAIT_KEY}\nWhen she prays to the device, the pendant glows\nwith an unearthly light.",
     "original_fr": "On dit que le pendentif de mademoiselle Sarah a été\nfabriqué {TAG:3C} partir de la même pierre rouge que celle\nqui a été utilisée pour créer le réceptacle sacré.{WAIT_KEY}\nQuand mademoiselle Sarah communie avec ce dernier,\nson pendentif émet une lueur étrange.",
-    "translation": "Подвеска госпожи Шалы создана из того же\nкрасного камня, что и Машина Маммона.{WAIT_KEY}Когда она молится пред машиной, подвеска\nозаряется неземным сиянием."
+    "translation": "Кулон госпожи Шалы создан из того же красного\nкамня, что и Машина Маммона.{WAIT_KEY}Когда она молится пред машиной, кулон озаряется\nнеземным сиянием."
   },
   {
     "id": 40,
@@ -315,13 +315,13 @@
     "id": 52,
     "original_en": "Oh, that pendant...\nIt looks just like Lady Schala's.{WAIT_KEY}\nWhen she clutches her pendant and prays to the\nMammon Machine, the pendant radiates a strange\nlight.{WAIT_KEY}\nIt's almost as if it was speaking to the device in\na language only the two of them could understand.",
     "original_fr": "Oh, ce pendentif... Il ressemble beaucoup {TAG:3C} celui de\nmademoiselle Sarah.{WAIT_KEY}\nIl émet une lueur mystérieuse quand mademoiselle Sarah\ncommunie avec le réceptacle sacré.{WAIT_KEY}\nC'est comme s'ils se parlaient dans un langage secret.",
-    "translation": "О, эта подвеска... Она точь-в-точь как у госпожи\nШалы.{WAIT_KEY}Когда она сжимает её в руках и молится Машине\nМаммона, подвеска излучает странный свет.{WAIT_KEY}Словно они говорят на неведомом языке, понятном\nлишь им двоим."
+    "translation": "О, этот кулон... Он точь-в-точь как у госпожи Шалы.{WAIT_KEY}Когда она сжимает его в руках и молится Машине\nМаммона, кулон излучает странный свет.{WAIT_KEY}Словно они говорят на неведомом языке, понятном\nлишь им двоим."
   },
   {
     "id": 53,
     "original_en": "The three Gurus constructed the Mammon Machine\nfrom a reddish stone that had been kept in the\nroyal treasury for generations.{WAIT_KEY}\nThe Guru of Life, Melchior, was in charge of the\nplans and conducted a great deal of research on\nthe nature of Lavos. But now—well, I'm sure you\nknow the rest.",
     "original_fr": "Les trois sages ont fabriqué le réceptacle sacré\n{TAG:3C} partir d'une pierre rouge transmise depuis des\ngénérations dans la famille royale.{WAIT_KEY}\nLe sage de la vie, qui était en charge du projet,\na beaucoup étudié Lavos. Et ensuite...",
-    "translation": "Трое Мудрецов создали Машину Маммона из\nкрасноватого камня снов.{WAIT_KEY}С тех самых пор её чудовищная мощь не угасает ни\nна миг."
+    "translation": "Трое Мудрецов создали Машину Маммона из\nкрасноватого камня, поколениями хранившегося в\nкоролевской казне.{WAIT_KEY}Проектом руководил Мудрец Жизни Мельхиор — он\nмного изучал природу Лавоса. Ну а дальше... вы\nнаверняка знаете остальное."
   },
   {
     "id": 54,
@@ -333,7 +333,7 @@
     "id": 55,
     "original_en": "When the Mammon Machine was finished, the Queen\nbecame a different person almost overnight—a much\ncolder one.{WAIT_KEY}\nJust between us, I heard that any who oppose\nHer Majesty—and not just the Earthbound\nOnes—vanish and are never heard from again.",
     "original_fr": "Depuis la création du réceptacle sacré, la reine est\ndevenue froide, comme si elle était une personne\ndifférente.{WAIT_KEY}\nEntre vous et moi, les rumeurs racontent que non\nseulement les terriens, mais aussi les illuminés sont\nexécutés s'ils s'opposent {TAG:3C} ses plans...",
-    "translation": "С появлением Машины Маммона Королева вмиг стала\nледяной и бессердечной.{WAIT_KEY}Между нами говоря, все, кто перечит ей — даже из\nПросветлённых, — пропадают навек."
+    "translation": "С появлением Машины Маммона Королева вмиг стала\nледяной и бессердечной.{WAIT_KEY}Между нами говоря, все, кто перечит ей — даже из\nПросвещённых, — пропадают навек."
   },
   {
     "id": 56,
@@ -351,13 +351,13 @@
     "id": 58,
     "original_en": "That glow!{WAIT_KEY}\nThat's the pendant the Gurus made for Lady Schala!\nHow did you come to have that?",
     "original_fr": "Oh, cet éclat...?!{WAIT_KEY}\nIl n'y a pas de doute, c'est le pendentif que les\nsages ont fabriqué pour mademoiselle Sarah !\nComment êtes-vous entrés en sa possession ?!",
-    "translation": "Это сияние!{WAIT_KEY}Это же подвеска, созданная Мудрецами для\nгоспожи Шалы! Откуда она у вас?!"
+    "translation": "Это сияние!{WAIT_KEY}Это же кулон, созданный Мудрецами для госпожи\nШалы! Откуда он у вас?!"
   },
   {
     "id": 59,
     "original_en": "That light...\nIs that Lady Schala's pendant?",
     "original_fr": "Cet éclat...! Serait-ce le pendentif de mademoiselle\nSarah ?",
-    "translation": "Этот свет... Неужели это подвеска госпожи Шалы?"
+    "translation": "Этот свет... Неужели это кулон госпожи Шалы?"
   },
   {
     "id": 60,
@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "{LUCCA}: Hmm...\nThere must be something different about that\npendant.",
     "original_fr": "{LUCCA} : Hum... Je m'en doutais. Il y a quelque chose\nau sujet de ce pendentif...",
-    "translation": "{LUCCA}: Хм... В той подвеске определённо кроется\nкакой-то секрет."
+    "translation": "{LUCCA}: Хм... В том кулоне определённо кроется\nкакой-то секрет."
   },
   {
     "id": 64,
@@ -405,7 +405,7 @@
     "id": 67,
     "original_en": "{ROBO}: {MARLE}'s pendant is most\ncertainly made of the Gurus' stone.",
     "original_fr": "{ROBO} : Le pendentif de {MARLE} est vraiment\ncelui qu'ont créé les sages.",
-    "translation": "{ROBO}: Подвеска госпожи {MARLE} без сомнения\nсоздана из того же камня, что и творение\nМудрецов."
+    "translation": "{ROBO}: Кулон госпожи {MARLE} без сомнения создан\nиз того же камня, что и творение Мудрецов."
   },
   {
     "id": 68,
@@ -483,7 +483,7 @@
     "id": 80,
     "original_en": "The Queen requests your immediate presence at the\nOcean Palace.",
     "original_fr": "La reine vous mande. Votre présence est requise\nimmédiatement dans le sanctuaire sous-marin.",
-    "translation": "Королева требует вашего немедленного\nприсутствия в Океанском дворце."
+    "translation": "Королева требует вашего немедленного присутст-\nвия в Океанском дворце."
   },
   {
     "id": 81,
@@ -609,7 +609,7 @@
     "id": 101,
     "original_en": "Schala: Don't worry about me.\nI'll be fine.{WAIT_KEY}\nAnd they just might be able to rescue Melchior.",
     "original_fr": "Sarah : Ne t'inquiète pas.{WAIT_KEY}\nD'ailleurs, ces gens pourraient aider le sage...",
-    "translation": "Шала: Не беспокойся обо мне, со мной всё будет\nхорошо.{WAIT_KEY}К тому же у них подвеска, точь-в-точь как моя..."
+    "translation": "Шала: Не беспокойся обо мне, со мной всё будет\nхорошо.{WAIT_KEY}Быть может, им удастся спасти Мельхиора."
   },
   {
     "id": 102,
@@ -693,7 +693,7 @@
     "id": 115,
     "original_en": "The Queen and Lady Schala both have descended\nto the Ocean Palace.{WAIT_KEY}\nIn a short time, we Enlightened Ones will finally\nattain immortality.",
     "original_fr": "Sa Majesté est descendue dans le sanctuaire\nsous-marin accompagnée de mademoiselle Sarah.{WAIT_KEY}\nNous allons enfin obtenir la vie éternelle.",
-    "translation": "Королева и госпожа Шала обе спустились в\nОкеанский дворец.{WAIT_KEY}Совсем скоро мы, Просветлённые, обретём\nбессмертие."
+    "translation": "Королева и госпожа Шала обе спустились в\nОкеанский дворец.{WAIT_KEY}Совсем скоро мы, Просвещённые, обретём\nбессмертие."
   },
   {
     "id": 116,
@@ -819,7 +819,7 @@
     "id": 136,
     "original_en": "Queen: Don't stop, Schala!\nWe've only a little longer to go!{WAIT_KEY}\nImmortality will be ours!\nZeal will have the eternal glory it deserves!",
     "original_fr": "Reine : Continue, Sarah ! Nous y sommes presque...{WAIT_KEY}\nJ'obtiendrai la vie éternelle ! La lumière divine\nenveloppera le royaume de Zhyle !",
-    "translation": "Королева: Не останавливайся, Шала! Осталось\nсовсем чуть-чуть!{WAIT_KEY}Бессмертие станет нашим! Зил обретет\nзаслуженную вечную славу!"
+    "translation": "Королева: Не останавливайся, Шала! Осталось\nсовсем чуть-чуть!{WAIT_KEY}Бессмертие станет нашим! Зил обретёт заслужен-\nную вечную славу!"
   },
   {
     "id": 137,
@@ -831,7 +831,7 @@
     "id": 138,
     "original_en": "This is the Mammon Machine altar.{WAIT_KEY}\nNow is the time if you want to turn back, nu.",
     "original_fr": "Ceci est l'autel du réceptacle sacré...{WAIT_KEY}\nIl est encore temps de faire demi-tour, gnu...",
-    "translation": "Это алтарь Машины Маммона.{WAIT_KEY}Если хотите повернуть назад, самое время, ну."
+    "translation": "Это алтарь Машины Маммона.{WAIT_KEY}Если хотите повернуть назад, самое время, ню."
   },
   {
     "id": 139,
@@ -1263,7 +1263,7 @@
     "id": 210,
     "original_en": "Schala: The last of my pendant's power will\nsend you to safety.",
     "original_fr": "Sarah : Si j'utilise tout ce qui reste de la puissance\nde mon pendentif, je devrais pouvoir au moins vous\ntéléporter en lieu s{TAG:63}r.",
-    "translation": "Шала: Последние крохи силы подвески перенесут\nвас в безопасное место."
+    "translation": "Шала: Последние крохи силы моего кулона\nперенесут вас в безопасное место."
   },
   {
     "id": 211,
@@ -1419,7 +1419,7 @@
     "id": 236,
     "original_en": "Gaspar: What's this?\nA dimensional vortex!?{WAIT_KEY}\nBelthasar: We were right, then!\nThis power is beyond human control!",
     "original_fr": "Hasch : Oh...! Une distorsion dimensionnelle...?!{WAIT_KEY}\nGasch : Nous avions donc raison ! Il est impossible pour\nl'Homme de ma¡triser ce pouvoir !",
-    "translation": "Гаспар: Что это? Пространственный вихрь?!{WAIT_KEY}Бальтазар: Мы были правы! Эту мощь человеку не\nобуздать!"
+    "translation": "Гаспар: Что это? Вихрь измерений?!{WAIT_KEY}Бальтазар: Мы были правы! Эту мощь человеку не\nобуздать!"
   },
   {
     "id": 237,

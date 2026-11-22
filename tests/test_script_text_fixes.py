@@ -11,7 +11,11 @@ Checks:
 
 import json
 from pathlib import Path
+import re
+
 import pytest
+
+from src.text.metrics import calculate_line_width_px, load_glyph_metrics
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 AI_MSG_DIR = REPO_ROOT / "ai translated text" / "msg" / "big"
@@ -130,25 +134,36 @@ class TestScriptTextFixes:
         assert "Гейтс" not in tr, f"Found banned transliteration 'Гейтс' in cmes0 ID 174: {tr}"
 
     def test_mest4_id_199_no_hanging_punctuation(self):
-        """Verify mest4.json ID 199 has no hanging punctuation '?!' at start of line."""
+        """Verify mest4.json ID 199 has no hanging punctuation '?!' and fits dialogue box."""
+        widths = load_glyph_metrics("extracted fonts/msg/big/msgcmn.json", "assets/fonts/cyrillic_big.json")
         data = load_json("mest4.json")
         entry = get_entry(data, 199)
         tr = entry.get("translation", "")
-        assert "\n?!" not in tr, f"Found hanging punctuation '\n?!' in mest4 ID 199: {tr}"
-        assert "Кто бы мог подумать, что собор служил\nим логовом?! Какое святотатство!" == tr
+        assert "\n?!" not in tr, f"Found hanging punctuation '\\n?!' in mest4 ID 199: {tr}"
+        assert re.sub(r"\s+", " ", tr).strip() == "Кто бы мог подумать, что собор служил им логовом?! Какое святотатство!"
+        lines = tr.split("\n")
+        assert len(lines) <= 3
+        assert all(calculate_line_width_px(line, widths) <= 238 for line in lines)
 
     def test_mest0_id_63_69_no_broken_carry(self):
         """Verify mest0.json IDs 63 and 69 have clean wrap without broken hyphenated punctuation."""
+        widths = load_glyph_metrics("extracted fonts/msg/big/msgcmn.json", "assets/fonts/cyrillic_big.json")
         data = load_json("mest0.json")
         e63 = get_entry(data, 63)
         tr63 = e63.get("translation", "")
         assert "Лавоса-\n»" not in tr63
-        assert tr63 == "{LUCCA}: 1999 год н. э.?\nВидеозапись «Дня Лавоса»..."
+        assert re.sub(r"\s+", " ", tr63).strip() == "{LUCCA}: 1999 год н. э.? Видеозапись «Дня Лавоса»..."
+        lines63 = tr63.split("\n")
+        assert len(lines63) <= 3
+        assert all(calculate_line_width_px(line, widths) <= 238 for line in lines63)
 
         e69 = get_entry(data, 69)
         tr69 = e69.get("translation", "")
         assert "погибнуть-\n?.." not in tr69
-        assert tr69 == "{MARLE}: Неужели этому миру суждено\nтак погибнуть?..."
+        assert re.sub(r"\s+", " ", tr69).strip() == "{MARLE}: Неужели этому миру суждено так погибнуть?..."
+        lines69 = tr69.split("\n")
+        assert len(lines69) <= 3
+        assert all(calculate_line_width_px(line, widths) <= 238 for line in lines69)
 
     def test_msg01_cmes5_v_etom_zale(self):
         """Verify 'В этом зале' is used instead of feminine 'В этой зале' in msg01 ID 22 and cmes5 ID 20."""
