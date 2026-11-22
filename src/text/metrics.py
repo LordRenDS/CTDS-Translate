@@ -179,11 +179,21 @@ def calculate_line_width_px(
     Returns:
         Total width in pixels.
     """
+    tag38_count = line.count("{TAG:38}")
+    tag38_width = 0
+    if tag38_count > 0:
+        glyph_by_idx = getattr(glyph_widths, "glyph_by_idx", None)
+        if isinstance(glyph_by_idx, dict) and 0x38 in glyph_by_idx:
+            tag38_width = glyph_by_idx[0x38]
+        else:
+            tag38_width = glyph_widths.get("{TAG:38}", glyph_widths.get("®", 0))
+
+    total_width = tag38_count * tag38_width
+
     clean_line = strip_control_tags(line)
     if not clean_line:
-        return 0
+        return total_width
 
-    total_width = 0
     last_end = 0
 
     for match in PLACEHOLDER_PATTERN.finditer(clean_line):

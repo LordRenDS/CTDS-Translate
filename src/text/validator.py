@@ -18,6 +18,10 @@ from src.text.presets import (
     get_preset_for_file,
 )
 from src.text.reflow import (
+    CHOICE_MAX_WIDTH_PX,
+    CHOICE_OPTION_PATTERN,
+    SUBPAGE_DELIMITER_PATTERN,
+    collapse_hyphenated_breaks,
     wrap_text_block,
 )
 
@@ -25,6 +29,62 @@ __all__ = [
     "validate_and_format_directory",
     "validate_and_format_file",
 ]
+
+_CHOICE_OPEN_PATTERN = re.compile(r"\{GLYPH:(?:394|396|398|400)\}")
+_PROMPT_TRAILING_STRIP_PATTERN = re.compile(r"(?:\{TAG:38\}|®|[ \t\r\n])+$")
+_GLYPH_402_403_PATTERN = re.compile(r"\{GLYPH:402\}.*?\{GLYPH:403\}", re.DOTALL)
+
+
+def _extract_target_prompt_lines(orig_en: Any) -> list[int | None] | None:
+    """Extracts per-subpage choice prompt line counts from original English text."""
+    if not orig_en or not isinstance(orig_en, str) or not _CHOICE_OPEN_PATTERN.search(orig_en):
+        return None
+
+    en_subpages = re.split(SUBPAGE_DELIMITER_PATTERN, orig_en)[0::2]
+    targets: list[int | None] = []
+    for sp in en_subpages:
+        m_ch = _CHOICE_OPEN_PATTERN.search(sp)
+        if m_ch is None:
+            targets.append(None)
+            continue
+        prompt_part = sp[: m_ch.start()]
+        prompt_clean = _PROMPT_TRAILING_STRIP_PATTERN.sub("", prompt_part)
+        targets.append(len([line for line in prompt_clean.split("\n") if line.strip()]))
+
+    return targets if any(t is not None for t in targets) else None
+
+
+def _compute_choice_max_width_px(
+    orig_en: Any,
+    glyph_widths: dict[str, int],
+    entry_max_width_px: int,
+    hero_name_width_px: int,
+) -> int:
+    """Computes effective bottom-screen choice width limit based on original English segments."""
+    if not orig_en or not isinstance(orig_en, str) or not _CHOICE_OPEN_PATTERN.search(orig_en):
+        return CHOICE_MAX_WIDTH_PX
+
+    en_max_choice_px = 0
+    for m in CHOICE_OPTION_PATTERN.finditer(orig_en):
+        inner = next(
+            (g for g in (m.group("c394"), m.group("c396"), m.group("c398"), m.group("c400")) if g is not None),
+            None,
+        )
+        if inner is None:
+            continue
+        for seg in _GLYPH_402_403_PATTERN.split(inner):
+            seg_clean = collapse_hyphenated_breaks(seg)
+            seg_clean = re.sub(r"\r?\n|\{LINE\}", " ", seg_clean)
+            seg_clean = re.sub(r" +", " ", seg_clean).strip()
+            if seg_clean:
+                seg_w = calculate_line_width_px(
+                    seg_clean, glyph_widths, hero_name_width_px=hero_name_width_px
+                )
+                en_max_choice_px = max(en_max_choice_px, seg_w)
+
+    if en_max_choice_px > CHOICE_MAX_WIDTH_PX:
+        return min(entry_max_width_px, max(CHOICE_MAX_WIDTH_PX, en_max_choice_px + 6))
+    return CHOICE_MAX_WIDTH_PX
 
 
 def validate_and_format_file(
@@ -44,6 +104,7 @@ def validate_and_format_file(
     font_widths: dict[str, int] | None = None,
     small_widths: dict[str, int] | None = None,
     dry_run: bool | None = None,
+    carry_min_gap_px: int = 0,
 ) -> dict[str, Any]:
     """Validates and formats dialogue or UI text within a single JSON file.
 
@@ -65,10 +126,11 @@ def validate_and_format_file(
                 (overrides preset if not None).
         preset: Window preset name or "auto" for filename-based detection.
         force: If True, force recalculation and repacking of all text even if lines fit.
-        carry: Optional word hyphenation mode ("geo" or "syllable").
+        carry: Optional word hyphenation mode ("geo", "syllable", or "smart_syllable").
         font_widths: Alias for glyph_widths.
         small_widths: Optional metrics for small-font entries.
         dry_run: If True, do not write changes to disk even if fix=True.
+        carry_min_gap_px: Minimum remaining empty line space (px) for smart_syllable.
 
     Returns:
         Dict with keys: file_path, total_entries, overflows_found, warnings, modified, changes_count, preset.
@@ -122,7 +184,9 @@ def validate_and_format_file(
         if not text or not isinstance(text, str):
             continue
 
-        entry_preset = get_constraints_for_entry(str(file_path), entry_id, explicit_preset=preset)
+        entry_preset = get_constraints_for_entry(
+            str(file_path), entry_id, explicit_preset=preset, entry_dict=entry
+        )
         entry_max_width_px = (
             max_width_px if max_width_px is not None else entry_preset.max_width_px
         )
@@ -160,6 +224,11 @@ def validate_and_format_file(
                     )
 
         if fix or field not in ("original_en", "original_fr"):
+            orig_en = entry.get("original_en")
+            target_prompt_lines = _extract_target_prompt_lines(orig_en)
+            choice_max_width_px = _compute_choice_max_width_px(
+                orig_en, active_widths, entry_max_width_px, hero_name_width_px
+            )
             wrapped_text, block_warnings = wrap_text_block(
                 text,
                 active_widths,
@@ -170,6 +239,9 @@ def validate_and_format_file(
                 reflow=entry_reflow,
                 force=force,
                 carry=carry,
+                target_prompt_lines=target_prompt_lines,
+                choice_max_width_px=choice_max_width_px,
+                carry_min_gap_px=carry_min_gap_px,
             )
             for bw in block_warnings:
                 warnings.append(f"Entry {entry_id}: {bw}")
@@ -217,6 +289,7 @@ def validate_and_format_directory(
     preset: str = "auto",
     force: bool = False,
     carry: str | None = None,
+    carry_min_gap_px: int = 0,
 ) -> dict[str, Any]:
     """Recursively validates and formats all JSON translation files in a directory.
 
@@ -236,7 +309,8 @@ def validate_and_format_directory(
                 If False, preserve existing line breaks if within width.
         preset: Window preset name or "auto" for automatic per-file detection.
         force: If True, force recalculation and repacking of all text even if lines fit.
-        carry: Optional word hyphenation mode ("geo" or "syllable").
+        carry: Optional word hyphenation mode ("geo", "syllable", or "smart_syllable").
+        carry_min_gap_px: Minimum remaining empty line space (px) for smart_syllable.
 
     Returns:
         Dict with keys: files_checked, files_modified, total_entries, total_overflows,
@@ -296,6 +370,7 @@ def validate_and_format_directory(
             preset=preset,
             force=force,
             carry=carry,
+            carry_min_gap_px=carry_min_gap_px,
         )
         file_reports.append(report)
 

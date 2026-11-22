@@ -550,7 +550,7 @@ def get_constraints_for_entry(
             return WINDOW_PRESETS["zukan_discovered"]
 
     if base_name == "cmes0.json" and 98 <= entry_id <= 114:
-        return WINDOW_PRESETS["status_tutorial"]
+        base_preset = WINDOW_PRESETS["status_tutorial"]
 
     if base_name == "ques0.json" and 44 <= entry_id <= 78:
         return TextWindowPreset(

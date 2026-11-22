@@ -1990,7 +1990,7 @@ def test_extras_ui_geometry_and_constraints():
         "assets/fonts/cyrillic_big.json",
     )
     rep = validate_and_format_file(
-        "translated text/msg/big/ex_ending.json",
+        "ai translated text/msg/big/ex_ending.json",
         font_widths=big_metrics,
         small_widths=None,
         preset="auto",
@@ -2022,9 +2022,20 @@ def test_menu_and_tutorial_status_ui_constraints():
         "assets/fonts/cyrillic_big.json",
     )
 
-    # Validate menu.json
+    # Validate menu.json (original English and active AI translation)
+    rep_menu_en = validate_and_format_file(
+        "extracted text/msg/big/menu.json",
+        font_widths=big_metrics,
+        small_widths=None,
+        preset="auto",
+        field="original_en",
+        dry_run=True,
+    )
+    assert rep_menu_en["overflows_found"] == 0
+    assert len(rep_menu_en["warnings"]) == 0
+
     rep_menu = validate_and_format_file(
-        "translated text/msg/big/menu.json",
+        "ai translated text/msg/big/menu.json",
         font_widths=big_metrics,
         small_widths=None,
         preset="auto",
@@ -2036,7 +2047,7 @@ def test_menu_and_tutorial_status_ui_constraints():
 
     # Validate tutorial.json
     rep_tuto = validate_and_format_file(
-        "translated text/msg/big/tutorial.json",
+        "ai translated text/msg/big/tutorial.json",
         font_widths=big_metrics,
         small_widths=None,
         preset="auto",
@@ -2218,6 +2229,14 @@ def test_status_tutorial_constraints():
     assert c.reflow is False
     assert c.font_type == "big"
 
+    c_choice = get_constraints_for_entry(
+        "msg/big/cmes0.json",
+        entry_id=101,
+        entry_dict={"translation": "Вопрос?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"},
+    )
+    assert c_choice.name == "status_tutorial_choice"
+    assert c_choice.max_lines == 4
+
 
 def test_presets_structured_lists():
     """Verify ex_itemget.json and ex_monspot.json disable reflow to preserve structured list layout."""
@@ -2315,3 +2334,380 @@ def test_choice_multiline_button_preserved():
     formatted, warnings = wrap_text_block(text, widths, max_width_px=238, max_lines=4, reflow=True)
     assert "{GLYPH:402}\n" in formatted
     assert "{GLYPH:403}L/R spin camera.{GLYPH:397}" in formatted
+
+
+def test_calculate_line_width_px_tag38():
+    """Verify {TAG:38} measures 10px with real GlyphWidths while keeping dummy dict compatibility."""
+    gw = GlyphWidths({"a": 5, "b": 5, " ": 3}, glyph_by_idx={0x38: 10})
+    assert calculate_line_width_px("{TAG:38}", gw) == 10
+    assert calculate_line_width_px("{TAG:38}{TAG:38}ab", gw) == 30
+
+    real_widths = load_glyph_metrics("extracted fonts/msg/big/msgcmn.json")
+    assert calculate_line_width_px("{TAG:38}{TAG:38}", real_widths) == 20
+
+    # Dummy dict without 0x38 / {TAG:38} / ® keeps returning 0 for {TAG:38}
+    dummy = {"a": 5, "b": 5, " ": 3}
+    assert calculate_line_width_px("a{TAG:38}b", dummy) == 10
+    assert calculate_line_width_px("{TAG:38}", dummy) == 0
+
+    # Fallback to explicit {TAG:38} or ® keys when glyph_by_idx lacks 0x38
+    assert calculate_line_width_px("{TAG:38}a", {"a": 5, "®": 10}) == 15
+    assert calculate_line_width_px("{TAG:38}a", {"a": 5, "{TAG:38}": 8}) == 13
+
+
+def test_split_word_carry_smart_syllable():
+    """Verify smart_syllable selective rules and syllable hyphen boundary protection."""
+    widths = {
+        ch: 5
+        for ch in "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZабвгдеёжзийклмнопрстуфхцчшщъыьэюяАБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ-!?:.,«»„()[]{} "
+    }
+
+    # Skips words with < 6 alphabetic letters in stem
+    assert split_word_carry("слово", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("слово!", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("окно", 50, widths, mode="smart_syllable") is None
+
+    # Skips compounds / words with '-', '{', '}', speaker labels ending with ':', and opening quotes/brackets
+    assert split_word_carry("кто-то", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("по-моему", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("приклю-чение", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("сло{TAG}во", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("сло{во", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("Канцлер:", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("«привет»", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("„привет“", 50, widths, mode="smart_syllable") is None
+    assert split_word_carry("(приключение)", 60, widths, mode="smart_syllable") is None
+    assert split_word_carry("[приключение]", 60, widths, mode="smart_syllable") is None
+
+    # Requires >= 3 letters in both prefix and remainder ("дорога" only has 2-letter splits до-рога / доро-га)
+    assert split_word_carry("дорога", 50, widths, mode="smart_syllable") is None
+
+    # Valid >= 6-letter words split cleanly with >= 3 letters on each side
+    assert split_word_carry("привет", 50, widths, mode="smart_syllable") == ("при-", "вет")
+    assert split_word_carry("приключение", 45, widths, mode="smart_syllable") == ("приключе-", "ние")
+
+    # Standard syllable mode must also avoid splitting directly on '-'
+    assert split_word_carry("по-моему", 20, widths, mode="syllable") is None
+
+    # Reflexive verb endings (-тся, -ться, -шься) must not start the carried remainder
+    for word, expected_prefix in [
+        ("наслаждается", "наслажда-"),
+        ("тренироваться", "трениро-"),
+        ("постараешься", "постара-"),
+    ]:
+        split_res = split_word_carry(word, 55, widths, mode="smart_syllable")
+        assert split_res is not None
+        assert not split_res[1].lower().startswith(("тся", "ться", "шься"))
+        assert split_res[0] == expected_prefix
+
+
+def test_wrap_line_to_width_smart_syllable_min_gap():
+    """Verify smart_syllable only splits when available_px >= carry_min_gap_px, with oversized fallback."""
+    widths = {
+        ch: 5
+        for ch in "абвгдеёжзийклмнопрстуфхцчшщъыьэюяАБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ- "
+    }
+    # "герои" = 25px, space = 5px -> curr_w + space = 30px
+    # "электричество" = 65px (total 95px > 85px)
+    # At max_width_px = 75 -> available_px = 45 < 55 (default min gap) -> carries whole word
+    res_no_split = wrap_line_to_width(
+        "герои электричество", widths, max_width_px=75, carry="smart_syllable"
+    )
+    assert res_no_split == ["герои", "электричество"]
+
+    # At max_width_px = 85 -> available_px = 55 >= 55 -> splits "электричес-" (55px) / "тво"
+    res_split = wrap_line_to_width(
+        "герои электричество", widths, max_width_px=85, carry="smart_syllable"
+    )
+    assert res_split == ["герои электричес-", "тво"]
+
+    # Custom carry_min_gap_px = 40 allows splitting "приключение" (55px) at max_width_px = 75 (available_px = 45)
+    res_custom_gap = wrap_line_to_width(
+        "герои приключение",
+        widths,
+        max_width_px=75,
+        carry="smart_syllable",
+        carry_min_gap_px=40,
+    )
+    assert res_custom_gap == ["герои приключе-", "ние"]
+
+    # Oversized single word on empty current_line uses syllable fallback even if smart_syllable would skip
+    # "по-моему" (8 chars * 5 = 40px > 35px):Wait -> use "окно" (4*5=20px > 18px) -> "ок-" (15px) / "но"
+    res_oversized = wrap_line_to_width(
+        "окно", widths, max_width_px=18, carry="smart_syllable"
+    )
+    assert res_oversized == ["ок-", "но"]
+
+
+def test_wrap_text_block_preserves_structured_lines_and_double_newlines():
+    """Verify structured/indented lines and \\n\\n are preserved under reflow=True."""
+    widths = load_glyph_metrics(
+        "extracted fonts/msg/big/msgcmn.json",
+        "assets/fonts/cyrillic_big.json",
+    )
+
+    # 1. kmes0 #44 style: indented heading + \n\n + {TAG:7F} line + prose + indented signature
+    kmes_text = (
+        "{TAG:38}{TAG:38}{TAG:38}{TAG:38} Чертежи Дракона-танка\n\n"
+        "{TAG:38}{TAG:7F}Начальнику тюрьмы замка Гардия{WAIT_KEY}"
+        "Словом, танк практически неуязвим,\n"
+        "если только безумец не вздумает.\n"
+        "{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38} Арсенал Гардии"
+    )
+    formatted_kmes, warnings_kmes = wrap_text_block(
+        kmes_text, widths, max_width_px=238, max_lines=4, reflow=True
+    )
+    assert warnings_kmes == []
+    assert (
+        "{TAG:38}{TAG:38}{TAG:38}{TAG:38} Чертежи Дракона-танка\n\n"
+        "{TAG:38}{TAG:7F}Начальнику тюрьмы замка Гардия{WAIT_KEY}"
+    ) in formatted_kmes
+    assert "Словом, танк практически неуязвим, если только\nбезумец не вздумает." in formatted_kmes or (
+        "Словом, танк практически неуязвим, если\nтолько безумец не вздумает." in formatted_kmes
+    )
+    assert formatted_kmes.endswith("\n{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38} Арсенал Гардии")
+
+    # 2. mesk1 #76 style: internal tabular {TAG:38}{TAG:38} alignment preserved across lines
+    mesk_text = (
+        "Повторяйте движения!\n"
+        "Кнопка L: Левая рука{TAG:38}{TAG:38}®Кнопка R: Правая рука\n"
+        "Кнопка Y: Смех{TAG:38}{TAG:38}{TAG:38}{TAG:38}Кнопка A: Испуг"
+    )
+    formatted_mesk, warnings_mesk = wrap_text_block(
+        mesk_text, widths, max_width_px=238, max_lines=3, reflow=True
+    )
+    assert formatted_mesk == mesk_text
+    assert warnings_mesk == []
+
+    # 3. 2+ leading spaces line stays isolated while contiguous prose collapses
+    indented_text = "  Заголовок\nПервая часть\nвторая часть."
+    formatted_ind, warnings_ind = wrap_text_block(
+        indented_text, widths, max_width_px=238, max_lines=3, reflow=True
+    )
+    assert formatted_ind == "  Заголовок\nПервая часть вторая часть."
+    assert warnings_ind == []
+
+
+def test_validate_file_entry_dict_choices_and_en4(tmp_path):
+    """Verify validate_and_format_file forwards entry_dict so 4-line choices and en4 give 0 warnings."""
+    widths = dict.fromkeys(
+        "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZабвгдеёжзийклмнопрстуфхцчшщъыьэюяАБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ?!.,: ",
+        5,
+    )
+    data = [
+        {
+            "id": 0,
+            "original_en": (
+                "Prompt 1\n"
+                "Prompt 2\n"
+                "{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n"
+                "{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}"
+            ),
+            "translation": (
+                "Строка 1\n"
+                "Строка 2\n"
+                "{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n"
+                "{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+            ),
+        },
+        {
+            "id": 1,
+            "original_en": "Line 1\nLine 2\nLine 3\nLine 4",
+            "translation": "  Заголовок\n  Строка 2\n  Строка 3\n  Строка 4",
+        },
+    ]
+    file_path = tmp_path / "msg01.json"
+    file_path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+
+    rep = validate_and_format_file(file_path, glyph_widths=widths, preset="auto", dry_run=True)
+    assert rep["overflows_found"] == 0
+    assert rep["warnings"] == []
+
+
+def test_validate_file_preserves_target_prompt_lines_on_fix(tmp_path):
+    """Verify validate_and_format_file preserves per-subpage EN prompt line count and blocks carry on choices."""
+    widths = dict.fromkeys(
+        "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZабвгдеёжзийклмнопрстуфхцчшщъыьэюяАБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ—?!.,: ",
+        5,
+    )
+    data = [
+        {
+            "id": 0,
+            "original_en": (
+                "Intro subpage.{WAIT_KEY}"
+                "Line one of prompt?\n"
+                "Line two of prompt?\n"
+                "{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n"
+                "{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}"
+            ),
+            "translation": (
+                "Вводная часть.{WAIT_KEY}"
+                "Первый вопрос? Второй вопрос?\n"
+                "{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n"
+                "{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+            ),
+        },
+        {
+            "id": 1,
+            "original_en": (
+                "Single line prompt?\n"
+                "{TAG:38}{TAG:38}{GLYPH:394}Accept.{GLYPH:395}\n"
+                "{TAG:38}{TAG:38}{GLYPH:396}Decline.{GLYPH:397}"
+            ),
+            "translation": (
+                "Короткий\nвопрос?\n"
+                "{TAG:38}{TAG:38}{GLYPH:394}Принять.{GLYPH:395}\n"
+                "{TAG:38}{TAG:38}{GLYPH:396}Отказать.{GLYPH:397}"
+            ),
+        },
+    ]
+    file_path = tmp_path / "cmes0.json"
+    file_path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+
+    rep = validate_and_format_file(
+        file_path, glyph_widths=widths, preset="auto", carry="smart_syllable", fix=True
+    )
+    assert rep["modified"] is True
+    assert rep["warnings"] == []
+
+    updated = json.loads(file_path.read_text(encoding="utf-8"))
+    subpage_choice = updated[0]["translation"].split("{WAIT_KEY}")[1]
+    prompt_before_choice = subpage_choice.split("\n{TAG:38}")[0]
+    assert len(prompt_before_choice.split("\n")) == 2
+
+    prompt_single = updated[1]["translation"].split("\n{TAG:38}")[0]
+    assert prompt_single == "Короткий вопрос?"
+
+    # When target_prompt_lines is set (>= 1), carry must not be applied to the prompt
+    choice_prompt_no_carry, _ = format_choice_block(
+        "Герой электричество\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}",
+        widths,
+        max_width_px=85,
+        carry="smart_syllable",
+        target_prompt_lines=1,
+    )
+    assert "-" not in choice_prompt_no_carry.split("\n{TAG:38}")[0]
+
+
+def test_choice_glyph_402_403_top_and_bottom_width_handling(tmp_path):
+    """Verify top-screen vs bottom-screen {GLYPH:402}..{GLYPH:403} width checks and EN tolerance."""
+    widths = dict.fromkeys(
+        "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZабвгдеёжзийклмнопрстуфхцчшщъыьэюяАБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ12.,:()-/ ",
+        6,
+    )
+
+    # 1. Same-line {GLYPH:402} {GLYPH:403}: each segment <= 110px, combined top line <= 238px -> 0 warnings
+    same_line_ok = (
+        "Prompt?\n"
+        "{TAG:38}{TAG:38}{GLYPH:394}OptionOneText.{GLYPH:402} {GLYPH:403}(WirelessInfo){GLYPH:395}"
+    )
+    # "OptionOneText." = 14*6=84px <= 110px; "(WirelessInfo)" = 14*6=84px <= 110px; combined < 238px
+    formatted_ok, warn_ok = wrap_text_block(same_line_ok, widths, max_width_px=238, max_lines=4)
+    assert warn_ok == []
+    assert "{GLYPH:402} {GLYPH:403}" in formatted_ok
+
+    # 2. Same-line {GLYPH:402} {GLYPH:403}: bottom segment > 110px triggers warning
+    same_line_bad = (
+        "Prompt?\n"
+        "{TAG:38}{TAG:38}{GLYPH:394}TooLongFirstSegmentText{GLYPH:402} {GLYPH:403}Short{GLYPH:395}"
+    )
+    _, warn_bad = wrap_text_block(same_line_bad, widths, max_width_px=238, max_lines=4)
+    assert any("110px" in w for w in warn_bad)
+
+    # 3. Multi-line {GLYPH:402}\n...{GLYPH:403}: checks visual lines against max_width_px and segments against choice_max_width_px
+    multiline_bad_top = (
+        "{TAG:38}{TAG:38}{GLYPH:394}Short.{GLYPH:395}\n"
+        "{TAG:38}{TAG:38}{GLYPH:396}PartOne,{GLYPH:402}\n"
+        "{TAG:38}{TAG:38}{GLYPH:403}" + ("A" * 40) + "{GLYPH:397}"
+    )
+    _, warn_top = wrap_text_block(multiline_bad_top, widths, max_width_px=238, max_lines=4)
+    assert any("238px" in w for w in warn_top)
+
+    # 4. When original_en choice segment exceeds 110px (e.g., 132px), validate_and_format_file allows up to min(238, 132+6)=138px
+    data = [
+        {
+            "id": 108,
+            "original_en": (
+                "Which?\n"
+                "{TAG:38}{TAG:38}{GLYPH:394}Mode1TurboBoostsAvail.{GLYPH:395}\n"
+                "{TAG:38}{TAG:38}{GLYPH:396}Mode2NoTurbo,{GLYPH:402}\n"
+                "{TAG:38}{TAG:38}{TAG:7A}{GLYPH:403}LRSpinCam.{GLYPH:397}"
+            ),
+            "translation": (
+                "Выбор?\n"
+                "{TAG:38}{TAG:38}{GLYPH:394}Режим1ТурбоДоступен.{GLYPH:395}\n"
+                "{TAG:38}{TAG:38}{GLYPH:396}Режим2БезТурбо,{GLYPH:402}\n"
+                "{TAG:38}{TAG:38}{TAG:7A}{GLYPH:403}Камера.{GLYPH:397}"
+            ),
+        }
+    ]
+    # "Mode1TurboBoostsAvail." = 22*6 = 132px > 110px -> choice_max_width_px = 138px
+    # "Режим1ТурбоДоступен." = 20*6 = 120px <= 138px -> 0 warnings!
+    file_path = tmp_path / "cmes1.json"
+    file_path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    rep = validate_and_format_file(file_path, glyph_widths=widths, preset="auto", dry_run=True)
+    assert rep["warnings"] == []
+
+
+def test_cli_smart_syllable_and_carry_min_gap(tmp_path):
+    """Verify CLI parsing and forwarding for --carry smart_syllable and --carry-min-gap."""
+    parser = create_parser()
+
+    args_smart = parser.parse_args(["validate-text-length", "--carry", "smart_syllable"])
+    assert args_smart.carry == "smart_syllable"
+    assert args_smart.carry_min_gap is None
+
+    args_gap = parser.parse_args([
+        "validate-text-lenght",
+        "--carry", "smart_syllable",
+        "--carry-min-gap", "70",
+    ])
+    assert args_gap.carry == "smart_syllable"
+    assert args_gap.carry_min_gap == 70
+
+    # Verify cmd_validate_text_length forwards --carry-min-gap to validate_and_format_file
+    widths_path = "extracted fonts/msg/big/msgcmn.json"
+    cyr_path = "assets/fonts/cyrillic_big.json"
+    real_widths = load_glyph_metrics(widths_path, cyr_path)
+    # Construct text where first word + space leaves ~45px in max_width=100px:
+    # With default min gap (55px), smart_syllable must NOT split the second word;
+    # With --carry-min-gap 30, smart_syllable splits it.
+    first_word = "Герой"
+    first_w = calculate_line_width_px(first_word, real_widths)
+    space_w = real_widths[" "]
+    target_max_w = first_w + space_w + 45
+
+    sample_file = tmp_path / "msg01.json"
+    sample_file.write_text(
+        json.dumps([{"id": 0, "translation": f"{first_word} приключение"}], ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    args_default_gap = parser.parse_args([
+        "validate-text-length",
+        "--file", str(sample_file),
+        "--max-width", str(target_max_w),
+        "--carry", "smart_syllable",
+        "--fix",
+    ])
+    assert cmd_validate_text_length(args_default_gap) == 0
+    saved_default = json.loads(sample_file.read_text(encoding="utf-8"))[0]["translation"]
+    assert saved_default == f"{first_word}\nприключение"
+
+    # Reset and run with --carry-min-gap 30
+    sample_file.write_text(
+        json.dumps([{"id": 0, "translation": f"{first_word} приключение"}], ensure_ascii=False),
+        encoding="utf-8",
+    )
+    args_small_gap = parser.parse_args([
+        "validate-text-length",
+        "--file", str(sample_file),
+        "--max-width", str(target_max_w),
+        "--carry", "smart_syllable",
+        "--carry-min-gap", "30",
+        "--fix",
+    ])
+    assert cmd_validate_text_length(args_small_gap) == 0
+    saved_small = json.loads(sample_file.read_text(encoding="utf-8"))[0]["translation"]
+    assert "-" in saved_small
+    assert saved_small.startswith(f"{first_word} при")

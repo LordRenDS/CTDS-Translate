@@ -231,6 +231,14 @@ def cmd_roundtrip(args: argparse.Namespace) -> int:
 
 def cmd_validate_text_length(args: argparse.Namespace) -> int:
     """Handles the 'validate-text-length' (and alias 'validate-text-lenght') subcommand."""
+    carry_mode = getattr(args, "carry", None)
+    raw_carry_min_gap = getattr(args, "carry_min_gap", None)
+    carry_min_gap_px = (
+        55
+        if (carry_mode == "smart_syllable" and raw_carry_min_gap is None)
+        else (raw_carry_min_gap or 0)
+    )
+
     if getattr(args, "file", None):
         if not os.path.isfile(args.file):
             print(f"Error: JSON file not found: {args.file}")
@@ -252,7 +260,7 @@ def cmd_validate_text_length(args: argparse.Namespace) -> int:
             f"  Force repacking        : {'Enabled' if getattr(args, 'force', False) else 'Disabled'}"
         )
         print(
-            f"  Word carry (hyphen)    : {getattr(args, 'carry', None) or 'Disabled'}"
+            f"  Word carry (hyphen)    : {carry_mode or 'Disabled'}"
         )
 
         report = validate_and_format_file(
@@ -267,7 +275,8 @@ def cmd_validate_text_length(args: argparse.Namespace) -> int:
             preset=args.preset,
             reflow=args.reflow,
             force=getattr(args, "force", False),
-            carry=getattr(args, "carry", None),
+            carry=carry_mode,
+            carry_min_gap_px=carry_min_gap_px,
         )
 
         print(f"Preset applied: {report['preset']}")
@@ -305,7 +314,7 @@ def cmd_validate_text_length(args: argparse.Namespace) -> int:
         f"  Force repacking        : {'Enabled' if getattr(args, 'force', False) else 'Disabled'}"
     )
     print(
-        f"  Word carry (hyphen)    : {getattr(args, 'carry', None) or 'Disabled'}"
+        f"  Word carry (hyphen)    : {carry_mode or 'Disabled'}"
     )
 
     report = validate_and_format_directory(
@@ -321,7 +330,8 @@ def cmd_validate_text_length(args: argparse.Namespace) -> int:
         out_dir=args.out,
         preset=preset_name,
         force=getattr(args, "force", False),
-        carry=getattr(args, "carry", None),
+        carry=carry_mode,
+        carry_min_gap_px=carry_min_gap_px,
     )
 
     print(f"Files inspected: {report['files_checked']}")
@@ -826,8 +836,14 @@ def create_parser() -> argparse.ArgumentParser:
             nargs="?",
             const="geo",
             default=None,
-            choices=["geo", "syllable"],
-            help="Enable word hyphenation with '-' (default: geo, optional: syllable)",
+            choices=["geo", "syllable", "smart_syllable"],
+            help="Enable word hyphenation with '-' (default: geo, optional: syllable, smart_syllable)",
+        )
+        p_val.add_argument(
+            "--carry-min-gap",
+            type=int,
+            default=None,
+            help="Minimum empty line space in px before smart_syllable splits a word (default: 55)",
         )
         p_val.add_argument(
             "--font-json",

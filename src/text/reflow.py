@@ -129,6 +129,25 @@ def _is_genuine_compound(prefix: str, remainder: str) -> bool:
     )
 
 
+_STRUCTURED_LINE_START = re.compile(r"^(?: {2,}|\{TAG:38\}|®)")
+_STRUCTURED_LINE_TABULAR = re.compile(r"\{TAG:38\}\{TAG:38\}|\{TAG:7[0-9A-Fa-f]\}")
+_GLYPH_402_403_PATTERN = re.compile(r"\{GLYPH:402\}.*?\{GLYPH:403\}", re.DOTALL)
+
+
+def _is_structured_line(line: str) -> bool:
+    """Checks whether a line uses explicit indentation or tabular tag alignment."""
+    return bool(
+        _STRUCTURED_LINE_START.match(line) or _STRUCTURED_LINE_TABULAR.search(line)
+    )
+
+
+def _collapse_inline_text(text: str) -> str:
+    """Recombines hyphenated breaks and collapses inline newlines and spaces."""
+    collapsed = collapse_hyphenated_breaks(text)
+    collapsed = re.sub(r"\r?\n|\{LINE\}", " ", collapsed)
+    return re.sub(r" +", " ", collapsed).strip()
+
+
 def split_word_carry(
     word: str,
     available_width_px: int,
@@ -141,13 +160,22 @@ def split_word_carry(
         word: Word to split (must not contain control tokens or placeholders).
         available_width_px: Remaining pixel width available on current line.
         glyph_widths: Proportional font widths dictionary.
-        mode: 'geo' (greedy geometric split) or 'syllable' (Russian syllable rules).
+        mode: 'geo' (greedy geometric split), 'syllable' (Russian syllable rules),
+              or 'smart_syllable' (selective syllable rules skipping compounds/short words).
 
     Returns:
         Tuple (prefix_with_hyphen, remainder) or None if word cannot be split.
     """
     if TAG_REGEX.search(word):
         return None
+
+    if mode == "smart_syllable":
+        if any(ch in word for ch in "-{}"):
+            return None
+        if word.endswith(":"):
+            return None
+        if word.startswith(("«", "„", "(", "[")):
+            return None
 
     m_punct = re.search(r"([^\w\s]+)$", word)
     if m_punct:
@@ -159,6 +187,9 @@ def split_word_carry(
 
     clean_stem = re.sub(r"[^\w]", "", stem)
     if len(clean_stem) < 4 or len(stem) < 4:
+        return None
+
+    if mode == "smart_syllable" and sum(1 for c in stem if c.isalpha()) < 6:
         return None
 
     has_rus_vowels = any(c in RUS_VOWELS for c in stem)
@@ -182,7 +213,18 @@ def split_word_carry(
         if mode == "geo":
             return (cand, remainder)
 
-        if mode == "syllable":
+        if mode in ("syllable", "smart_syllable"):
+            # Never split directly on an existing hyphen
+            if stem[k - 1] == "-" or stem[k] == "-":
+                continue
+
+            if mode == "smart_syllable":
+                if (
+                    sum(1 for c in prefix if c.isalpha()) < 3
+                    or sum(1 for c in remainder_stem if c.isalpha()) < 3
+                ):
+                    continue
+
             # Both parts must contain at least one vowel
             if not any(c in vowels for c in prefix):
                 continue
@@ -191,6 +233,10 @@ def split_word_carry(
 
             # Do not detach ь, ъ, й (they stay with preceding part)
             if remainder_stem[0] in "ьъйЬЪЙ":
+                continue
+
+            # Do not start carried remainder with reflexive verb endings (-тся, -ться, -шься)
+            if remainder_stem.lower() in ("тся", "ться", "шься"):
                 continue
 
             # In Russian, do not detach a consonant from its following vowel (e.g. маль-чик, not мальч-ик; мо-локо, not мол-око)
@@ -262,6 +308,7 @@ def wrap_line_to_width(
     max_width_px: int = 220,
     hero_name_width_px: int = DEFAULT_HERO_NAME_WIDTH_PX,
     carry: str | None = None,
+    carry_min_gap_px: int = 0,
 ) -> list[str]:
     """Wraps a single line of text to fit within max_width_px using proportional font metrics.
 
@@ -270,7 +317,9 @@ def wrap_line_to_width(
         glyph_widths: Mapping from character to pixel width.
         max_width_px: Maximum pixel width allowed per line (default 220px).
         hero_name_width_px: Estimated pixel width for dynamic hero tokens (default 30px).
-        carry: Optional word hyphenation mode ("geo" or "syllable").
+        carry: Optional word hyphenation mode ("geo", "syllable", or "smart_syllable").
+        carry_min_gap_px: Minimum remaining empty line space (px) required before
+                          smart_syllable attempts splitting a word (default 0 -> 55px).
 
     Returns:
         List of wrapped lines.
@@ -297,8 +346,9 @@ def wrap_line_to_width(
                 current_line = word
             else:
                 if carry:
+                    split_mode = "syllable" if carry == "smart_syllable" else carry
                     split_res = split_word_carry(
-                        word, max_width_px, glyph_widths, mode=carry
+                        word, max_width_px, glyph_widths, mode=split_mode
                     )
                     if split_res is not None:
                         prefix_hyphen, remainder = split_res
@@ -320,7 +370,12 @@ def wrap_line_to_width(
                     )
                     space_w = glyph_widths.get(" ", DEFAULT_SPACE_WIDTH_PX)
                     available_px = max_width_px - curr_w - space_w
-                    if available_px > 0:
+                    effective_min_gap = (
+                        (carry_min_gap_px if carry_min_gap_px > 0 else 55)
+                        if carry == "smart_syllable"
+                        else 1
+                    )
+                    if available_px >= effective_min_gap:
                         split_res = split_word_carry(
                             word, available_px, glyph_widths, mode=carry
                         )
@@ -419,6 +474,27 @@ def _split_words_into_target_lines(
     return best_partition
 
 
+def _check_choice_segments_width(
+    text: str,
+    glyph_widths: dict[str, int],
+    choice_max_width_px: int,
+    hero_name_width_px: int,
+    warnings: list[str],
+) -> None:
+    """Checks bottom-screen choice segments split on {GLYPH:402}..{GLYPH:403}."""
+    for seg in _GLYPH_402_403_PATTERN.split(text):
+        seg_clean = seg.strip()
+        if not seg_clean:
+            continue
+        seg_w = calculate_line_width_px(
+            seg_clean, glyph_widths, hero_name_width_px=hero_name_width_px
+        )
+        if seg_w > choice_max_width_px:
+            warnings.append(
+                f"Choice option '{seg_clean}' has width {seg_w}px (exceeds max {choice_max_width_px}px)"
+            )
+
+
 def format_choice_block(
     subpage: str,
     glyph_widths: dict[str, int],
@@ -430,13 +506,16 @@ def format_choice_block(
     force: bool = False,
     carry: str | None = None,
     target_prompt_lines: int | None = None,
+    choice_max_width_px: int = CHOICE_MAX_WIDTH_PX,
+    carry_min_gap_px: int = 0,
 ) -> tuple[str, list[str]] | None:
     """Formats dialogue choice blocks according to Nintendo DS touch screen invariants.
 
     Ensures that dialogue choice options ({GLYPH:394}..{GLYPH:403}) are placed on dedicated
     lines below prompt text with \n{TAG:38}{TAG:38} indentation, sanitizes internal newlines
     within choice options to prevent touch screen parsing corruption, and validates choice
-    widths against CHOICE_MAX_WIDTH_PX (110px).
+    widths against choice_max_width_px (default CHOICE_MAX_WIDTH_PX = 110px) and top-screen
+    lines against max_width_px.
 
     Args:
         subpage: Sub-page string potentially containing dialogue choices.
@@ -447,7 +526,10 @@ def format_choice_block(
         hero_name_width_px: Estimated pixel width for dynamic hero tokens.
         reflow: If True, collapse single line breaks and re-wrap prompt text.
         force: If True, collapse all line breaks in prompt into a single flow.
-        carry: Optional word hyphenation mode ("geo" or "syllable").
+        carry: Optional word hyphenation mode ("geo", "syllable", or "smart_syllable").
+        target_prompt_lines: Optional expected prompt line count from English reference.
+        choice_max_width_px: Maximum bottom-screen choice segment width (default 110px).
+        carry_min_gap_px: Minimum remaining empty line space (px) for smart_syllable.
 
     Returns:
         Tuple of (formatted_subpage, list_of_warnings) if choices were detected and formatted,
@@ -501,34 +583,60 @@ def format_choice_block(
                 part1 = inner[: m_split.start(1)] + "{GLYPH:402}"
                 between = m_split.group(2)
                 part2 = "{GLYPH:403}" + inner[m_split.end(3) :]
-                p1_clean = re.sub(
-                    r" +",
-                    " ",
-                    collapse_hyphenated_breaks(re.sub(r"\r?\n|\{LINE\}", " ", part1)),
-                ).strip()
-                p2_clean = re.sub(
-                    r" +",
-                    " ",
-                    collapse_hyphenated_breaks(re.sub(r"\r?\n|\{LINE\}", " ", part2)),
-                ).strip()
+                p1_clean = _collapse_inline_text(part1)
+                p2_clean = _collapse_inline_text(part2)
                 clean_between = re.sub(r"\r?\n", "\n", between)
-                choice_lines.append(
+                formatted_opt = (
                     f"{indent}{{GLYPH:{open_tag}}}{p1_clean}{clean_between}{p2_clean}{{GLYPH:{close_tag}}}"
                 )
+                for vline in formatted_opt.split("\n"):
+                    vw = calculate_line_width_px(
+                        vline, glyph_widths, hero_name_width_px=hero_name_width_px
+                    )
+                    if vw > max_width_px:
+                        warnings.append(
+                            f"Choice option '{vline}' has width {vw}px (exceeds max {max_width_px}px)"
+                        )
+                _check_choice_segments_width(
+                    f"{p1_clean}{clean_between}{p2_clean}",
+                    glyph_widths,
+                    choice_max_width_px,
+                    hero_name_width_px,
+                    warnings,
+                )
+                choice_lines.append(formatted_opt)
                 continue
 
-        clean_inner = collapse_hyphenated_breaks(inner)
-        clean_inner = re.sub(r"\r?\n|\{LINE\}", " ", clean_inner)
-        clean_inner = re.sub(r" +", " ", clean_inner).strip()
+        clean_inner = _collapse_inline_text(inner)
+        formatted_opt = f"{indent}{{GLYPH:{open_tag}}}{clean_inner}{{GLYPH:{close_tag}}}"
 
-        w = calculate_line_width_px(clean_inner, glyph_widths, hero_name_width_px=hero_name_width_px)
-        if w > CHOICE_MAX_WIDTH_PX:
-            warnings.append(
-                f"Choice option '{clean_inner}' has width {w}px (exceeds max {CHOICE_MAX_WIDTH_PX}px)"
+        if "{GLYPH:402}" in clean_inner and "{GLYPH:403}" in clean_inner:
+            full_w = calculate_line_width_px(
+                formatted_opt, glyph_widths, hero_name_width_px=hero_name_width_px
             )
+            if full_w > max_width_px:
+                warnings.append(
+                    f"Choice option '{formatted_opt}' has width {full_w}px (exceeds max {max_width_px}px)"
+                )
+            _check_choice_segments_width(
+                clean_inner,
+                glyph_widths,
+                choice_max_width_px,
+                hero_name_width_px,
+                warnings,
+            )
+        else:
+            w = calculate_line_width_px(
+                clean_inner, glyph_widths, hero_name_width_px=hero_name_width_px
+            )
+            if w > choice_max_width_px:
+                warnings.append(
+                    f"Choice option '{clean_inner}' has width {w}px (exceeds max {choice_max_width_px}px)"
+                )
 
-        choice_lines.append(f"{indent}{{GLYPH:{open_tag}}}{clean_inner}{{GLYPH:{close_tag}}}")
+        choice_lines.append(formatted_opt)
 
+    prompt_carry = None if target_prompt_lines is not None else carry
     prompt_lines: list[str] = []
     if prompt_clean:
         raw_lines = [
@@ -544,9 +652,7 @@ def format_choice_block(
             )
         )
 
-        p_text = collapse_hyphenated_breaks(prompt_clean)
-        p_text = re.sub(r"\r?\n|\{LINE\}", " ", p_text)
-        p_text = re.sub(r" +", " ", p_text).strip()
+        p_text = _collapse_inline_text(prompt_clean)
         words = p_text.split() if p_text else []
 
         if target_prompt_lines is not None and target_prompt_lines > 1:
@@ -577,7 +683,8 @@ def format_choice_block(
                             glyph_widths,
                             max_width_px=max_width_px,
                             hero_name_width_px=hero_name_width_px,
-                            carry=carry,
+                            carry=prompt_carry,
+                            carry_min_gap_px=carry_min_gap_px,
                         )
             else:
                 sentences = [s.strip() for s in re.split(r"(?<=[.?!])\s+", p_text) if s.strip()]
@@ -595,50 +702,30 @@ def format_choice_block(
                         hero_name_width_px=hero_name_width_px,
                     )
                     prompt_lines = split_cand if split_cand is not None else raw_lines
-        elif target_prompt_lines is None:
-            if len(raw_lines) > 1 and all_fit:
-                prompt_lines = raw_lines
-            elif force or reflow:
-                if p_text:
-                    prompt_lines = wrap_line_to_width(
-                        p_text,
-                        glyph_widths,
-                        max_width_px=max_width_px,
-                        hero_name_width_px=hero_name_width_px,
-                        carry=carry,
-                    )
-            else:
-                for rl in raw_lines:
-                    prompt_lines.extend(
-                        wrap_line_to_width(
-                            rl,
-                            glyph_widths,
-                            max_width_px=max_width_px,
-                            hero_name_width_px=hero_name_width_px,
-                            carry=carry,
-                        )
-                    )
+        elif target_prompt_lines is None and len(raw_lines) > 1 and all_fit:
+            prompt_lines = raw_lines
+        elif force or reflow:
+            if p_text:
+                prompt_lines = wrap_line_to_width(
+                    p_text,
+                    glyph_widths,
+                    max_width_px=max_width_px,
+                    hero_name_width_px=hero_name_width_px,
+                    carry=prompt_carry,
+                    carry_min_gap_px=carry_min_gap_px,
+                )
         else:
-            if force or reflow:
-                if p_text:
-                    prompt_lines = wrap_line_to_width(
-                        p_text,
+            for rl in raw_lines:
+                prompt_lines.extend(
+                    wrap_line_to_width(
+                        rl,
                         glyph_widths,
                         max_width_px=max_width_px,
                         hero_name_width_px=hero_name_width_px,
-                        carry=carry,
+                        carry=prompt_carry,
+                        carry_min_gap_px=carry_min_gap_px,
                     )
-            else:
-                for rl in raw_lines:
-                    prompt_lines.extend(
-                        wrap_line_to_width(
-                            rl,
-                            glyph_widths,
-                            max_width_px=max_width_px,
-                            hero_name_width_px=hero_name_width_px,
-                            carry=carry,
-                        )
-                    )
+                )
 
     page_lines = prompt_lines + choice_lines
 
@@ -692,6 +779,8 @@ def _format_subpage(
     force: bool = False,
     carry: str | None = None,
     target_prompt_lines: int | None = None,
+    choice_max_width_px: int = CHOICE_MAX_WIDTH_PX,
+    carry_min_gap_px: int = 0,
 ) -> tuple[str, list[str]]:
     """Formats and validates an individual sub-page block.
 
@@ -704,7 +793,10 @@ def _format_subpage(
         hero_name_width_px: Estimated pixel width for dynamic hero tokens.
         reflow: If True, collapse single line breaks and re-wrap paragraphs.
         force: If True, collapse all line breaks into a single flow.
-        carry: Optional word hyphenation mode ("geo" or "syllable").
+        carry: Optional word hyphenation mode ("geo", "syllable", or "smart_syllable").
+        target_prompt_lines: Optional expected prompt line count from English reference.
+        choice_max_width_px: Maximum bottom-screen choice segment width (default 110px).
+        carry_min_gap_px: Minimum remaining empty line space (px) for smart_syllable.
 
     Returns:
         Tuple of (formatted_subpage, list_of_warnings).
@@ -724,14 +816,14 @@ def _format_subpage(
             force=force,
             carry=carry,
             target_prompt_lines=target_prompt_lines,
+            choice_max_width_px=choice_max_width_px,
+            carry_min_gap_px=carry_min_gap_px,
         )
         if choice_res is not None:
             return choice_res
 
     if force:
-        clean_text = collapse_hyphenated_breaks(subpage)
-        clean_text = re.sub(r"\r?\n|\{LINE\}", " ", clean_text)
-        clean_text = re.sub(r" +", " ", clean_text).strip()
+        clean_text = _collapse_inline_text(subpage)
         if not clean_text:
             return "", []
 
@@ -741,6 +833,7 @@ def _format_subpage(
             max_width_px=max_width_px,
             hero_name_width_px=hero_name_width_px,
             carry=carry,
+            carry_min_gap_px=carry_min_gap_px,
         )
     elif max_lines == 1:
         raw_lines = re.split(r"\r?\n|\{LINE\}", subpage)
@@ -754,27 +847,69 @@ def _format_subpage(
                         max_width_px=max_width_px,
                         hero_name_width_px=hero_name_width_px,
                         carry=carry,
+                        carry_min_gap_px=carry_min_gap_px,
                     )
                 )
         if not page_lines and subpage:
             page_lines = [subpage]
     elif reflow:
-        paragraphs = re.split(r"(?:\r?\n){2,}", subpage)
-        page_lines = []
-        for para in paragraphs:
-            p_clean = collapse_hyphenated_breaks(para)
-            p_clean = re.sub(r"\r?\n|\{LINE\}", " ", p_clean)
-            p_clean = re.sub(r" +", " ", p_clean).strip()
-            if p_clean:
-                page_lines.extend(
-                    wrap_line_to_width(
-                        p_clean,
-                        glyph_widths,
-                        max_width_px=max_width_px,
-                        hero_name_width_px=hero_name_width_px,
-                        carry=carry,
+        raw_lines = re.split(r"\r?\n|\{LINE\}", subpage)
+        if any(_is_structured_line(rl) for rl in raw_lines):
+            page_lines = []
+            prose_buf: list[str] = []
+
+            def _flush_prose() -> None:
+                if not prose_buf:
+                    return
+                p_clean = _collapse_inline_text("\n".join(prose_buf))
+                if p_clean:
+                    page_lines.extend(
+                        wrap_line_to_width(
+                            p_clean,
+                            glyph_widths,
+                            max_width_px=max_width_px,
+                            hero_name_width_px=hero_name_width_px,
+                            carry=carry,
+                            carry_min_gap_px=carry_min_gap_px,
+                        )
                     )
-                )
+                prose_buf.clear()
+
+            for rl in raw_lines:
+                if not rl.strip():
+                    _flush_prose()
+                    page_lines.append("")
+                elif _is_structured_line(rl):
+                    _flush_prose()
+                    page_lines.extend(
+                        wrap_line_to_width(
+                            rl,
+                            glyph_widths,
+                            max_width_px=max_width_px,
+                            hero_name_width_px=hero_name_width_px,
+                            carry=carry,
+                            carry_min_gap_px=carry_min_gap_px,
+                        )
+                    )
+                else:
+                    prose_buf.append(rl)
+            _flush_prose()
+        else:
+            paragraphs = re.split(r"(?:\r?\n){2,}", subpage)
+            page_lines = []
+            for para in paragraphs:
+                p_clean = _collapse_inline_text(para)
+                if p_clean:
+                    page_lines.extend(
+                        wrap_line_to_width(
+                            p_clean,
+                            glyph_widths,
+                            max_width_px=max_width_px,
+                            hero_name_width_px=hero_name_width_px,
+                            carry=carry,
+                            carry_min_gap_px=carry_min_gap_px,
+                        )
+                    )
     else:
         raw_lines = re.split(r"\r?\n|\{LINE\}", subpage)
         page_lines = []
@@ -786,6 +921,7 @@ def _format_subpage(
                     max_width_px=max_width_px,
                     hero_name_width_px=hero_name_width_px,
                     carry=carry,
+                    carry_min_gap_px=carry_min_gap_px,
                 )
             )
 
@@ -817,7 +953,9 @@ def wrap_text_block(
     reflow: bool = True,
     force: bool = False,
     carry: str | None = None,
-    target_prompt_lines: int | None = None,
+    target_prompt_lines: int | list[int | None] | None = None,
+    choice_max_width_px: int = CHOICE_MAX_WIDTH_PX,
+    carry_min_gap_px: int = 0,
 ) -> tuple[str, list[str]]:
     """Word-wraps dialogue text and optionally paginates across dialog boxes.
 
@@ -836,7 +974,10 @@ def wrap_text_block(
         reflow: If True, collapse ragged single line breaks and re-wrap paragraphs.
                 If False, preserve existing line breaks if within width.
         force: If True, force complete text collapse and repacking across {PAGE}.
-        carry: Optional word hyphenation mode ("geo" or "syllable").
+        carry: Optional word hyphenation mode ("geo", "syllable", or "smart_syllable").
+        target_prompt_lines: Optional expected prompt line count (single int or per-subpage list).
+        choice_max_width_px: Maximum bottom-screen choice segment width (default 110px).
+        carry_min_gap_px: Minimum remaining empty line space (px) for smart_syllable.
 
     Returns:
         Tuple of (formatted_text, list_of_warnings).
@@ -853,7 +994,12 @@ def wrap_text_block(
     formatted_subpages: list[str] = []
     all_warnings: list[str] = []
 
-    for subpage in subpages:
+    for idx, subpage in enumerate(subpages):
+        sp_target_prompt = (
+            target_prompt_lines[idx]
+            if isinstance(target_prompt_lines, list) and idx < len(target_prompt_lines)
+            else (None if isinstance(target_prompt_lines, list) else target_prompt_lines)
+        )
         f_sub, w_sub = _format_subpage(
             subpage,
             glyph_widths=glyph_widths,
@@ -864,7 +1010,9 @@ def wrap_text_block(
             reflow=reflow,
             force=force,
             carry=carry,
-            target_prompt_lines=target_prompt_lines,
+            target_prompt_lines=sp_target_prompt,
+            choice_max_width_px=choice_max_width_px,
+            carry_min_gap_px=carry_min_gap_px,
         )
         formatted_subpages.append(f_sub)
         all_warnings.extend(w_sub)
