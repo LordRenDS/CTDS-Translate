@@ -1,11 +1,12 @@
 """Static script QA auditor for Chrono Trigger DS translation files.
 
 Audits dialogue and UI translation JSON files across the repository to detect:
-1. Choice formatting violations: missing leading newline or internal newlines within choice options.
-2. Sub-page line overflows: sub-pages between {WAIT_KEY} / {PAGE} exceeding line limits (>3 for dialogue).
-3. Forbidden MT patterns: техников (referring to techs), уровень владения (referring to proficiencies),
-   and merged status effects like Медленно Увеличивает.
-4. NPC gender mismatches: feminine past-tense verbs in designated male speech blocks.
+1. Banned MT patterns, un-unified/non-canonical glossary terms, and straight ASCII quotes in Russian text.
+2. Choice formatting violations: missing leading newline or internal newlines within choice options.
+3. Sub-page line overflows: sub-pages between {WAIT_KEY} / {PAGE} exceeding line limits (>3 for dialogue).
+4. NPC gender mismatches: feminine past-tense verbs in male speech blocks, masculine 1st-person verbs
+   in female speech blocks/sub-pages, and masculine agreement for Azala.
+5. Hanging punctuation starting a line and choice prompt line count parity against original English.
 """
 
 from __future__ import annotations
@@ -24,11 +25,14 @@ from src.text.presets import WINDOW_PRESETS, TextWindowPreset, get_constraints_f
 from src.text.reflow import wrap_line_to_width
 
 __all__ = [
+    "AZALA_MASC_AGREEMENT",
     "BANNED_PATTERNS",
     "FEMININE_PAST_VERBS",
     "HANGING_PUNCT_START",
+    "KNOWN_FEMALE_SPEAKERS",
     "KNOWN_MALE_BLOCKS",
     "KNOWN_MALE_SPEAKERS",
+    "MASCULINE_1P_VERBS",
     "audit_script_directory",
     "audit_script_entry",
     "audit_script_file",
@@ -75,7 +79,98 @@ BANNED_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
         re.compile(r"\bВпрочем,\s+пустое\b", re.IGNORECASE),
         "stilted translation 'Впрочем, пустое' found (use 'Впрочем, не будем об этом' or 'Ну да неважно')",
     ),
+    (
+        re.compile(r"\bДалтон\w*", re.IGNORECASE),
+        "non-canonical character name 'Далтон' found (use 'Дальтон')",
+    ),
+    (
+        re.compile(
+            r"(?:\bДива\s+Блоха\b|(?:^|\n|\{WAIT_KEY\}|\{PAGE\}|\{GLYPH:40[78]\})Блоха:|\bБюстье\s+Блохи\b)",
+            re.IGNORECASE,
+        ),
+        "non-canonical character name/term for Flea found (use 'Фли')",
+    ),
+    (
+        re.compile(r"\bГуарди\w*", re.IGNORECASE),
+        "non-canonical kingdom/location name 'Гуардия' found (use 'Гардия')",
+    ),
+    (
+        re.compile(r"\bБельтазар\w*", re.IGNORECASE),
+        "non-canonical character name 'Бельтазар' found (use 'Бальтазар')",
+    ),
+    (
+        re.compile(r"\bМасамуне\b", re.IGNORECASE),
+        "non-canonical weapon name 'Масамуне' found (use 'Масамунэ')",
+    ),
+    (
+        re.compile(r"\bКра[йюе]\s+Врем[её]н\b|\bКон(?:ец|ца|цу|цом|це)\s+Времени\b", re.IGNORECASE),
+        "non-canonical End of Time name found (use 'Конец Времён' / 'Конца Времён')",
+    ),
+    (
+        re.compile(r"\bПодводн\w+\s+двор\w*", re.IGNORECASE),
+        "non-canonical location name 'Подводный дворец' found (use 'Океанский дворец')",
+    ),
+    (
+        re.compile(
+            r"\bЛинн\b|\bКолокол[ауе]?\s+Лине\b|\b[Пп]лощад[иью]?\s+Лине\b|\bЛини-сквер\w*",
+            re.IGNORECASE,
+        ),
+        "non-canonical Leene name variant found (use 'Лина' / 'Лины')",
+    ),
+    (
+        re.compile(r"\bГуру\b", re.IGNORECASE),
+        "non-canonical title 'Гуру' found (use 'Мудрец')",
+    ),
+    (
+        re.compile(
+            r"\bВладык[аиеуо]\w*\s+(?:Зла|мистиков|тьмы|демонов)\b|\bВелики[ймях]+\s+Магистр\w*\b|\bТвердын[яиюе]\s+Владыки\b",
+            re.IGNORECASE,
+        ),
+        "non-canonical Fiendlord title/keep found (use 'Повелитель демонов')",
+    ),
+    (
+        re.compile(r"\bДенадор(?:а|у|ом|е|ы|ов)\b", re.IGNORECASE),
+        "declined 'Денадоро' form found (use indeclinable 'Денадоро')",
+    ),
+    (
+        re.compile(r"\bПространственн\w+\s+вихр\w*", re.IGNORECASE),
+        "non-canonical term 'Пространственный вихрь' found (use 'Вихрь измерений')",
+    ),
+    (
+        re.compile(r"\bРадужн\w+\s+панцир\w*", re.IGNORECASE),
+        "non-canonical item name 'Радужный панцирь' found (use 'Радужная раковина')",
+    ),
+    (
+        re.compile(r"\bЗатмени\w+\s+Времени\b", re.IGNORECASE),
+        "non-canonical tech/event name 'Затмение Времени' found (use 'Затмение Времён')",
+    ),
+    (
+        re.compile(r"\bЧёрн\w+\s+Предзнаменован\w*", re.IGNORECASE),
+        "non-canonical location name 'Чёрное Предзнаменование' found (use 'Чёрное Знамение')",
+    ),
+    (
+        re.compile(r"\bГенокупол\w*", re.IGNORECASE),
+        "non-canonical location name 'Генокупол' found (use 'Купол Гено')",
+    ),
+    (
+        re.compile(r"\bАрен\w*\s+Времён\b", re.IGNORECASE),
+        "non-canonical location name 'Арена Времён' found (use 'Арена Веков')",
+    ),
+    (
+        re.compile(r"\bЗнач(?:ок|ка|ку|ком|ке)\s+[Гг]ероя\b", re.IGNORECASE),
+        "non-canonical item name 'Значок Героя' found (use 'Знак героя')",
+    ),
+    (
+        re.compile(r"\bЛогов\w+\s+Тирана\b", re.IGNORECASE),
+        "non-canonical location name 'Логово Тирана' found (use 'Логово Тиранно')",
+    ),
+    (
+        re.compile(r"\bПросветлённ\w*|\bПриземлённ\w*|\bЗемнородн\w*", re.IGNORECASE),
+        "non-canonical Zeal caste name found (use 'Просвещённые' / 'Земные')",
+    ),
 )
+
+CYRILLIC_CHAR_RE: re.Pattern[str] = re.compile(r"[А-Яа-яЁё]")
 
 # 2. Choice tag pairs and regexes
 CHOICE_OPEN_TAGS: re.Pattern[str] = re.compile(r"\{GLYPH:(394|396|398|400)\}")
@@ -94,13 +189,27 @@ PREC_STRIP_REGEX: re.Pattern[str] = re.compile(r"(?:\{TAG:38\}|®|[ \t])+$")
 # 3. Sub-page boundary split pattern
 SUBPAGE_SPLIT: re.Pattern[str] = re.compile(r"\{WAIT_KEY\}|\{PAGE\}|\{GLYPH:407\}|\{GLYPH:408\}")
 
-# 4. Russian feminine past-tense verbs commonly misattributed in MT dialogue
+# 4. Russian gender-specific verb & agreement patterns
 FEMININE_PAST_VERBS: re.Pattern[str] = re.compile(
     r"\b(видела|сказала|пошла|думала|хотела|забыла|слышала|решила|пришла|смогла|знала|нашла|была|ждала|поняла|взяла|отдала|просила|спросила)\b",
     re.IGNORECASE,
 )
 
-# 5. Designated male speech blocks and character names
+MASCULINE_1P_VERBS: re.Pattern[str] = re.compile(
+    r"\bя\s+(?:(?:не|так|очень|уже|тоже|сразу)\s+)?(?:был|видел|сказал|пошёл|думал|хотел|забыл|слышал|решил|пришёл|смог|знал|нашёл|ждал|понял|взял|отдал|просил|спросил)\b",
+    re.IGNORECASE,
+)
+
+AZALA_MASC_AGREEMENT: re.Pattern[str] = re.compile(
+    r"\bАзала\s+(?:очень\s+)?умный\b|\b(?:убежал|сбежал)\s+Азала\b|\bАзала\s+(?:убежал|сбежал)\b|Азала:[^.!?\n]*\bЗа\s+дурака\b",
+    re.IGNORECASE,
+)
+
+FEMALE_SPEAKER_PREFIX: re.Pattern[str] = re.compile(
+    r"^\s*(?:\{(?:MARLE|LUCCA|AYLA)\}|Шала|Лина|Азала|Мама|Мать|Лара|Элейн|Атропос|Фиона|Королева\s+Зил)\s*:"
+)
+
+# 5. Designated male/female speech blocks and character names
 KNOWN_MALE_BLOCKS: set[tuple[str, int]] = {
     ("cmes0.json", 77),
     ("cmes0", 77),
@@ -128,7 +237,7 @@ KNOWN_MALE_SPEAKERS: frozenset[str] = frozenset({
     "Gaspar",
     "Гаспар",
     "Belthasar",
-    "Бельтазар",
+    "Бальтазар",
     "Melchior",
     "Мельхиор",
     "Taban",
@@ -145,6 +254,34 @@ KNOWN_MALE_SPEAKERS: frozenset[str] = frozenset({
     "Фли",
     "Lavos",
     "Лавос",
+})
+
+KNOWN_FEMALE_SPEAKERS: frozenset[str] = frozenset({
+    "Marle",
+    "Марл",
+    "Lucca",
+    "Лукка",
+    "Ayla",
+    "Эйла",
+    "Schala",
+    "Шала",
+    "Leene",
+    "Лина",
+    "Queen Zeal",
+    "Королева Зил",
+    "Azala",
+    "Азала",
+    "Lara",
+    "Лара",
+    "Elaine",
+    "Элейн",
+    "Mother",
+    "Мама",
+    "Мать",
+    "Atropos",
+    "Атропос",
+    "Fiona",
+    "Фиона",
 })
 
 
@@ -195,12 +332,38 @@ def audit_script_entry(
     if not text or not isinstance(text, str):
         return []
 
+    if file_path and Path(file_path).name.startswith("debug_"):
+        return []
+
+    # Resolve preset constraints early so system_charmap entries are skipped
+    entry_id = entry.get("id")
+    effective_preset: TextWindowPreset
+    if file_path:
+        effective_preset = get_constraints_for_entry(
+            str(file_path),
+            entry_id=entry_id if isinstance(entry_id, int) else 0,
+            explicit_preset=preset,
+            entry_dict=entry,
+        )
+    else:
+        preset_key = preset if preset and preset != "auto" else "dialogue"
+        effective_preset = WINDOW_PRESETS.get(preset_key, WINDOW_PRESETS["dialogue"])
+
+    if effective_preset.name == "system_charmap":
+        return []
+
     violations: list[str] = []
 
     # Check 1: Banned translation patterns and MT artifacts
     for pattern, desc in BANNED_PATTERNS:
         if pattern.search(text):
             violations.append(desc)
+
+    # Check 1b: Straight ASCII double quotes in Russian text
+    if '"' in text and CYRILLIC_CHAR_RE.search(text):
+        violations.append(
+            "Straight ASCII double quote '\"' found in Russian text (use typographic «...» guillemets)"
+        )
 
     # Check 2: Choice tag formatting violations
     # 2a. Choice opening tags missing leading newline
@@ -227,20 +390,6 @@ def audit_script_entry(
                 violations.append(
                     f"Choice option {{GLYPH:{open_id}}} contains internal newline: '{inner.strip()}'"
                 )
-
-    # Resolve preset constraints for sub-page line limit checks
-    entry_id = entry.get("id")
-    effective_preset: TextWindowPreset
-    if file_path:
-        effective_preset = get_constraints_for_entry(
-            str(file_path),
-            entry_id=entry_id if isinstance(entry_id, int) else 0,
-            explicit_preset=preset,
-            entry_dict=entry,
-        )
-    else:
-        preset_key = preset if preset and preset != "auto" else "dialogue"
-        effective_preset = WINDOW_PRESETS.get(preset_key, WINDOW_PRESETS["dialogue"])
 
     max_lines = effective_preset.max_lines
 
@@ -278,11 +427,14 @@ def audit_script_entry(
                 f"Sub-page line overflow: Sub-page {idx + 1} has {line_count} lines (max allowed: {subpage_max_lines})"
             )
 
-    # Check 4: NPC Gender Mismatches (feminine past-tense verbs in male speech blocks)
+    # Check 4: NPC Gender Mismatches
     is_male = False
+    is_female = False
     gender_attr = entry.get("gender") or entry.get("speaker_gender")
     if gender_attr:
-        is_male = str(gender_attr).strip().lower() in ("m", "male", "муж", "м")
+        gender_norm = str(gender_attr).strip().lower()
+        is_male = gender_norm in ("m", "male", "муж", "м")
+        is_female = gender_norm in ("f", "female", "жен", "ж")
     else:
         if entry_id is not None and file_path:
             f_name = Path(file_path).name.lower()
@@ -290,8 +442,12 @@ def audit_script_entry(
             if (f_name, entry_id) in KNOWN_MALE_BLOCKS or (f_stem, entry_id) in KNOWN_MALE_BLOCKS:
                 is_male = True
         speaker = entry.get("speaker")
-        if speaker and speaker in KNOWN_MALE_SPEAKERS:
-            is_male = True
+        if isinstance(speaker, str):
+            speaker_clean = speaker.strip()
+            if speaker_clean in KNOWN_MALE_SPEAKERS:
+                is_male = True
+            if speaker_clean in KNOWN_FEMALE_SPEAKERS:
+                is_female = True
 
     if is_male:
         for fm in FEMININE_PAST_VERBS.finditer(text):
@@ -299,6 +455,27 @@ def audit_script_entry(
             violations.append(
                 f"Gender mismatch: Designated male speech block contains feminine verb '{verb}'"
             )
+
+    if is_female:
+        for mm in MASCULINE_1P_VERBS.finditer(text):
+            phrase = mm.group(0)
+            violations.append(
+                f"Gender mismatch: Designated female speech block contains masculine 1st-person verb '{phrase}'"
+            )
+    else:
+        for sp in subpages:
+            if FEMALE_SPEAKER_PREFIX.match(sp):
+                for mm in MASCULINE_1P_VERBS.finditer(sp):
+                    phrase = mm.group(0)
+                    violations.append(
+                        f"Gender mismatch: Female speaker sub-page contains masculine 1st-person verb '{phrase}'"
+                    )
+
+    for am in AZALA_MASC_AGREEMENT.finditer(text):
+        match_text = am.group(0)
+        violations.append(
+            f"Gender mismatch: Masculine grammatical agreement used for female character Azala ('{match_text}')"
+        )
 
     # Check 5: Hanging punctuation starting a line
     for hm in HANGING_PUNCT_START.finditer(text):
@@ -427,6 +604,8 @@ def audit_script_directory(
     files_with_violations = 0
 
     for jf in json_files:
+        if jf.name.startswith("debug_"):
+            continue
         res = audit_script_file(
             file_path=jf,
             glyph_widths=glyph_widths,

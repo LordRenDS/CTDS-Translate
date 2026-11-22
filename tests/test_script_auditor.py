@@ -5,7 +5,14 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import pytest
+
+from scripts import audit_script_translations
 from scripts.audit_script_translations import (
+    AZALA_MASC_AGREEMENT,
+    KNOWN_FEMALE_SPEAKERS,
+    KNOWN_MALE_SPEAKERS,
+    MASCULINE_1P_VERBS,
     audit_script_directory,
     audit_script_entry,
     audit_script_file,
@@ -422,3 +429,238 @@ def test_detects_choice_prompt_line_count_parity() -> None:
         "translation": "Отдохнуть немного?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}",
     }
     assert len(audit_script_entry(entry_no_en)) == 0
+
+
+@pytest.mark.parametrize(
+    "bad_text",
+    [
+        "Пришёл Далтон и отдал приказ.",
+        "На сцене появилась Дива Блоха!",
+        "Блоха: Я самый прекрасный из всех!",
+        "Привет.{WAIT_KEY}Блоха: Не смей перечить!",
+        "Бюстье Блохи даёт защиту от магии.",
+        "В замке Гуардия начался бал.",
+        "Гуардии нужны новые защитники.",
+        "Бельтазар построил Крылья Времени.",
+        "Легендарный меч Масамуне сломан.",
+        "Встретимся На Краю Времён!",
+        "Мы попали в Конец Времени.",
+        "Нас ждёт Подводный дворец.",
+        "Принцесса Линн пропала без вести.",
+        "Звучит Колокол Лине над площадью.",
+        "Увидимся на Площади Лине!",
+        "Вся ярмарка проходит на Лини-сквер.",
+        "Найди старого Гуру на вершине.",
+        "Владыка мистиков готовит заклинание.",
+        "Победим же Владыку Зла!",
+        "Владыка тьмы поднял армию.",
+        "Владыка демонов ждёт в замке.",
+        "Великий Магистр приказал отступить.",
+        "Твердыня Владыки мрачна и пуста.",
+        "Горы Денадора скрыты в облаках.",
+        "Нас затянуло в Пространственный вихрь.",
+        "Мы отыскали Радужный панцирь!",
+        "Техника Затмение Времени готова.",
+        "В небе парит Чёрное Предзнаменование.",
+        "Генокупол кишит роботами.",
+        "Добро пожаловать на Арену Времён!",
+        "Вы получили Значок Героя!",
+        "Впереди раскинулось Логово Тирана.",
+        "Просветлённые живут высоко над облаками.",
+        "Приземлённые мёрзнут на поверхности.",
+        "Земнородные не смеют сюда подниматься.",
+    ],
+)
+def test_detects_non_canonical_glossary_terms(bad_text: str) -> None:
+    """Flags all ratified non-canonical / un-unified glossary terms."""
+    violations = audit_script_entry({"id": 1, "translation": bad_text})
+    assert len(violations) >= 1, f"Expected violation for banned term in: {bad_text!r}"
+
+
+@pytest.mark.parametrize(
+    "good_text",
+    [
+        "Горы Денадоро скрыты в облаках.",
+        "Поклонитесь королеве Лине от моего имени.",
+        "Наш повелитель — владыка {MAGUS}!",
+        "Впереди нас поджидает Владыка големов.",
+        "Мы вошли в Замок Повелителя демонов.",
+        "Старый Мудрец Времени указал нам путь.",
+        "Пришёл Дальтон и отдал приказ.",
+        "Фли: Не смей недооценивать мою красоту!",
+        "Королевство Гардия празднует тысячелетие.",
+        "Бальтазар создал удивительный артефакт.",
+        "Легендарный меч Масамунэ восстановлен.",
+        "Мы добрались до локации Конец Времён.",
+        "Океанский дворец сияет энергией Лавоса.",
+        "Просвещённые воздвигли парящее королевство.",
+        "Земные выживают среди вечной зимы.",
+        "Королевский Кулон светится теплом.",
+        "Вихрь измерений перенёс нас сквозь эпохи.",
+        "Мы доставили Радужную раковину во дворец.",
+        "Тройная техника Затмение Времён готова!",
+        "Чёрное Знамение заслонило солнце.",
+        "Купол Гено охраняется Материнским мозгом.",
+        "Арена Веков принимает сильнейших бойцов.",
+        "Вы получили Знак героя!",
+        "Логово Тиранно таит немало опасностей.",
+        "Принцесса Лина и Колокол Лины на площади Лины.",
+        "Блоха в траве прыгает высоко.",
+    ],
+)
+def test_allows_canonical_glossary_terms_and_exceptions(good_text: str) -> None:
+    """Allows canonical terms and contextually valid exceptions without false positives."""
+    violations = audit_script_entry({"id": 2, "translation": good_text})
+    assert violations == [], f"Unexpected violation for canonical text {good_text!r}: {violations}"
+
+
+def test_detects_straight_ascii_quotes_in_russian_only() -> None:
+    """Flags straight ASCII double quotes in Cyrillic text, but permits English credits."""
+    v_ru = audit_script_entry({"id": 1, "translation": 'Правильный ответ — "Да!"'})
+    assert any("quote" in v.lower() and "«...»" in v for v in v_ru), (
+        f"Expected straight quote violation, got: {v_ru}"
+    )
+
+    # English-only credits with ASCII quotes must pass
+    assert audit_script_entry({"id": 2, "translation": 'David "Ribs" Carrillo'}) == []
+
+    # Russian text with proper guillemets must pass
+    assert audit_script_entry({"id": 3, "translation": "Правильный ответ — «Да!»"}) == []
+
+
+def test_exports_and_speaker_sets() -> None:
+    """Verifies new gender exports and Бальтазар correction in KNOWN_MALE_SPEAKERS."""
+    for symbol in ("KNOWN_FEMALE_SPEAKERS", "MASCULINE_1P_VERBS", "AZALA_MASC_AGREEMENT"):
+        assert symbol in audit_script_translations.__all__
+
+    assert "Бальтазар" in KNOWN_MALE_SPEAKERS
+    assert "Бельтазар" not in KNOWN_MALE_SPEAKERS
+    assert {
+        "Marle",
+        "Марл",
+        "Lucca",
+        "Лукка",
+        "Ayla",
+        "Эйла",
+        "Schala",
+        "Шала",
+        "Leene",
+        "Лина",
+        "Queen Zeal",
+        "Королева Зил",
+        "Azala",
+        "Азала",
+        "Lara",
+        "Лара",
+        "Elaine",
+        "Элейн",
+        "Mother",
+        "Мама",
+        "Мать",
+        "Atropos",
+        "Атропос",
+        "Fiona",
+        "Фиона",
+    } <= KNOWN_FEMALE_SPEAKERS
+    assert MASCULINE_1P_VERBS.search("Я очень хотел узнать правду.")
+    assert AZALA_MASC_AGREEMENT.search("Азала очень умный")
+
+    # Male speaker Бальтазар still triggers feminine verb check
+    v_bel = audit_script_entry({"id": 10, "speaker": "Бальтазар", "translation": "Я видела врата."})
+    assert any("видела" in v.lower() for v in v_bel)
+
+
+def test_detects_female_speaker_masculine_verbs_and_azala_agreement() -> None:
+    """Flags masculine 1st-person past verbs for female speakers/prefixes and masculine Azala agreement."""
+    # 1. Explicit gender="f"
+    v_gender_f = audit_script_entry({"id": 1, "gender": "f", "translation": "Я видел этот свет!"})
+    assert any("я видел" in v.lower() for v in v_gender_f), f"Got: {v_gender_f}"
+    assert audit_script_entry({"id": 2, "gender": "f", "translation": "Я видела этот свет!"}) == []
+
+    # 2. Known female speaker metadata
+    v_speaker = audit_script_entry({"id": 3, "speaker": "Шала", "translation": "Я сразу понял, что случится."})
+    assert any("я сразу понял" in v.lower() for v in v_speaker), f"Got: {v_speaker}"
+    assert audit_script_entry({"id": 4, "speaker": "Шала", "translation": "Я сразу поняла, что случится."}) == []
+
+    # 3. Inline subpage female tag/name prefix without entry-level metadata
+    v_subpage = audit_script_entry(
+        {
+            "id": 5,
+            "translation": "{CRONO}: Мы пришли.{WAIT_KEY}{MARLE}: Я видел всё своими глазами!",
+        }
+    )
+    assert any("я видел" in v.lower() for v in v_subpage), f"Got: {v_subpage}"
+
+    v_subpage_name = audit_script_entry(
+        {
+            "id": 6,
+            "translation": "Королева Зил: Я так ждал этого дня!",
+        }
+    )
+    assert any("я так ждал" in v.lower() for v in v_subpage_name), f"Got: {v_subpage_name}"
+
+    # Valid female forms pass without violation
+    assert (
+        audit_script_entry(
+            {
+                "id": 7,
+                "translation": "{CRONO}: Мы пришли.{WAIT_KEY}{MARLE}: Я видела всё своими глазами!",
+            }
+        )
+        == []
+    )
+    # Neutral/male unmarked subpage with masculine 1st-person verb is allowed
+    assert audit_script_entry({"id": 8, "translation": "{CRONO}: Я видел всё своими глазами!"}) == []
+
+    # 4. Azala masculine agreement flagged regardless of speaker metadata
+    for bad_azala in [
+        "Да! Азала очень умный!",
+        "Куда убежал Азала?",
+        "Азала сбежал в своё логово.",
+        "Азала: Вы меня за дурака держите?",
+    ]:
+        v_azala = audit_script_entry({"id": 9, "translation": bad_azala})
+        assert any("azala" in v.lower() for v in v_azala), f"Expected Azala violation for {bad_azala!r}, got: {v_azala}"
+
+    # Valid feminine forms for Azala pass
+    for good_azala in [
+        "Да! Азала очень умная!",
+        "Куда убежала Азала?",
+        "Азала: Вы меня за дуру держите?",
+    ]:
+        assert audit_script_entry({"id": 10, "translation": good_azala}) == []
+
+
+def test_skips_debug_files_and_system_charmap_entries(tmp_path: Path) -> None:
+    """Skips debug_*.json files and system_charmap entries even with quotes or banned patterns."""
+    # 1. debug_*.json skipped in audit_script_entry, audit_script_file, and audit_script_directory
+    debug_file = tmp_path / "debug_evt.json"
+    debug_data = [{"id": 0, "translation": 'Далтон сказал "Тест" на Краю Времён.'}]
+    debug_file.write_text(json.dumps(debug_data, ensure_ascii=False), encoding="utf-8")
+
+    normal_file = tmp_path / "msg01.json"
+    normal_file.write_text(
+        json.dumps([{"id": 0, "translation": "Чистая строка."}], ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    assert audit_script_entry(debug_data[0], file_path=debug_file) == []
+    debug_file_res = audit_script_file(debug_file)
+    assert debug_file_res["violations_count"] == 0
+    assert debug_file_res["violations"] == []
+
+    dir_res = audit_script_directory(tmp_path)
+    assert dir_res["total_files"] == 1
+    assert dir_res["total_violations"] == 0
+
+    # 2. system_charmap IDs in system.json skipped even with ASCII quotes and Cyrillic
+    for charmap_id in (3, 4, 6):
+        entry_charmap = {"id": charmap_id, "translation": 'АБВГДЕ"!?'}
+        assert audit_script_entry(entry_charmap, file_path="msg/big/system.json") == []
+        assert audit_script_entry(entry_charmap, file_path="msg/small/system.json") == []
+
+    # Non-charmap ID in system.json is still audited for straight ASCII quotes
+    entry_non_charmap = {"id": 9, "translation": 'Получено "Зелье"!'}
+    v_sys = audit_script_entry(entry_non_charmap, file_path="msg/big/system.json")
+    assert any("quote" in v.lower() for v in v_sys), f"Expected quote violation on non-charmap ID, got: {v_sys}"
+
