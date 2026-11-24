@@ -229,3 +229,244 @@ def test_build_ncer_compression_layers(tmp_path):
     decomp2, layers2 = decompress_stream(comp2)
     assert layers2 == 2
     assert decomp2 == uncomp
+
+
+def _make_minimal_ncgr(num_tiles: int = 4) -> bytes:
+    """Builds a minimal valid uncompressed 4bpp NCGR binary for unit tests."""
+    tiles_data = bytes([0x11] * (num_tiles * 32))
+    rahc_size = 32 + len(tiles_data)
+    total_size = 16 + rahc_size
+    header = struct.pack("<4sHHIHH", b"RGCN", 0xFEFF, 0x0101, total_size, 16, 1)
+    rahc = struct.pack(
+        "<4sIHHIIIII",
+        b"RAHC",
+        rahc_size,
+        0xFFFF,
+        0xFFFF,
+        3,  # 4bpp
+        0,
+        0,
+        len(tiles_data),
+        24,
+    )
+    return header + rahc + tiles_data
+
+
+def _parse_ncer_blocks(raw_ncer: bytes) -> tuple[int, list[tuple[int, int, int]], bytes, bytes]:
+    """Extracts (num_cells, cell_entries, oam_pool, labl_payload) from an NCER stream."""
+    decomp, _ = decompress_stream(raw_ncer)
+    cebk_idx = decomp.find(b"KBEC")
+    assert cebk_idx != -1
+    cebk_size = struct.unpack_from("<I", decomp, cebk_idx + 4)[0]
+    num_cells, _, cell_off = struct.unpack_from("<HHI", decomp, cebk_idx + 8)
+    cell_start = cebk_idx + 8 + cell_off
+    entries = [
+        struct.unpack_from("<HHI", decomp, cell_start + i * 8)
+        for i in range(num_cells)
+    ]
+    oam_start = cell_start + num_cells * 8
+    oam_pool = decomp[oam_start : cebk_idx + cebk_size]
+
+    labl_idx = decomp.find(b"LBAL")
+    labl_payload = b""
+    if labl_idx != -1:
+        labl_size = struct.unpack_from("<I", decomp, labl_idx + 4)[0]
+        labl_payload = decomp[labl_idx + 8 : labl_idx + labl_size]
+    return num_cells, entries, oam_pool, labl_payload
+
+
+def test_ncer_preserves_trailing_and_middle_empty_cells(tmp_path):
+    """Regression: 0-OAM cells (especially trailing cells like exicon.NCER cell 80) must survive dump & rebuild."""
+    import json
+
+    ncgr_path = tmp_path / "sample.NCGR"
+    ncer_path = tmp_path / "sample.NCER"
+    ncgr_path.write_bytes(_make_minimal_ncgr(4))
+
+    components = [
+        {"type": "cell", "cell_idx": 0, "cell_attr": 1, "oams": [{"x": 0, "y": 0, "w": 8, "h": 8, "tile": 0}], "label": "Cell0"},
+        {"type": "cell", "cell_idx": 1, "cell_attr": 2, "oams": [{"x": 0, "y": 0, "w": 8, "h": 8, "tile": 1}], "label": "Cell1"},
+        {"type": "cell", "cell_idx": 2, "cell_attr": 3, "oams": [], "label": "EmptyMid"},
+        {"type": "cell", "cell_idx": 3, "cell_attr": 4, "oams": [{"x": 0, "y": 0, "w": 8, "h": 8, "tile": 2}], "label": "Cell3"},
+        {"type": "cell", "cell_idx": 4, "cell_attr": 5, "oams": [], "label": "EmptyTail"},
+    ]
+    build_ncer_file(components, out_ncer_path=ncer_path, mapping_mode=0, compression_layers=0)
+
+    out_png = tmp_path / "sample.png"
+    out_json = tmp_path / "sample.json"
+    meta = dump_ncgr_sprite(ncgr_path, None, out_png, out_json, ncer_path=ncer_path)
+
+    assert meta["num_cells"] == 5
+    cell_map = {c["cell_idx"]: c for c in meta["components"] if c.get("type") == "cell"}
+    assert set(cell_map.keys()) == {0, 1, 2, 3, 4}
+    assert cell_map[2]["oams"] == []
+    assert cell_map[4]["oams"] == []
+    assert meta["labels"] == ["Cell0", "Cell1", "EmptyMid", "Cell3", "EmptyTail"]
+
+    rebuilt_path = tmp_path / "rebuilt.NCER"
+    rebuilt_bytes = rebuild_ncer_from_metadata(out_json, rebuilt_path)
+    num_cells, entries, _, _ = _parse_ncer_blocks(rebuilt_bytes)
+    assert num_cells == 5
+    assert entries[2][0] == 0 and entries[2][1] == 3
+    assert entries[4][0] == 0 and entries[4][1] == 5
+
+    # Legacy metadata JSON missing trailing empty cell and num_cells must still recover num_cells from original NCER
+    legacy_meta = json.loads(out_json.read_text(encoding="utf-8"))
+    legacy_meta.pop("num_cells", None)
+    legacy_meta.pop("labels", None)
+    legacy_meta["components"] = [c for c in legacy_meta["components"] if c.get("oams")]
+    legacy_json = tmp_path / "legacy.json"
+    legacy_json.write_text(json.dumps(legacy_meta), encoding="utf-8")
+
+    legacy_rebuilt_path = tmp_path / "legacy_rebuilt.NCER"
+    legacy_bytes = rebuild_ncer_from_metadata(legacy_json, legacy_rebuilt_path)
+    legacy_num_cells, legacy_entries, _, _ = _parse_ncer_blocks(legacy_bytes)
+    assert legacy_num_cells == 5
+    assert legacy_entries[4][0] == 0
+
+
+def test_ncer_preserves_partial_and_empty_labl(tmp_path):
+    """Regression: LABL chunks with fewer labels than num_cells (or 0 labels) must not corrupt label strings."""
+    ncgr_path = tmp_path / "partial.NCGR"
+    ncgr_path.write_bytes(_make_minimal_ncgr(8))
+
+    # Case 1: 6 cells but only 3 labels (mirrors Common.NCER 12/38 and bticon.NCER 38/39)
+    partial_ncer = tmp_path / "partial.NCER"
+    comps = [
+        {"type": "cell", "cell_idx": i, "oams": [{"x": 0, "y": 0, "w": 8, "h": 8, "tile": i}]}
+        for i in range(6)
+    ]
+    build_ncer_file(
+        comps,
+        out_ncer_path=partial_ncer,
+        mapping_mode=0,
+        compression_layers=0,
+        labels=["Shadow", "Cursor", "Finger0"],
+    )
+
+    out_png = tmp_path / "partial.png"
+    out_json = tmp_path / "partial.json"
+    meta = dump_ncgr_sprite(ncgr_path, None, out_png, out_json, ncer_path=partial_ncer)
+    assert meta["labels"] == ["Shadow", "Cursor", "Finger0"]
+
+    rebuilt_partial = tmp_path / "partial_rebuilt.NCER"
+    rebuilt_bytes = rebuild_ncer_from_metadata(out_json, rebuilt_partial)
+    orig_decomp, _ = decompress_stream(partial_ncer.read_bytes())
+    reb_decomp, _ = decompress_stream(rebuilt_bytes)
+    assert reb_decomp == orig_decomp
+
+    # Case 2: Empty LABL chunk (0 labels for 4 cells)
+    empty_labl_ncer = tmp_path / "empty_labl.NCER"
+    build_ncer_file(
+        comps[:4],
+        out_ncer_path=empty_labl_ncer,
+        mapping_mode=0,
+        compression_layers=0,
+        labels=[],
+    )
+    meta2 = dump_ncgr_sprite(
+        ncgr_path,
+        None,
+        tmp_path / "empty_labl.png",
+        tmp_path / "empty_labl.json",
+        ncer_path=empty_labl_ncer,
+    )
+    assert meta2["labels"] == []
+    rebuilt_empty = rebuild_ncer_from_metadata(tmp_path / "empty_labl.json", tmp_path / "empty_labl_rebuilt.NCER")
+    _, _, _, labl_payload = _parse_ncer_blocks(rebuilt_empty)
+    assert labl_payload == b""
+
+
+def test_ncer_roundtrip_clean_rom_exicon_common_bticon(tmp_path):
+    """Regression against clean retail ROM: exicon (trailing empty cell 80), Common (12/38 labels), bticon (38/39 labels)."""
+    base_rom_path = "rom/Chrono Trigger (Europe) (En,Fr).nds"
+    if not os.path.isfile(base_rom_path):
+        pytest.skip(f"Clean base ROM not found at '{base_rom_path}'")
+
+    import ndspy.rom
+
+    rom = ndspy.rom.NintendoDSRom.fromFile(base_rom_path)
+    cases = [
+        ("menu/obj/exicon", 81, 81, [80]),
+        ("Common/Common", 38, 12, []),
+        ("menu/obj/bticon", 39, 38, []),
+    ]
+
+    for stem, expected_cells, expected_labels, expected_empty_idxs in cases:
+        sub = tmp_path / stem.replace("/", "_")
+        sub.mkdir(parents=True, exist_ok=True)
+        ncgr_p = sub / "sprite.NCGR"
+        ncer_p = sub / "sprite.NCER"
+        nclr_p = sub / "sprite.NCLR"
+        ncgr_p.write_bytes(rom.getFileByName(f"{stem}.NCGR"))
+        ncer_p.write_bytes(rom.getFileByName(f"{stem}.NCER"))
+        nclr_p.write_bytes(rom.getFileByName(f"{stem}.NCLR"))
+
+        out_png = sub / "sprite.png"
+        out_json = sub / "sprite.json"
+        meta = dump_ncgr_sprite(ncgr_p, nclr_p, out_png, out_json, ncer_path=ncer_p)
+        assert meta["num_cells"] == expected_cells
+        assert len(meta["labels"]) == expected_labels
+
+        rebuilt_p = sub / "rebuilt.NCER"
+        rebuilt_bytes = rebuild_ncer_from_metadata(out_json, rebuilt_p)
+
+        orig_ncells, orig_entries, orig_oams, _ = _parse_ncer_blocks(ncer_p.read_bytes())
+        reb_ncells, reb_entries, reb_oams, _ = _parse_ncer_blocks(rebuilt_bytes)
+        assert reb_ncells == orig_ncells == expected_cells
+        assert reb_entries == orig_entries
+        assert reb_oams == orig_oams
+        for idx in expected_empty_idxs:
+            assert reb_entries[idx][0] == 0
+
+        # Re-dump with rebuilt NCER and ensure labels are completely intact (no drift on repeated rebuilds)
+        remeta = dump_ncgr_sprite(ncgr_p, nclr_p, sub / "re.png", sub / "re.json", ncer_path=rebuilt_p)
+        assert remeta["num_cells"] == expected_cells
+        assert remeta["labels"] == meta["labels"]
+
+
+def test_all_translated_sprite_jsons_preserve_rom_cell_count_and_labels(tmp_path):
+    """Whole-workspace guard: every tracked translated sprite JSON must preserve retail ROM num_cells and LABL labels."""
+    import json
+    from pathlib import Path
+
+    base_rom_path = "rom/Chrono Trigger (Europe) (En,Fr).nds"
+    if not os.path.isfile(base_rom_path):
+        pytest.skip(f"Clean base ROM not found at '{base_rom_path}'")
+
+    import ndspy.rom
+    from src.graphics.sprites import _parse_ncer_labels
+
+    rom = ndspy.rom.NintendoDSRom.fromFile(base_rom_path)
+    translated_root = Path("translated image")
+    checked = 0
+
+    for json_path in sorted(translated_root.rglob("*.json")):
+        meta = json.loads(json_path.read_text(encoding="utf-8"))
+        if not meta.get("is_cell_sheet"):
+            continue
+        rel_ncer = json_path.relative_to(translated_root).with_suffix(".NCER").as_posix()
+        orig_raw = rom.getFileByName(rel_ncer)
+        orig_ncells, _, _, orig_labl_payload = _parse_ncer_blocks(orig_raw)
+        orig_labels = _parse_ncer_labels(orig_labl_payload, max(orig_ncells, len(orig_labl_payload) // 4))
+
+        assert meta.get("num_cells") == orig_ncells, (
+            f"{json_path} num_cells={meta.get('num_cells')} != ROM {orig_ncells}"
+        )
+        present_idxs = {c["cell_idx"] for c in meta.get("components", []) if c.get("type") == "cell"}
+        assert present_idxs == set(range(orig_ncells)), (
+            f"{json_path} missing cells: {sorted(set(range(orig_ncells)) - present_idxs)}"
+        )
+
+        rebuilt_p = tmp_path / f"{json_path.stem}.NCER"
+        rebuilt_bytes = rebuild_ncer_from_metadata(json_path, rebuilt_p)
+        reb_ncells, _, _, reb_labl_payload = _parse_ncer_blocks(rebuilt_bytes)
+        reb_labels = _parse_ncer_labels(reb_labl_payload, max(reb_ncells, len(reb_labl_payload) // 4))
+
+        assert reb_ncells == orig_ncells, f"{rel_ncer}: rebuilt {reb_ncells} cells != ROM {orig_ncells}"
+        assert reb_labels == orig_labels, f"{rel_ncer}: rebuilt LABL mismatch"
+        checked += 1
+
+    assert checked >= 6, f"Expected at least 6 translated sprite sheets, found {checked}"
+
+

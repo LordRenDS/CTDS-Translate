@@ -96,6 +96,51 @@ def _is_oam_tile_occluded(oams: list[dict[str, Any]], k: int, tx: int, ty: int) 
     return False
 
 
+def _parse_ncer_labels(labl_payload: bytes, max_count: int) -> list[str]:
+    """Parses NUL-terminated label strings from a Nitro NCER LABL chunk payload.
+
+    In Nitro NCER files, the number of label entries in LABL is not guaranteed
+    to equal ``num_cells`` (it may be fewer, or even 0).
+    """
+    if not labl_payload or len(labl_payload) < 4 or max_count <= 0:
+        return []
+
+    n = 0
+    prev = -1
+    limit = min(max_count, len(labl_payload) // 4)
+    while n < limit:
+        v = struct.unpack_from("<I", labl_payload, n * 4)[0]
+        if n == 0 and v != 0:
+            break
+        if v < prev or (n + 1) * 4 + v >= len(labl_payload):
+            break
+        prev = v
+        n += 1
+
+    while n > 0:
+        str_base = n * 4
+        offsets = [struct.unpack_from("<I", labl_payload, k * 4)[0] for k in range(n)]
+        if offsets[-1] < len(labl_payload) - str_base and all(
+            k == 0 or labl_payload[str_base + offsets[k] - 1] == 0
+            for k in range(1, n)
+        ):
+            break
+        n -= 1
+
+    if n == 0:
+        return []
+
+    str_base = n * 4
+    offsets = [struct.unpack_from("<I", labl_payload, k * 4)[0] for k in range(n)]
+    labels: list[str] = []
+    for off in offsets:
+        end = labl_payload.find(b"\x00", str_base + off)
+        if end == -1:
+            end = len(labl_payload)
+        labels.append(labl_payload[str_base + off : end].decode("latin1", errors="replace"))
+    return labels
+
+
 def dump_ncgr_sprite(
     ncgr_path: Path | str,
     nclr_path: Path | str | None,
@@ -256,22 +301,7 @@ def dump_ncgr_sprite(
                 if labl_idx != -1 and num_cells > 0:
                     labl_size = struct.unpack("<I", ncer_decomp[labl_idx + 4 : labl_idx + 8])[0]
                     labl_payload = ncer_decomp[labl_idx + 8 : labl_idx + labl_size]
-                    if len(labl_payload) >= num_cells * 4:
-                        offsets = [
-                            struct.unpack("<I", labl_payload[i * 4 : (i + 1) * 4])[0]
-                            for i in range(num_cells)
-                        ]
-                        str_base = num_cells * 4
-                        for off in offsets:
-                            if str_base + off < len(labl_payload):
-                                end = labl_payload.find(b"\x00", str_base + off)
-                                if end == -1:
-                                    end = len(labl_payload)
-                                labels.append(
-                                    labl_payload[str_base + off : end].decode("latin1", errors="replace")
-                                )
-                            else:
-                                labels.append("")
+                    labels = _parse_ncer_labels(labl_payload, max(num_cells, len(labl_payload) // 4))
 
                 components: list[dict[str, Any]] = []
                 covered_tiles: set[int] = set()
@@ -319,19 +349,27 @@ def dump_ncgr_sprite(
                         min_y = min(o["y"] for o in oams)
                         max_x = max(o["x"] + o["w"] for o in oams)
                         max_y = max(o["y"] + o["h"] for o in oams)
-                        comp_entry: dict[str, Any] = {
-                            "type": "cell",
-                            "cell_idx": i,
-                            "cell_attr": attr,
-                            "min_x": min_x,
-                            "min_y": min_y,
-                            "width": max_x - min_x,
-                            "height": max_y - min_y,
-                            "oams": oams,
-                        }
-                        if i < len(labels):
-                            comp_entry["label"] = labels[i]
-                        components.append(comp_entry)
+                        comp_w = max_x - min_x
+                        comp_h = max_y - min_y
+                    else:
+                        min_x = 0
+                        min_y = 0
+                        comp_w = 0
+                        comp_h = 0
+
+                    comp_entry: dict[str, Any] = {
+                        "type": "cell",
+                        "cell_idx": i,
+                        "cell_attr": attr,
+                        "min_x": min_x,
+                        "min_y": min_y,
+                        "width": comp_w,
+                        "height": comp_h,
+                        "oams": oams,
+                    }
+                    if i < len(labels):
+                        comp_entry["label"] = labels[i]
+                    components.append(comp_entry)
 
                 # Extra component for uncovered tiles so all tiles can be edited
                 uncovered_tiles = sorted([t for t in range(num_tiles) if t not in covered_tiles])
@@ -378,6 +416,10 @@ def dump_ncgr_sprite(
                 for comp in components:
                     cw = comp["width"]
                     ch = comp["height"]
+                    if cw == 0 and ch == 0:
+                        comp["canvas_x"] = 0
+                        comp["canvas_y"] = 0
+                        continue
                     if cur_x + cw + spacing > max_row_width:
                         cur_x = spacing
                         cur_y += row_h + spacing
@@ -474,6 +516,7 @@ def dump_ncgr_sprite(
                     "is_cell_sheet": True,
                     "is_8bpp": is_8bpp,
                     "num_tiles": num_tiles,
+                    "num_cells": num_cells,
                     "sheet_width": sheet_w,
                     "sheet_height": sheet_h,
                     "compression_layers": comp_layers,
@@ -745,6 +788,7 @@ def build_ncer_file(
     mapping_mode: int = 0,
     compression_layers: int = 1,
     labels: list[str] | None = None,
+    num_cells: int | None = None,
 ) -> bytes:
     """Builds an NCER (Nitro Cell Resource) binary file from cell components.
 
@@ -754,6 +798,7 @@ def build_ncer_file(
         mapping_mode: 1D mapping mode (e.g. 0 for 1D 32K, 1 for 64K, 2 for 128K, 3 for 256K).
         compression_layers: Passes of LZ10 compression (0 for uncompressed, 1 for default LZ10).
         labels: Optional list of label strings for cells in the LABL chunk.
+        num_cells: Optional minimum total cell count (preserves trailing 0-OAM cells).
 
     Returns:
         bytes: Serialized (and optionally compressed) NCER binary data.
@@ -784,11 +829,12 @@ def build_ncer_file(
                 "label": None,
             })
 
-    if cells:
-        max_idx = max(c["cell_idx"] for c in cells)
+    max_idx = max((c["cell_idx"] for c in cells), default=-1)
+    target_num_cells = max(max_idx + 1, num_cells or 0)
+    if target_num_cells > 0:
         cell_by_idx = {c["cell_idx"]: c for c in cells}
         ordered_cells = []
-        for i in range(max_idx + 1):
+        for i in range(target_num_cells):
             if i in cell_by_idx:
                 ordered_cells.append(cell_by_idx[i])
             else:
@@ -800,14 +846,14 @@ def build_ncer_file(
                 })
         cells = ordered_cells
 
-    num_cells = len(cells)
+    num_cells_out = len(cells)
 
     # 1. Block 0: CEBK (Cell Bank, magic b'KBEC')
     cebk_payload = bytearray()
     # Payload header (24 bytes):
     # num_cells (uint16), cell_bank_type=0 (uint16), cell_data_offset=24 (uint32),
     # mapping_mode (uint32), vram_offset=0 (uint32), unk1=0 (uint32), unk2=0 (uint32)
-    cebk_payload += struct.pack("<HHIIIII", num_cells, 0, 24, mapping_mode, 0, 0, 0)
+    cebk_payload += struct.pack("<HHIIIII", num_cells_out, 0, 24, mapping_mode, 0, 0, 0)
 
     cell_entries = bytearray()
     oam_pool = bytearray()
@@ -871,12 +917,10 @@ def build_ncer_file(
         if any(c.get("label") for c in cells):
             active_labels = [c.get("label") or f"CellAnime{i}" for i, c in enumerate(cells)]
         else:
-            active_labels = [f"CellAnime{i}" for i in range(num_cells)]
+            active_labels = [f"CellAnime{i}" for i in range(num_cells_out)]
     else:
+        # Preserve caller-supplied labels verbatim (Nitro LABL may contain fewer labels than num_cells, or 0).
         active_labels = list(labels)
-        if len(active_labels) < num_cells:
-            for i in range(len(active_labels), num_cells):
-                active_labels.append(f"CellAnime{i}")
 
     if active_labels:
         str_data = bytearray()
@@ -938,8 +982,9 @@ def rebuild_ncer_from_metadata(
     mapping_mode = meta.get("mapping_mode")
     compression_layers = meta.get("compression_layers", 1)
     labels = meta.get("labels")
+    num_cells = meta.get("num_cells")
 
-    # If mapping_mode, labels, or cell_attrs are missing, attempt fallback inspection of original NCER
+    # If mapping_mode, labels, num_cells, or cell_attrs are missing, attempt fallback inspection of original NCER
     ncer_path = meta.get("ncer_path")
     if ncer_path:
         cand_paths = [
@@ -965,16 +1010,32 @@ def rebuild_ncer_from_metadata(
                     c_data_off = struct.unpack("<I", decomp[cebk_idx + 12 : cebk_idx + 16])[0]
                     if mapping_mode is None:
                         mapping_mode = struct.unpack("<I", decomp[cebk_idx + 16 : cebk_idx + 20])[0]
+                    if num_cells is None:
+                        num_cells = num_c
 
-                    # Read cell_attr for components that lack it
+                    # Read cell_attr for components that lack it and restore missing empty cells
                     c_start = cebk_idx + 8 + c_data_off
+                    present_cell_idxs: set[int] = set()
                     for comp in components:
                         if isinstance(comp, dict) and comp.get("type", "cell") == "cell":
                             c_idx = comp.get("cell_idx", -1)
+                            if c_idx >= 0:
+                                present_cell_idxs.add(c_idx)
                             if 0 <= c_idx < num_c and "cell_attr" not in comp and "attr" not in comp:
                                 off = c_start + c_idx * 8
                                 _, attr, _ = struct.unpack("<HHI", decomp[off : off + 8])
                                 comp["cell_attr"] = attr
+
+                    for c_idx in range(num_c):
+                        if c_idx not in present_cell_idxs:
+                            off = c_start + c_idx * 8
+                            _, attr, _ = struct.unpack("<HHI", decomp[off : off + 8])
+                            components.append({
+                                "type": "cell",
+                                "cell_idx": c_idx,
+                                "cell_attr": attr,
+                                "oams": [],
+                            })
 
                     if labels is None and num_c > 0:
                         labl_idx = decomp.find(b"LBAL")
@@ -983,21 +1044,7 @@ def rebuild_ncer_from_metadata(
                         if labl_idx != -1:
                             l_size = struct.unpack("<I", decomp[labl_idx + 4 : labl_idx + 8])[0]
                             payload = decomp[labl_idx + 8 : labl_idx + l_size]
-                            if len(payload) >= num_c * 4:
-                                offs = [struct.unpack("<I", payload[k * 4 : (k + 1) * 4])[0] for k in range(num_c)]
-                                s_base = num_c * 4
-                                extracted_lbls = []
-                                for o in offs:
-                                    if s_base + o < len(payload):
-                                        end = payload.find(b"\x00", s_base + o)
-                                        if end == -1:
-                                            end = len(payload)
-                                        extracted_lbls.append(
-                                            payload[s_base + o : end].decode("latin1", errors="replace")
-                                        )
-                                    else:
-                                        extracted_lbls.append("")
-                                labels = extracted_lbls
+                            labels = _parse_ncer_labels(payload, max(num_c, len(payload) // 4))
             except Exception:
                 pass
 
@@ -1010,4 +1057,5 @@ def rebuild_ncer_from_metadata(
         mapping_mode=mapping_mode,
         compression_layers=compression_layers,
         labels=labels,
+        num_cells=num_cells,
     )

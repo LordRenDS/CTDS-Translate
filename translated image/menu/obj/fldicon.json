@@ -3,6 +3,7 @@
   "is_cell_sheet": true,
   "is_8bpp": false,
   "num_tiles": 56,
+  "num_cells": 18,
   "sheet_width": 256,
   "sheet_height": 83,
   "compression_layers": 1,
@@ -41,6 +42,27 @@
     "54": "0000000000770700771171007171170771111107777177077171000077770000"
   },
   "padding_byte": 204,
+  "mapping_mode": 2,
+  "labels": [
+    "CellAnime0",
+    "CellAnime11",
+    "CellAnime01",
+    "CellAnime1",
+    "CellAnime02",
+    "CellAnime19",
+    "CellAnime03",
+    "CellAnime110",
+    "CellAnime36",
+    "CellAnime37",
+    "CellAnime2",
+    "CellAnime3",
+    "CellAnime4",
+    "CellAnime5",
+    "CellAnime6",
+    "CellAnime7",
+    "CellAnime8",
+    "CellAnime9"
+  ],
   "components": [
     {
       "type": "cell",
@@ -74,7 +96,9 @@
         }
       ],
       "canvas_x": 8,
-      "canvas_y": 8
+      "canvas_y": 8,
+      "cell_attr": 10,
+      "label": "CellAnime0"
     },
     {
       "type": "cell",
@@ -108,7 +132,9 @@
         }
       ],
       "canvas_x": 48,
-      "canvas_y": 8
+      "canvas_y": 8,
+      "cell_attr": 10,
+      "label": "CellAnime11"
     },
     {
       "type": "cell",
@@ -142,7 +168,9 @@
         }
       ],
       "canvas_x": 88,
-      "canvas_y": 8
+      "canvas_y": 8,
+      "cell_attr": 10,
+      "label": "CellAnime01"
     },
     {
       "type": "cell",
@@ -176,7 +204,9 @@
         }
       ],
       "canvas_x": 128,
-      "canvas_y": 8
+      "canvas_y": 8,
+      "cell_attr": 10,
+      "label": "CellAnime1"
     },
     {
       "type": "cell",
@@ -210,7 +240,9 @@
         }
       ],
       "canvas_x": 168,
-      "canvas_y": 8
+      "canvas_y": 8,
+      "cell_attr": 10,
+      "label": "CellAnime02"
     },
     {
       "type": "cell",
@@ -244,7 +276,9 @@
         }
       ],
       "canvas_x": 208,
-      "canvas_y": 8
+      "canvas_y": 8,
+      "cell_attr": 10,
+      "label": "CellAnime19"
     },
     {
       "type": "cell",
@@ -278,7 +312,9 @@
         }
       ],
       "canvas_x": 8,
-      "canvas_y": 33
+      "canvas_y": 33,
+      "cell_attr": 10,
+      "label": "CellAnime03"
     },
     {
       "type": "cell",
@@ -312,7 +348,9 @@
         }
       ],
       "canvas_x": 48,
-      "canvas_y": 33
+      "canvas_y": 33,
+      "cell_attr": 10,
+      "label": "CellAnime110"
     },
     {
       "type": "cell",
@@ -335,7 +373,9 @@
         }
       ],
       "canvas_x": 88,
-      "canvas_y": 33
+      "canvas_y": 33,
+      "cell_attr": 4,
+      "label": "CellAnime36"
     },
     {
       "type": "cell",
@@ -358,7 +398,9 @@
         }
       ],
       "canvas_x": 112,
-      "canvas_y": 33
+      "canvas_y": 33,
+      "cell_attr": 4,
+      "label": "CellAnime37"
     },
     {
       "type": "cell",
@@ -392,7 +434,9 @@
         }
       ],
       "canvas_x": 136,
-      "canvas_y": 33
+      "canvas_y": 33,
+      "cell_attr": 10,
+      "label": "CellAnime2"
     },
     {
       "type": "cell",
@@ -426,7 +470,9 @@
         }
       ],
       "canvas_x": 176,
-      "canvas_y": 33
+      "canvas_y": 33,
+      "cell_attr": 10,
+      "label": "CellAnime3"
     },
     {
       "type": "cell",
@@ -460,7 +506,9 @@
         }
       ],
       "canvas_x": 216,
-      "canvas_y": 33
+      "canvas_y": 33,
+      "cell_attr": 10,
+      "label": "CellAnime4"
     },
     {
       "type": "cell",
@@ -494,7 +542,9 @@
         }
       ],
       "canvas_x": 8,
-      "canvas_y": 58
+      "canvas_y": 58,
+      "cell_attr": 10,
+      "label": "CellAnime5"
     },
     {
       "type": "cell",
@@ -528,7 +578,9 @@
         }
       ],
       "canvas_x": 48,
-      "canvas_y": 58
+      "canvas_y": 58,
+      "cell_attr": 10,
+      "label": "CellAnime6"
     },
     {
       "type": "cell",
@@ -562,7 +614,9 @@
         }
       ],
       "canvas_x": 88,
-      "canvas_y": 58
+      "canvas_y": 58,
+      "cell_attr": 10,
+      "label": "CellAnime7"
     },
     {
       "type": "cell",
@@ -596,7 +650,9 @@
         }
       ],
       "canvas_x": 128,
-      "canvas_y": 58
+      "canvas_y": 58,
+      "cell_attr": 10,
+      "label": "CellAnime8"
     },
     {
       "type": "cell",
@@ -630,7 +686,9 @@
         }
       ],
       "canvas_x": 168,
-      "canvas_y": 58
+      "canvas_y": 58,
+      "cell_attr": 10,
+      "label": "CellAnime9"
     },
     {
       "type": "uncovered",
