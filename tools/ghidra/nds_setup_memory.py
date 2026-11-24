@@ -4,8 +4,8 @@
 Setup Nintendo DS (NDS) ARM9 Memory Map & Hardware I/O Registers.
 
 This Ghidra script maps standard Nintendo DS memory regions (ITCM, DTCM, Hardware I/O, BIOS)
-and sets up descriptive symbols/labels on critical hardware I/O registers (including REG_ROMCTRL
-and REG_EXMEMCNT used in anti-piracy checks).
+and sets up descriptive symbols/labels on critical hardware I/O registers (including REG_ROMCTRL,
+REG_EXMEMCNT, and REG_ROMDATA used in anti-piracy checks).
 
 Compatible with:
 - Ghidra GUI Script Manager (Jython / PyGhidra)
@@ -28,9 +28,9 @@ import sys
 NDS_MEMORY_BLOCKS = [
     ("itcm",     0x01000000, 0x00008000, True, True,  True,  False, "Instruction Tightly-Coupled Memory (32 KB)"),
     ("dtcm",     0x027E0000, 0x00004000, True, True,  False, False, "Data Tightly-Coupled Memory (16 KB)"),
-    ("io_regs",  0x04000000, 0x00010000, True, True,  False, True,  "Hardware I/O Registers (64 KB, volatile)"),
-    ("io_exmem", 0x04100000, 0x00001000, True, True,  False, True,  "Cartridge EXMEM Control Registers (volatile)"),
-    ("bios",     0xFFFF0000, 0x00008000, True, False, True,  False, "ARM9 BIOS ROM (32 KB)"),
+    ("io_regs",    0x04000000, 0x00010000, True, True,  False, True,  "Hardware I/O Registers (64 KB, volatile)"),
+    ("io_romdata", 0x04100000, 0x00001000, True, True,  False, True,  "Gamecard ROM Data & FIFO I/O Registers (volatile)"),
+    ("bios",       0xFFFF0000, 0x00008000, True, False, True,  False, "ARM9 BIOS ROM (32 KB)"),
 ]
 
 # Standard Nintendo DS Hardware I/O Registers:
@@ -75,16 +75,17 @@ NDS_IO_REGISTERS = [
     (0x040001A4, "REG_ROMCTRL",     "Game Cartridge ROM Bus Control (Anti-Piracy Check Target)"),
     (0x040001A8, "REG_ROMCMD",      "Game Cartridge 8-Byte Command Buffer"),
 
-    # Interrupts & System Control
-    (0x04000204, "REG_IME",         "Interrupt Master Enable Register (0=Disable, 1=Enable)"),
-    (0x04000208, "REG_IE",          "Interrupt Enable Register"),
-    (0x04000210, "REG_IF",          "Interrupt Flag / Request Acknowledge"),
+    # External Memory & Interrupt Control
+    (0x04000204, "REG_EXMEMCNT",    "External Memory & Cartridge Bus Timing Control Register"),
+    (0x04000208, "REG_IME",         "Interrupt Master Enable Register (0=Disable, 1=Enable)"),
+    (0x04000210, "REG_IE",          "Interrupt Enable Register"),
+    (0x04000214, "REG_IF",          "Interrupt Flag / Request Acknowledge"),
     (0x04000240, "REG_VRAMCNT",     "VRAM Allocation Control Bank A"),
     (0x04000300, "REG_POSTFLG",     "Post-Boot / Power Status Flag"),
     (0x04000304, "REG_POWCNT1",     "Power Control Main Register"),
 
-    # External Memory Control (Anti-Piracy & Slot-1 Timings)
-    (0x04100010, "REG_EXMEMCNT",    "External Memory & Cartridge Bus Timing Control Register"),
+    # Gamecard Data Register (0x04100000 region)
+    (0x04100010, "REG_ROMDATA",     "Game Cartridge 32-bit Read Data Register"),
 ]
 
 
