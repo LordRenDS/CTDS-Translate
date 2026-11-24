@@ -72,14 +72,20 @@ def test_nds_io_registers():
     assert 0x040001A4 in reg_map
     assert reg_map[0x040001A4] == "REG_ROMCTRL"
 
+    assert 0x04000204 in reg_map
+    assert reg_map[0x04000204] == "REG_EXMEMCNT"
+
     assert 0x04000208 in reg_map
-    assert reg_map[0x04000208] == "REG_IE"
+    assert reg_map[0x04000208] == "REG_IME"
 
     assert 0x04000210 in reg_map
-    assert reg_map[0x04000210] == "REG_IF"
+    assert reg_map[0x04000210] == "REG_IE"
+
+    assert 0x04000214 in reg_map
+    assert reg_map[0x04000214] == "REG_IF"
 
     assert 0x04100010 in reg_map
-    assert reg_map[0x04100010] == "REG_EXMEMCNT"
+    assert reg_map[0x04100010] == "REG_ROMDATA"
 
 
 def test_overlay_entry_dataclass():

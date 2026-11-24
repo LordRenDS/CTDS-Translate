@@ -1,7 +1,7 @@
 # Ghidra NDS Tools (`tools/ghidra`)
 
 ## Overview
-Provides dual-mode (Ghidra Script Manager/Headless/PyGhidra and standalone CLI) Python utilities for Nintendo DS ARM9 reverse engineering. `nds_overlay_manager.py` parses 32-byte `y9.bin` ARM9 overlay tables (from binary files or `.nds` ROMs via `ndspy`), summarizes/exports overlay metadata, and creates Ghidra overlay memory blocks with optional binary loading, decompression, BSS allocation, and `sinit` symbol labeling. `nds_setup_memory.py` maps standard ARM9 hardware memory regions (`itcm`, `dtcm`, `io_regs`, `io_exmem`, `bios`) and labels 31 hardware I/O registers (including cartridge/AP registers `REG_ROMCTRL` and `REG_EXMEMCNT`) inside a Ghidra `Program`.
+Provides dual-mode (Ghidra Script Manager/Headless/PyGhidra and standalone CLI) Python utilities for Nintendo DS ARM9 reverse engineering. `nds_overlay_manager.py` parses 32-byte `y9.bin` ARM9 overlay tables (from binary files or `.nds` ROMs via `ndspy`), summarizes/exports overlay metadata, and creates Ghidra overlay memory blocks with optional binary loading, decompression, BSS allocation, and `sinit` symbol labeling. `nds_setup_memory.py` maps standard ARM9 hardware memory regions (`itcm`, `dtcm`, `io_regs`, `io_romdata`, `bios`) and labels 37 hardware I/O registers (including cartridge/AP registers `REG_ROMCTRL`, `REG_EXMEMCNT`, and `REG_ROMDATA`) inside a Ghidra `Program`.
 
 ## Interface
 - `[nds_overlay_manager.py:OverlayEntry]`: Represents a 32-byte NDS ARM9 `y9.bin` overlay record with properties `is_compressed`, `compressed_size`, and `total_ram_size`, plus `to_dict()` and `__repr__()`.
@@ -13,8 +13,8 @@ Provides dual-mode (Ghidra Script Manager/Headless/PyGhidra and standalone CLI) 
 - `[nds_overlay_manager.py:find_default_y9_path]`: Searches the directory of `program.getExecutablePath()` for `y9.bin`, `arm9_overlay_table.bin`, or `y9_table.bin`.
 - `[nds_overlay_manager.py:run_in_ghidra]`: Ghidra script entry point resolving `currentProgram`, script arguments / default path / `askFile` prompt, and `overlays_dir` to create overlay blocks.
 - `[nds_overlay_manager.py:main]`: Dual-mode entry point delegating to `run_in_ghidra()` when `currentProgram` is defined, or parsing standalone CLI flags (`table`, `--rom`, `--export-json`, `--overlays-dir`).
-- `[nds_setup_memory.py:NDS_MEMORY_BLOCKS]`: Module-level list of 5 ARM9 memory block definitions: `itcm` (`0x01000000`, `0x8000`), `dtcm` (`0x027E0000`, `0x4000`), `io_regs` (`0x04000000`, `0x10000`), `io_exmem` (`0x04100000`, `0x1000`), and `bios` (`0xFFFF0000`, `0x8000`).
-- `[nds_setup_memory.py:NDS_IO_REGISTERS]`: Module-level list of 31 hardware I/O register tuples `(address, symbol_name, description)` including `REG_ROMCTRL` (`0x040001A4`) and `REG_EXMEMCNT` (`0x04100010`).
+- `[nds_setup_memory.py:NDS_MEMORY_BLOCKS]`: Module-level list of 5 ARM9 memory block definitions: `itcm` (`0x01000000`, `0x8000`), `dtcm` (`0x027E0000`, `0x4000`), `io_regs` (`0x04000000`, `0x10000`), `io_romdata` (`0x04100000`, `0x1000`), and `bios` (`0xFFFF0000`, `0x8000`).
+- `[nds_setup_memory.py:NDS_IO_REGISTERS]`: Module-level list of 37 hardware I/O register tuples `(address, symbol_name, description)` including `REG_ROMCTRL` (`0x040001A4`), `REG_EXMEMCNT` (`0x04000204`), `REG_IME` (`0x04000208`), `REG_IE` (`0x04000210`), `REG_IF` (`0x04000214`), and `REG_ROMDATA` (`0x04100010`).
 - `[nds_setup_memory.py:setup_nds_memory]`: Creates `NDS_MEMORY_BLOCKS` and applies `NDS_IO_REGISTERS` symbols/comments on a Ghidra `Program` (defaults to `currentProgram`).
 - `[nds_setup_memory.py:print_standalone_info]`: Prints the ARM9 memory map, I/O register table, and Ghidra usage instructions to stdout.
 
