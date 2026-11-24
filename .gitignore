@@ -1,5 +1,4 @@
-/docs/superpowers/
-/.superpowers/
+# structure
 !/docs/.gitkeep
 /rom/*
 !/rom/.gitkeep
@@ -12,8 +11,14 @@
 /extracted text/*
 !/extracted text/.gitkeep
 !/translated text/.gitkeep
+# tools
+/.zed/
+.agents/plugins/sync.ps1
+# other
 *cache*/
 *.egg-info/
-/.zed/
 /build/
-.agents/plugins/sync.ps1
+.venv/
+# docs
+/docs/superpowers/
+/.superpowers/
