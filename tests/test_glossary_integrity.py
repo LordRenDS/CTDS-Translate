@@ -145,3 +145,25 @@ def test_expanded_canon_glossary_terms():
     assert terms["azala"].get("gender") == "f", (
         f"Expected gender 'f' for Azala, got: {terms['azala'].get('gender')!r}"
     )
+
+
+def test_canonical_monster_glossary_entries():
+    """Verify canonical monster and den terms added to prevent dialogue/bestiary drift."""
+    with open(GLOSSARY_PATH, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    terms = {t["source"].lower(): t for t in data if isinstance(t, dict)}
+
+    expected_monsters = {
+        "mudbeast": "Грязезверь",
+        "mudbeast den": "Логово грязезверей",
+        "krawlie": "Краули",
+        "aecytosaur": "Аэцитозавр",
+    }
+
+    for en_term, ru_expected in expected_monsters.items():
+        assert en_term in terms, f"Missing monster glossary entry: {en_term}"
+        assert terms[en_term]["ru"] == ru_expected, (
+            f"Expected '{ru_expected}' for '{en_term}', got: '{terms[en_term]['ru']}'"
+        )
+

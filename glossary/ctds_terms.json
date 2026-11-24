@@ -1224,5 +1224,33 @@
     "category": "item",
     "gender": "n",
     "notes": "Key food item delivered to the Mayor of Porre or Zenan Bridge"
+  },
+  {
+    "source": "Mudbeast",
+    "ru": "Грязезверь",
+    "category": "general",
+    "gender": "m",
+    "notes": "Enemy inhabiting the Mudbeast Den in 12,000 B.C. Antiquity"
+  },
+  {
+    "source": "Mudbeast Den",
+    "ru": "Логово грязезверей",
+    "category": "location",
+    "gender": "n",
+    "notes": "Cavern beneath the Earthbound village in 12,000 B.C."
+  },
+  {
+    "source": "Krawlie",
+    "ru": "Краули",
+    "category": "character",
+    "gender": "m",
+    "notes": "Boss monster of the 2300 A.D. sewers"
+  },
+  {
+    "source": "Aecytosaur",
+    "ru": "Аэцитозавр",
+    "category": "general",
+    "gender": "m",
+    "notes": "Prehistoric flying reptile enemy"
   }
 ]

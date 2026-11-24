@@ -829,6 +829,43 @@ def get_constraints_for_entry(
                 font_type="big",
                 patterns=(),
             )
+        # 18. Epoch Time Gauge year and era labels (side-by-side on bottom screen)
+        if entry_id == 182:
+            return TextWindowPreset(
+                name="menu_epoch_year_65m",
+                max_width_px=64,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if entry_id == 183:
+            return TextWindowPreset(
+                name="menu_epoch_year_12k",
+                max_width_px=45,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if 184 <= entry_id <= 187:
+            return TextWindowPreset(
+                name="menu_epoch_year_ad",
+                max_width_px=38,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if 188 <= entry_id <= 194:
+            return TextWindowPreset(
+                name="menu_epoch_era",
+                max_width_px=62,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
         return TextWindowPreset(
             name="menu_general",
             max_width_px=120,
@@ -918,6 +955,35 @@ def get_constraints_for_entry(
                     font_type="big",
                     patterns=(),
                 )
+
+    if base_name == "small.json":
+        if entry_id == 27:
+            return TextWindowPreset(
+                name="small_epoch_year_65m",
+                max_width_px=54,
+                max_lines=1,
+                reflow=False,
+                font_type="small",
+                patterns=(),
+            )
+        if entry_id == 28:
+            return TextWindowPreset(
+                name="small_epoch_year_12k",
+                max_width_px=38,
+                max_lines=1,
+                reflow=False,
+                font_type="small",
+                patterns=(),
+            )
+        if 29 <= entry_id <= 32:
+            return TextWindowPreset(
+                name="small_epoch_year_ad",
+                max_width_px=44,
+                max_lines=1,
+                reflow=False,
+                font_type="small",
+                patterns=(),
+            )
 
     if entry_dict is not None and base_preset.name in ("dialogue", "status_tutorial"):
         trans_or_orig = entry_dict.get("translation") or entry_dict.get("original_en") or ""

@@ -12,9 +12,8 @@
 /extracted text/*
 !/extracted text/.gitkeep
 !/translated text/.gitkeep
-__pycache__/
-.pytest_cache/
+*cache*/
 *.egg-info/
 /.zed/
 /build/
-.agents/plugins/*
+.agents/plugins/sync.ps1

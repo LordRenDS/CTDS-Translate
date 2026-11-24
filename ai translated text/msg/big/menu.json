@@ -237,7 +237,7 @@
     "id": 39,
     "original_en": "Prehistory",
     "original_fr": "Préhistoire",
-    "translation": "Доистор. период"
+    "translation": "Доистория"
   },
   {
     "id": 40,
@@ -1095,43 +1095,43 @@
     "id": 182,
     "original_en": "65,000,000 B.C.",
     "original_fr": "An -65 000 000",
-    "translation": "65,000,000 ДО Н.Э."
+    "translation": "-65 000 000 г."
   },
   {
     "id": 183,
     "original_en": "12,000 B.C.",
     "original_fr": "An -12 000",
-    "translation": "12,000 ДО Н.Э."
+    "translation": "-12 000 г."
   },
   {
     "id": 184,
     "original_en": "600 A.D.",
     "original_fr": "An 600",
-    "translation": "600 Н.Э."
+    "translation": "600 г."
   },
   {
     "id": 185,
     "original_en": "1000 A.D.",
     "original_fr": "An 1000",
-    "translation": "1000 Н.Э."
+    "translation": "1000 г."
   },
   {
     "id": 186,
     "original_en": "2300 A.D.",
     "original_fr": "An 2300",
-    "translation": "2300 Н.Э."
+    "translation": "2300 г."
   },
   {
     "id": 187,
     "original_en": "1999 A.D.",
     "original_fr": "An 1999",
-    "translation": "1999 Н.Э."
+    "translation": "1999 г."
   },
   {
     "id": 188,
     "original_en": "Prehistory",
     "original_fr": "Préhistoire",
-    "translation": "Доистор. период"
+    "translation": "Доистория"
   },
   {
     "id": 189,
@@ -1143,7 +1143,7 @@
     "id": 190,
     "original_en": "Middle Ages",
     "original_fr": "Moyen-{TAG:5F}ge",
-    "translation": "Средневековье"
+    "translation": "Средние века"
   },
   {
     "id": 191,

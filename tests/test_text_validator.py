@@ -2711,3 +2711,57 @@ def test_cli_smart_syllable_and_carry_min_gap(tmp_path):
     saved_small = json.loads(sample_file.read_text(encoding="utf-8"))[0]["translation"]
     assert "-" in saved_small
     assert saved_small.startswith(f"{first_word} при")
+
+
+def test_epoch_time_warp_presets_and_widths():
+    """Verify granular Epoch Time Warp width constraints in menu.json and small.json."""
+    # menu.json Epoch dates and era labels
+    assert get_constraints_for_entry("menu.json", 182).name == "menu_epoch_year_65m"
+    assert get_constraints_for_entry("menu.json", 182).max_width_px == 64
+    assert get_constraints_for_entry("menu.json", 183).name == "menu_epoch_year_12k"
+    assert get_constraints_for_entry("menu.json", 183).max_width_px == 45
+    for ad_id in (184, 185, 186, 187):
+        p_ad = get_constraints_for_entry("menu.json", ad_id)
+        assert p_ad.name == "menu_epoch_year_ad"
+        assert p_ad.max_width_px == 38
+    for era_id in range(188, 195):
+        p_era = get_constraints_for_entry("menu.json", era_id)
+        assert p_era.name == "menu_epoch_era"
+        assert p_era.max_width_px == 62
+
+    # small.json Epoch dates
+    assert get_constraints_for_entry("small.json", 27).name == "small_epoch_year_65m"
+    assert get_constraints_for_entry("small.json", 27).max_width_px == 54
+    assert get_constraints_for_entry("small.json", 28).name == "small_epoch_year_12k"
+    assert get_constraints_for_entry("small.json", 28).max_width_px == 38
+    for small_ad_id in (29, 30, 31, 32):
+        p_small_ad = get_constraints_for_entry("small.json", small_ad_id)
+        assert p_small_ad.name == "small_epoch_year_ad"
+        assert p_small_ad.max_width_px == 44
+
+    big_metrics = load_glyph_metrics(
+        "extracted fonts/msg/big/msgcmn.json",
+        "assets/fonts/cyrillic_big.json",
+    )
+    small_metrics = load_glyph_metrics(
+        "extracted fonts/msg/small/msgcmn.json",
+        "assets/fonts/cyrillic_small.json",
+    )
+
+    for path, field in [
+        ("extracted text/msg/big/menu.json", "original_en"),
+        ("ai translated text/msg/big/menu.json", "translation"),
+        ("extracted text/msg/small/small.json", "original_en"),
+        ("ai translated text/msg/small/small.json", "translation"),
+    ]:
+        rep = validate_and_format_file(
+            path,
+            font_widths=big_metrics,
+            small_widths=small_metrics,
+            preset="auto",
+            field=field,
+            dry_run=True,
+        )
+        assert rep["overflows_found"] == 0, f"Overflows in {path} ({field}): {rep['warnings']}"
+        assert len(rep["warnings"]) == 0, f"Warnings in {path} ({field}): {rep['warnings']}"
+

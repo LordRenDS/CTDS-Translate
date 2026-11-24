@@ -825,7 +825,7 @@
     "id": 137,
     "original_en": "Sealed chest:\n   Guardia Castle\n   (Present,\n   Post-upgrade)\nCharm:\n   Rust Tyranno",
     "original_fr": "Coffre scellé :\nCh{TAG:4A}teau de Gardia\n(Présent)\n(après avoir refusé de\nl'ouvrir dans le passé)\nSéduction :\nTyrannosaure noir",
-    "translation": "Запечатанный сундук:\n   Замок Гардии\n   (Настоящее,\n   (После улучшения)\nКража:\n   Ржавый Тиранно"
+    "translation": "Запечатанный сундук:\n   Замок Гардии\n   (Настоящее,\n   После улучшения)\nКража:\n   Ржавый Тиранно"
   },
   {
     "id": 138,
@@ -1113,7 +1113,7 @@
     "id": 185,
     "original_en": "Chest:\n   Lost Sanctum\nCharm:\n   Blue Mudbeast",
     "original_fr": "Coffre :\nSanctuaire oublié\nSéduction :\nTerraphage bleu",
-    "translation": "Сундук:\n   Забытое Святилище\nКража:\n   Синий грязезверь"
+    "translation": "Сундук:\n   Забытое Святилище\nКража:\n   Грязезверь (син.)"
   },
   {
     "id": 186,
@@ -1569,7 +1569,7 @@
     "id": 261,
     "original_en": "Shops:\n   Trann Dome, etc.\nChests:\n   Prison Towers, etc.\nWon:\n   Boundillo, etc.\nCharm:\n   Edible Frog",
     "original_fr": "Magasin :\nDôme de Trann, etc.\nCoffre :\nPrison, etc.\nButin :\nRoulemaboul, etc.\nSéduction :\nGrenouille",
-    "translation": "Магазины:\n   Купол Транн и др.\nСундуки:\n   Тюремные башни и др.\nВыигрыш:\n   Баундилло и др.\nКража:\n   Съедобн. лягушка"
+    "translation": "Магазины:\n   Купол Транн и др.\nСундуки:\n   Тюремные башни и др.\nВыигрыш:\n   Баундилло и др.\nКража:\n   Лягушка"
   },
   {
     "id": 262,
@@ -1887,13 +1887,13 @@
     "id": 314,
     "original_en": "Won:\n   Prehistoric Frog",
     "original_fr": "Butin :\nArchéobatracien",
-    "translation": "Выигрыш:\n   Древняя лягушка"
+    "translation": "Выигрыш:\n   Древн. жаба"
   },
   {
     "id": 315,
     "original_en": "Won:\n   Prehistoric Frog",
     "original_fr": "Butin :\nArchéobatracien",
-    "translation": "Выигрыш:\n   Древняя лягушка"
+    "translation": "Выигрыш:\n   Древн. жаба"
   },
   {
     "id": 316,

@@ -664,3 +664,69 @@ def test_skips_debug_files_and_system_charmap_entries(tmp_path: Path) -> None:
     v_sys = audit_script_entry(entry_non_charmap, file_path="msg/big/system.json")
     assert any("quote" in v.lower() for v in v_sys), f"Expected quote violation on non-charmap ID, got: {v_sys}"
 
+
+def test_detects_monster_inconsistencies_and_snesti_calque() -> None:
+    """Flags non-canonical monster names (грязерои, Кроули, Эцитозавр) and 'снести/сносить' calques."""
+    bad_samples = [
+        ("В логове грязероев очень опасно.", "грязе"),
+        ("Надо доложить Кроули!", "краули"),
+        ("Эцитозавры обитают в древности.", "аэцитозавр"),
+        ("Королеве пришлось молча снести немало боли и горя.", "снести"),
+        ("Я сносил тьму в одиночестве.", "снести"),
+    ]
+    for bad_text, expected_substr in bad_samples:
+        v = audit_script_entry({"id": 1, "translation": bad_text})
+        assert any(expected_substr in msg.lower() for msg in v), (
+            f"Expected {expected_substr!r} violation for {bad_text!r}, got: {v}"
+        )
+
+    clean_samples = [
+        "В логове грязезверей очень опасно.",
+        "Надо доложить Краули!",
+        "Аэцитозавры обитают в доисторическую эпоху.",
+        "Королеве пришлось молча пережить немало боли и горя.",
+        "Я терпел тьму в одиночестве.",
+    ]
+    for clean_text in clean_samples:
+        assert audit_script_entry({"id": 2, "translation": clean_text}) == [], (
+            f"Unexpectedly flagged clean text: {clean_text!r}"
+        )
+
+
+def test_audit_uses_small_widths_for_small_font_presets() -> None:
+    """Uses small_widths instead of big glyph_widths when preset font_type is 'small'."""
+    from src.text.metrics import load_glyph_metrics
+
+    big_widths = load_glyph_metrics("extracted fonts/msg/big/msgcmn.json", "assets/fonts/cyrillic_big.json")
+    small_widths = load_glyph_metrics(
+        "extracted fonts/msg/small/msgcmn.json",
+        "assets/fonts/cyrillic_small.json",
+    )
+    assert small_widths is not None
+
+    # In small font: "-65 000 000 г." is 51px <= 54px and "-12 000 г." is 35px <= 38px
+    # (in big font they would be 59px > 54px and 40px > 38px, triggering a false wrap).
+    for eid, good_text in [(27, "-65 000 000 г."), (28, "-12 000 г.")]:
+        assert (
+            audit_script_entry(
+                {"id": eid, "translation": good_text},
+                file_path="msg/small/small.json",
+                glyph_widths=big_widths,
+                small_widths=small_widths,
+            )
+            == []
+        )
+
+    # An overlong small-font entry ("65,000,000 ДО Н.Э." = 70px > 54px) must still be flagged
+    v_overflow = audit_script_entry(
+        {"id": 27, "translation": "65,000,000 ДО Н.Э."},
+        file_path="msg/small/small.json",
+        glyph_widths=big_widths,
+        small_widths=small_widths,
+    )
+    assert any("overflow" in msg.lower() for msg in v_overflow), (
+        f"Expected sub-page overflow for small.json #27, got: {v_overflow}"
+    )
+
+
+

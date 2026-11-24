@@ -261,13 +261,13 @@
     "id": 43,
     "original_en": "Lookout: Eek! Outsiders!\nBetter report to Krawlie!",
     "original_fr": "Sentinelle : Hi ! Des intrus ! Je dois avertir le\nsieur Rampant immédiatement ! Hi !",
-    "translation": "Дозорный: Ой! Чужаки! Надо доложить Кроули!"
+    "translation": "Дозорный: Ой! Чужаки! Надо доложить Краули!"
   },
   {
     "id": 44,
     "original_en": "Underling: There was a bridge here!\nI saw it! I swear, ribbit!",
     "original_fr": "Acolyte : Il y avait un pont ici, je l'ai vu, co{TAG:4A}{TAG:4A} !\nC'est vrai ! Je le jure, co{TAG:4A}{TAG:4A} !",
-    "translation": "Подручный: Здесь был мост! Я сам его видел!\nЧестное слово, ква!"
+    "translation": "Прислужник: Здесь был мост! Я сам его видел!\nЧестное слово, ква!"
   },
   {
     "id": 45,
@@ -279,7 +279,7 @@
     "id": 46,
     "original_en": "Underling: But it's true, ribbit...",
     "original_fr": "Acolyte : Mais c'est pourtant la vérité, co{TAG:4A}{TAG:4A}...",
-    "translation": "Подручный: Но это правда, ква..."
+    "translation": "Прислужник: Но это правда, ква..."
   },
   {
     "id": 47,
@@ -321,7 +321,7 @@
     "id": 53,
     "original_en": "Krawlie: Waltzing through the sewers like they\nown the place, eh? Must have a death wish.\nWe'll teach 'em a little respect!",
     "original_fr": "Sieur Rampant : Ils sont plutôt téméraires de\ns'aventurer ainsi dans cet égout. Je vais leur\nfaire découvrir la terreur qui y règne !",
-    "translation": "Кроули: Разгуливают по моим коллекторам, словно\nхозяева? Мы с ними живо разберёмся!"
+    "translation": "Краули: Разгуливают по моим коллекторам, словно\nхозяева? Мы с ними живо разберёмся!"
   },
   {
     "id": 54,
@@ -333,13 +333,13 @@
     "id": 55,
     "original_en": "Krawlie: Just let 'em come through here!\nThey'll be chopped liver! Pulverized!\nWon't even know what to call 'em when we're done!",
     "original_fr": "Sieur Rampant : S'ils osent venir jusqu'ici, je les\ndéchiquetterai !",
-    "translation": "Кроули: Пускай только сунутся! Мы их в фарш\nпорубим, га-ха-ха!"
+    "translation": "Краули: Пускай только сунутся! Мы их в фарш\nпорубим, га-ха-ха!"
   },
   {
     "id": 56,
     "original_en": "Krawlie: Gah ha ha ha ha!{WAIT_KEY}\nLookout: Hee hee hee hee hee!{WAIT_KEY}\nKrawlie: Har har har har!{WAIT_KEY}\nLookout: HA HA HA HA HA!{WAIT_KEY}\nKrawlie: HEEEEE HEE HEE HEE!",
     "original_fr": "Sieur Rampant : Mouah, ha, ha, ha !{WAIT_KEY}\nSentinelle : Hi, hi, hi, hi, hi !{WAIT_KEY}\nSieur Rampant : Ho, ho, ho, ho, ho !{WAIT_KEY}\nSentinelle : Hi, hi, hi, hi, hi !{WAIT_KEY}\nSieur Rampant : Hé, hé, hé, hé, hé !",
-    "translation": "Кроули: Га-ха-ха-ха-ха!{WAIT_KEY}Дозорный: Хи-хи-хи-хи-хи!{WAIT_KEY}Кроули: Ха-ха-ха-ха!{WAIT_KEY}Дозорный: ХА-ХА-ХА-ХА-ХА!{WAIT_KEY}Кроули: ХИ-И-И-И ХИ-ХИ-ХИ!"
+    "translation": "Краули: Га-ха-ха-ха-ха!{WAIT_KEY}Дозорный: Хи-хи-хи-хи-хи!{WAIT_KEY}Краули: Ха-ха-ха-ха!{WAIT_KEY}Дозорный: ХА-ХА-ХА-ХА-ХА!{WAIT_KEY}Краули: ХИ-И-И-И ХИ-ХИ-ХИ!"
   },
   {
     "id": 57,
@@ -351,7 +351,7 @@
     "id": 58,
     "original_en": "Krawlie: Hm?",
     "original_fr": "Sieur Rampant : Hein ?",
-    "translation": "Кроули: Хм?"
+    "translation": "Краули: Хм?"
   },
   {
     "id": 59,
@@ -579,7 +579,7 @@
     "id": 96,
     "original_en": "Underling: Looks like you just hafta press this\nswitch, and the bridge'll extend across, ribbit!",
     "original_fr": "Acolyte : Si on appuie sur le bouton, le pont appara¡t,\nco{TAG:4A}{TAG:4A} !",
-    "translation": "Подручный: Похоже, надо просто нажать рубильник,\nи мост опустится, ква!"
+    "translation": "Прислужник: Похоже, надо просто нажать рубильник,\nи мост опустится, ква!"
   },
   {
     "id": 97,
@@ -591,13 +591,13 @@
     "id": 98,
     "original_en": "Underling: Riiiiiibbit!{WAIT_KEY}\nCan't reach it, ribbit!",
     "original_fr": "Acolyte : Co{TAG:4A}{TAG:4A} !{WAIT_KEY}\nJe n'y arrive pas, il est trop haut, co{TAG:4A}{TAG:4A} !",
-    "translation": "Подручный: Ква-а-а-а!{WAIT_KEY}Не достаю, ква!"
+    "translation": "Прислужник: Ква-а-а-а!{WAIT_KEY}Не достаю, ква!"
   },
   {
     "id": 99,
     "original_en": "Boss: And you call yourself a frog, ribbit!",
     "original_fr": "Chef : T'en as autant dans les cuisses que dans la\ncervelle, co{TAG:4A}{TAG:4A} !",
-    "translation": "Подручный: И ты ещё смеешь называть себя\nлягушкой, ква!"
+    "translation": "Главарь: И ты ещё смеешь называть себя\nлягушкой, ква!"
   },
   {
     "id": 100,
@@ -735,7 +735,7 @@
     "id": 122,
     "original_en": "Underling: Get on, ribbit!",
     "original_fr": "Acolyte : Montez {TAG:3C} bord, co{TAG:4A}{TAG:4A} !",
-    "translation": "Подручный: Садись, ква!"
+    "translation": "Прислужник: Садись, ква!"
   },
   {
     "id": 123,
@@ -771,7 +771,7 @@
     "id": 128,
     "original_en": "Underling: Hrmph. How long are we gonna\nkeep taking orders from that loser, ribbit?",
     "original_fr": "Acolyte : Pfft ! Jusqu'{TAG:3C} quand devrons-nous l'écouter,\nco{TAG:4A}{TAG:4A} ?",
-    "translation": "Подручный: Хмф. Долго мы ещё будем плясать под\nдудку этого типа, ква?"
+    "translation": "Прислужник: Хмф. Долго мы ещё будем плясать под\nдудку этого типа, ква?"
   },
   {
     "id": 129,
@@ -783,7 +783,7 @@
     "id": 130,
     "original_en": "Underling: Don't you have any bigger dream\nin life, ribbit?",
     "original_fr": "Acolyte : Dites, chef, quel est votre rêve le plus cher,\nco{TAG:4A}{TAG:4A} ?",
-    "translation": "Подручный: Неужели у тебя нет никакой великой\nмечты в жизни, ква?"
+    "translation": "Прислужник: Неужели у тебя нет никакой великой\nмечты в жизни, ква?"
   },
   {
     "id": 131,
@@ -801,19 +801,19 @@
     "id": 133,
     "original_en": "Underling: All I want is to keep working for\nyou, ribbit.",
     "original_fr": "Acolyte : Mon rêve est de rester votre acolyte, co{TAG:4A}{TAG:4A} !",
-    "translation": "Подручный: Я лишь хочу всегда служить тебе, ква."
+    "translation": "Прислужник: Я лишь хочу всегда служить тебе, ква."
   },
   {
     "id": 134,
     "original_en": "Boss: Sheesh... Go and make me get all\nteary-eyed, why don't you, ribbit?{WAIT_KEY}\nOh, if only Krawlie and that lookout of his\ncould've heard that, ribbit!",
     "original_fr": "Chef : Pfft ! Tu vas me faire pleurer !{WAIT_KEY}\nJe vais le dire au sieur Rampant et {TAG:3C} sa sentinelle,\nco{TAG:4A}{TAG:4A} !",
-    "translation": "Главарь: Ну вот... растрогал меня до слёз, ква!{WAIT_KEY}Слышали бы это Кроули и его дозорный, ква!"
+    "translation": "Главарь: Ну вот... растрогал меня до слёз, ква!{WAIT_KEY}Слышали бы это Краули и его дозорный, ква!"
   },
   {
     "id": 135,
     "original_en": "Underling: Ribbit...ribbit, ribbit!",
     "original_fr": "Acolyte : Co{TAG:4A}{TAG:4A} ! Co{TAG:4A}{TAG:4A} ! Co{TAG:4A}{TAG:4A} !",
-    "translation": "Подручный: Ква... ква-ква!"
+    "translation": "Прислужник: Ква... ква-ква!"
   },
   {
     "id": 136,

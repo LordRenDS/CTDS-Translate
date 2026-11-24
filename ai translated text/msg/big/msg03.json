@@ -117,7 +117,7 @@
     "id": 19,
     "original_en": "The Queen must have borne a great deal of pain\nand sorrow in silence.{WAIT_KEY}\nProgress requires equal sacrifice.\nMuch must have been given to allow\nZeal to attain the glory it now knows.",
     "original_fr": "La reine a s{TAG:63}rement enduré seule un chagrin et une\ndouleur indicibles.{WAIT_KEY}\nLe prix {TAG:3C} payer pour l'acquisition d'un grand pouvoir est\nsouvent très élevé. C'est au sacrifice de la reine que\nnous devons ce que le royaume est devenu aujourd'hui.",
-    "translation": "Королеве, должно быть, пришлось молча снести\nнемало боли и горя.{WAIT_KEY}Прогресс требует соразмерных жертв. Многое\nпришлось отдать, чтобы Зил достиг своего\nнынешнего величия."
+    "translation": "Королеве, должно быть, пришлось молча пережить\nнемало боли и горя.{WAIT_KEY}Прогресс требует соразмерных жертв. Многое\nпришлось отдать, чтобы Зил достиг своего\nнынешнего величия."
   },
   {
     "id": 20,
@@ -1059,7 +1059,7 @@
     "id": 176,
     "original_en": "{MAGUS}: Ungh...\nI won't... I won't be beaten!{WAIT_KEY}\nI endured the darkness alone...for the sole purpose\nof defeating you!",
     "original_fr": "{MAGUS} : Ngaaah... Tu ne me vaincras pas...!{WAIT_KEY}\nJ'ai vécu seul dans les ténèbres afin de t'abattre,\nLavos !",
-    "translation": "{MAGUS}: Унгх... Я не... я не сдамся!{WAIT_KEY}Я сносил тьму в одиночестве лишь ради того,\nчтобы сразить тебя!"
+    "translation": "{MAGUS}: Унгх... Я не... я не сдамся!{WAIT_KEY}Я терпел тьму в одиночестве лишь ради того,\nчтобы сразить тебя!"
   },
   {
     "id": 177,

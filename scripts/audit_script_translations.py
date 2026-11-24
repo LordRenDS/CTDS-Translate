@@ -36,6 +36,7 @@ __all__ = [
     "audit_script_directory",
     "audit_script_entry",
     "audit_script_file",
+    "load_small_glyph_metrics",
     "main",
 ]
 
@@ -167,6 +168,25 @@ BANNED_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
     (
         re.compile(r"\bПросветлённ\w*|\bПриземлённ\w*|\bЗемнородн\w*", re.IGNORECASE),
         "non-canonical Zeal caste name found (use 'Просвещённые' / 'Земные')",
+    ),
+    (
+        re.compile(r"\bгрязеро\w*", re.IGNORECASE),
+        "non-canonical monster name 'грязерои' found (use 'Грязезверь' / 'грязезверей')",
+    ),
+    (
+        re.compile(r"\bКроули\b", re.IGNORECASE),
+        "non-canonical monster name 'Кроули' found (use 'Краули')",
+    ),
+    (
+        re.compile(r"\bЭцитозавр\w*", re.IGNORECASE),
+        "non-canonical monster name 'Эцитозавр' found (use 'Аэцитозавр')",
+    ),
+    (
+        re.compile(
+            r"\b(?:снести|сносил\w*)\s+(?:немало\s+)?(?:бол[иью]|гор[еяю]|тьм[уые]|мук\w*|страдан\w*)",
+            re.IGNORECASE,
+        ),
+        "awkward calque 'снести/сносить' for enduring pain/darkness found (use 'пережить' / 'терпеть')",
     ),
 )
 
@@ -309,12 +329,31 @@ def _is_legitimate_ellipsis(text: str, match: re.Match[str]) -> bool:
     return False
 
 
+def load_small_glyph_metrics(
+    font_json_path: str | Path = "extracted fonts/msg/small/msgcmn.json",
+    cyrillic_json_path: str | Path | None = "assets/fonts/cyrillic_small.json",
+) -> dict[str, int] | None:
+    """Lazily loads small-font glyph widths if available on disk."""
+    if not os.path.isfile(font_json_path):
+        return None
+    try:
+        cyr_opt = (
+            cyrillic_json_path
+            if cyrillic_json_path and os.path.isfile(cyrillic_json_path)
+            else None
+        )
+        return load_glyph_metrics(font_json_path, cyr_opt)
+    except Exception:
+        return None
+
+
 def audit_script_entry(
     entry: dict[str, Any],
     file_path: str | Path = "",
     glyph_widths: dict[str, int] | None = None,
     preset: str | None = None,
     field: str = "translation",
+    small_widths: dict[str, int] | None = None,
 ) -> list[str]:
     """Audits a single translation entry for static QA violations.
 
@@ -324,6 +363,7 @@ def audit_script_entry(
         glyph_widths: Optional character width table for pixel wrap simulation.
         preset: Optional explicit window preset override (default "auto").
         field: Name of string field to validate (default "translation").
+        small_widths: Optional character width table for small-font presets.
 
     Returns:
         List of human-readable violation descriptions.
@@ -394,19 +434,24 @@ def audit_script_entry(
     max_lines = effective_preset.max_lines
 
     # Check 3: Sub-page line overflows between {WAIT_KEY} / {PAGE}
+    active_widths = (
+        small_widths
+        if (effective_preset.font_type == "small" and small_widths is not None)
+        else glyph_widths
+    )
     subpages = SUBPAGE_SPLIT.split(text)
     for idx, sp in enumerate(subpages):
         sp_clean = sp.strip("\r\n")
         if not sp_clean.strip():
             continue
         raw_lines = sp_clean.split("\n")
-        if glyph_widths:
+        if active_widths:
             wrapped_count = 0
             for rl in raw_lines:
                 if rl.strip():
                     wl = wrap_line_to_width(
                         rl,
-                        glyph_widths,
+                        active_widths,
                         max_width_px=effective_preset.max_width_px,
                     )
                     wrapped_count += max(1, len(wl))
@@ -523,6 +568,7 @@ def audit_script_file(
     glyph_widths: dict[str, int] | None = None,
     preset: str | None = None,
     field: str = "translation",
+    small_widths: dict[str, int] | None = None,
 ) -> dict[str, Any]:
     """Audits all entries in a single translation JSON file.
 
@@ -531,6 +577,7 @@ def audit_script_file(
         glyph_widths: Optional character width table.
         preset: Optional window preset override.
         field: JSON string field to validate (default "translation").
+        small_widths: Optional character width table for small-font presets.
 
     Returns:
         Dictionary with keys 'file_path', 'total_entries', 'violations_count', and 'violations'.
@@ -564,6 +611,7 @@ def audit_script_file(
             glyph_widths=glyph_widths,
             preset=preset,
             field=field,
+            small_widths=small_widths,
         )
         for ev in entry_violations:
             file_violations.append(f"[{path_obj.name} #{entry_id}] {ev}")
@@ -582,6 +630,7 @@ def audit_script_directory(
     preset: str | None = None,
     field: str = "translation",
     verbose: bool = False,
+    small_widths: dict[str, int] | None = None,
 ) -> dict[str, Any]:
     """Audits all translation JSON files located within a directory recursively.
 
@@ -591,6 +640,7 @@ def audit_script_directory(
         preset: Optional window preset override.
         field: JSON string field to validate.
         verbose: If True, prints progress details during scanning.
+        small_widths: Optional character width table for small-font presets.
 
     Returns:
         Summary dictionary with aggregated statistics and violation log.
@@ -611,6 +661,7 @@ def audit_script_directory(
             glyph_widths=glyph_widths,
             preset=preset,
             field=field,
+            small_widths=small_widths,
         )
         total_files += 1
         total_entries += res["total_entries"]
@@ -703,6 +754,7 @@ def main(argv: list[str] | None = None) -> int:
             )
         except Exception:
             widths = None
+    small_widths = load_small_glyph_metrics()
 
     if args.file:
         if not os.path.isfile(args.file):
@@ -713,6 +765,7 @@ def main(argv: list[str] | None = None) -> int:
             glyph_widths=widths,
             preset=args.preset,
             field=args.field,
+            small_widths=small_widths,
         )
         print(f"=== Script QA Audit Report: {args.file} ===")
         print(f"Total entries: {res['total_entries']}")
@@ -740,6 +793,7 @@ def main(argv: list[str] | None = None) -> int:
             preset=args.preset,
             field=args.field,
             verbose=args.verbose,
+            small_widths=small_widths,
         )
         total_files += res["total_files"]
         total_entries += res["scanned_entries"]

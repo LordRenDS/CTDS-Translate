@@ -12,6 +12,7 @@ import tempfile
 from scripts.audit_script_translations import (
     audit_script_directory,
     audit_script_file,
+    load_small_glyph_metrics,
 )
 from src.core.exceptions import CtdsError
 from src.font import (
@@ -369,6 +370,7 @@ def cmd_audit_scripts(args: argparse.Namespace) -> int:
             )
         except Exception:
             widths = None
+    small_widths = load_small_glyph_metrics()
 
     if getattr(args, "file", None):
         if not os.path.isfile(args.file):
@@ -379,6 +381,7 @@ def cmd_audit_scripts(args: argparse.Namespace) -> int:
             glyph_widths=widths,
             preset=getattr(args, "preset", "auto"),
             field=getattr(args, "field", "translation"),
+            small_widths=small_widths,
         )
         print(f"=== Script QA Audit Report: {args.file} ===")
         print(f"Total entries: {res['total_entries']}")
@@ -409,6 +412,7 @@ def cmd_audit_scripts(args: argparse.Namespace) -> int:
             preset=getattr(args, "preset", "auto"),
             field=getattr(args, "field", "translation"),
             verbose=getattr(args, "verbose", False),
+            small_widths=small_widths,
         )
         total_files += res["total_files"]
         total_entries += res["scanned_entries"]
