@@ -36,6 +36,7 @@ __all__ = [
     "audit_script_directory",
     "audit_script_entry",
     "audit_script_file",
+    "audit_tech_consistency",
     "load_small_glyph_metrics",
     "main",
 ]
@@ -188,6 +189,38 @@ BANNED_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
         ),
         "awkward calque 'снести/сносить' for enduring pain/darkness found (use 'пережить' / 'терпеть')",
     ),
+    (
+        re.compile(r"\bТьм[аыуе]\s+Вечности\b", re.IGNORECASE),
+        "non-canonical triple tech name 'Тьма Вечности' found (use 'Вечная Тьма')",
+    ),
+    (
+        re.compile(r"\bВихрь-Удар\b", re.IGNORECASE),
+        "non-canonical triple tech name 'Вихрь-Удар' found (use 'Удар Вращением')",
+    ),
+    (
+        re.compile(r"\bОмега\s+Вспышка\b", re.IGNORECASE),
+        "non-canonical triple tech name 'Омега Вспышка' found (use 'Омега-Вспышка')",
+    ),
+    (
+        re.compile(r"\bРасскол\w*", re.IGNORECASE),
+        "typo 'Расскол' found (use 'Раскол')",
+    ),
+    (
+        re.compile(r"\bХвос\s+Динозавра\b", re.IGNORECASE),
+        "typo 'Хвос Динозавра' found (use 'Хвост Динозавра')",
+    ),
+    (
+        re.compile(r"\bЛедянн\w*", re.IGNORECASE),
+        "spelling typo 'Ледянной/Ледянная' found (use 'Ледяной/Ледяная')",
+    ),
+    (
+        re.compile(r"\bДельта-сил\w*", re.IGNORECASE),
+        "non-canonical triple tech name 'Дельта-сила' found (use 'Дельта-Форс')",
+    ),
+    (
+        re.compile(r"\b[ХX]-Удар\b"),
+        "non-canonical dual tech name 'Х-Удар' found (use 'Удар Накрест')",
+    ),
 )
 
 CYRILLIC_CHAR_RE: re.Pattern[str] = re.compile(r"[А-Яа-яЁё]")
@@ -302,6 +335,16 @@ KNOWN_FEMALE_SPEAKERS: frozenset[str] = frozenset({
     "Атропос",
     "Fiona",
     "Фиона",
+})
+
+
+# 5b. Big-font files containing elemental icons (Œ=Fire, œ=Water, ☾=Shadow 0x58, ☀=Light 0x5D)
+ELEMENT_ICON_FILES: frozenset[str] = frozenset({
+    "tec_mes.json",
+    "item_sub.json",
+    "ex_montec.json",
+    "mon_tec.json",
+    "wireless1.json",
 })
 
 
@@ -560,6 +603,35 @@ def audit_script_entry(
                     f"Choice prompt line count mismatch: EN={n_en} lines vs RU={n_ru} lines (causes hardware choice cursor misalignment)"
                 )
 
+        # Check 7: Canonical pendant term parity and tec_mes elemental icon parity
+        if re.search(r"\bpendant\b", orig_en, re.IGNORECASE) and "кулон" not in text.lower():
+            violations.append(
+                "Pendant translated without canonical masculine term 'кулон'"
+            )
+
+        if file_path and Path(file_path).name.lower() in ELEMENT_ICON_FILES:
+            fname = Path(file_path).name
+            for icon in ("Œ", "œ"):
+                if orig_en.count(icon) != text.count(icon):
+                    violations.append(
+                        f"Element icon '{icon}' count mismatch in {fname}: "
+                        f"EN={orig_en.count(icon)} vs RU={text.count(icon)}"
+                    )
+            expected_shadow = orig_en.count("«") + orig_en.count("☾")
+            actual_shadow = text.count("☾")
+            if expected_shadow != actual_shadow:
+                violations.append(
+                    f"Element icon '☾' (Shadow 0x58) count mismatch in {fname}: "
+                    f"EN={expected_shadow} vs RU={actual_shadow}"
+                )
+            expected_light = orig_en.count("»") + orig_en.count("☀")
+            actual_light = text.count("☀")
+            if expected_light != actual_light:
+                violations.append(
+                    f"Element icon '☀' (Light 0x5D) count mismatch in {fname}: "
+                    f"EN={expected_light} vs RU={actual_light}"
+                )
+
     return violations
 
 
@@ -600,6 +672,7 @@ def audit_script_file(
 
     file_violations: list[str] = []
     total_entries = len(entries)
+    pendant_context_ttl = 0
 
     for i, entry in enumerate(entries):
         if not isinstance(entry, dict):
@@ -616,12 +689,205 @@ def audit_script_file(
         for ev in entry_violations:
             file_violations.append(f"[{path_obj.name} #{entry_id}] {ev}")
 
+        # Check adjacent-context anaphora gender mismatch after 'pendant' -> 'кулон'
+        en_text = entry.get("original_en")
+        ru_text = entry.get(field)
+        if isinstance(en_text, str) and isinstance(ru_text, str):
+            if re.search(r"\bpendant\b", en_text, re.IGNORECASE) and "кулон" in ru_text.lower():
+                pendant_context_ttl = 6
+            elif pendant_context_ttl > 0:
+                pendant_context_ttl -= 1
+                if (
+                    field != "original_en"
+                    and re.search(r"\bit\b", en_text, re.IGNORECASE)
+                    and not (
+                        re.search(r"\b(?:heirloom|machine|box|shell)\b", en_text, re.IGNORECASE)
+                        or "реликв" in ru_text.lower()
+                    )
+                    and re.search(r"\bОна\s+[а-яё]+(?:ла|лась)\b|\b(?:хранила|лежала)\b", ru_text)
+                ):
+                    file_violations.append(
+                        f"[{path_obj.name} #{entry_id}] Anaphora gender mismatch: "
+                        "feminine pronoun/verb used for masculine 'кулон'"
+                    )
+        elif pendant_context_ttl > 0:
+            pendant_context_ttl -= 1
+
     return {
         "file_path": str(path_obj),
         "total_entries": total_entries,
         "violations_count": len(file_violations),
         "violations": file_violations,
     }
+
+
+def _strip_tech_markers(text: str) -> str:
+    """Strips control tags and decorative tech prefixes for name comparison."""
+    return re.sub(r"\{[^}]+\}|™|é|\*", "", text).strip()
+
+
+def _load_json_entries(path_obj: Path) -> list[dict[str, Any]]:
+    """Loads a JSON translation file as a list of entry dictionaries."""
+    with open(path_obj, encoding="utf-8") as f:
+        data = json.load(f)
+    if isinstance(data, list):
+        return [e for e in data if isinstance(e, dict)]
+    if isinstance(data, dict) and isinstance(data.get("entries"), list):
+        return [e for e in data["entries"] if isinstance(e, dict)]
+    return []
+
+
+def audit_tech_consistency(
+    dir_path: str | Path,
+    field: str = "translation",
+) -> list[str]:
+    """Verifies tech name consistency across tech.json, sfc_tec, items, bestiary, and quiz.
+
+    Args:
+        dir_path: Root translation directory (expected to contain msg/big/tech.json).
+        field: JSON field containing translated text (default "translation").
+
+    Returns:
+        List of cross-file tech consistency violation strings.
+    """
+    root_path = Path(dir_path)
+    tech_path = root_path / "msg" / "big" / "tech.json"
+    if not tech_path.is_file():
+        return []
+
+    violations: list[str] = []
+    tech_entries = _load_json_entries(tech_path)
+    tech_by_id: dict[int, tuple[str, str]] = {}
+    tech_by_en: dict[str, tuple[int, str]] = {}
+    ru_to_en: dict[str, set[str]] = {}
+    ru_display: dict[str, str] = {}
+
+    for idx, entry in enumerate(tech_entries):
+        tid = entry.get("id", idx)
+        if not isinstance(tid, int):
+            continue
+        raw_en = entry.get("original_en") or ""
+        raw_ru = entry.get(field) or ""
+        if not isinstance(raw_en, str) or not isinstance(raw_ru, str):
+            continue
+        clean_en = _strip_tech_markers(raw_en)
+        clean_ru = _strip_tech_markers(raw_ru)
+        if not clean_en or not clean_ru:
+            continue
+        tech_by_id[tid] = (clean_en, clean_ru)
+        tech_by_en[clean_en.lower()] = (tid, clean_ru)
+        ru_key = clean_ru.lower()
+        ru_to_en.setdefault(ru_key, set()).add(clean_en.lower())
+        ru_display.setdefault(ru_key, clean_ru)
+
+    # 1. Duplicate Russian tech names assigned to distinct English tech names
+    for ru_key, en_names in sorted(ru_to_en.items()):
+        if len(en_names) > 1:
+            violations.append(
+                f"[tech.json] Duplicate Russian tech name '{ru_display[ru_key]}' "
+                f"used for distinct English techs: {sorted(en_names)}"
+            )
+
+    def _allowed_ru_variants(canon_ru: str) -> set[str]:
+        variants = {canon_ru.lower()}
+        if canon_ru == "Тёмн. Материя":
+            variants.add("тёмная материя")
+        return variants
+
+    # 2. Parity between msg/big/tech.json and msg/small/sfc_tec.json
+    sfc_path = root_path / "msg" / "small" / "sfc_tec.json"
+    if sfc_path.is_file():
+        for idx, entry in enumerate(_load_json_entries(sfc_path)):
+            tid = entry.get("id", idx)
+            if tid not in tech_by_id:
+                continue
+            sfc_en = _strip_tech_markers(str(entry.get("original_en") or ""))
+            sfc_ru = _strip_tech_markers(str(entry.get(field) or ""))
+            tech_en, tech_ru = tech_by_id[tid]
+            if sfc_en == tech_en and sfc_ru != tech_ru:
+                violations.append(
+                    f"[sfc_tec.json #{tid}] Tech name mismatch with tech.json for '{tech_en}': "
+                    f"'{sfc_ru}' vs '{tech_ru}'"
+                )
+
+    # 3. Gemstone triple-tech item descriptions (item_mes.json & item_sub.json)
+    gemstone_pairs = ((226, 112), (227, 113), (228, 114), (229, 115), (230, 116))
+    for item_rel in ("item_mes.json", "item_sub.json"):
+        item_path = root_path / "msg" / "big" / item_rel
+        if not item_path.is_file():
+            continue
+        by_id = {e.get("id", idx): e for idx, e in enumerate(_load_json_entries(item_path))}
+        for item_id, tech_id in gemstone_pairs:
+            if item_id not in by_id or tech_id not in tech_by_id:
+                continue
+            canon_ru = tech_by_id[tech_id][1]
+            norm_text = " ".join(str(by_id[item_id].get(field) or "").split())
+            if canon_ru.lower() not in norm_text.lower():
+                violations.append(
+                    f"[{item_rel} #{item_id}] Missing canonical triple tech name '{canon_ru}' "
+                    f"(from tech.json #{tech_id})"
+                )
+
+    # 4. Bestiary monster tech lists (ex_montec.json)
+    ex_montec_path = root_path / "msg" / "big" / "ex_montec.json"
+    if ex_montec_path.is_file():
+        for idx, entry in enumerate(_load_json_entries(ex_montec_path)):
+            eid = entry.get("id", idx)
+            en_text = str(entry.get("original_en") or "")
+            ru_text = str(entry.get(field) or "")
+            en_lines = [line.strip() for line in en_text.split("\n")]
+            ru_lines = [line.strip() for line in ru_text.split("\n")]
+            if len(en_lines) != len(ru_lines):
+                continue
+            for el, rl in zip(en_lines, ru_lines):
+                m_en = re.match(r"^-\s*([^/Œœ«»☾☀©]+)", el)
+                m_ru = re.match(r"^-\s*([^/Œœ«»☾☀©]+)", rl)
+                if not (m_en and m_ru):
+                    continue
+                ne = m_en.group(1).strip()
+                nr = m_ru.group(1).strip()
+                if ne.lower() in tech_by_en:
+                    tid, tru = tech_by_en[ne.lower()]
+                    if nr.lower() not in _allowed_ru_variants(tru):
+                        violations.append(
+                            f"[ex_montec.json #{eid}] Tech '{ne}' translated as '{nr}', "
+                            f"expected '{tru}' (from tech.json #{tid})"
+                        )
+
+    # 5. Battle monster tech banners (mon_tec.json)
+    mon_tec_path = root_path / "msg" / "big" / "mon_tec.json"
+    if mon_tec_path.is_file():
+        for idx, entry in enumerate(_load_json_entries(mon_tec_path)):
+            eid = entry.get("id", idx)
+            en_text = str(entry.get("original_en") or "")
+            ru_text = str(entry.get(field) or "")
+            ne = re.split(r"[:/Œœ«»☾☀©]", en_text)[0].strip()
+            nr = re.split(r"[:/Œœ«»☾☀©]", ru_text)[0].strip()
+            if ne and ne.lower() in tech_by_en:
+                tid, tru = tech_by_en[ne.lower()]
+                if nr.lower() not in _allowed_ru_variants(tru):
+                    violations.append(
+                        f"[mon_tec.json #{eid}] Tech '{ne}' translated as '{nr}', "
+                        f"expected '{tru}' (from tech.json #{tid})"
+                    )
+
+    # 6. Choras quiz tech options (ques0.json #53)
+    ques_path = root_path / "msg" / "big" / "ques0.json"
+    if ques_path.is_file():
+        ques_by_id = {e.get("id", idx): e for idx, e in enumerate(_load_json_entries(ques_path))}
+        if 53 in ques_by_id:
+            q53_ru = str(ques_by_id[53].get(field) or "").lower()
+            for en_name in ("electrocute", "flare", "dark matter", "dino tail"):
+                if en_name not in tech_by_en:
+                    continue
+                tid, tru = tech_by_en[en_name]
+                if not any(variant in q53_ru for variant in _allowed_ru_variants(tru)):
+                    violations.append(
+                        f"[ques0.json #53] Quiz option missing canonical tech name '{tru}' "
+                        f"for '{en_name}' (from tech.json #{tid})"
+                    )
+
+    return violations
 
 
 def audit_script_directory(
@@ -672,6 +938,10 @@ def audit_script_directory(
                 print(f"  [FAIL] {jf.name}: {res['violations_count']} violations")
         elif verbose:
             print(f"  [OK]   {jf.name}")
+
+    tech_violations = audit_tech_consistency(root_path, field=field)
+    if tech_violations:
+        all_violations.extend(tech_violations)
 
     return {
         "total_files": total_files,

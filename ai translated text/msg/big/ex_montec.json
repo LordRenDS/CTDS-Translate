@@ -219,7 +219,7 @@
     "id": 36,
     "original_en": " - Strike\n - Wind Slash »\n - Cyclone",
     "original_fr": "- Taillade\n- Rafale cinglante »\n- Cyclone coupant",
-    "translation": " - Удар\n - Ветряной разрез »\n - Циклон"
+    "translation": " - Удар\n - Ветряной разрез ☀\n - Циклон"
   },
   {
     "id": 37,
@@ -243,13 +243,13 @@
     "id": 40,
     "original_en": " - Heal\n - Annihilation Zone «",
     "original_fr": "- Récupération\n- Zone de destruction «",
-    "translation": " - Исцеление\n - Зона погибели «"
+    "translation": " - Исцеление\n - Зона погибели ☾"
   },
   {
     "id": 41,
     "original_en": " - Shuriken\nCombo Counters:\n - Fire Whirl Œ",
     "original_fr": "- Shuriken\nRiposte combo :\n- Cyclone enflammé Œ",
-    "translation": " - Сюрикен\nКомбо-контратаки:\n - Огненный вихрь Œ"
+    "translation": " - Сюрикен\nКомбо-контратаки:\n - Вихрь Огня Œ"
   },
   {
     "id": 42,
@@ -261,7 +261,7 @@
     "id": 43,
     "original_en": " - Flame Œ\nCombo Counters:\n - Fire Whirl Œ",
     "original_fr": "- Flammes Œ\nRiposte combo :\n- Cyclone enflammé Œ",
-    "translation": " - Пламя Œ\nКомбо-контратаки:\n - Огненный вихрь Œ"
+    "translation": " - Пламя Œ\nКомбо-контратаки:\n - Вихрь Огня Œ"
   },
   {
     "id": 44,
@@ -285,7 +285,7 @@
     "id": 47,
     "original_en": " - Wind Slash »\n - Grudge\n - Possess",
     "original_fr": "- Rafale cinglante »\n- Rancune\n- Possession",
-    "translation": " - Ветряной разрез »\n - Злоба\n - Одержимость"
+    "translation": " - Ветряной разрез ☀\n - Злоба\n - Одержимость"
   },
   {
     "id": 48,
@@ -309,13 +309,13 @@
     "id": 51,
     "original_en": " - Blaze Œ\nCounters:\n - Electric Maelstrom »",
     "original_fr": "- Percuter\n- Brasier Œ\nRiposte :\n- Super-décharge »",
-    "translation": " - Пламя Œ\nКонтратаки:\n - Электровихрь »"
+    "translation": " - Пламя Œ\nКонтратаки:\n - Электровихрь ☀"
   },
   {
     "id": 52,
     "original_en": " - Stomp\n - Electric Burst »\nCounters:\n - Electric Maelstrom »",
     "original_fr": "- îcrasement\n- Petite décharge »\nRiposte :\n- Super-décharge »",
-    "translation": " - Топот\n - Электровзрыв »\nКонтратаки:\n - Электровихрь »"
+    "translation": " - Топот\n - Электровзрыв ☀\nКонтратаки:\n - Электровихрь ☀"
   },
   {
     "id": 53,
@@ -369,7 +369,7 @@
     "id": 61,
     "original_en": " - Electric Shock\n - Attack Moving Object «",
     "original_fr": "- Décharge électrique\n- Attaque de cible en\n  mouvement «",
-    "translation": " - Электрошок\n - Атака по движению «"
+    "translation": " - Электрошок\n - Атака по движению ☾"
   },
   {
     "id": 62,
@@ -387,7 +387,7 @@
     "id": 64,
     "original_en": " - Water œ\n - Lightning »",
     "original_fr": "- Eau œ\n- Foudre »",
-    "translation": " - Вода œ\n - Молния »"
+    "translation": " - Вода œ\n - Молния ☀"
   },
   {
     "id": 65,
@@ -399,7 +399,7 @@
     "id": 66,
     "original_en": " - Electric Shock\n - Laser «",
     "original_fr": "- Décharge électrique\n- Laser «",
-    "translation": " - Электрошок\n - Лазер «"
+    "translation": " - Электрошок\n - Лазер ☾"
   },
   {
     "id": 67,
@@ -435,19 +435,19 @@
     "id": 72,
     "original_en": " - Stomp\n - Electric Shock\n - Laser «\n - Laser Spin «",
     "original_fr": "- îcrasement\n- Décharge électrique\n- Laser «\n- Lasers giratoires «",
-    "translation": " - Топот\n - Электрошок\n - Лазер «\n - Лазерный вихрь «"
+    "translation": " - Топот\n - Электрошок\n - Лазер ☾\n - Лазерный вихрь ☾"
   },
   {
     "id": 73,
     "original_en": " - Cure Beam\n - Tackle\n - Dark Beam «",
     "original_fr": "- Rayon guérissant\n- Tacle\n- Rayon mystérieux «",
-    "translation": " - Луч лечения\n - Толчок\n - Тёмный луч «"
+    "translation": " - Лечащий Луч\n - Толчок\n - Тёмный луч ☾"
   },
   {
     "id": 74,
     "original_en": " - Laser «\nCounters:\n - Self-destruct",
     "original_fr": "- Laser «\nRiposte :\n- Auto-destruction",
-    "translation": " - Лазер «\nКонтратаки:\n - Самоуничтожение"
+    "translation": " - Лазер ☾\nКонтратаки:\n - Самоуничтожение"
   },
   {
     "id": 75,
@@ -501,7 +501,7 @@
     "id": 83,
     "original_en": " - Gore\nCounters:\n - Slurp",
     "original_fr": "- Coup de corne\nRiposte :\n- Aspiration de nectar",
-    "translation": " - Бодание\nКонтратаки:\n - Хлюпанье"
+    "translation": " - Бодание\nКонтратаки:\n - Облизывание"
   },
   {
     "id": 84,
@@ -603,7 +603,7 @@
     "id": 100,
     "original_en": " - Annihilation Zone «\nCombos:\n - Beast Toss\nCombo Counters:\n - Muscular Fusion\n",
     "original_fr": "- Zone de destruction «\nCombo :\n- Lancer infernal\nRiposte combo :\n- Fusion musculaire",
-    "translation": " - Зона погибели «\nКомбо:\n - Бросок зверя\nКомбо-контратаки:\n - Слияние мышц\n"
+    "translation": " - Зона погибели ☾\nКомбо:\n - Бросок зверя\nКомбо-контратаки:\n - Слияние мышц\n"
   },
   {
     "id": 101,
@@ -615,31 +615,31 @@
     "id": 102,
     "original_en": " - Lightning »\n - 10,000 Hz / Sleep\nCounters:\n - Electric Maelstrom »\nCombo Counters:\n - Delta Force «",
     "original_fr": "- Foudre »\n- 10 000 Hz / Sommeil\nRiposte :\n- Super-décharge »\nRiposte combo :\n- Zone delta «",
-    "translation": " - Молния »\n - 10 000 Гц / Сон\nКонтратаки:\n - Электровихрь »\nКомбо-контратаки:\n - Дельта-сила «"
+    "translation": " - Молния ☀\n - 10 000 Гц / Сон\nКонтратаки:\n - Электровихрь ☀\nКомбо-контратаки:\n - Дельта-Форс ☾"
   },
   {
     "id": 103,
     "original_en": " - Crimson Rain\nCounters:\n - Firebomb Œ\nCombo Counters:\n - Delta Force «",
     "original_fr": "- Pluie sanglante\nRiposte :\n- Bombardement Œ\nRiposte combo :\n- Zone delta «",
-    "translation": " - Алый дождь\nКонтратаки:\n - Огненная бомба Œ\nКомбо-контратаки:\n - Дельта-сила «"
+    "translation": " - Алый дождь\nКонтратаки:\n - Огненная бомба Œ\nКомбо-контратаки:\n - Дельта-Форс ☾"
   },
   {
     "id": 104,
     "original_en": " - Rain œ\nCounters:\n - Water II œ\nCombo Counters:\n - Delta Force «",
     "original_fr": "- Pluie œ\nRiposte :\n- Eauï œ\nRiposte combo :\n- Zone delta «",
-    "translation": " - Дождь œ\nКонтратаки:\n - Вода II œ\nКомбо-контратаки:\n - Дельта-сила «"
+    "translation": " - Дождь œ\nКонтратаки:\n - Вода II œ\nКомбо-контратаки:\n - Дельта-Форс ☾"
   },
   {
     "id": 105,
     "original_en": " - Staff\nCombo Counters:\n - Twister",
     "original_fr": "- Coup de b{TAG:4A}ton\nRiposte combo :\n- Tornade",
-    "translation": " - Посох\nКомбо-контратаки:\n - Твистер"
+    "translation": " - Посох\nКомбо-контратаки:\n - Смерч"
   },
   {
     "id": 106,
     "original_en": " - Strike\nCombo Counters:\n - X-Strike",
     "original_fr": "- Taillade\nRiposte combo :\n- Taillade croisée",
-    "translation": " - Удар\nКомбо-контратаки:\n - Х-Удар"
+    "translation": " - Удар\nКомбо-контратаки:\n - Удар Накрест"
   },
   {
     "id": 107,
@@ -657,7 +657,7 @@
     "id": 109,
     "original_en": " - Omnilock\n - Laser «\n - Self-destruct",
     "original_fr": "- Oubli total\n- Laser «\n- Auto-destruction",
-    "translation": " - Полный блок\n - Лазер «\n - Самоуничтожение"
+    "translation": " - Полный блок\n - Лазер ☾\n - Самоуничтожение"
   },
   {
     "id": 110,
@@ -669,7 +669,7 @@
     "id": 111,
     "original_en": " - Laser «",
     "original_fr": "- Laser «",
-    "translation": " - Лазер «"
+    "translation": " - Лазер ☾"
   },
   {
     "id": 112,
@@ -681,13 +681,13 @@
     "id": 113,
     "original_en": " - Missiles\n - Dark Beam «\n - Time Stop / Stop\n - MP Buster / Sets MP to 0",
     "original_fr": "- Missile\n- Rayon mystérieux «\n- Stase temporelle / Stop\n- Vol de PM / PM = 0",
-    "translation": " - Ракеты\n - Тёмный луч «\n - Остановка времени / Стоп\n - Похититель ОМ / ОМ до 0"
+    "translation": " - Ракеты\n - Тёмный луч ☾\n - Остановка времени / Стоп\n - Похититель ОМ / ОМ до 0"
   },
   {
     "id": 114,
     "original_en": " - Missiles\n - Laser «\nCombos:\n - Dark Plasma «",
     "original_fr": "- Missile\n- Laser «\nCombo :\n- Plasma obscur «",
-    "translation": " - Ракеты\n - Лазер «\nКомбо:\n - Тёмная плазма «"
+    "translation": " - Ракеты\n - Лазер ☾\nКомбо:\n - Тёмная плазма ☾"
   },
   {
     "id": 115,
@@ -705,7 +705,7 @@
     "id": 117,
     "original_en": " - Tentacle / Absorbs HP\n - Crimson Rain\n - Shining Sphere »",
     "original_fr": "- Tentacule vampirique\n  / Absorption de PV\n- Pluie sanglante\n- Sphère lumineuse »",
-    "translation": " - Щупальце / Поглощ. ОЗ\n - Алый дождь\n - Сияющая сфера »"
+    "translation": " - Щупальце / Поглощ. ОЗ\n - Алый дождь\n - Сияющая сфера ☀"
   },
   {
     "id": 118,
@@ -753,37 +753,37 @@
     "id": 125,
     "original_en": " - Lightning »\n - Fire Œ\n - Ice œ",
     "original_fr": "- Foudre »\n- Feu Œ\n- Glace œ",
-    "translation": " - Молния »\n - Огонь Œ\n - Лёд œ"
+    "translation": " - Молния ☀\n - Огонь Œ\n - Лёд œ"
   },
   {
     "id": 126,
     "original_en": " - Lightning »\n - Fire Œ\n - Ice œ\n - Water œ",
     "original_fr": "- Foudre »\n- Feu Œ\n- Glace œ\n- Eau œ",
-    "translation": " - Молния »\n - Огонь Œ\n - Лёд œ\n - Вода œ"
+    "translation": " - Молния ☀\n - Огонь Œ\n - Лёд œ\n - Вода œ"
   },
   {
     "id": 127,
     "original_en": " - Lightning »\n - Fire Œ\n - Ice œ\n - Water œ",
     "original_fr": "- Foudre »\n- Feu Œ\n- Glace œ\n- Eau œ",
-    "translation": " - Молния »\n - Огонь Œ\n - Лёд œ\n - Вода œ"
+    "translation": " - Молния ☀\n - Огонь Œ\n - Лёд œ\n - Вода œ"
   },
   {
     "id": 128,
     "original_en": " - Lightning »\n - Fire Œ\n - Ice œ\n - Lightning II »\n - Fire II Œ\n - Ice II œ",
     "original_fr": "- Foudre »\n- Feu Œ\n- Glace œ\n- Foudreï »\n- Feuï Œ\n- Glaceï œ",
-    "translation": " - Молния »\n - Огонь Œ\n - Лёд œ\n - Молния II »\n - Огонь II Œ\n - Лёд II œ"
+    "translation": " - Молния ☀\n - Огонь Œ\n - Лёд œ\n - Молния II ☀\n - Огонь II Œ\n - Лёд II œ"
   },
   {
     "id": 129,
     "original_en": " - Lightning II »\n - Fire II Œ\n - Ice II œ\n - Dark Bomb «\n - Chaos Zone / Confuse\n - Instant KO",
     "original_fr": "- Foudreï »\n- Feuï Œ\n- Glaceï œ\n- Bombe obscure «\n- Zone chaotique\n  / Confusion\n- Mort subite",
-    "translation": " - Молния II »\n - Огонь II Œ\n - Лёд II œ\n - Тёмная бомба «\n - Зона хаоса / Смятение\n - Смерть"
+    "translation": " - Молния II ☀\n - Огонь II Œ\n - Лёд II œ\n - Тёмная бомба ☾\n - Зона хаоса / Смятение\n - Смерть"
   },
   {
     "id": 130,
     "original_en": " - Luminaire »\n - Flare Œ\n - Dark Matter «\n - Halation / Sets HP to 1\n - Salt / Restores HP",
     "original_fr": "- Rayonnement »\n- Fission Œ\n- Matière obscure «\n- Halo / PV = 1\n- Sel / Régénération",
-    "translation": " - Люминар »\n - Вспышка Œ\n - Тёмная материя «\n - Гало / ОЗ до 1\n - Соль / Восст. ОЗ"
+    "translation": " - Люминар ☀\n - Вспышка Œ\n - Тёмная материя ☾\n - Гало / ОЗ до 1\n - Соль / Восст. ОЗ"
   },
   {
     "id": 131,
@@ -813,7 +813,7 @@
     "id": 135,
     "original_en": " - Head-butt\n - Dark Flare «\n - Ink / Blind\n - Grudge\nCounters:\n - Entice",
     "original_fr": "- Coup de tête\n- Fission obscure «\n- Encre / Cécité\n- Rancune\nRiposte :\n- Tentation",
-    "translation": " - Удар головой\n - Тёмная вспышка «\n - Чернила / Слепота\n - Злоба\nКонтратаки:\n - Соблазн"
+    "translation": " - Удар головой\n - Тёмная вспышка ☾\n - Чернила / Слепота\n - Злоба\nКонтратаки:\n - Соблазн"
   },
   {
     "id": 136,
@@ -843,7 +843,7 @@
     "id": 140,
     "original_en": " - Punch\n - Thunder II »\n - Somniwave / Sleep\n - Water II œ",
     "original_fr": "- Coup de poing\n- Foudreï »\n- Ondes somnifères\n  / Sommeil\n- Eauï œ",
-    "translation": " - Удар кулаком\n - Гром II »\n - Сомновална / Сон\n - Вода II œ"
+    "translation": " - Удар кулаком\n - Гром II ☀\n - Сомновална / Сон\n - Вода II œ"
   },
   {
     "id": 141,
@@ -861,7 +861,7 @@
     "id": 143,
     "original_en": " - Munch / Halves HP\n - Firebreath Œ\n - Electric Maelstrom »\nCounters:\n - Lock",
     "original_fr": "- Croquer\n  / PV réduits de moitié\n- Souffle de feu Œ\n- Super-décharge »\nRiposte :\n- Oubli",
-    "translation": " - Хруст / ОЗ -50%\n - Огнедыхание Œ\n - Электровихрь »\nКонтратаки:\n - Блок"
+    "translation": " - Хруст / ОЗ -50%\n - Огнедыхание Œ\n - Электровихрь ☀\nКонтратаки:\n - Блок"
   },
   {
     "id": 144,
@@ -879,7 +879,7 @@
     "id": 146,
     "original_en": " - Charge\n - Dark Bomb «\n - Sonic Wave / Sleep",
     "original_fr": "- Charge\n- Bombe obscure «\n- Ondes nocives / Sommeil",
-    "translation": " - Разгон\n - Тёмная бомба «\n - Звуковая волна / Сон"
+    "translation": " - Разгон\n - Тёмная бомба ☾\n - Звуковая волна / Сон"
   },
   {
     "id": 147,
@@ -909,7 +909,7 @@
     "id": 151,
     "original_en": " - Energy Spheres\n - Psychokinesis\n - Dark Flare «\n - Lock",
     "original_fr": "- Sphère d'énergie\n- Psychokinésie\n- Fission obscure «\n- Oubli",
-    "translation": " - Сферы энергии\n - Психокинез\n - Тёмная вспышка «\n - Блок"
+    "translation": " - Сферы энергии\n - Психокинез\n - Тёмная вспышка ☾\n - Блок"
   },
   {
     "id": 152,
@@ -933,7 +933,7 @@
     "id": 155,
     "original_en": " - Dark Beam «\n - Sonic Wave / Sleep\n - Electric Maelstrom »",
     "original_fr": "- Rayon mystérieux «\n- Ondes nocives / Sommeil\n- Super-décharge »",
-    "translation": " - Тёмный луч «\n - Звуковая волна / Сон\n - Электровихрь »"
+    "translation": " - Тёмный луч ☾\n - Звуковая волна / Сон\n - Электровихрь ☀"
   },
   {
     "id": 156,
@@ -945,7 +945,7 @@
     "id": 157,
     "original_en": " - Missiles\n - Dark Beam «\n - Time Stop / Stop\n - Attrition / Halves HP\n - Self-destruct\nCounters:\n - Osmose / Absorbs MP",
     "original_fr": "- Missile\n- Rayon mystérieux «\n- Stase temporelle / Stop\n- Coup dévastateur\n  / PV réduits de moitié\n- Auto-destruction\nRiposte :\n- Succion\n  / Absorption de PM",
-    "translation": " - Ракеты\n - Тёмный луч «\n - Остановка времени / Стоп\n - Истощение / ОЗ -50%\n - Самоуничтожение\nКонтратаки:\n - Осмос / Кража ОМ"
+    "translation": " - Ракеты\n - Тёмный луч ☾\n - Остановка времени / Стоп\n - Истощение / ОЗ -50%\n - Самоуничтожение\nКонтратаки:\n - Осмос / Кража ОМ"
   },
   {
     "id": 158,
@@ -981,19 +981,19 @@
     "id": 163,
     "original_en": " - Missiles\nCounters:\n - Laser «",
     "original_fr": "- Missile\nRiposte :\n- Laser «",
-    "translation": " - Ракеты\nКонтратаки:\n - Лазер «"
+    "translation": " - Ракеты\nКонтратаки:\n - Лазер ☾"
   },
   {
     "id": 164,
     "original_en": " - Revive Pods\nCombos:\n - Amplifier «\nCombo Counters:\n - Amplifier «\n - Delta Attack «",
     "original_fr": "- Régénération du module\nCombo :\n- Amplificateur «\nRipostes combos :\n- Amplificateur «\n- Delta «",
-    "translation": " - Возрожд. коконов\nКомбо:\n - Усилитель «\nКомбо-контратаки:\n - Усилитель «\n - Дельта-атака «"
+    "translation": " - Возрожд. коконов\nКомбо:\n - Усилитель ☾\nКомбо-контратаки:\n - Усилитель ☾\n - Дельта-атака ☾"
   },
   {
     "id": 165,
     "original_en": " - Missiles\n - Laser «\nCombos:\n - Amplifier «\nCombo Counters:\n - Amplifier «\n - Delta Attack «",
     "original_fr": "- Missile\n- Laser «\nCombo :\n- Amplificateur «\nRipostes combos :\n- Amplificateur «\n- Delta «",
-    "translation": " - Ракеты\n - Лазер «\nКомбо:\n - Усилитель «\nКомбо-контратаки:\n - Усилитель «\n - Дельта-атака «"
+    "translation": " - Ракеты\n - Лазер ☾\nКомбо:\n - Усилитель ☾\nКомбо-контратаки:\n - Усилитель ☾\n - Дельта-атака ☾"
   },
   {
     "id": 166,
@@ -1005,7 +1005,7 @@
     "id": 167,
     "original_en": " - Robo Punch\n - Robo Cable Punch\nCounters:\n - Robo Laser «\n - Robo Pitch\n - Robo Explosion",
     "original_fr": "- Coup de poing\n- Poing-obus\nRipostes :\n- Laser «\n- Catapultage\n- Explosion",
-    "translation": " - Удар Робо\n - Кабельный удар Робо\nКонтратаки:\n - Лазер Робо «\n - Бросок Робо\n - Взрыв Робо"
+    "translation": " - Удар Робо\n - Кабельный удар Робо\nКонтратаки:\n - Лазер Робо ☾\n - Бросок Робо\n - Взрыв Робо"
   },
   {
     "id": 168,
@@ -1017,7 +1017,7 @@
     "id": 169,
     "original_en": " - Lightning »",
     "original_fr": "- Foudre »",
-    "translation": " - Молния »"
+    "translation": " - Молния ☀"
   },
   {
     "id": 170,
@@ -1035,25 +1035,25 @@
     "id": 172,
     "original_en": " - Punch\nCombos:\n - Typhoon / Confuse\nCombo Counters:\n - X-Strike",
     "original_fr": "- Coup de poing\nCombo :\n- Typhon fraternel\n  / Confusion\nRiposte combo :\n- Attaque en croix\n  fraternelle",
-    "translation": " - Удар кулаком\nКомбо:\n - Тайфун / Смятение\nКомбо-контратаки:\n - Х-Удар"
+    "translation": " - Удар кулаком\nКомбо:\n - Тайфун / Смятение\nКомбо-контратаки:\n - Удар Накрест"
   },
   {
     "id": 173,
     "original_en": " - Multi-punch\nCombos:\n - Typhoon / Confuse\nCombo Counters:\n - X-Strike",
     "original_fr": "- Volée de coups\nCombo :\n- Typhon fraternel\n  / Confusion\nRiposte combo :\n- Attaque en croix\n  fraternelle",
-    "translation": " - Серия ударов\nКомбо:\n - Тайфун / Смятение\nКомбо-контратаки:\n - Х-Удар"
+    "translation": " - Серия ударов\nКомбо:\n - Тайфун / Смятение\nКомбо-контратаки:\n - Удар Накрест"
   },
   {
     "id": 174,
     "original_en": " - Doublehand Chop\n - Hurricane\n - Vacuum Wave\nCounters:\n - Wind Slash »",
     "original_fr": "- Deux mains\n- Ouragan\n- Onde de vide »\nRiposte :\n- Rafale cinglante »",
-    "translation": " - Двойной удар\n - Ураган\n - Вакуумная волна\nКонтратаки:\n - Ветряной разрез »"
+    "translation": " - Двойной удар\n - Ураган\n - Вакуумная волна\nКонтратаки:\n - Ветряной разрез ☀"
   },
   {
     "id": 175,
     "original_en": " - Charge\n - Earthquake\n - Electric Discharge »",
     "original_fr": "- Charge\n- Tremblement de terre\n- îmission d'énergie\n  électrique »",
-    "translation": " - Разгон\n - Землетрясение\n - Электроразряд »"
+    "translation": " - Разгон\n - Землетрясение\n - Электроразряд ☀"
   },
   {
     "id": 176,
@@ -1077,7 +1077,7 @@
     "id": 179,
     "original_en": " - Strike\n - Wind Slash »\n - Cleave\n - Frenzy\nCounters:\n - Frenzy",
     "original_fr": "- Taillade\n- Rafale cinglante »\n- Coup foudroyant\n- Tempête de lames\nRiposte :\n- Tempête de lames",
-    "translation": " - Удар\n - Ветряной разрез »\n - Раскол\n - Бешенство\nКонтратаки:\n - Бешенство"
+    "translation": " - Удар\n - Ветряной разрез ☀\n - Раскол\n - Безумие\nКонтратаки:\n - Безумие"
   },
   {
     "id": 180,
@@ -1089,13 +1089,13 @@
     "id": 181,
     "original_en": " - Scythe\n - Hell Geyser\n - Dark Matter «\nCounters:\n - Lightning II »\n - Ice II œ\n - Fire II Œ\n - Dark Bomb «",
     "original_fr": "- Coup de faux\n- Geyser infernal\n- Matière obscure «\nRipostes :\n- Foudreï »\n- Glaceï œ\n- Feuï Œ\n- Bombe obscure «",
-    "translation": " - Коса\n - Адский гейзер\n - Тёмная материя «\nКонтратаки:\n - Молния II »\n - Лёд II œ\n - Огонь II Œ\n - Тёмная бомба «"
+    "translation": " - Коса\n - Адский гейзер\n - Тёмная материя ☾\nКонтратаки:\n - Молния II ☀\n - Лёд II œ\n - Огонь II Œ\n - Тёмная бомба ☾"
   },
   {
     "id": 182,
     "original_en": " - Charge\n - Nizbel Charge\n - Electric Discharge »\n - Earthquake\nCounters:\n - Hit\n - Nasal Gas / Poison",
     "original_fr": "- Charge\n- Furie\n- Super-émission d'énergie\n  électrique »\n- Tremblement de terre\nRipostes :\n- Frapper\n- Souffle nasal / Poison",
-    "translation": " - Разгон\n - Разгон Низбеля\n - Электроразряд »\n - Землетрясение\nКонтратаки:\n - Удар\n - Носовой газ / Яд"
+    "translation": " - Разгон\n - Разгон Низбеля\n - Электроразряд ☀\n - Землетрясение\nКонтратаки:\n - Удар\n - Носовой газ / Яд"
   },
   {
     "id": 183,
@@ -1113,7 +1113,7 @@
     "id": 185,
     "original_en": " - Iron Sphere / Halves HP\n - Electrify »\n - Dark Ray «\n - Ice œ\n - Water II œ\n - Flame Œ\n - Fire II Œ\n - Energy Spheres\nCounters:\n - Bluuurp!",
     "original_fr": "- Boulet / PV {GLYPH:134} 2\n- Décharge »\n- Rayon obscur «\n- Glace œ\n- Eauï œ\n- Flammes Œ\n- Feuï Œ\n- Sphère d'énergie\nRiposte :\n- Prouuut !",
-    "translation": " - Железная сфера / ОЗ -50%\n - Электризация »\n - Тёмный луч «\n - Лёд œ\n - Вода II œ\n - Пламя Œ\n - Огонь II Œ\n - Сферы энергии\nКонтратаки:\n - Бульк!"
+    "translation": " - Железная сфера / ОЗ -50%\n - Электризация ☀\n - Тёмный луч ☾\n - Лёд œ\n - Вода II œ\n - Пламя Œ\n - Огонь II Œ\n - Сферы энергии\nКонтратаки:\n - Бульк!"
   },
   {
     "id": 186,
@@ -1143,13 +1143,13 @@
     "id": 190,
     "original_en": " - Water Surge œ\n - Restore Head\nCombos:\n - Doublehand Blaster Œ\n - Dark Plasma «",
     "original_fr": "- Inondation œ\n- Réparation de la tête\nCombos :\n- Duo explosif Œ\n- Plasma obscur «",
-    "translation": " - Водный всплеск œ\n - Починка головы\nКомбо:\n - Двойной бластер Œ\n - Тёмная плазма «"
+    "translation": " - Водный всплеск œ\n - Починка головы\nКомбо:\n - Двойной бластер Œ\n - Тёмная плазма ☾"
   },
   {
     "id": 191,
     "original_en": " - Arm Attack / Halves HP\n - Gaia Magnade Œ\nCombos:\n - Doublehand Blaster Œ\n - Dark Plasma «\n",
     "original_fr": "- Bras offensif / PV réduits\n  de moitié\n- Grenade magma Œ\nCombos :\n- Duo explosif Œ\n- Plasma obscur «",
-    "translation": " - Удар рукой / ОЗ -50%\n - Магнад Гайи Œ\nКомбо:\n - Двойной бластер Œ\n - Тёмная плазма «\n"
+    "translation": " - Удар рукой / ОЗ -50%\n - Магнад Гайи Œ\nКомбо:\n - Двойной бластер Œ\n - Тёмная плазма ☾\n"
   },
   {
     "id": 192,
@@ -1173,13 +1173,13 @@
     "id": 195,
     "original_en": " - Gale Slash\n - Energy Spheres\n - Burst Sphere\nCounters:\n - Iron Sphere / Halves HP\n - Lightning II »\n - Ice II œ\n - Fire II Œ",
     "original_fr": "- Taillade bourrasque\n- Sphère d'énergie\n- Sphère éclatante\nRipostes :\n- Boulet\n  / PV réduits de moitié\n- Foudreï »\n- Glaceï œ\n- Feuï Œ",
-    "translation": " - Шквальный разрез\n - Сферы энергии\n - Взрывная сфера\nКонтратаки:\n - Железная сфера / ОЗ -50%\n - Молния II »\n - Лёд II œ\n - Огонь II Œ"
+    "translation": " - Шквальный разрез\n - Сферы энергии\n - Взрывная сфера\nКонтратаки:\n - Железная сфера / ОЗ -50%\n - Молния II ☀\n - Лёд II œ\n - Огонь II Œ"
   },
   {
     "id": 196,
     "original_en": " - Scythe\n - Fire II Œ\n - Ice II œ\n - Lightning II »\nCounters:\n - Fire II Œ\n - Ice II œ\n - Lightning II »",
     "original_fr": "- Coup de faux\n- Feuï Œ\n- Glaceï œ\n- Foudreï »\nRipostes :\n- Feuï Œ\n- Glaceï œ\n- Foudreï »",
-    "translation": " - Коса\n - Огонь II Œ\n - Лёд II œ\n - Молния II »\nКонтратаки:\n - Огонь II Œ\n - Лёд II œ\n - Молния II »"
+    "translation": " - Коса\n - Огонь II Œ\n - Лёд II œ\n - Молния II ☀\nКонтратаки:\n - Огонь II Œ\n - Лёд II œ\n - Молния II ☀"
   },
   {
     "id": 197,
@@ -1197,7 +1197,7 @@
     "id": 199,
     "original_en": " - Absorb Core Energy\n - Sand Breath / Blind\n - Blanket Bomb Œ\n - Tentacle / Absorbs HP\n - Laser Spin «\n - Dark Flare «",
     "original_fr": "- Absorption de l'énergie\n  du c{TAG:61}ur\n- Souffle de sable / Cécité\n- Tapis de bombes Œ\n- Tentacule vampirique\n  / Absorption de PV\n- Lasers giratoires «\n- Fission obscure «",
-    "translation": " - Энергия ядра\n - Песч. дыхание / Слепота\n - Ковровая бомба Œ\n - Щупальце / Поглощ. ОЗ\n - Лазерный вихрь «\n - Тёмная вспышка «"
+    "translation": " - Энергия ядра\n - Песч. дыхание / Слепота\n - Ковровая бомба Œ\n - Щупальце / Поглощ. ОЗ\n - Лазерный вихрь ☾\n - Тёмная вспышка ☾"
   },
   {
     "id": 200,
@@ -1221,49 +1221,49 @@
     "id": 203,
     "original_en": " - Wind Slash »",
     "original_fr": "- Rafale cinglante »",
-    "translation": " - Ветряной разрез »"
+    "translation": " - Ветряной разрез ☀"
   },
   {
     "id": 204,
     "original_en": " - Heartfire\n - Rainbow Beam © / Blind\n - Rainbow Storm / Poison\nCombos:\n - Delta Force «\nCombo Counters:\n - Evil Impulse Œ\n - Delta Force «\n - Heartfire Sword Œ",
     "original_fr": "- C{TAG:61}ur de feu ©\n- Rayon spectral © / Cécité\n- Tempête irisée / Poison\nCombo :\n- Zone delta «\nRipostes combos :\n- Impulsion démoniaque Œ\n- Zone delta «\n- Sabre de feu © Œ",
-    "translation": " - Жар сердца\n - Радужный луч © / Слепота\n - Радужный шторм / Яд\nКомбо:\n - Дельта-сила «\nКомбо-контратаки:\n - Злой импульс Œ\n - Дельта-сила «\n - Меч жара сердца Œ"
+    "translation": " - Жар сердца\n - Радужный луч © / Слепота\n - Радужный шторм / Яд\nКомбо:\n - Дельта-Форс ☾\nКомбо-контратаки:\n - Злой импульс Œ\n - Дельта-Форс ☾\n - Меч жара сердца Œ"
   },
   {
     "id": 205,
     "original_en": " - Wind Slash »\n - Frenzy\nCombos:\n - Delta Force «\nCombo Counters:\n - Evil Impulse Œ\n - Delta Force «\n - Heartfire Sword Œ",
     "original_fr": "- Rafale cinglante »\n- Tempête de lames\nCombo :\n- Zone delta «\nRipostes combos :\n- Impulsion démoniaque Œ\n- Zone delta «\n- Sabre de feu © Œ",
-    "translation": " - Ветряной разрез »\n - Бешенство\nКомбо:\n - Дельта-сила «\nКомбо-контратаки:\n - Злой импульс Œ\n - Дельта-сила «\n - Меч жара сердца Œ"
+    "translation": " - Ветряной разрез ☀\n - Безумие\nКомбо:\n - Дельта-Форс ☾\nКомбо-контратаки:\n - Злой импульс Œ\n - Дельта-Форс ☾\n - Меч жара сердца Œ"
   },
   {
     "id": 206,
     "original_en": "Combos:\n - Delta Force «\nCombo Counters:\n - Evil Impulse Œ\n - Delta Force «",
     "original_fr": "Combo :\n- Zone delta «\nRipostes combos :\n- Zone delta «\n- Impulsion démoniaque Œ",
-    "translation": "Комбо:\n - Дельта-сила «\nКомбо-контратаки:\n - Злой импульс Œ\n - Дельта-сила «"
+    "translation": "Комбо:\n - Дельта-Форс ☾\nКомбо-контратаки:\n - Злой импульс Œ\n - Дельта-Форс ☾"
   },
   {
     "id": 207,
     "original_en": " - Rocket Punch\n - Cure Beam\n - Robo Tackle / Halves HP\n - Laser Spin «\n - Rapid-fire Fist\n - Proximity Bomb Œ\nCounters:\n - Self-destruct\n - Cricket Chirp / Sleep",
     "original_fr": "- Poing-obus\n- Rayon guérissant\n- Turbo-tacle / PV réduits\n  de moitié\n- Lasers giratoires «\n- Poing mitrailleur\n- Pyrosphère Œ\nRipostes :\n- Auto-destruction\n- Cri-cri / Sommeil",
-    "translation": " - Ракетный кулак\n - Луч лечения\n - Толчок Робо / ОЗ -50%\n - Лазерный вихрь «\n - Пулемётный кулак\n - Мина близости Œ\nКонтратаки:\n - Самоуничтожение\n - Стрекот сверчка / Сон"
+    "translation": " - Ракетный Удар\n - Лечащий Луч\n - Робо-удар / ОЗ -50%\n - Лазерный вихрь ☾\n - Кулак-Пулемёт\n - Пиро-Сфера Œ\nКонтратаки:\n - Самоуничтожение\n - Стрекот сверчка / Сон"
   },
   {
     "id": 208,
     "original_en": " - Dark Beam «\n - Reprogram / Confuse\n - Laser Spin «\n - Memory Reset / Omnilock\n - Upgrade",
     "original_fr": "- Rayon mystérieux «\n- Reprogrammation\n  / Confusion\n- Lasers giratoires «\n- Réinitialisation de la\n  mémoire / Oubli total\n- Mise {TAG:3C} jour",
-    "translation": " - Тёмный луч «\n - Перепрошивка / Смятение\n - Лазерный вихрь «\n - Сброс памяти / Полный блок\n - Улучшение"
+    "translation": " - Тёмный луч ☾\n - Перепрошивка / Смятение\n - Лазерный вихрь ☾\n - Сброс памяти / Полный блок\n - Улучшение"
   },
   {
     "id": 209,
     "original_en": " - Cure Beam",
     "original_fr": "- Rayon guérissant",
-    "translation": " - Луч лечения"
+    "translation": " - Лечащий Луч"
   },
   {
     "id": 210,
     "original_en": " - Dark Beam «\n - Flare Œ\nCounters:\n - Flare Œ\n - Roulette Spin",
     "original_fr": "- Rayon mystérieux «\n- Fission Œ\nRipostes :\n- Fission Œ\n- Mélange",
-    "translation": " - Тёмный луч «\n - Вспышка Œ\nКонтратаки:\n - Вспышка Œ\n - Вращение рулетки"
+    "translation": " - Тёмный луч ☾\n - Вспышка Œ\nКонтратаки:\n - Вспышка Œ\n - Вращение рулетки"
   },
   {
     "id": 211,
@@ -1299,7 +1299,7 @@
     "id": 216,
     "original_en": " - Shining Sphere »\n - Blanket Bomb Œ\n - Mutant Gas / Poison\n - Mutant Gas / Sleep\nCounters:\n - Tentacle / Absorbs MP",
     "original_fr": "- Sphère lumineuse »\n- Tapis de bombes Œ\n- Gaz mutant / Poison\n- Gaz mutant / Sommeil\nRiposte :\n- Tentacule suceur\n  / Absorption de PM",
-    "translation": " - Сияющая сфера »\n - Ковровая бомба Œ\n - Газ мутанта / Яд\n - Газ мутанта / Сон\nКонтратаки:\n - Щупальце / Кража ОМ"
+    "translation": " - Сияющая сфера ☀\n - Ковровая бомба Œ\n - Газ мутанта / Яд\n - Газ мутанта / Сон\nКонтратаки:\n - Щупальце / Кража ОМ"
   },
   {
     "id": 217,
@@ -1323,7 +1323,7 @@
     "id": 220,
     "original_en": " - Water Surge œ\n - Dark Bomb «\n - Annihilation Zone «\n - Lavos Spawn Needle\n{TAG:38}{TAG:70}Barrage",
     "original_fr": "- Inondation œ\n- Bombe obscure «\n- Zone de destruction «\n- Volée d'épines",
-    "translation": " - Водный всплеск œ\n - Тёмная бомба «\n - Зона погибели «\n - Игла Порождения\n{TAG:38}{TAG:70}Шквал"
+    "translation": " - Водный всплеск œ\n - Тёмная бомба ☾\n - Зона погибели ☾\n - Игла Порождения\n{TAG:38}{TAG:70}Шквал"
   },
   {
     "id": 221,
@@ -1347,19 +1347,19 @@
     "id": 224,
     "original_en": " - Halation / Sets HP to 1\n - Heavenly Gate »\n - Gears of Darkness «\n - Starburst œ\n - MP Buster / Sets MP to 0",
     "original_fr": "- Halo / PV = 1\n- Portail de l'empyrée »\n- Engrenage obscur «\n- Brume hexagonale œ\n- Vol de PM / PM = 0",
-    "translation": " - Гало / ОЗ до 1\n - Небесные врата »\n - Шестерни тьмы «\n - Звездопад œ\n - Похититель ОМ / ОМ до 0"
+    "translation": " - Гало / ОЗ до 1\n - Небесные врата ☀\n - Шестерни тьмы ☾\n - Звездопад œ\n - Похититель ОМ / ОМ до 0"
   },
   {
     "id": 225,
     "original_en": " - Laser «\nCounters:\n - Life Shaver / Sets HP to 1",
     "original_fr": "- Laser «\nRiposte :\n- Siphon vital / PV = 1",
-    "translation": " - Лазер «\nКонтратаки:\n - Бритва жизни / ОЗ до 1"
+    "translation": " - Лазер ☾\nКонтратаки:\n - Бритва жизни / ОЗ до 1"
   },
   {
     "id": 226,
     "original_en": " - Dark Beam «\nCounters:\n - MP Buster / Sets MP to 0",
     "original_fr": "- Rayon mystérieux «\nRiposte :\n- Vol de PM / PM = 0",
-    "translation": " - Тёмный луч «\nКонтратаки:\n - Похититель ОМ / ОМ до 0"
+    "translation": " - Тёмный луч ☾\nКонтратаки:\n - Похититель ОМ / ОМ до 0"
   },
   {
     "id": 227,
@@ -1401,7 +1401,7 @@
     "id": 233,
     "original_en": " - Suppress\n - Heavenly Tears »\n - Diabolic Whisper / Inflicts\n{TAG:38}{TAG:70}random status\n - Demon Star / Halves HP\n - Grandstone / Ult. attack\n - Dreamreaver / Ult. magic\nCombos:\n - Unholy Light / Slow",
     "original_fr": "- îcrasement\n- Larmes du ciel »\n- Incantation\n  / Altér. d'état aléatoire\n- îtoile maléfique\n  / PV réduits de moitié\n- Aérolithe / Ult. att. phys.\n- Néant onirique / Ult. sort\nCombo :\n- îclat pernicieux / Lenteur",
-    "translation": " - Подавление\n - Слёзы небес »\n - Шёпот дьявола /\n{TAG:38}{TAG:70}Случайный статус\n - Звезда демона / ОЗ -50%\n - Грандстоун / Высш. атака\n - Ловец снов / Высш. магия\nКомбо:\n - Тёмный свет / Замедление"
+    "translation": " - Подавление\n - Слёзы небес ☀\n - Шёпот дьявола /\n{TAG:38}{TAG:70}Случайный статус\n - Звезда демона / ОЗ -50%\n - Грандстоун / Высш. атака\n - Ловец снов / Высш. магия\nКомбо:\n - Тёмный свет / Замедление"
   },
   {
     "id": 234,
@@ -1419,31 +1419,31 @@
     "id": 236,
     "original_en": " - Charge\n - Head-butt / Sets HP to 1\nCounters:\n - Luminaire »\n - Dark Matter «\n - Flare Œ\n - Ice II œ\n - Hypnotize / Sleep\n - Time Freeze / Stop\n\n",
     "original_fr": "- Charge\n- Coup de tête / PV = 1\nRipostes :\n- Rayonnement »\n- Matière obscure «\n- Fission Œ\n- Glaceï œ\n- Hypnotisme / Sommeil\n- Arrêt / Stop",
-    "translation": " - Разгон\n - Удар головой / ОЗ до 1\nКонтратаки:\n - Люминар »\n - Тёмная материя «\n - Вспышка Œ\n - Лёд II œ\n - Гипноз / Сон\n - Заморозка времени / Стоп\n\n"
+    "translation": " - Разгон\n - Удар головой / ОЗ до 1\nКонтратаки:\n - Люминар ☀\n - Тёмная материя ☾\n - Вспышка Œ\n - Лёд II œ\n - Гипноз / Сон\n - Заморозка времени / Стоп\n\n"
   },
   {
     "id": 237,
     "original_en": " - Devil's Drop / Halves HP\n - Thunderbolt »\n - Head-butt / Sets HP to 1\n - Death's Rainbow /\n{TAG:38}{TAG:70}Instant KO\n - Telekinesis\n - Overdrive\nCounters:\n - Drain Health / Absorbs HP",
     "original_fr": "- Largage / PV {GLYPH:134} 2\n- îclair »\n- Coup de tête / PV = 1\n- Arc-en-ciel létal\n  / Mort subite\n- Télékinésie\n- Pleine puissance\nRiposte :\n- Absorption d'énergie\n  / Absorption de PV",
-    "translation": " - Капля дьявола / ОЗ -50%\n - Удар молнии »\n - Удар головой / ОЗ до 1\n - Радуга смерти /\n{TAG:38}{TAG:70}Смерть\n - Телекинез\n - Перегрузка\nКонтратаки:\n - Кража жизни / Поглощ. ОЗ"
+    "translation": " - Капля дьявола / ОЗ -50%\n - Удар молнии ☀\n - Удар головой / ОЗ до 1\n - Радуга смерти /\n{TAG:38}{TAG:70}Смерть\n - Телекинез\n - Перегрузка\nКонтратаки:\n - Кража жизни / Поглощ. ОЗ"
   },
   {
     "id": 238,
     "original_en": " - Twin Attack «\n - Earthshaker\n - Flare Œ\n - Volcano\n - Dark Matter «\n - Soul Link / Revives\nCounters:\n - Osmose / Absorbs MP",
     "original_fr": "- Attaque double «\n- Tremblement de terre\n- Fission Œ\n- Volcan\n- Matière obscure «\n- Deux faces de la médaille\n  / Résurrection\nRiposte :\n- Succion\n  / Absorption de PM",
-    "translation": " - Двойная атака «\n - Сотрясатель\n - Вспышка Œ\n - Вулкан\n - Тёмная материя «\n - Связь душ / Возрождение\nКонтратаки:\n - Осмос / Кража ОМ"
+    "translation": " - Двойная атака ☾\n - Сотрясатель\n - Вспышка Œ\n - Вулкан\n - Тёмная материя ☾\n - Связь душ / Возрождение\nКонтратаки:\n - Осмос / Кража ОМ"
   },
   {
     "id": 239,
     "original_en": " - Twin Attack «\n - Earthshaker\n - Water Surge œ\n - Water II œ\n - Snowstorm œ\n - Dark Matter «\n - Soul Link / Revives\nCounters:\n - Osmose / Absorbs MP",
     "original_fr": "- Attaque double «\n- Tremblement de terre\n- Inondation œ\n- Eauï œ\n- Blizzard œ\n- Matière obscure «\n- Deux faces de la médaille\n  / Résurrection\nRiposte :\n- Succion / Absorpt. de PM",
-    "translation": " - Двойная атака «\n - Сотрясатель\n - Водный всплеск œ\n - Вода II œ\n - Метель œ\n - Тёмная материя «\n - Связь душ / Возрождение\nКонтратаки:\n - Осмос / Кража ОМ"
+    "translation": " - Двойная атака ☾\n - Сотрясатель\n - Водный всплеск œ\n - Вода II œ\n - Метель œ\n - Тёмная материя ☾\n - Связь душ / Возрождение\nКонтратаки:\n - Осмос / Кража ОМ"
   },
   {
     "id": 240,
     "original_en": " - Holy Light »\n - Thunder »\n - Whirlwind\nCounters:\n - Tsubame Gaeshi\n - Flash of Steel",
     "original_fr": "- Rayon céleste »\n- Tonnerre fulgurant »\n- Taillade ouragan\nRipostes :\n- Tsubame gaeshi\n- Foudroiement",
-    "translation": " - Святой свет »\n - Гром »\n - Вихрь\nКонтратаки:\n - Цубамэ Гаэси\n - Блеск стали"
+    "translation": " - Святой свет ☀\n - Гром ☀\n - Вихрь\nКонтратаки:\n - Цубамэ Гаэси\n - Блеск стали"
   },
   {
     "id": 241,
@@ -1455,13 +1455,13 @@
     "id": 242,
     "original_en": " - Iron Sphere / Halves HP\n - Gale Slash\n - Energy Spheres\n - Scorch Œ\n - Deep Freeze œ\n - Plasma »\n - Nether Blast «\nCounters:\n - MP Buster / Sets MP to 0\n - Violent Belch",
     "original_fr": "- Boulet / PV {GLYPH:134} 2\n- Taillade bourrasque\n- Sphère d'énergie\n- Feu ardent Œ\n- Glace frigorifiante œ\n- Foudre plasma »\n- Impulsion obscure «\nRipostes :\n- Vol de PM / PM = 0\n- Prouuut ultime !",
-    "translation": " - Железная сфера / ОЗ -50%\n - Шквальный разрез\n - Сферы энергии\n - Опаление Œ\n - Глубокая заморозка œ\n - Плазма »\n - Взрыв бездны «\nКонтратаки:\n - Похититель ОМ / ОМ до 0\n - Ярая отрыжка"
+    "translation": " - Железная сфера / ОЗ -50%\n - Шквальный разрез\n - Сферы энергии\n - Опаление Œ\n - Глубокая заморозка œ\n - Плазма ☀\n - Взрыв бездны ☾\nКонтратаки:\n - Похититель ОМ / ОМ до 0\n - Ярая отрыжка"
   },
   {
     "id": 243,
     "original_en": " - Gash\n - Energy Blast »\n - Rend\n - Thunderfall »\n - Scintillation »\nCounters:\n - Gash\n - Energy Blast »\n - Rend",
     "original_fr": "- Entailler\n- Vague d'énergie »\n- Pourfendre\n- Fulguration »\n- Brume décha¡née »\nRipostes :\n- Entailler\n- Vague d'énergie »\n- Pourfendre",
-    "translation": " - Глубокая рана\n - Взрыв энергии »\n - Раздирание\n - Громопад »\n - Мерцание »\nКонтратаки:\n - Глубокая рана\n - Взрыв энергии »\n - Раздирание"
+    "translation": " - Глубокая рана\n - Взрыв энергии ☀\n - Раздирание\n - Громопад ☀\n - Мерцание ☀\nКонтратаки:\n - Глубокая рана\n - Взрыв энергии ☀\n - Раздирание"
   },
   {
     "id": 244,

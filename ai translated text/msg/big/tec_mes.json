@@ -15,13 +15,13 @@
     "id": 2,
     "original_en": "Slash enemies with wind gusts. »",
     "original_fr": "Projeter une puissante onde de choc. »",
-    "translation": "Рассечь врагов порывами ветра. »"
+    "translation": "Рассечь врагов порывами ветра. ☀"
   },
   {
     "id": 3,
     "original_en": "Attack an enemy with lightning. »",
     "original_fr": "Foudroyer un ennemi. »",
-    "translation": "Нанести врагу удар молнией. »"
+    "translation": "Нанести врагу удар молнией. ☀"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "id": 5,
     "original_en": "Attack all enemies with lightning. »",
     "original_fr": "Foudroyer tous les ennemis. »",
-    "translation": "Атаковать всех врагов молниями. »"
+    "translation": "Атаковать всех врагов молниями. ☀"
   },
   {
     "id": 6,
@@ -51,7 +51,7 @@
     "id": 8,
     "original_en": "Attack all enemies with holy light. »",
     "original_fr": "Infliger d'énormes dég{TAG:4A}ts aux ennemis. »",
-    "translation": "Атаковать врагов святым светом. »"
+    "translation": "Атаковать врагов святым светом. ☀"
   },
   {
     "id": 9,
@@ -165,7 +165,7 @@
     "id": 27,
     "original_en": "Attack all enemies with laser. «",
     "original_fr": "Cribler les ennemis de lasers. «",
-    "translation": "Атаковать всех врагов лазером. «"
+    "translation": "Атаковать всех врагов лазером. ☾"
   },
   {
     "id": 28,
@@ -195,7 +195,7 @@
     "id": 32,
     "original_en": "Zap all enemies with electricity. »",
     "original_fr": "îlectrocuter tous les ennemis. »",
-    "translation": "Поразить врагов разрядом тока. »"
+    "translation": "Поразить врагов разрядом тока. ☀"
   },
   {
     "id": 33,
@@ -297,7 +297,7 @@
     "id": 49,
     "original_en": "Attack all enemies with lightning. »",
     "original_fr": "Foudroyer tous les ennemis. »",
-    "translation": "Атаковать всех врагов молниями. »"
+    "translation": "Атаковать всех врагов молниями. ☀"
   },
   {
     "id": 50,
@@ -309,13 +309,13 @@
     "id": 51,
     "original_en": "Attack all enemies with fire. Œ",
     "original_fr": "Enflammer tous les ennemis. Œ",
-    "translation": "Атаковать всех врагов огнём. œ"
+    "translation": "Атаковать всех врагов огнём. Œ"
   },
   {
     "id": 52,
     "original_en": "Bomb enemies within a circle. «",
     "original_fr": "Infliger des dég{TAG:4A}ts de zone. «",
-    "translation": "Разбомбить окружающих врагов. «"
+    "translation": "Разбомбить окружающих врагов. ☾"
   },
   {
     "id": 53,
@@ -327,7 +327,7 @@
     "id": 54,
     "original_en": "Attack all enemies with darkness. «",
     "original_fr": "Infliger des dég{TAG:4A}ts {TAG:3C} tous les ennemis. «",
-    "translation": "Атаковать всех врагов тьмой. «"
+    "translation": "Атаковать всех врагов тьмой. ☾"
   },
   {
     "id": 55,
@@ -339,7 +339,7 @@
     "id": 56,
     "original_en": "Attack all enemies with darkness. «",
     "original_fr": "Infliger d'énormes dég{TAG:4A}ts aux ennemis. «",
-    "translation": "Атаковать всех врагов тьмой. «"
+    "translation": "Атаковать всех врагов тьмой. ☾"
   },
   {
     "id": 57,
@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "Attack all enemies with laser. «",
     "original_fr": "Bombarder les ennemis de lasers. «",
-    "translation": "Атаковать врагов лазерами. «"
+    "translation": "Атаковать врагов лазерами. ☾"
   },
   {
     "id": 64,
@@ -393,7 +393,7 @@
     "id": 65,
     "original_en": "Attack all enemies with electricity. »",
     "original_fr": "îlectrocuter et foudroyer les ennemis. »",
-    "translation": "Поразить всех врагов молнией. »"
+    "translation": "Поразить всех врагов молнией. ☀"
   },
   {
     "id": 66,
@@ -411,7 +411,7 @@
     "id": 68,
     "original_en": "Skewer foe and hit with lightning. »",
     "original_fr": "Attirer la foudre sur un ennemi. »",
-    "translation": "Направить молнию на врага. »"
+    "translation": "Направить молнию на врага. ☀"
   },
   {
     "id": 69,
@@ -423,7 +423,7 @@
     "id": 70,
     "original_en": "Deliver a charged bite to an enemy. »",
     "original_fr": "Mordre et foudroyer un ennemi. »",
-    "translation": "Укусить и сразить врага. »"
+    "translation": "Укусить и сразить врага. ☀"
   },
   {
     "id": 71,
@@ -435,19 +435,19 @@
     "id": 72,
     "original_en": "Hit enemies in circle with fire and ice. «",
     "original_fr": "Infliger des dég{TAG:4A}ts de zone. «",
-    "translation": "Круговой удар огнём и льдом. «"
+    "translation": "Круговой удар огнём и льдом. ☾"
   },
   {
     "id": 73,
     "original_en": "Hit enemies in circle with fire and ice. «",
     "original_fr": "Infliger de gros dég{TAG:4A}ts de zone. «",
-    "translation": "Круговой удар огнём и льдом. «"
+    "translation": "Круговой удар огнём и льдом. ☾"
   },
   {
     "id": 74,
     "original_en": "Hit all enemies with fire and ice. «",
     "original_fr": "Infliger d'énormes dég{TAG:4A}ts aux ennemis. «",
-    "translation": "Сжечь и заморозить всех врагов. «"
+    "translation": "Сжечь и заморозить всех врагов. ☾"
   },
   {
     "id": 75,
@@ -495,7 +495,7 @@
     "id": 82,
     "original_en": "Lob ice at enemies in a circle. œ",
     "original_fr": "Infliger des dég{TAG:4A}ts de zone. œ",
-    "translation": "Брость куски льда в окружающих. œ"
+    "translation": "Бросить куски льда в окружающих. œ"
   },
   {
     "id": 83,
@@ -615,7 +615,7 @@
     "id": 102,
     "original_en": "Hit all foes with an elemental blast. «",
     "original_fr": "Puissante combinaison élémentaire. «",
-    "translation": "Стихийный взрыв по всем врагам. «"
+    "translation": "Стихийный взрыв по всем врагам. ☾"
   },
   {
     "id": 103,
@@ -633,7 +633,7 @@
     "id": 105,
     "original_en": "Strike foe with an elemental kick. «",
     "original_fr": "Donner un triple coup de pied magique. «",
-    "translation": "Стихийный удар ногой по врагу. «"
+    "translation": "Стихийный удар ногой по врагу. ☾"
   },
   {
     "id": 106,
@@ -645,13 +645,13 @@
     "id": 107,
     "original_en": "Hit all foes with an elemental blast. «",
     "original_fr": "Puissante combinaison élémentaire. «",
-    "translation": "Стихийный взрыв по всем врагам. «"
+    "translation": "Стихийный взрыв по всем врагам. ☾"
   },
   {
     "id": 108,
     "original_en": "Strike foe with an elemental kick. «",
     "original_fr": "Mitrailler un ennemi de coups. «",
-    "translation": "Стихийный удар ногой по врагу. «"
+    "translation": "Стихийный удар ногой по врагу. ☾"
   },
   {
     "id": 109,
@@ -663,7 +663,7 @@
     "id": 110,
     "original_en": "Hit all foes with whirling tornado. «",
     "original_fr": "Cingler les ennemis d'une tornade. «",
-    "translation": "Поразить всех врагов торнадо. «"
+    "translation": "Поразить всех врагов торнадо. ☾"
   },
   {
     "id": 111,
@@ -675,13 +675,13 @@
     "id": 112,
     "original_en": "Attack all enemies with darkness. «",
     "original_fr": "Bombarder les ennemis de ténèbres. «",
-    "translation": "Поразить всех врагов тьмой. «"
+    "translation": "Поразить всех врагов тьмой. ☾"
   },
   {
     "id": 113,
     "original_en": "Hit all foes with amplified laser. «",
     "original_fr": "Balayer les ennemis d'un super-laser. «",
-    "translation": "Сжечь всех усиленным лазером. «"
+    "translation": "Сжечь всех усиленным лазером. ☾"
   },
   {
     "id": 114,

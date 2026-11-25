@@ -525,7 +525,7 @@
     "id": 87,
     "original_en": "Delta Force: Enemy triple tech",
     "original_fr": "Zone delta",
-    "translation": "Дельта-сила: Тройное комбо врага"
+    "translation": "Дельта-Форс: Тройное комбо врага"
   },
   {
     "id": 88,
@@ -537,7 +537,7 @@
     "id": 89,
     "original_en": "Roundillo Kick",
     "original_fr": "Coup de pied roulé",
-    "translation": "Удар Раундилло"
+    "translation": "Удар Наскоком"
   },
   {
     "id": 90,
@@ -681,7 +681,7 @@
     "id": 113,
     "original_en": "Doublehand Attack - Dark Plasma «",
     "original_fr": "Deux mains : Plasma obscur «",
-    "translation": "Парная атака: Тёмная плазма «"
+    "translation": "Парная атака: Тёмная плазма ☾"
   },
   {
     "id": 114,
@@ -999,13 +999,13 @@
     "id": 166,
     "original_en": "Gears of Darkness «",
     "original_fr": "Engrenage obscur «",
-    "translation": "Шестерни тьмы «"
+    "translation": "Шестерни тьмы ☾"
   },
   {
     "id": 167,
     "original_en": "Heavenly Gate »",
     "original_fr": "Portail de l'empyrée »",
-    "translation": "Врата небес »"
+    "translation": "Врата небес ☀"
   },
   {
     "id": 168,
@@ -1245,7 +1245,7 @@
     "id": 207,
     "original_en": "Proximity Bomb",
     "original_fr": "Pyrosphère",
-    "translation": "Контактная бомба"
+    "translation": "Пиро-Сфера"
   },
   {
     "id": 208,
@@ -1281,7 +1281,7 @@
     "id": 213,
     "original_en": "Shining Sphere »",
     "original_fr": "Sphère lumineuse »",
-    "translation": "Сияющая сфера »"
+    "translation": "Сияющая сфера ☀"
   },
   {
     "id": 214,
@@ -1503,13 +1503,13 @@
     "id": 250,
     "original_en": "Thunderfall »",
     "original_fr": "Fulguration »",
-    "translation": "Громопад »"
+    "translation": "Громопад ☀"
   },
   {
     "id": 251,
     "original_en": "Scintillation »",
     "original_fr": "Brume décha¡née »",
-    "translation": "Искрение »"
+    "translation": "Искрение ☀"
   },
   {
     "id": 252,
@@ -1623,13 +1623,13 @@
     "id": 270,
     "original_en": "Plasma »",
     "original_fr": "Foudre plasma »",
-    "translation": "Плазма »"
+    "translation": "Плазма ☀"
   },
   {
     "id": 271,
     "original_en": "Nether Blast «",
     "original_fr": "Impulsion obscure «",
-    "translation": "Загробный взрыв «"
+    "translation": "Загробный взрыв ☾"
   },
   {
     "id": 272,
@@ -1707,13 +1707,13 @@
     "id": 284,
     "original_en": "Supernova »",
     "original_fr": "Supernova »",
-    "translation": "Сверхновая »"
+    "translation": "Сверхновая ☀"
   },
   {
     "id": 285,
     "original_en": "Gravity Sphere «",
     "original_fr": "Trou noir «",
-    "translation": "Гравитационная сфера «"
+    "translation": "Гравитационная сфера ☾"
   },
   {
     "id": 286,
@@ -1725,13 +1725,13 @@
     "id": 287,
     "original_en": "Holy Light »",
     "original_fr": "Rayon céleste »",
-    "translation": "Святой свет »"
+    "translation": "Святой свет ☀"
   },
   {
     "id": 288,
     "original_en": "Thunder »",
     "original_fr": "Tonnerre fulgurant »",
-    "translation": "Гром »"
+    "translation": "Гром ☀"
   },
   {
     "id": 289,
@@ -1743,7 +1743,7 @@
     "id": 290,
     "original_en": "Thunderburst »",
     "original_fr": "Chute d'éclairs »",
-    "translation": "Удар грома »"
+    "translation": "Удар грома ☀"
   },
   {
     "id": 291,

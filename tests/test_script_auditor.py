@@ -16,6 +16,7 @@ from scripts.audit_script_translations import (
     audit_script_directory,
     audit_script_entry,
     audit_script_file,
+    audit_tech_consistency,
 )
 from src.cli import main
 
@@ -727,6 +728,202 @@ def test_audit_uses_small_widths_for_small_font_presets() -> None:
     assert any("overflow" in msg.lower() for msg in v_overflow), (
         f"Expected sub-page overflow for small.json #27, got: {v_overflow}"
     )
+
+
+def test_detects_non_canonical_tech_variants_and_typos() -> None:
+    """Flags non-canonical tech names and spelling typos codified in BANNED_PATTERNS."""
+    bad_samples = [
+        ("Открывает комбо «Тьма Вечности».", "вечная тьма"),
+        ("Открывает комбо «Вихрь-Удар».", "удар вращением"),
+        ("Изучена техника Омега Вспышка.", "омега-вспышка"),
+        ("Применён Расскол.", "раскол"),
+        ("Атака Хвос Динозавра!", "хвост динозавра"),
+        ("Ледянной Захват сработал.", "ледяной"),
+        ("Комбо Дельта-сила готово.", "дельта-форс"),
+        ("Двойная техника Х-Удар.", "удар накрест"),
+    ]
+    for bad_text, expected_substr in bad_samples:
+        v = audit_script_entry({"id": 1, "translation": bad_text})
+        assert any(expected_substr in msg.lower() for msg in v), (
+            f"Expected {expected_substr!r} violation for {bad_text!r}, got: {v}"
+        )
+
+    clean_samples = [
+        "Открывает комбо: Вечная Тьма.",
+        "Открывает комбо: Удар Вращением.",
+        "Открывает комбо: Омега-Вспышка.",
+        "Раскол, Хвост Динозавра, Ледяной Захват, Дельта-Форс, Удар Накрест.",
+    ]
+    for clean_text in clean_samples:
+        assert audit_script_entry({"id": 2, "translation": clean_text}) == [], (
+            f"Unexpectedly flagged clean tech text: {clean_text!r}"
+        )
+
+
+def test_detects_pendant_anaphora_gender_mismatch(tmp_path: Path) -> None:
+    """Flags feminine anaphora ('Она лежала...') referring to masculine 'кулон' in adjacent entries."""
+    bad_file = tmp_path / "cmes3.json"
+    bad_entries = [
+        {
+            "id": 74,
+            "original_en": "{MARLE}: My pendant...",
+            "translation": "{MARLE}: Мой кулон...",
+        },
+        {
+            "id": 79,
+            "original_en": "Elder: I found it resting upon on your shoulder.",
+            "translation": "Старейшина: Она лежала у вас на плече.",
+        },
+        {
+            "id": 80,
+            "original_en": "Elder: It was sitting beside you.",
+            "translation": "Старейшина: Она лежала рядом с вами.",
+        },
+    ]
+    bad_file.write_text(json.dumps(bad_entries, ensure_ascii=False), encoding="utf-8")
+    res_bad = audit_script_file(bad_file)
+    assert res_bad["violations_count"] == 2, f"Expected 2 anaphora violations, got: {res_bad}"
+    assert all("anaphora gender mismatch" in v.lower() for v in res_bad["violations"])
+
+    # Feminine heirloom ('реликвия') override and corrected masculine 'кулон' must pass cleanly
+    good_file = tmp_path / "cmes3_clean.json"
+    good_entries = [
+        {
+            "id": 39,
+            "original_en": "Girl: My pendant!",
+            "translation": "Девушка: Мой кулон!",
+        },
+        {
+            "id": 42,
+            "original_en": "{MARLE}: It's a family heirloom, may I have it back?",
+            "translation": "{MARLE}: Это фамильная реликвия, она очень важна для меня.",
+        },
+        {
+            "id": 79,
+            "original_en": "Elder: I found it resting upon on your shoulder.",
+            "translation": "Старейшина: Он лежал у вас на плече.",
+        },
+    ]
+    good_file.write_text(json.dumps(good_entries, ensure_ascii=False), encoding="utf-8")
+    res_good = audit_script_file(good_file)
+    assert res_good["violations_count"] == 0, f"Unexpected violation: {res_good}"
+
+    # Non-canonical pendant translation ('подвеска' instead of 'кулон') is flagged
+    v_non_kulon = audit_script_entry(
+        {"id": 1, "original_en": "My pendant!", "translation": "Моя подвеска!"}
+    )
+    assert any("кулон" in v.lower() for v in v_non_kulon)
+
+
+def test_detects_tec_mes_element_icon_mismatch() -> None:
+    """Flags elemental icon mismatches (Œ/œ and Shadow ☾ / Light ☀ vs leftover «/») in icon files."""
+    bad_fire = {
+        "id": 51,
+        "original_en": "Attack all enemies with fire. Œ",
+        "translation": "Атаковать всех врагов огнём. œ",
+    }
+    v_bad_fire = audit_script_entry(bad_fire, file_path="msg/big/tec_mes.json")
+    assert any("element icon" in v.lower() for v in v_bad_fire), f"Expected icon mismatch, got: {v_bad_fire}"
+
+    bad_shadow = {
+        "id": 112,
+        "original_en": "Deal shadow damage to all enemies. «",
+        "translation": "Поразить всех врагов тьмой. «",
+    }
+    v_bad_shadow = audit_script_entry(bad_shadow, file_path="msg/big/tec_mes.json")
+    assert any("0x58" in v for v in v_bad_shadow), f"Expected Shadow 0x58 mismatch, got: {v_bad_shadow}"
+
+    bad_light = {
+        "id": 134,
+        "original_en": "Absorbs »",
+        "translation": "Поглощает »",
+    }
+    v_bad_light = audit_script_entry(bad_light, file_path="msg/big/item_sub.json")
+    assert any("0x5d" in v.lower() for v in v_bad_light), f"Expected Light 0x5D mismatch, got: {v_bad_light}"
+
+    good_entries = [
+        ("msg/big/tec_mes.json", {"id": 51, "original_en": "Attack all enemies with fire. Œ", "translation": "Атаковать всех врагов огнём. Œ"}),
+        ("msg/big/tec_mes.json", {"id": 112, "original_en": "Deal shadow damage to all enemies. «", "translation": "Поразить всех врагов тьмой. ☾"}),
+        ("msg/big/item_sub.json", {"id": 134, "original_en": "Absorbs »", "translation": "Поглощает ☀"}),
+    ]
+    for fpath, entry in good_entries:
+        assert audit_script_entry(entry, file_path=fpath) == []
+
+
+def test_audit_tech_consistency_cross_file(tmp_path: Path) -> None:
+    """Verifies cross-file tech name consistency checks across tech, sfc_tec, items, bestiary, and mon_tec."""
+    big_dir = tmp_path / "msg" / "big"
+    small_dir = tmp_path / "msg" / "small"
+    big_dir.mkdir(parents=True)
+    small_dir.mkdir(parents=True)
+
+    def _write(path: Path, rows: list[dict[str, object]]) -> None:
+        path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+
+    # 1. Failing case: duplicate in tech.json, sfc_tec mismatch, gemstone mismatch, ex_montec & mon_tec mismatch
+    _write(
+        big_dir / "tech.json",
+        [
+            {"id": 27, "original_en": "Laser Spin", "translation": "Лазерный Вихрь"},
+            {"id": 63, "original_en": "Supersonic Spin", "translation": "Лазерный Вихрь"},
+            {"id": 112, "original_en": "Eternal Darkness", "translation": "Вечная Тьма"},
+        ],
+    )
+    _write(
+        small_dir / "sfc_tec.json",
+        [
+            {"id": 27, "original_en": "Laser Spin", "translation": "Лазерный Вихрь"},
+            {"id": 63, "original_en": "Supersonic Spin", "translation": "Сверхзвук. Вихрь"},
+            {"id": 112, "original_en": "Eternal Darkness", "translation": "Вечная Тьма"},
+        ],
+    )
+    _write(
+        big_dir / "item_mes.json",
+        [{"id": 226, "original_en": "Enables Eternal Darkness.", "translation": "Открывает комбо: Другая Тьма."}],
+    )
+    _write(
+        big_dir / "item_sub.json",
+        [{"id": 226, "original_en": "Enables use of\nEternal Darkness", "translation": "Комбо:\nВечная Тьма"}],
+    )
+    _write(
+        big_dir / "ex_montec.json",
+        [{"id": 10, "original_en": " - Laser Spin «", "translation": " - Луч лазера ☾"}],
+    )
+    _write(
+        big_dir / "mon_tec.json",
+        [{"id": 10, "original_en": "Laser Spin: Attack", "translation": "Лазерный выпад: Атака"}],
+    )
+
+    v_bad = audit_tech_consistency(tmp_path)
+    assert any("Duplicate Russian tech name" in v for v in v_bad), f"Missing duplicate error: {v_bad}"
+    assert any("sfc_tec.json #63" in v for v in v_bad), f"Missing sfc_tec mismatch: {v_bad}"
+    assert any("item_mes.json #226" in v for v in v_bad), f"Missing item_mes mismatch: {v_bad}"
+    assert any("ex_montec.json #10" in v for v in v_bad), f"Missing ex_montec mismatch: {v_bad}"
+    assert any("mon_tec.json #10" in v for v in v_bad), f"Missing mon_tec mismatch: {v_bad}"
+
+    # 2. Clean pass case
+    _write(
+        big_dir / "tech.json",
+        [
+            {"id": 27, "original_en": "Laser Spin", "translation": "Лазерный Вихрь"},
+            {"id": 63, "original_en": "Supersonic Spin", "translation": "Сверхзвук. Вихрь"},
+            {"id": 112, "original_en": "Eternal Darkness", "translation": "Вечная Тьма"},
+        ],
+    )
+    _write(
+        big_dir / "item_mes.json",
+        [{"id": 226, "original_en": "Enables Eternal Darkness.", "translation": "Открывает комбо: Вечная Тьма."}],
+    )
+    _write(
+        big_dir / "ex_montec.json",
+        [{"id": 10, "original_en": " - Laser Spin «", "translation": " - Лазерный Вихрь ☾"}],
+    )
+    _write(
+        big_dir / "mon_tec.json",
+        [{"id": 10, "original_en": "Laser Spin: Attack", "translation": "Лазерный Вихрь: Атака"}],
+    )
+    assert audit_tech_consistency(tmp_path) == []
+
 
 
 

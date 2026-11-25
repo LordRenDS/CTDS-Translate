@@ -1252,5 +1252,236 @@
     "category": "general",
     "gender": "m",
     "notes": "Prehistoric flying reptile enemy"
+  },
+  {
+    "source": "Delta Force",
+    "ru": "Дельта-Форс",
+    "category": "skill",
+    "gender": "f",
+    "notes": "Triple Tech (Crono, Marle, Lucca)"
+  },
+  {
+    "source": "Lifeline",
+    "ru": "Линия Жизни",
+    "category": "skill",
+    "gender": "f",
+    "notes": "Triple Tech (Crono, Marle, Robo)"
+  },
+  {
+    "source": "Frost Arc",
+    "ru": "Морозная Дуга",
+    "category": "skill",
+    "gender": "f",
+    "notes": "Triple Tech (Crono, Marle, Frog)"
+  },
+  {
+    "source": "Final Kick",
+    "ru": "Финальный Удар",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Triple Tech (Crono, Marle, Ayla)"
+  },
+  {
+    "source": "Ring of Fire",
+    "ru": "Кольцо Огня",
+    "category": "skill",
+    "gender": "n",
+    "notes": "Triple Tech (Crono, Lucca, Robo)"
+  },
+  {
+    "source": "Delta Storm",
+    "ru": "Дельта-Шторм",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Triple Tech (Crono, Lucca, Frog)"
+  },
+  {
+    "source": "Gatling Kick",
+    "ru": "Удар Гатлинга",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Triple Tech (Crono, Lucca, Ayla)"
+  },
+  {
+    "source": "Triple Attack",
+    "ru": "Тройная Атака",
+    "category": "skill",
+    "gender": "f",
+    "notes": "Triple Tech (Crono, Robo, Frog)"
+  },
+  {
+    "source": "Twister",
+    "ru": "Смерч",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Triple Tech (Crono, Robo, Ayla)"
+  },
+  {
+    "source": "3-D Attack",
+    "ru": "3-D Атака",
+    "category": "skill",
+    "gender": "f",
+    "notes": "Triple Tech (Crono, Frog, Ayla)"
+  },
+  {
+    "source": "Eternal Darkness",
+    "ru": "Вечная Тьма",
+    "category": "skill",
+    "gender": "f",
+    "notes": "Triple Tech unlocked by Black Gemstone (never Тьма Вечности)"
+  },
+  {
+    "source": "Omega Flare",
+    "ru": "Омега-Вспышка",
+    "category": "skill",
+    "gender": "f",
+    "notes": "Triple Tech unlocked by Blue Gemstone (hyphenated)"
+  },
+  {
+    "source": "Spin Strike",
+    "ru": "Удар Вращением",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Triple Tech unlocked by Silver Gemstone (never Вихрь-Удар)"
+  },
+  {
+    "source": "Poyozo Dance",
+    "ru": "Танец Пойозо",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Triple Tech unlocked by White Gemstone"
+  },
+  {
+    "source": "Master Mune",
+    "ru": "Мастер Мунэ",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Triple Tech unlocked by Golden Gemstone"
+  },
+  {
+    "source": "Cleave",
+    "ru": "Раскол",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Crono single tech (never Расскол)"
+  },
+  {
+    "source": "Frenzy",
+    "ru": "Безумие",
+    "category": "skill",
+    "gender": "n",
+    "notes": "Crono single tech (shared in Bestiary)"
+  },
+  {
+    "source": "Heal",
+    "ru": "Исцеление",
+    "category": "skill",
+    "gender": "n",
+    "notes": "Frog single tech and monster tech"
+  },
+  {
+    "source": "Rocket Punch",
+    "ru": "Ракетный Удар",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Robo single tech (also used by Atropos XR)"
+  },
+  {
+    "source": "Cure Beam",
+    "ru": "Лечащий Луч",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Robo single tech (also used by Atropos XR / Version 4.0)"
+  },
+  {
+    "source": "Laser Spin",
+    "ru": "Лазерный Вихрь",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Robo single tech"
+  },
+  {
+    "source": "Supersonic Spin",
+    "ru": "Сверхзвук. Вихрь",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Crono + Robo dual tech (distinct from Laser Spin)"
+  },
+  {
+    "source": "Robo Tackle",
+    "ru": "Робо-удар",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Robo single tech (also used by Atropos XR)"
+  },
+  {
+    "source": "Rapid-fire Fist",
+    "ru": "Кулак-Пулемёт",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Robo single tech (also used by Atropos XR)"
+  },
+  {
+    "source": "Proximity Bomb",
+    "ru": "Пиро-Сфера",
+    "category": "skill",
+    "gender": "f",
+    "notes": "Robo single tech (also used by Atropos XR)"
+  },
+  {
+    "source": "Electrocute",
+    "ru": "Удар Током",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Robo single tech (also referenced in quiz ques0.json)"
+  },
+  {
+    "source": "Slurp",
+    "ru": "Облизывание",
+    "category": "skill",
+    "gender": "n",
+    "notes": "Frog single tech (also used in Bestiary)"
+  },
+  {
+    "source": "Frog Squash",
+    "ru": "Пресс Фрога",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Frog single tech"
+  },
+  {
+    "source": "Roundillo Kick",
+    "ru": "Удар Наскоком",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Ayla single tech (also in mon_tec.json)"
+  },
+  {
+    "source": "Dino Tail",
+    "ru": "Хвост Динозавра",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Ayla single tech (also referenced in quiz ques0.json)"
+  },
+  {
+    "source": "Fire Whirl",
+    "ru": "Вихрь Огня",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Crono + Lucca dual tech (also in Bestiary)"
+  },
+  {
+    "source": "X-Strike",
+    "ru": "Удар Накрест",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Crono + Frog dual tech (also in Bestiary)"
+  },
+  {
+    "source": "Ice Tackle",
+    "ru": "Ледяной Захват",
+    "category": "skill",
+    "gender": "m",
+    "notes": "Marle + Robo dual tech"
   }
 ]

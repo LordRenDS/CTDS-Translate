@@ -167,3 +167,45 @@ def test_canonical_monster_glossary_entries():
             f"Expected '{ru_expected}' for '{en_term}', got: '{terms[en_term]['ru']}'"
         )
 
+
+def test_canonical_triple_and_shared_tech_glossary_entries():
+    """Verify canonical triple tech and shared tech names across game and extras."""
+    with open(GLOSSARY_PATH, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    terms = {t["source"].lower(): t for t in data if isinstance(t, dict)}
+
+    expected_techs = {
+        "eternal darkness": "Вечная Тьма",
+        "omega flare": "Омега-Вспышка",
+        "spin strike": "Удар Вращением",
+        "poyozo dance": "Танец Пойозо",
+        "master mune": "Мастер Мунэ",
+        "delta force": "Дельта-Форс",
+        "twister": "Смерч",
+        "cleave": "Раскол",
+        "frenzy": "Безумие",
+        "heal": "Исцеление",
+        "rocket punch": "Ракетный Удар",
+        "cure beam": "Лечащий Луч",
+        "laser spin": "Лазерный Вихрь",
+        "supersonic spin": "Сверхзвук. Вихрь",
+        "robo tackle": "Робо-удар",
+        "rapid-fire fist": "Кулак-Пулемёт",
+        "proximity bomb": "Пиро-Сфера",
+        "electrocute": "Удар Током",
+        "slurp": "Облизывание",
+        "roundillo kick": "Удар Наскоком",
+        "dino tail": "Хвост Динозавра",
+        "fire whirl": "Вихрь Огня",
+        "x-strike": "Удар Накрест",
+        "ice tackle": "Ледяной Захват",
+    }
+
+    for en_term, ru_expected in expected_techs.items():
+        assert en_term in terms, f"Missing tech glossary entry: {en_term}"
+        assert terms[en_term]["ru"] == ru_expected, (
+            f"Expected '{ru_expected}' for '{en_term}', got: '{terms[en_term]['ru']}'"
+        )
+
+

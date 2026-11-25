@@ -104,7 +104,7 @@ class TestCharMap(unittest.TestCase):
 
     def test_european_accents_and_symbols_roundtrip(self):
         """Verify Spanish, German, Italian accented characters and symbols roundtrip losslessly."""
-        sample_big = "ÀÁÂÇÈÉÊŒÌÍÎÏÑÒÓÔßÙÚÛÜàáâäçèéêëœîïñòóôöùú—«»↑¡¿°™©®♀♂♪"
+        sample_big = "ÀÁÂÇÈÉÊŒÌÍÎÏÑÒÓÔßÙÚÛÜàáâäçèéêëœîïñòóôöùú—«»☾☀↑¡¿°™©®♀♂♪"
         encoded_big = detokenize_string(sample_big, font_type="big")
         decoded_big = tokenize_bytes(encoded_big, font_type="big")
         self.assertEqual(decoded_big, sample_big)
@@ -133,6 +133,24 @@ class TestCharMap(unittest.TestCase):
 
         # 3. tokenize_bytes(bytes([111]), font_type="big") returns "↑"
         self.assertEqual(tokenize_bytes(bytes([111]), font_type="big"), "↑")
+
+    def test_big_font_guillemets_and_element_icons(self):
+        """Verify big-font guillemets map to 0x64/0x65 and Shadow/Light icons to 0x58/0x5D."""
+        self.assertEqual(encode_char("«", font_type="big"), b"\x64")
+        self.assertEqual(decode_char(0x64, font_type="big"), "«")
+        self.assertEqual(encode_char("»", font_type="big"), b"\x65")
+        self.assertEqual(decode_char(0x65, font_type="big"), "»")
+
+        self.assertEqual(encode_char("☾", font_type="big"), b"\x58")
+        self.assertEqual(decode_char(0x58, font_type="big"), "☾")
+        self.assertEqual(encode_char("☀", font_type="big"), b"\x5D")
+        self.assertEqual(decode_char(0x5D, font_type="big"), "☀")
+
+        encoded_epoch = detokenize_string("«Эпоха»", font_type="big")
+        self.assertIn(0x64, encoded_epoch)
+        self.assertIn(0x65, encoded_epoch)
+        self.assertNotIn(0x58, encoded_epoch)
+        self.assertNotIn(0x5D, encoded_epoch)
 
 
 if __name__ == "__main__":

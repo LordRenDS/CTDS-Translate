@@ -27,7 +27,7 @@
     "id": 4,
     "original_en": "Cleave",
     "original_fr": "Coup foudroyant",
-    "translation": "Расскол"
+    "translation": "Раскол"
   },
   {
     "id": 5,
@@ -219,7 +219,7 @@
     "id": 36,
     "original_en": "àHeal",
     "original_fr": "àGr»ce",
-    "translation": "àИсцелить"
+    "translation": "™Исцеление"
   },
   {
     "id": 37,
@@ -285,7 +285,7 @@
     "id": 47,
     "original_en": "Dino Tail",
     "original_fr": "Dinosaure",
-    "translation": "Хвос Динозавра"
+    "translation": "Хвост Динозавра"
   },
   {
     "id": 48,
@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "Supersonic Spin",
     "original_fr": "Cyclone laser",
-    "translation": "Лазерный Вихрь"
+    "translation": "Сверхзвук. Вихрь"
   },
   {
     "id": 64,
@@ -459,7 +459,7 @@
     "id": 76,
     "original_en": "Ice Tackle",
     "original_fr": "Tacle de glace",
-    "translation": "Ледянной Захват"
+    "translation": "Ледяной Захват"
   },
   {
     "id": 77,
@@ -681,7 +681,7 @@
     "id": 113,
     "original_en": "Omega Flare",
     "original_fr": "Fission omèga",
-    "translation": "Омега Вспышка"
+    "translation": "Омега-Вспышка"
   },
   {
     "id": 114,

@@ -807,13 +807,13 @@
     "id": 134,
     "original_en": "Absorbs »",
     "original_fr": "Absorbe dég{TAG:4A}ts »",
-    "translation": "Поглощает »"
+    "translation": "Поглощает ☀"
   },
   {
     "id": 135,
     "original_en": "Absorbs «",
     "original_fr": "Absorbe dég{TAG:4A}ts «",
-    "translation": "Поглощает «"
+    "translation": "Поглощает ☾"
   },
   {
     "id": 136,
@@ -831,13 +831,13 @@
     "id": 138,
     "original_en": "Absorbs 50% of »",
     "original_fr": "Absorbe 50% des\ndég{TAG:4A}ts »",
-    "translation": "Поглощает 50%\nурона »"
+    "translation": "Поглощает 50%\nурона ☀"
   },
   {
     "id": 139,
     "original_en": "Absorbs 50% of «",
     "original_fr": "Absorbe 50% des\ndég{TAG:4A}ts «",
-    "translation": "Поглощает 50%\nурона «"
+    "translation": "Поглощает 50%\nурона ☾"
   },
   {
     "id": 140,
@@ -1047,7 +1047,7 @@
     "id": 174,
     "original_en": "Halves «",
     "original_fr": "Dég{TAG:4A}ts « -50%",
-    "translation": "Урон « -50%"
+    "translation": "Урон ☾ -50%"
   },
   {
     "id": 175,
@@ -1107,7 +1107,7 @@
     "id": 184,
     "original_en": "Halves »",
     "original_fr": "Dég{TAG:4A}ts » -50%",
-    "translation": "Урон » -50%"
+    "translation": "Урон ☀ -50%"
   },
   {
     "id": 185,
@@ -1359,31 +1359,31 @@
     "id": 226,
     "original_en": "Enables use of\nEternal Darkness",
     "original_fr": "Ténèbres sans fin\ndisponible",
-    "translation": "Комбо «Тьма\nВечности»"
+    "translation": "Комбо:\nВечная Тьма"
   },
   {
     "id": 227,
     "original_en": "Enables use of\nOmega Flare",
     "original_fr": "Fission oméga\ndisponible",
-    "translation": "Комбо «Омега-\nВспышка»"
+    "translation": "Комбо:\nОмега-Вспышка"
   },
   {
     "id": 228,
     "original_en": "Enables use of\nSpin Strike",
     "original_fr": "Piqué mégatonne\ndisponible",
-    "translation": "Комбо «Вихрь-\nУдар»"
+    "translation": "Комбо:\nУдар Вращением"
   },
   {
     "id": 229,
     "original_en": "Enables use of\nPoyozo Dance",
     "original_fr": "Danse poyozo\ndisponible",
-    "translation": "Комбо «Танец\nПойозо»"
+    "translation": "Комбо:\nТанец Пойозо"
   },
   {
     "id": 230,
     "original_en": "Enables use of\nMaster Mune",
     "original_fr": "Songe grandiose\ndisponible",
-    "translation": "Комбо «Мастер\nМунэ»"
+    "translation": "Комбо:\nМастер Мунэ"
   },
   {
     "id": 231,
@@ -1467,7 +1467,7 @@
     "id": 244,
     "original_en": "Counter rate: 25%\nfor non-»",
     "original_fr": "Riposte : 25% sauf\nattaques »",
-    "translation": "Контратака 25%\nкроме атак »"
+    "translation": "Контратака 25%\nкроме атак ☀"
   },
   {
     "id": 245,
@@ -1485,7 +1485,7 @@
     "id": 247,
     "original_en": "Counter rate: 25%\nfor non-«",
     "original_fr": "Riposte : 25% sauf\nattaques «",
-    "translation": "Контратака 25%\nкроме атак «"
+    "translation": "Контратака 25%\nкроме атак ☾"
   },
   {
     "id": 248,
@@ -1695,13 +1695,13 @@
     "id": 282,
     "original_en": "Causes monster\nto use « tech",
     "original_fr": "Permet d'utiliser une\ncompétence. « (Arène)",
-    "translation": "Монстр применит\nтехнику «"
+    "translation": "Монстр применит\nтехнику ☾"
   },
   {
     "id": 283,
     "original_en": "Causes monster\nto use » tech",
     "original_fr": "Permet d'utiliser une\ncompétence. » (Arène)",
-    "translation": "Монстр применит\nтехнику »"
+    "translation": "Монстр применит\nтехнику ☀"
   },
   {
     "id": 284,
