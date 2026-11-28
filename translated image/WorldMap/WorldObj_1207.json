@@ -1,0 +1,872 @@
+{
+  "format": "NCGR",
+  "is_cell_sheet": true,
+  "is_8bpp": false,
+  "num_tiles": 128,
+  "num_cells": 32,
+  "sheet_width": 256,
+  "sheet_height": 104,
+  "compression_layers": 1,
+  "ncgr_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\WorldMap\\WorldObj_2207.NCGR",
+  "ncer_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\WorldMap\\WorldObj_2207.NCER",
+  "nclr_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\WorldMap\\WorldObjPlt_0007.NCLR",
+  "base_palette_index": 0,
+  "occluded_tiles": {},
+  "padding_byte": 204,
+  "mapping_mode": 1,
+  "labels": [
+    "CellAnime0",
+    "CellAnime1",
+    "CellAnime2",
+    "CellAnime3",
+    "CellAnime4",
+    "CellAnime5",
+    "CellAnime6",
+    "CellAnime7",
+    "CellAnime8"
+  ],
+  "components": [
+    {
+      "type": "cell",
+      "cell_idx": 0,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 0,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime0",
+      "canvas_x": 8,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 1,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 4,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime1",
+      "canvas_x": 32,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 2,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 8,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime2",
+      "canvas_x": 56,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 3,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 12,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime3",
+      "canvas_x": 80,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 4,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 16,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime4",
+      "canvas_x": 104,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 5,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 20,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime5",
+      "canvas_x": 128,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 6,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 24,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime6",
+      "canvas_x": 152,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 7,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 28,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime7",
+      "canvas_x": 176,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 8,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 32,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "label": "CellAnime8",
+      "canvas_x": 200,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 9,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 36,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 224,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 10,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 40,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 8,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 11,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 44,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 32,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 12,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 48,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 56,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 13,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 52,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 80,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 14,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 56,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 104,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 15,
+      "cell_attr": 5,
+      "min_x": -8,
+      "min_y": -16,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": -8,
+          "y": -16,
+          "w": 16,
+          "h": 16,
+          "tile": 60,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 128,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 16,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 64,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 152,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 17,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 68,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 176,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 18,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 72,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 200,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 19,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 76,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 224,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 20,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 80,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 8,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 21,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 84,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 32,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 22,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 88,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 56,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 23,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 92,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 80,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 24,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 96,
+          "pal": 2,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 104,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 25,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 100,
+          "pal": 2,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 128,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 26,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 104,
+          "pal": 2,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 152,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 27,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 108,
+          "pal": 2,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 176,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 28,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 112,
+          "pal": 2,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 200,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 29,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 116,
+          "pal": 2,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 224,
+      "canvas_y": 56
+    },
+    {
+      "type": "cell",
+      "cell_idx": 30,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 120,
+          "pal": 2,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 8,
+      "canvas_y": 80
+    },
+    {
+      "type": "cell",
+      "cell_idx": 31,
+      "cell_attr": 6,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "tile": 124,
+          "pal": 2,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 1
+        }
+      ],
+      "canvas_x": 32,
+      "canvas_y": 80
+    }
+  ],
+  "header_bytes": "5247434efffe010130100000100001005241484320100000ffffffff0300000010001000000000000010000018000000"
+}
