@@ -1,0 +1,19 @@
+{
+  "is_8bpp": true,
+  "is_affine": false,
+  "tile_count": 768,
+  "raw_tile_count": 66304,
+  "width_tiles": 32,
+  "height_tiles": 24,
+  "width_px": 256,
+  "height_px": 192,
+  "flags": 16777984,
+  "extra_data": "",
+  "color_count": 256,
+  "ncg_layers": 1,
+  "ncl_layers": 0,
+  "nsc_layers": 0,
+  "ncg_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\menu\\bg\\e3_up_ncg.bin",
+  "ncl_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\menu\\bg\\e3_up_ncl.bin",
+  "nsc_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\menu\\bg\\e3_up_nsc.bin"
+}
