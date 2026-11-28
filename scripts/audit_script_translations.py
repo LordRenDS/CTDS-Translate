@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from src.text.metrics import load_glyph_metrics
+from src.text.metrics import calculate_line_width_px, load_glyph_metrics
 from src.text.presets import WINDOW_PRESETS, TextWindowPreset, get_constraints_for_entry
 from src.text.reflow import wrap_line_to_width
 
@@ -33,6 +33,7 @@ __all__ = [
     "KNOWN_MALE_BLOCKS",
     "KNOWN_MALE_SPEAKERS",
     "MASCULINE_1P_VERBS",
+    "audit_date_consistency",
     "audit_script_directory",
     "audit_script_entry",
     "audit_script_file",
@@ -220,6 +221,13 @@ BANNED_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
     (
         re.compile(r"\b[ХX]-Удар\b"),
         "non-canonical dual tech name 'Х-Удар' found (use 'Удар Накрест')",
+    ),
+    (
+        re.compile(
+            r"(?:(?<![А-Яа-яЁё])до\s+н\.\s*э\.|(?<![А-Яа-яЁё])н\.\s*э\.|\b(?:до\s+)?нашей\s+эры\b)",
+            re.IGNORECASE,
+        ),
+        "non-unified era suffix ('до н. э.' / 'н. э.' / 'нашей эры') found (use unified signed year format, e.g. '-65 000 000 г.', '1000 г.', or 'Доист.' for Prehistory)",
     ),
 )
 
@@ -492,6 +500,12 @@ def audit_script_entry(
             wrapped_count = 0
             for rl in raw_lines:
                 if rl.strip():
+                    line_w = calculate_line_width_px(rl, active_widths)
+                    if line_w > effective_preset.max_width_px:
+                        violations.append(
+                            f"Line width overflow: Sub-page {idx + 1} line exceeds "
+                            f"{effective_preset.max_width_px}px ({line_w}px): '{rl}'"
+                        )
                     wl = wrap_line_to_width(
                         rl,
                         active_widths,
@@ -890,6 +904,58 @@ def audit_tech_consistency(
     return violations
 
 
+_CANONICAL_DATE_LABELS: tuple[tuple[str, str], ...] = (
+    ("65,000,000 B.C.", "-65 000 000 г."),
+    ("12,000 B.C.", "-12 000 г."),
+    ("600 A.D.", "600 г."),
+    ("1000 A.D.", "1000 г."),
+    ("1999 A.D.", "1999 г."),
+    ("2300 A.D.", "2300 г."),
+)
+
+
+def audit_date_consistency(
+    dir_path: str | Path,
+    field: str = "translation",
+) -> list[str]:
+    """Verifies unified signed-year date labels across menu.json, small.json, and w_map.json.
+
+    Args:
+        dir_path: Root translation directory.
+        field: JSON field containing translated text (default "translation").
+
+    Returns:
+        List of cross-file date consistency violation strings.
+    """
+    root_path = Path(dir_path)
+    expected_by_en = dict(_CANONICAL_DATE_LABELS)
+    targets: tuple[tuple[Path, tuple[int, ...]], ...] = (
+        (root_path / "msg" / "big" / "menu.json", (182, 183, 184, 185, 186, 187)),
+        (root_path / "msg" / "small" / "small.json", (27, 28, 29, 30, 31, 32)),
+        (root_path / "msg" / "big" / "w_map.json", (106, 107, 108, 109, 110)),
+    )
+    violations: list[str] = []
+    for path_obj, entry_ids in targets:
+        if not path_obj.is_file():
+            continue
+        by_id = {e.get("id", idx): e for idx, e in enumerate(_load_json_entries(path_obj))}
+        for eid in entry_ids:
+            entry = by_id.get(eid)
+            if not entry:
+                continue
+            orig_en = str(entry.get("original_en") or "").strip()
+            expected = expected_by_en.get(orig_en)
+            if not expected:
+                continue
+            actual = str(entry.get(field) or "").strip()
+            if actual != expected:
+                violations.append(
+                    f"[{path_obj.name} #{eid}] Date label mismatch for '{orig_en}': "
+                    f"'{actual}' vs expected '{expected}'"
+                )
+    return violations
+
+
 def audit_script_directory(
     dir_path: str | Path,
     glyph_widths: dict[str, int] | None = None,
@@ -942,6 +1008,10 @@ def audit_script_directory(
     tech_violations = audit_tech_consistency(root_path, field=field)
     if tech_violations:
         all_violations.extend(tech_violations)
+
+    date_violations = audit_date_consistency(root_path, field=field)
+    if date_violations:
+        all_violations.extend(date_violations)
 
     return {
         "total_files": total_files,

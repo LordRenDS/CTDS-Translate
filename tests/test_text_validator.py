@@ -2,6 +2,7 @@ import argparse
 import json
 import os
 import pytest
+from src.text.metrics import DYNAMIC_GLYPH_WIDTHS_PX, HERO_GLYPH_IDS
 from src.text_validator import (
     load_glyph_metrics,
     strip_control_tags,
@@ -2764,4 +2765,41 @@ def test_epoch_time_warp_presets_and_widths():
         )
         assert rep["overflows_found"] == 0, f"Overflows in {path} ({field}): {rep['warnings']}"
         assert len(rep["warnings"]) == 0, f"Warnings in {path} ({field}): {rep['warnings']}"
+
+
+def test_dynamic_glyph_width_reservation_and_nu_naming_reflow():
+    """Verify dynamic substitution {GLYPH:...} tokens reserve realistic widths and prevent wrapping glitches."""
+    widths = GlyphWidths({"a": 5, " ": 3}, glyph_by_idx={360: 4, 386: 5})
+
+    for gid in sorted(HERO_GLYPH_IDS):
+        assert calculate_line_width_px(f"{{GLYPH:{gid}}}", widths) == 30
+        assert calculate_line_width_px(f"{{GLYPH:{gid}}}", widths, hero_name_width_px=42) == 42
+
+    for gid, expected_w in DYNAMIC_GLYPH_WIDTHS_PX.items():
+        # Must override glyph_by_idx[360] = 4 with DYNAMIC_GLYPH_WIDTHS_PX[360] = 24
+        assert calculate_line_width_px(f"{{GLYPH:{gid}}}", widths) == expected_w
+
+    # Explicit string override in glyph_widths still takes precedence
+    custom_widths = GlyphWidths({"{GLYPH:386}": 18}, glyph_by_idx={386: 5})
+    assert calculate_line_width_px("{GLYPH:386}", custom_widths) == 18
+
+    # Regression for kmes1.json #50 (Nu naming line splitting awkwardly into 3 lines in-game)
+    big_metrics = load_glyph_metrics(
+        "extracted fonts/msg/big/msgcmn.json",
+        "assets/fonts/cyrillic_big.json",
+    )
+    overflow_line = "Я сменю имя герою по имени {GLYPH:386}, только верните меня"
+    assert calculate_line_width_px(overflow_line, big_metrics) > 238
+
+    wrapped, warnings = wrap_text_block(
+        f"{overflow_line}\nв мир снов, ню.",
+        big_metrics,
+        max_width_px=238,
+        max_lines=3,
+        reflow=True,
+    )
+    assert warnings == []
+    wrapped_lines = wrapped.split("\n")
+    assert len(wrapped_lines) == 2
+    assert all(calculate_line_width_px(ln, big_metrics) <= 238 for ln in wrapped_lines)
 

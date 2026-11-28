@@ -867,7 +867,7 @@
     "id": 144,
     "original_en": "{ROBO}: Objective complete.\nNow we must wait for the tree to grow up.\nThat may take longer than your lifespans, though.{WAIT_KEY}\nWas there not another Gate to this place from the\nyear 600 A.D.? Surely it will have become a golden\ntree by then!",
     "original_fr": "{ROBO} : Nous avons répandu le sable. Maintenant,\nil ne reste plus qu'{TAG:3C} attendre que l'arbre grandisse.\nCependant, cela prendra beaucoup de temps et vos\nvies sont trop courtes...{WAIT_KEY}\nIl n'y a qu'une solution ! Retournons ici en passant par\nle portail de l'an 600 ! Il sera s{TAG:63}rement devenu un arbre\ndoré {TAG:3C} cette époque.",
-    "translation": "{ROBO}: Задача выполнена. Теперь остаётся ждать\nроста дерева. Впрочем, это превышает срок\nчеловеческой жизни.{WAIT_KEY}Разве из 600 г. н. э. сюда не вели другие Врата? К\nтому времени оно непременно станет золотым\nдревом!"
+    "translation": "{ROBO}: Задача выполнена. Теперь остаётся ждать\nроста дерева. Впрочем, это превышает срок\nчеловеческой жизни.{WAIT_KEY}Разве из 600 г. сюда не вели другие Врата? К тому\nвремени оно непременно станет золотым древом!"
   },
   {
     "id": 145,

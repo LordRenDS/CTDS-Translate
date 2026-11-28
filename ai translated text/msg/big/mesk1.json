@@ -153,7 +153,7 @@
     "id": 25,
     "original_en": "{LUCCA}: Did you forget we changed history back\nin 600 A.D.? The Rainbow Shell should still be in\nthe castle!",
     "original_fr": "{LUCCA} : Aurais-tu oublié ce que nous avons fait en\nl'an 600 ?{WAIT_KEY}\nPuisque nous avons changé le cours de l'histoire, le\ncoquillage arc-en-ciel devrait maintenant être dans\nle ch{TAG:4A}teau !",
-    "translation": "{LUCCA}: Вы забыли, что мы изменили историю в 600\nгоду н. э.? Радужная раковина всё ещё должна\nбыть в замке!"
+    "translation": "{LUCCA}: Вы забыли, что мы изменили историю в\n600 году? Радужная раковина всё ещё должна быть\nв замке!"
   },
   {
     "id": 26,
@@ -165,7 +165,7 @@
     "id": 27,
     "original_en": "{ROBO}: Have you forgotten our actions in 600 A.D.?\nWe altered the course of history. The Rainbow Shell\nshould be here in the castle.",
     "original_fr": "{ROBO} : Aurais-tu oublié ce que nous avons fait en\nl'an 600 ?{WAIT_KEY}\nNous avons changé le cours de l'histoire et le coquillage\narc-en-ciel devrait maintenant être dans le ch{TAG:4A}teau.",
-    "translation": "{ROBO}: Вы забыли о наших делах в 600 году н. э.?\nМы изменили ход истории. Радужная раковина\nдолжна находиться в замке."
+    "translation": "{ROBO}: Вы забыли о наших делах в 600 году?\nМы изменили ход истории. Радужная раковина\nдолжна находиться в замке."
   },
   {
     "id": 28,
@@ -633,7 +633,7 @@
     "id": 105,
     "original_en": "{AYLA}: Lavos huge!\n{GLYPH:392} fight that?",
     "original_fr": "{AYLA} : Lavos être très gros ! {GLYPH:392} et amis\ncombattre Lavos ?",
-    "translation": "{AYLA}: Лавос огромный! {GLYPH:392} будет драться с ним?"
+    "translation": "{AYLA}: Лавос огромный! {GLYPH:392} будет драться с\nним?"
   },
   {
     "id": 106,
@@ -723,7 +723,7 @@
     "id": 120,
     "original_en": "{AYLA}: What wrong, {GLYPH:392}?\nWant fight Lavos, go here. No?",
     "original_fr": "{AYLA} : Quoi se passer, {GLYPH:392} ?\nSi combattre Lavos, passer par portail, non ?",
-    "translation": "{AYLA}: Что такое, {GLYPH:392}? Хочешь драться с Лавос —\nиди сюда. Разве нет?"
+    "translation": "{AYLA}: Что такое, {GLYPH:392}? Хочешь драться с Лавос\n— иди сюда. Разве нет?"
   },
   {
     "id": 121,
@@ -741,7 +741,7 @@
     "id": 123,
     "original_en": "{ROBO}: My time gyro reads...12,000 B.C.!\nWe are still in the very distant past.",
     "original_fr": "{ROBO} : Mon gyroscope temporel indique...\nL'an 12 000 avant le calendrier du royaume de\nGardia ?!{WAIT_KEY}\nC'est une époque terriblement ancienne.",
-    "translation": "{ROBO}: Хроногироскоп показывает... 12 000 год до\nнашей эры! Мы всё ещё в глубокой древности."
+    "translation": "{ROBO}: Хроногироскоп показывает... -12 000 год!\nМы всё ещё в глубокой древности."
   },
   {
     "id": 124,

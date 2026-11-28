@@ -2,7 +2,7 @@
   "format": "NCGR",
   "is_cell_sheet": true,
   "is_8bpp": false,
-  "num_tiles": 330,
+  "num_tiles": 377,
   "num_cells": 9,
   "sheet_width": 256,
   "sheet_height": 250,
@@ -33,13 +33,14 @@
     {
       "type": "cell",
       "cell_idx": 0,
-      "min_x": -8,
+      "cell_attr": 25,
+      "min_x": 0,
       "min_y": 0,
-      "width": 128,
+      "width": 104,
       "height": 32,
       "oams": [
         {
-          "x": -8,
+          "x": 0,
           "y": 0,
           "w": 64,
           "h": 32,
@@ -50,25 +51,36 @@
           "vflip": 0
         },
         {
-          "x": 56,
+          "x": 64,
           "y": 0,
-          "w": 64,
+          "w": 32,
           "h": 32,
           "tile": 32,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
           "vflip": 0
+        },
+        {
+          "x": 96,
+          "y": 0,
+          "w": 8,
+          "h": 32,
+          "tile": 48,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
         }
       ],
-      "canvas_x": 0,
-      "canvas_y": 8,
-      "cell_attr": 25,
-      "label": "CellAnime0"
+      "label": "CellAnime0",
+      "canvas_x": 8,
+      "canvas_y": 8
     },
     {
       "type": "cell",
       "cell_idx": 1,
+      "cell_attr": 25,
       "min_x": 0,
       "min_y": 0,
       "width": 96,
@@ -77,9 +89,20 @@
         {
           "x": 0,
           "y": 0,
-          "w": 64,
-          "h": 32,
-          "tile": 64,
+          "w": 32,
+          "h": 16,
+          "tile": 52,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 32,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "tile": 60,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
@@ -90,7 +113,29 @@
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 96,
+          "tile": 68,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 0,
+          "y": 16,
+          "w": 32,
+          "h": 8,
+          "tile": 76,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 32,
+          "y": 16,
+          "w": 32,
+          "h": 8,
+          "tile": 80,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
@@ -100,44 +145,55 @@
           "x": 64,
           "y": 16,
           "w": 32,
+          "h": 8,
+          "tile": 84,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 8,
+          "y": 24,
+          "w": 32,
+          "h": 16,
+          "tile": 88,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 40,
+          "y": 24,
+          "w": 32,
+          "h": 16,
+          "tile": 96,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 72,
+          "y": 24,
+          "w": 8,
           "h": 16,
           "tile": 104,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
           "vflip": 0
-        },
-        {
-          "x": 16,
-          "y": 32,
-          "w": 32,
-          "h": 8,
-          "tile": 112,
-          "pal": 0,
-          "rot": 0,
-          "hflip": 0,
-          "vflip": 0
-        },
-        {
-          "x": 48,
-          "y": 32,
-          "w": 32,
-          "h": 8,
-          "tile": 116,
-          "pal": 0,
-          "rot": 0,
-          "hflip": 0,
-          "vflip": 0
         }
       ],
+      "label": "CellAnime1",
       "canvas_x": 136,
-      "canvas_y": 8,
-      "cell_attr": 25,
-      "label": "CellAnime1"
+      "canvas_y": 8
     },
     {
       "type": "cell",
       "cell_idx": 2,
+      "cell_attr": 25,
       "min_x": 0,
       "min_y": 0,
       "width": 96,
@@ -148,83 +204,95 @@
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 120,
+          "tile": 108,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 32,
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 128,
+          "tile": 116,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 64,
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 136,
+          "tile": 124,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 0,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 144,
+          "tile": 132,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 32,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 148,
+          "tile": 136,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 64,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 152,
+          "tile": 140,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         }
       ],
+      "label": "CellAnime2",
       "canvas_x": 8,
-      "canvas_y": 56,
-      "cell_attr": 25,
-      "label": "CellAnime2"
+      "canvas_y": 56
     },
     {
       "type": "cell",
       "cell_idx": 3,
-      "min_x": -8,
+      "cell_attr": 25,
+      "min_x": 0,
       "min_y": 0,
-      "width": 128,
+      "width": 104,
       "height": 32,
       "oams": [
         {
-          "x": -8,
+          "x": 0,
           "y": 0,
           "w": 64,
           "h": 32,
@@ -235,25 +303,36 @@
           "vflip": 0
         },
         {
-          "x": 56,
+          "x": 64,
           "y": 0,
-          "w": 64,
+          "w": 32,
           "h": 32,
           "tile": 32,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
           "vflip": 0
+        },
+        {
+          "x": 96,
+          "y": 0,
+          "w": 8,
+          "h": 32,
+          "tile": 48,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
         }
       ],
-      "canvas_x": 112,
-      "canvas_y": 56,
-      "cell_attr": 25,
-      "label": "CellAnime011"
+      "label": "CellAnime011",
+      "canvas_x": 120,
+      "canvas_y": 56
     },
     {
       "type": "cell",
       "cell_idx": 4,
+      "cell_attr": 25,
       "min_x": 0,
       "min_y": 0,
       "width": 96,
@@ -262,9 +341,20 @@
         {
           "x": 0,
           "y": 0,
-          "w": 64,
-          "h": 32,
-          "tile": 64,
+          "w": 32,
+          "h": 16,
+          "tile": 52,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 32,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "tile": 60,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
@@ -275,7 +365,29 @@
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 96,
+          "tile": 68,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 0,
+          "y": 16,
+          "w": 32,
+          "h": 8,
+          "tile": 76,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 32,
+          "y": 16,
+          "w": 32,
+          "h": 8,
+          "tile": 80,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
@@ -285,44 +397,55 @@
           "x": 64,
           "y": 16,
           "w": 32,
+          "h": 8,
+          "tile": 84,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 8,
+          "y": 24,
+          "w": 32,
+          "h": 16,
+          "tile": 88,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 40,
+          "y": 24,
+          "w": 32,
+          "h": 16,
+          "tile": 96,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 72,
+          "y": 24,
+          "w": 8,
           "h": 16,
           "tile": 104,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
           "vflip": 0
-        },
-        {
-          "x": 16,
-          "y": 32,
-          "w": 32,
-          "h": 8,
-          "tile": 112,
-          "pal": 0,
-          "rot": 0,
-          "hflip": 0,
-          "vflip": 0
-        },
-        {
-          "x": 48,
-          "y": 32,
-          "w": 32,
-          "h": 8,
-          "tile": 116,
-          "pal": 0,
-          "rot": 0,
-          "hflip": 0,
-          "vflip": 0
         }
       ],
+      "label": "CellAnime111",
       "canvas_x": 8,
-      "canvas_y": 88,
-      "cell_attr": 25,
-      "label": "CellAnime111"
+      "canvas_y": 88
     },
     {
       "type": "cell",
       "cell_idx": 5,
+      "cell_attr": 25,
       "min_x": 0,
       "min_y": 0,
       "width": 96,
@@ -333,76 +456,88 @@
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 120,
+          "tile": 108,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 32,
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 128,
+          "tile": 116,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 64,
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 136,
+          "tile": 124,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 0,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 144,
+          "tile": 132,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 32,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 148,
+          "tile": 136,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 64,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 152,
+          "tile": 140,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         }
       ],
+      "label": "CellAnime211",
       "canvas_x": 116,
-      "canvas_y": 88,
-      "cell_attr": 25,
-      "label": "CellAnime211"
+      "canvas_y": 88
     },
     {
       "type": "cell",
       "cell_idx": 6,
+      "cell_attr": 26,
       "min_x": 0,
       "min_y": 0,
       "width": 96,
@@ -413,32 +548,36 @@
           "y": 0,
           "w": 64,
           "h": 32,
-          "tile": 156,
+          "tile": 144,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 3
         },
         {
           "x": 64,
           "y": 0,
           "w": 32,
           "h": 32,
-          "tile": 188,
+          "tile": 176,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 2
         }
       ],
+      "label": "CellAnime01",
       "canvas_x": 8,
-      "canvas_y": 136,
-      "cell_attr": 26,
-      "label": "CellAnime01"
+      "canvas_y": 136
     },
     {
       "type": "cell",
       "cell_idx": 7,
+      "cell_attr": 30,
       "min_x": -18,
       "min_y": 0,
       "width": 136,
@@ -449,186 +588,218 @@
           "y": 32,
           "w": 8,
           "h": 8,
-          "tile": 204,
+          "tile": 192,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
         },
         {
           "x": 24,
           "y": 34,
           "w": 32,
           "h": 8,
-          "tile": 205,
+          "tile": 196,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 56,
           "y": 34,
           "w": 16,
           "h": 8,
-          "tile": 209,
+          "tile": 200,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 0
         },
         {
           "x": 3,
           "y": 24,
           "w": 32,
           "h": 8,
-          "tile": 211,
+          "tile": 204,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 35,
           "y": 24,
           "w": 32,
           "h": 8,
-          "tile": 215,
+          "tile": 208,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 67,
           "y": 24,
           "w": 32,
           "h": 8,
-          "tile": 219,
+          "tile": 212,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": -18,
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 223,
+          "tile": 216,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 14,
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 231,
+          "tile": 224,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 46,
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 239,
+          "tile": 232,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 78,
           "y": 0,
           "w": 32,
           "h": 16,
-          "tile": 247,
+          "tile": 240,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
         },
         {
           "x": 110,
           "y": 0,
           "w": 8,
           "h": 16,
-          "tile": 255,
+          "tile": 248,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 2,
+          "size_code": 0
         },
         {
           "x": -18,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 257,
+          "tile": 252,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 14,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 261,
+          "tile": 256,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 46,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 265,
+          "tile": 260,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 78,
           "y": 16,
           "w": 32,
           "h": 8,
-          "tile": 269,
+          "tile": 264,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 1
         },
         {
           "x": 110,
           "y": 16,
           "w": 8,
           "h": 8,
-          "tile": 273,
+          "tile": 268,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
         }
       ],
+      "label": "CellAnime11",
       "canvas_x": 112,
-      "canvas_y": 136,
-      "cell_attr": 30,
-      "label": "CellAnime11"
+      "canvas_y": 136
     },
     {
       "type": "cell",
       "cell_idx": 8,
+      "cell_attr": 27,
       "min_x": -8,
       "min_y": 0,
       "width": 112,
@@ -639,39 +810,44 @@
           "y": 0,
           "w": 64,
           "h": 32,
-          "tile": 274,
+          "tile": 272,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 3
         },
         {
           "x": 56,
           "y": 0,
           "w": 32,
           "h": 32,
-          "tile": 306,
+          "tile": 304,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 2
         },
         {
           "x": 88,
           "y": 0,
           "w": 16,
           "h": 32,
-          "tile": 322,
+          "tile": 320,
           "pal": 0,
           "rot": 0,
           "hflip": 0,
-          "vflip": 0
+          "vflip": 0,
+          "shape": 2,
+          "size_code": 2
         }
       ],
+      "label": "CellAnime21",
       "canvas_x": 8,
-      "canvas_y": 186,
-      "cell_attr": 27,
-      "label": "CellAnime21"
+      "canvas_y": 186
     },
     {
       "type": "uncovered",
@@ -680,7 +856,151 @@
       "min_y": 0,
       "width": 128,
       "height": 16,
-      "oams": [],
+      "oams": [
+        {
+          "x": 8,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 328,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 332,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 24,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 336,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 32,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 340,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 40,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 344,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 48,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 348,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 56,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 352,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 64,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 356,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 72,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 360,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 88,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 364,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 112,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 368,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 120,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 372,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "w": 8,
+          "h": 8,
+          "tile": 376,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        }
+      ],
       "canvas_x": 8,
       "canvas_y": 226
     }

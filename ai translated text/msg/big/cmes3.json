@@ -207,7 +207,7 @@
     "id": 34,
     "original_en": "{AYLA}: No!\nThat not true!\n{GLYPH:392} strong!\n{GLYPH:392} not die!",
     "original_fr": "{AYLA} : Pas vrai ! {GLYPH:392} être fort !\n{GLYPH:392} pas mourir !",
-    "translation": "{AYLA}: Нет! Неправда! {GLYPH:392} сильный! {GLYPH:392} не умереть!"
+    "translation": "{AYLA}: Нет! Неправда! {GLYPH:392} сильный! {GLYPH:392} не\nумереть!"
   },
   {
     "id": 35,
@@ -429,7 +429,7 @@
     "id": 71,
     "original_en": "{AYLA}: {MARLE} cry, make {GLYPH:392} sad.\n{AYLA} no cry!",
     "original_fr": "{AYLA} : Si {MARLE} pleurer, {GLYPH:392}\nmalheureux. {AYLA} pas pleurer !",
-    "translation": "{AYLA}: {MARLE} плакать — делать {GLYPH:392} грустно. {AYLA}\nне плакать!"
+    "translation": "{AYLA}: {MARLE} плакать — делать {GLYPH:392} грустно.\n{AYLA} не плакать!"
   },
   {
     "id": 72,

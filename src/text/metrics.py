@@ -14,7 +14,9 @@ __all__ = [
     "DEFAULT_CHAR_WIDTH_PX",
     "DEFAULT_HERO_NAME_WIDTH_PX",
     "DEFAULT_SPACE_WIDTH_PX",
+    "DYNAMIC_GLYPH_WIDTHS_PX",
     "GLYPH_PATTERN",
+    "HERO_GLYPH_IDS",
     "HERO_PATTERN",
     "HERO_TOKENS",
     "PLACEHOLDER_PATTERN",
@@ -36,6 +38,19 @@ HERO_TOKENS = frozenset({
     "{MAGUS}",
     "{EPOCH}",
 })
+
+# Runtime hero/character name substitution glyph tokens (e.g. Nu naming, Ayla calling Crono)
+HERO_GLYPH_IDS: frozenset[int] = frozenset({386, 387, 388, 389, 392})
+
+# Runtime substitution glyph tokens for numbers, player names, items, techs, and enemies
+DYNAMIC_GLYPH_WIDTHS_PX: dict[int, int] = {
+    360: 24,
+    367: 24,
+    374: 36,
+    385: 65,
+    390: 65,
+    391: 60,
+}
 
 HERO_PATTERN = re.compile(r"\{(?:CRONO|MARLE|LUCCA|ROBO|FROG|AYLA|MAGUS|EPOCH)\}")
 GLYPH_PATTERN = re.compile(r"^\{GLYPH:\d+\}$")
@@ -209,12 +224,16 @@ def calculate_line_width_px(
         elif glyph_idx_str is not None:
             glyph_idx = int(glyph_idx_str)
             glyph_by_idx = getattr(glyph_widths, "glyph_by_idx", None)
-            if isinstance(glyph_by_idx, dict) and glyph_idx in glyph_by_idx:
-                total_width += glyph_by_idx[glyph_idx]
-            elif match.group(0) in glyph_widths:
+            if match.group(0) in glyph_widths:
                 total_width += glyph_widths[match.group(0)]
             elif f"GLYPH:{glyph_idx}" in glyph_widths:
                 total_width += glyph_widths[f"GLYPH:{glyph_idx}"]
+            elif glyph_idx in HERO_GLYPH_IDS:
+                total_width += hero_name_width_px
+            elif glyph_idx in DYNAMIC_GLYPH_WIDTHS_PX:
+                total_width += DYNAMIC_GLYPH_WIDTHS_PX[glyph_idx]
+            elif isinstance(glyph_by_idx, dict) and glyph_idx in glyph_by_idx:
+                total_width += glyph_by_idx[glyph_idx]
             else:
                 total_width += default_char_width
 

@@ -13,6 +13,7 @@ from scripts.audit_script_translations import (
     KNOWN_FEMALE_SPEAKERS,
     KNOWN_MALE_SPEAKERS,
     MASCULINE_1P_VERBS,
+    audit_date_consistency,
     audit_script_directory,
     audit_script_entry,
     audit_script_file,
@@ -923,6 +924,102 @@ def test_audit_tech_consistency_cross_file(tmp_path: Path) -> None:
         [{"id": 10, "original_en": "Laser Spin: Attack", "translation": "Лазерный Вихрь: Атака"}],
     )
     assert audit_tech_consistency(tmp_path) == []
+
+
+def test_detects_non_unified_era_suffixes_and_date_mismatch(tmp_path: Path) -> None:
+    """Flags legacy 'до н. э.' / 'н. э.' / 'нашей эры' strings and cross-file date mismatches."""
+    bad_dates = [
+        "Отправиться в Мистические горы,\n65 000 000 г. до н. э.?",
+        "{LUCCA}: Мы прибыли из 1000 года нашей эры.",
+        "{ROBO}: Хроногироскоп показывает... 12 000 год до нашей эры!",
+        "Кто возглавляет Медину в 1000 г. н. э.?",
+    ]
+    for sample in bad_dates:
+        v = audit_script_entry({"id": 1, "translation": sample})
+        assert any("non-unified era suffix" in msg.lower() for msg in v), (
+            f"Expected era suffix violation for {sample!r}, got: {v}"
+        )
+
+    good_dates = [
+        "Отправиться в Мистические горы,\n-65 000 000 г.?",
+        "{LUCCA}: Мы прибыли из 1000 года.",
+        "{ROBO}: Хроногироскоп показывает... -12 000 год!",
+        "Кто возглавляет Медину в 1000 г.?",
+        "Доист. — Логово рептитов",
+    ]
+    for sample in good_dates:
+        assert audit_script_entry({"id": 2, "translation": sample}) == [], (
+            f"Unexpectedly flagged unified date: {sample!r}"
+        )
+
+    # Cross-file audit_date_consistency check across menu.json, small.json, and w_map.json
+    big_dir = tmp_path / "msg" / "big"
+    small_dir = tmp_path / "msg" / "small"
+    big_dir.mkdir(parents=True)
+    small_dir.mkdir(parents=True)
+
+    def _write(path: Path, rows: list[dict[str, object]]) -> None:
+        path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+
+    _write(big_dir / "menu.json", [
+        {"id": 182, "original_en": "65,000,000 B.C.", "translation": "-65 000 000 г."},
+        {"id": 183, "original_en": "12,000 B.C.", "translation": "-12 000 г."},
+        {"id": 184, "original_en": "600 A.D.", "translation": "600 г."},
+        {"id": 185, "original_en": "1000 A.D.", "translation": "1000 г."},
+        {"id": 186, "original_en": "2300 A.D.", "translation": "2300 г."},
+        {"id": 187, "original_en": "1999 A.D.", "translation": "1999 г."},
+    ])
+    _write(small_dir / "small.json", [
+        {"id": 27, "original_en": "65,000,000 B.C.", "translation": "-65 000 000 г."},
+        {"id": 28, "original_en": "12,000 B.C.", "translation": "-12 000 г."},
+    ])
+    _write(big_dir / "w_map.json", [
+        {"id": 106, "original_en": "1000 A.D.", "translation": "1000 г."},
+        {"id": 109, "original_en": "65,000,000 B.C.", "translation": "65 000 000 г. до н. э."},
+    ])
+
+    v_mismatch = audit_date_consistency(tmp_path)
+    assert any("w_map.json #109" in v for v in v_mismatch), f"Expected w_map mismatch, got: {v_mismatch}"
+
+    _write(big_dir / "w_map.json", [
+        {"id": 106, "original_en": "1000 A.D.", "translation": "1000 г."},
+        {"id": 109, "original_en": "65,000,000 B.C.", "translation": "-65 000 000 г."},
+    ])
+    assert audit_date_consistency(tmp_path) == []
+
+
+def test_detects_single_line_width_overflow_under_max_lines() -> None:
+    """Flags single-line pixel overflow even when wrapped line count <= max_lines (kmes1.json #50 regression)."""
+    from src.text.metrics import load_glyph_metrics
+
+    big_widths = load_glyph_metrics(
+        "extracted fonts/msg/big/msgcmn.json",
+        "assets/fonts/cyrillic_big.json",
+    )
+    bad_entry = {
+        "id": 50,
+        "translation": (
+            "Ню... Что? В чём дело? Я же так крепко спал, ню!\n"
+            "Дайте поспать бедному Ню!{WAIT_KEY}"
+            "Я сменю имя герою по имени {GLYPH:386}, только верните меня\n"
+            "в мир снов, ню."
+        ),
+    }
+    v_bad = audit_script_entry(bad_entry, file_path="msg/big/kmes1.json", glyph_widths=big_widths)
+    assert any("line width overflow" in v.lower() for v in v_bad), (
+        f"Expected single-line width overflow violation, got: {v_bad}"
+    )
+
+    good_entry = {
+        "id": 50,
+        "translation": (
+            "Ню... Что? В чём дело? Я же так крепко спал, ню!\n"
+            "Дайте поспать бедному Ню!{WAIT_KEY}"
+            "Я сменю имя герою по имени {GLYPH:386}, только\n"
+            "верните меня в мир снов, ню."
+        ),
+    }
+    assert audit_script_entry(good_entry, file_path="msg/big/kmes1.json", glyph_widths=big_widths) == []
 
 
 

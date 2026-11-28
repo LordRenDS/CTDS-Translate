@@ -303,7 +303,7 @@
     "id": 50,
     "original_en": "Nu... What? What the matter?\nI was sound asleep, nu!\nCan a Nu not get some rest?{WAIT_KEY}\nI change {GLYPH:386}'s name, so please let me go back\nto my dreams, nu.",
     "original_fr": "Quoi ? Que se passe-t-il ? Moi qui dormais si\npaisiblement... Gnu...{WAIT_KEY}\nJe vais permettre {TAG:3C} {GLYPH:386} de changer son nom,\nalors laissez-moi dormir, d'accord ?",
-    "translation": "Ню... Что? В чём дело? Я же так крепко спал, ню!\nДайте поспать бедному Ню!{WAIT_KEY}Я сменю имя герою по имени {GLYPH:386}, только верните меня\nв мир снов, ню."
+    "translation": "Ню... Что? В чём дело? Я же так крепко спал, ню!\nДайте поспать бедному Ню!{WAIT_KEY}Я сменю имя герою по имени {GLYPH:386}, только\nверните меня в мир снов, ню."
   },
   {
     "id": 51,
@@ -741,7 +741,7 @@
     "id": 123,
     "original_en": "{LUCCA}: Don't worry about it!\nYou're going to help us someday, too!",
     "original_fr": "{LUCCA} : Ne vous en faites pas ! On vous doit bien\nça après ce que vous avez fait pour nous... ou plutôt ce\nque vous ferez !",
-    "translation": "{LUCCA}: Не переживай об этом! Ты ведь тоже нам\nоднажды поможешь!"
+    "translation": "{LUCCA}: Не переживайте об этом! Вы ведь тоже нам\nоднажды поможете!"
   },
   {
     "id": 124,

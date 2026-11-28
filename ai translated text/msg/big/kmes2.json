@@ -603,7 +603,7 @@
     "id": 100,
     "original_en": "Toma: So, {GLYPH:386}, you beat me to the\nRainbow Shell?{WAIT_KEY}\nNo, I'm not upset. It's for the best, really.\nNo doubt I would only have ended up in the belly\nof that beast.{WAIT_KEY}\nAll right. I suppose it's time I began searching\nfor the fabled Sun Stone, then!",
     "original_fr": "Toma : Bonjour, {GLYPH:386} ! J'ai entendu dire que vous\naviez trouvé le coquillage arc-en-ciel ! Zut ! Vous m'avez\ndevancé !{WAIT_KEY}\nCe n'est pas grave. De toute façon, je n'aurais pas été\nde taille contre un dinosaure !{WAIT_KEY}\nProchain défi : trouver la légendaire pierre du soleil !",
-    "translation": "Тома: Выходит, {GLYPH:386}, ты опередил меня с Радужной\nраковиной?{WAIT_KEY}Я не в обиде, так даже лучше. Иначе я точно\nоказался бы в брюхе того чудища.{WAIT_KEY}Что ж! Пожалуй, пора взяться за поиски легендар-\nного Солнечного камня!"
+    "translation": "Тома: Выходит, {GLYPH:386}, ты опередил меня с\nРадужной раковиной?{WAIT_KEY}Я не в обиде, так даже лучше. Иначе я точно\nоказался бы в брюхе того чудища.{WAIT_KEY}Что ж! Пожалуй, пора взяться за поиски легендар-\nного Солнечного камня!"
   },
   {
     "id": 101,
@@ -705,7 +705,7 @@
     "id": 117,
     "original_en": "{ROBO}: Oh...{WAIT_KEY}\n{GLYPH:386}, how nice to finally see you again!\nOnly a few moments may have passed for you,\nbut I have been waiting for four hundred years.{WAIT_KEY}\nHowever, my efforts were worthwhile.\nThe forest is restored.{WAIT_KEY}\nNow, shall we celebrate our four hundred-year\nreunion?",
     "original_fr": "{ROBO} : Oh...{WAIT_KEY}\nOh...{WAIT_KEY}\n{GLYPH:386}...\nC'est bon de te revoir après si longtemps...{WAIT_KEY}\nAh... Pour vous, il ne s'est écoulé que quelques minutes,\nn'est-ce pas ?{WAIT_KEY}\nPour moi ce fut 400 longues années...\nNéanmoins, l'effort en valait la peine et\nla forêt est aussi verdoyante qu'avant.{WAIT_KEY}\nQue diriez-vous de célébrer nos retrouvailles après\nquatre siècles ce soir ?",
-    "translation": "{ROBO}: О-о...{WAIT_KEY}{GLYPH:386}, как я рад снова видеть вас! Для вас прошло\nлишь мгновение, но я ждал четыре долгих века.{WAIT_KEY}Однако труды мои не пропали даром. Лес\nполностью возрождён.{WAIT_KEY}Отпразднуем же наше воссоединение спустя\nчетыреста лет!"
+    "translation": "{ROBO}: О-о...{WAIT_KEY}{GLYPH:386}, как я рад снова видеть вас! Для вас\nпрошло лишь мгновение, но я ждал четыре долгих\nвека.{WAIT_KEY}Однако труды мои не пропали даром. Лес\nполностью возрождён.{WAIT_KEY}Отпразднуем же наше воссоединение спустя\nчетыреста лет!"
   },
   {
     "id": 118,

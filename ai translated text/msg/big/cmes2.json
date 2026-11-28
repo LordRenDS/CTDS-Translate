@@ -489,7 +489,7 @@
     "id": 81,
     "original_en": "{AYLA}: {GLYPH:392} try drink?\nThis, only special time drink!\nGood drink! Name skull-smash!\nNext day, skull feel like smash!",
     "original_fr": "{AYLA} : {GLYPH:392} go{TAG:63}ter ? Soupe spéciale de\ngrains écrasés ! Miam, miam !",
-    "translation": "{AYLA}: {GLYPH:392} попробовать напиток? Это пить только в\nпраздник! Хороший напиток! Звать Головолом! Утром\nголова будто сломали!"
+    "translation": "{AYLA}: {GLYPH:392} попробовать напиток? Это пить\nтолько в праздник! Хороший напиток! Звать\nГоловолом! Утром голова будто сломали!"
   },
   {
     "id": 82,
@@ -525,19 +525,19 @@
     "id": 87,
     "original_en": "Today meet {GLYPH:392}.\nGood day!\nEat, drink, dance, sing!",
     "original_fr": "Aujourd'hui, {AYLA} rencontrer {GLYPH:392} !\nJour heureux !\nBoire, manger, chanter, danser !",
-    "translation": "Сегодня встретить {GLYPH:392}. Хороший день! Есть, пить,\nплясать, петь!"
+    "translation": "Сегодня встретить {GLYPH:392}. Хороший день! Есть,\nпить, плясать, петь!"
   },
   {
     "id": 88,
     "original_en": "{AYLA}: {GLYPH:392}, red rock look for, this rock?",
     "original_fr": "{AYLA} : {GLYPH:392} chercher pierre rouge comme\npierre de {AYLA} ?",
-    "translation": "{AYLA}: {GLYPH:392}, красный камень, что ищешь — такой?"
+    "translation": "{AYLA}: {GLYPH:392}, красный камень, что ищешь —\nтакой?"
   },
   {
     "id": 89,
     "original_en": "Rare, red rock. Have rock, mean strong person.\n{AYLA} most strong Ioka village.\nSo {AYLA} rock!{WAIT_KEY}\n{GLYPH:392} want, {GLYPH:392} challenge {AYLA}!\nWin, {AYLA} give.",
     "original_fr": "Pierre rouge être très rare. Preuve de force !\n{AYLA} être plus forte d'Ioka, alors {AYLA}\navoir pierre rouge.{WAIT_KEY}\nSi {GLYPH:392} battre {AYLA}, {AYLA} donner\npierre rouge {TAG:3C} {GLYPH:392}.",
-    "translation": "Редкий красный камень. Знак силы. {AYLA} самая\nсильная в Иоке. У {AYLA} камень!{WAIT_KEY}Если {GLYPH:392} хотеть — пусть {GLYPH:392} бросит вызов {AYLA}!\nПобедишь — {AYLA} отдаст."
+    "translation": "Редкий красный камень. Знак силы. {AYLA} самая\nсильная в Иоке. У {AYLA} камень!{WAIT_KEY}Если {GLYPH:392} хотеть — пусть {GLYPH:392} бросит вызов\n{AYLA}! Победишь — {AYLA} отдаст."
   },
   {
     "id": 90,
@@ -549,7 +549,7 @@
     "id": 91,
     "original_en": "{AYLA}: {GLYPH:392} scared!?\n{GLYPH:392} strong. {AYLA} strong!\nWe battle!",
     "original_fr": "{AYLA} : {GLYPH:392} avoir peur ? {GLYPH:392} être\nfort, comme {AYLA} ! Bon défi !",
-    "translation": "{AYLA}: {GLYPH:392} испугался?! {GLYPH:392} сильный. {AYLA} сильная!\nБудем биться!"
+    "translation": "{AYLA}: {GLYPH:392} испугался?! {GLYPH:392} сильный. {AYLA}\nсильная! Будем биться!"
   },
   {
     "id": 92,
@@ -561,7 +561,7 @@
     "id": 93,
     "original_en": "{AYLA}: Party now, so drink!\n{GLYPH:392} and {AYLA} have battle,\nwho drink more!",
     "original_fr": "{AYLA} : Aujourd'hui festin, alors défi de soupe !\n{GLYPH:392} essayer de manger plus que {AYLA} !",
-    "translation": "{AYLA}: Праздник, значит, пить! {GLYPH:392} и {AYLA} биться\n— кто больше выпить!"
+    "translation": "{AYLA}: Праздник, значит, пить! {GLYPH:392} и {AYLA}\nбиться — кто больше выпить!"
   },
   {
     "id": 94,
@@ -603,7 +603,7 @@
     "id": 100,
     "original_en": "{AYLA}: {GLYPH:392} drink good.\nDrink one more! To strong {GLYPH:392}!",
     "original_fr": "{AYLA} : {GLYPH:392} bien manger.\nDernier bol pour honorer {GLYPH:392} !",
-    "translation": "{AYLA}: {GLYPH:392} пить молодец. Выпьем ещё! За сильного {GLYPH:392}!"
+    "translation": "{AYLA}: {GLYPH:392} пить молодец. Выпьем ещё! За\nсильного {GLYPH:392}!"
   },
   {
     "id": 101,
@@ -765,7 +765,7 @@
     "id": 127,
     "original_en": "{AYLA}: {GLYPH:392} go with {AYLA}!\nWe find bad reptite!",
     "original_fr": "{AYLA} : Faute des sauriens ! {GLYPH:392} venir\navec {AYLA} !",
-    "translation": "{AYLA}: {GLYPH:392} идти с {AYLA}! Найдём плохих рептитов!"
+    "translation": "{AYLA}: {GLYPH:392} идти с {AYLA}! Найдём плохих\nрептитов!"
   },
   {
     "id": 128,
@@ -981,19 +981,19 @@
     "id": 163,
     "original_en": "Kino: Sorry, {GLYPH:392}.\nKino try be strong now.\nEven more strong {GLYPH:392}!",
     "original_fr": "Kino : Pardon, {GLYPH:392}. Kino devenir fort, plus fort\nque {GLYPH:392} !",
-    "translation": "Кино: Прости, {GLYPH:392}. Кино теперь будет стараться быть\nсильным. Даже сильнее {GLYPH:392}!"
+    "translation": "Кино: Прости, {GLYPH:392}. Кино теперь будет стараться\nбыть сильным. Даже сильнее {GLYPH:392}!"
   },
   {
     "id": 164,
     "original_en": "{AYLA}: Come again, {GLYPH:392}!\nHave party! Drink! Eat! Dance!\nFight! Fun!",
     "original_fr": "{AYLA} : {GLYPH:392} revenir bientôt !\nFestin ! Boire ! Manger ! Danser !\nCombattre ! S'amuser !",
-    "translation": "{AYLA}: Приходи ещё, {GLYPH:392}! Устроим праздник! Пить!\nЕсть! Плясать! Драться! Веселиться!"
+    "translation": "{AYLA}: Приходи ещё, {GLYPH:392}! Устроим праздник!\nПить! Есть! Плясать! Драться! Веселиться!"
   },
   {
     "id": 165,
     "original_en": "{AYLA}: Come again, {GLYPH:392}!\n{GLYPH:387}, {GLYPH:388}, too!",
     "original_fr": "{AYLA} : Â bientôt, {GLYPH:392} !\nÂ bientôt, {GLYPH:387} ! Â bientôt, {GLYPH:388} !",
-    "translation": "{AYLA}: Приходи ещё, {GLYPH:392}! И {GLYPH:387}, и {GLYPH:388} тоже!"
+    "translation": "{AYLA}: Приходи ещё, {GLYPH:392}! И {GLYPH:387}, и {GLYPH:388}\nтоже!"
   },
   {
     "id": 166,
@@ -1287,7 +1287,7 @@
     "id": 214,
     "original_en": "Kino: {GLYPH:392} okay now?\n{AYLA} busy, try find Laruba village.{WAIT_KEY}\nFind village, fight reptites together.\nBig fight, last fight!\nBeat all reptites or reptites beat us all!",
     "original_fr": "Kino : {GLYPH:392} et amis aller mieux ? {AYLA} être\npartie chercher tribu de Laruba.{WAIT_KEY}\nIoka et Laruba combattre sauriens ensemble ! Si Ioka et\nLaruba pas détruire sauriens, sauriens détruire Ioka et\nLaruba !",
-    "translation": "Кино: {GLYPH:392} уже лучше? {AYLA} занята, ищет деревню\nЛаруба.{WAIT_KEY}Найдёт деревню — вместе бить рептитов. Большой\nбой, последний бой! Побьём всех рептитов, или они\nпобьют нас!"
+    "translation": "Кино: {GLYPH:392} уже лучше? {AYLA} занята, ищет\nдеревню Ларуба.{WAIT_KEY}Найдёт деревню — вместе бить рептитов. Большой\nбой, последний бой! Побьём всех рептитов, или они\nпобьют нас!"
   },
   {
     "id": 215,

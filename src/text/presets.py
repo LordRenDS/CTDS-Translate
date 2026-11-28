@@ -611,6 +611,16 @@ def get_constraints_for_entry(
             patterns=(),
         )
 
+    if base_name == "wireless2.json":
+        return TextWindowPreset(
+            name="wireless_arena",
+            max_width_px=238,
+            max_lines=2,
+            reflow=False,
+            font_type="big",
+            patterns=(),
+        )
+
     if base_name.startswith("wireless") and not base_name.startswith("wireless_mon"):
         return TextWindowPreset(
             name="wireless_menu",

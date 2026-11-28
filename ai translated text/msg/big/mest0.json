@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "{LUCCA}: 1999 A.D.?\nVisual record of the Day of Lavos...",
     "original_fr": "{LUCCA} : L'an 1999 ?\nArchives du {TAG:64} Jour de Lavos {TAG:65}...?",
-    "translation": "{LUCCA}: 1999 год н. э.? Видеозапись «Дня\nЛавоса»..."
+    "translation": "{LUCCA}: 1999 год? Видеозапись «Дня Лавоса»..."
   },
   {
     "id": 64,
@@ -645,13 +645,13 @@
     "id": 107,
     "original_en": "{LUCCA}: We're from 1000 A.D.",
     "original_fr": "{LUCCA} : Nous sommes de l'an 1000, selon le\ncalendrier du royaume de Gardia.",
-    "translation": "{LUCCA}: Мы прибыли из 1000 года нашей эры."
+    "translation": "{LUCCA}: Мы прибыли из 1000 года."
   },
   {
     "id": 108,
     "original_en": "{ROBO}: I come from the year 2300 A.D.",
     "original_fr": "{ROBO} : Et moi, je viens de l'an 2300.",
-    "translation": "{ROBO}: Моё создание датируется 2300 годом нашей\nэры."
+    "translation": "{ROBO}: Моё создание датируется 2300 годом."
   },
   {
     "id": 109,
@@ -735,7 +735,7 @@
     "id": 122,
     "original_en": "Old Man: That Gate leads to 1999 A.D.,\nthe Day of Lavos...{WAIT_KEY}\nIf you wish to see the world destroyed before\nyour very eyes, then by all means, go.\nBut know that you yourselves may share the\nsame fate.",
     "original_fr": "Vieil homme : Ce portail mène {TAG:3C} l'an 1999, au\n{TAG:64} Jour de Lavos {TAG:65}...{WAIT_KEY}\nSi vous voulez voir la destruction du monde, allez-y,\nmais...{WAIT_KEY}\nVous pourriez facilement y laisser la vie.",
-    "translation": "Старик: Те Врата ведут прямиком в 1999 год н. э., в\nДень Лавоса...{WAIT_KEY}Если вам так не терпится увидеть гибель мира\nсобственными глазами — что ж, ступайте. Но\nпомните: вы рискуете разделить его участь."
+    "translation": "Старик: Те Врата ведут прямиком в 1999 год, в\nДень Лавоса...{WAIT_KEY}Если вам так не терпится увидеть гибель мира\nсобственными глазами — что ж, ступайте. Но\nпомните: вы рискуете разделить его участь."
   },
   {
     "id": 123,
@@ -891,61 +891,61 @@
     "id": 148,
     "original_en": "Go to the Day of Lavos,\n1999 A.D.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au Jour de Lavos,\nen l'an 1999 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в День Лавоса,\n1999 год н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в День Лавоса,\n1999 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 149,
     "original_en": "Go to Proto Dome,\n2300 A.D.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au dôme de Prométhée,\nen l'an 2300 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в купол Прото,\n2300 год н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в купол Прото,\n2300 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 150,
     "original_en": "Go to Medina Village,\n1000 A.D.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre {TAG:3C} Médina,\nen l'an 1000 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в деревню Медина,\n1000 год н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в деревню Медина,\n1000 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 151,
     "original_en": "Go to the Mystic Mountains,\n65,000,000 B.C.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au mont étrange,\nen l'an -65 000 000 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в Мистические горы, 65 000 000 г.\nдо н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в Мистические горы,\n-65 000 000 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 152,
     "original_en": "Go to Leene Square,\n1000 A.D.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre {TAG:3C} la place de Lynne,\nen l'an 1000 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться на площадь Лины,\n1000 год н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться на площадь Лины,\n1000 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 153,
     "original_en": "Go to Truce Canyon,\n600 A.D.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au mont de Truce,\nen l'an 600 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в каньон Труса,\n600 год н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в каньон Труса,\n600 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 154,
     "original_en": "Go to Guardia Forest,\n1000 A.D.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre {TAG:3C} la forêt de Gardia,\nen l'an 1000 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в лес Гардии,\n1000 год н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в лес Гардии,\n1000 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 155,
     "original_en": "Go to Bangor Dome,\n2300 A.D.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au dôme de Bangor,\nen l'an 2300 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в купол Бангор,\n2300 год н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в купол Бангор,\n2300 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 156,
     "original_en": "Go to the Tyranno Lair ruins,\n65,000,000 B.C.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au cratère de Tyrannos,\nen l'an -65 000 000 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться в руины логова Тиранно, 65 000 000\nгод до н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться в руины логова Тиранно,\n-65 000 000 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 157,
     "original_en": "Go to the Earthbound Isle,\n12,000 B.C.?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous vous rendre au continent des terriens,\nen l'an -12 000 ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Отправиться на Остров Земных,\n12 000 год до н. э.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Отправиться на Остров Земных,\n-12 000 г.?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 158,
@@ -1245,7 +1245,7 @@
     "id": 207,
     "original_en": "{AYLA}: {GLYPH:392} strong!\n{GLYPH:392} no die! No true!\n{AYLA} find {GLYPH:392}!",
     "original_fr": "{AYLA} : {GLYPH:392} être fort ! {GLYPH:392} pas\nvraiment être mort !! {AYLA} trouver {GLYPH:392} !",
-    "translation": "{AYLA}: {GLYPH:392} сильный! {GLYPH:392} не умер! Неправда! {AYLA}\nнайти {GLYPH:392}!"
+    "translation": "{AYLA}: {GLYPH:392} сильный! {GLYPH:392} не умер! Неправда!\n{AYLA} найти {GLYPH:392}!"
   },
   {
     "id": 208,
@@ -1461,7 +1461,7 @@
     "id": 243,
     "original_en": "{LUCCA}: Oh, you mean the dimensional vortices?\nYes, we went inside. It was like an entirely\ndifferent world in there.",
     "original_fr": "{LUCCA} : Vous voulez dire des vortex\ndimensionnels ?{WAIT_KEY}\nNous en avons fait l'expérience. J'ai eu l'impression\nqu'ils menaient {TAG:3C} un monde différent du nôtre.",
-    "translation": "{LUCCA}: А, ты о вихрях измерений? Да, мы\nзаглядывали внутрь. Там словно совершенно другой\nмир!"
+    "translation": "{LUCCA}: А, вы о вихрях измерений? Да, мы\nзаглядывали внутрь. Там словно совершенно другой\nмир!"
   },
   {
     "id": 244,
@@ -1527,7 +1527,7 @@
     "id": 254,
     "original_en": "Where will you go?\n{TAG:38}{TAG:38}{GLYPH:394}The Day of Lavos, 1999 A.D.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Time's Eclipse.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}Remain here.{GLYPH:399}",
     "original_fr": "Où voulez-vous aller ?\n       {GLYPH:394}An 1999, Jour de Lavos{GLYPH:395}\n       {GLYPH:396}Les ténèbres du temps{GLYPH:397}\n       {GLYPH:398}Rester ici{GLYPH:399}",
-    "translation": "Куда вы отправитесь?\n{TAG:38}{TAG:38}{GLYPH:394}День Лавоса, 1999 год н. э.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Затмение Времён.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}Остаться здесь.{GLYPH:399}"
+    "translation": "Куда вы отправитесь?\n{TAG:38}{TAG:38}{GLYPH:394}День Лавоса, 1999 г.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Затмение Времён.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}Остаться здесь.{GLYPH:399}"
   },
   {
     "id": 255,

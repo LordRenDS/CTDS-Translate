@@ -152,7 +152,7 @@ class TestScriptTextFixes:
         e63 = get_entry(data, 63)
         tr63 = e63.get("translation", "")
         assert "Лавоса-\n»" not in tr63
-        assert re.sub(r"\s+", " ", tr63).strip() == "{LUCCA}: 1999 год н. э.? Видеозапись «Дня Лавоса»..."
+        assert re.sub(r"\s+", " ", tr63).strip() == "{LUCCA}: 1999 год? Видеозапись «Дня Лавоса»..."
         lines63 = tr63.split("\n")
         assert len(lines63) <= 3
         assert all(calculate_line_width_px(line, widths) <= 238 for line in lines63)

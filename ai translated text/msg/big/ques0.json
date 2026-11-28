@@ -69,7 +69,7 @@
     "id": 11,
     "original_en": "Who is the leader of Medina in 1000 A.D.?",
     "original_fr": "Qui est le maire de Médina en l'an 1000 ?",
-    "translation": "Кто возглавляет Медину в 1000 г. н. э.?"
+    "translation": "Кто возглавляет Медину в 1000 г.?"
   },
   {
     "id": 12,
@@ -339,7 +339,7 @@
     "id": 56,
     "original_en": "{TAG:38}{TAG:38}{GLYPH:394}Prehistory.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Antiquity.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}The Middle Ages.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}1999 A.D.{GLYPH:401}",
     "original_fr": "       {GLYPH:394}Préhistoire{GLYPH:395}\n       {GLYPH:396}Antiquité{GLYPH:397}\n       {GLYPH:398}Moyen-{TAG:5F}ge{GLYPH:399}\n       {GLYPH:400}An 1999{GLYPH:401}",
-    "translation": "{TAG:38}{TAG:38}{GLYPH:394}В первобытную эпоху.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}В древности.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}В Средние века.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}В 1999 г. н. э.{GLYPH:401}"
+    "translation": "{TAG:38}{TAG:38}{GLYPH:394}В первобытную эпоху.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}В древности.{GLYPH:397}\n{TAG:38}{TAG:38}{GLYPH:398}В Средние века.{GLYPH:399}\n{TAG:38}{TAG:38}{GLYPH:400}В 1999 г.{GLYPH:401}"
   },
   {
     "id": 57,
