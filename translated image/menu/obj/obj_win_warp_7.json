@@ -1,0 +1,63 @@
+{
+  "format": "NCGR",
+  "is_cell_sheet": true,
+  "is_8bpp": false,
+  "num_tiles": 20,
+  "num_cells": 1,
+  "sheet_width": 256,
+  "sheet_height": 48,
+  "compression_layers": 1,
+  "ncgr_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\menu\\obj\\obj_win_warp_7.NCGR",
+  "ncer_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\menu\\obj\\obj_win_warp_7.NCER",
+  "nclr_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\menu\\obj\\win_ncl.bin",
+  "base_palette_index": 6,
+  "occluded_tiles": {},
+  "padding_byte": 204,
+  "mapping_mode": 2,
+  "labels": [
+    "CellAnime3"
+  ],
+  "components": [
+    {
+      "type": "cell",
+      "cell_idx": 0,
+      "cell_attr": 12,
+      "min_x": -4,
+      "min_y": 0,
+      "width": 40,
+      "height": 32,
+      "oams": [
+        {
+          "x": 28,
+          "y": 0,
+          "w": 8,
+          "h": 32,
+          "tile": 0,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 2,
+          "size_code": 1
+        },
+        {
+          "x": -4,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "tile": 4,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 2
+        }
+      ],
+      "label": "CellAnime3",
+      "canvas_x": 8,
+      "canvas_y": 8
+    }
+  ],
+  "header_bytes": "5247434efffe0101b00200001000010052414843a0020000ffffffff0300000010002000000000008002000018000000"
+}
