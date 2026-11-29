@@ -470,3 +470,303 @@ def test_all_translated_sprite_jsons_preserve_rom_cell_count_and_labels(tmp_path
     assert checked >= 6, f"Expected at least 6 translated sprite sheets, found {checked}"
 
 
+def _extract_ncgr_tiles(raw_ncgr: bytes) -> bytes:
+    """Decompresses an NCGR stream and returns its raw tile payload bytes."""
+    decomp, _ = decompress_stream(raw_ncgr)
+    rahc_idx = decomp.find(b"RAHC")
+    assert rahc_idx != -1
+    _, _, _, _, _, _, _, data_sz, data_off = struct.unpack("<4sIHHIIIII", decomp[rahc_idx : rahc_idx + 32])
+    start = rahc_idx + 8 + data_off
+    return decomp[start : start + data_sz]
+
+
+def test_build_ncer_and_ncgr_reject_misaligned_tiles(tmp_path):
+    """Regression: mapping_mode=2 (tile_multiplier=4) must reject unaligned OAM tile indices."""
+    import json
+    from PIL import Image
+    from src.graphics_engine import GraphicsEngineError, build_ncgr_sprite
+
+    for bad_tile in (9, 42):
+        components = [
+            {
+                "type": "cell",
+                "cell_idx": 0,
+                "min_x": 0,
+                "min_y": 0,
+                "width": 16,
+                "height": 8,
+                "canvas_x": 0,
+                "canvas_y": 0,
+                "oams": [{"x": 0, "y": 0, "w": 16, "h": 8, "tile": bad_tile}],
+            }
+        ]
+        with pytest.raises(GraphicsEngineError, match="not aligned"):
+            build_ncer_file(components, mapping_mode=2, compression_layers=0)
+
+        png_path = tmp_path / f"bad_{bad_tile}.png"
+        json_path = tmp_path / f"bad_{bad_tile}.json"
+        Image.new("P", (16, 8), 0).save(png_path)
+        meta = {
+            "format": "NCGR",
+            "is_cell_sheet": True,
+            "is_8bpp": False,
+            "num_tiles": 48,
+            "mapping_mode": 2,
+            "compression_layers": 0,
+            "components": components,
+            "header_bytes": _make_minimal_ncgr(48)[:48].hex(),
+        }
+        json_path.write_text(json.dumps(meta), encoding="utf-8")
+        with pytest.raises(GraphicsEngineError, match="not aligned"):
+            build_ncgr_sprite(png_path, json_path, tmp_path / f"bad_{bad_tile}.NCGR")
+
+
+def test_build_ncgr_pads_1d_mapping_num_tiles_to_multiplier(tmp_path):
+    """Regression: 1D-mapped NCGR data_size must be padded to tile_multiplier * tile_bytes."""
+    import json
+    from PIL import Image
+    from src.graphics_engine import build_ncgr_sprite
+
+    png_path = tmp_path / "pad.png"
+    json_path = tmp_path / "pad.json"
+    out_ncgr = tmp_path / "pad.NCGR"
+    Image.new("P", (16, 8), 0).save(png_path)
+    meta = {
+        "format": "NCGR",
+        "is_cell_sheet": True,
+        "is_8bpp": False,
+        "num_tiles": 57,
+        "mapping_mode": 2,
+        "compression_layers": 0,
+        "components": [
+            {
+                "type": "cell",
+                "cell_idx": 0,
+                "min_x": 0,
+                "min_y": 0,
+                "width": 8,
+                "height": 8,
+                "canvas_x": 0,
+                "canvas_y": 0,
+                "oams": [{"x": 0, "y": 0, "w": 8, "h": 8, "tile": 0}],
+            }
+        ],
+        "header_bytes": _make_minimal_ncgr(57)[:48].hex(),
+    }
+    json_path.write_text(json.dumps(meta), encoding="utf-8")
+
+    info = build_ncgr_sprite(png_path, json_path, out_ncgr)
+    assert info["num_tiles"] == 60
+    tiles_data = _extract_ncgr_tiles(out_ncgr.read_bytes())
+    assert len(tiles_data) == 60 * 32
+    assert len(tiles_data) % 128 == 0
+
+
+def test_build_ncgr_extracts_edited_foreground_overlapping_oam(tmp_path):
+    """Regression: Pass 2 preserves unedited occluded_tiles and extracts edited foreground overlapping OAMs."""
+    import json
+    from PIL import Image
+    from src.graphics_engine import build_ncgr_sprite
+
+    # Tile 0..1: foreground 16x8 OAM (y=4, overlapping OAM 1)
+    # Tile 4..7: background 16x16 OAM (y=0)
+    # In cell 0, tile 0 & 1 of OAM 0 overlap OAM 1's bottom half (tiles 6 & 7).
+    orig_fg_tile0 = bytes([0x11] * 32)  # solid color 1
+    orig_fg_tile1 = bytes([0x22] * 32)  # solid color 2
+    bg_tile6 = bytes([0x33] * 32)       # solid color 3
+    bg_tile7 = bytes([0x33] * 32)
+
+    png_path = tmp_path / "overlap.png"
+    json_path = tmp_path / "overlap.json"
+    img = Image.new("P", (16, 16), 0)
+    colors = []
+    for i in range(16):
+        colors.extend([i * 16, i * 16, i * 16])
+    colors.extend([0] * (256 * 3 - len(colors)))
+    img.putpalette(colors)
+
+    # Render background 16x16 (tiles 4..7) with color 3, and foreground 16x8 at y=8 with color 1 (left) and color 2 (right)
+    for y in range(16):
+        for x in range(16):
+            img.putpixel((x, y), 3)
+    for y in range(8, 16):
+        for x in range(8):
+            img.putpixel((x, y), 1)
+        for x in range(8, 16):
+            img.putpixel((x, y), 2)
+    img.save(png_path)
+
+    meta = {
+        "format": "NCGR",
+        "is_cell_sheet": True,
+        "is_8bpp": False,
+        "num_tiles": 8,
+        "mapping_mode": 2,
+        "compression_layers": 0,
+        "occluded_tiles": {
+            "0": orig_fg_tile0.hex(),
+            "1": orig_fg_tile1.hex(),
+            "6": bg_tile6.hex(),
+            "7": bg_tile7.hex(),
+        },
+        "components": [
+            {
+                "type": "cell",
+                "cell_idx": 0,
+                "min_x": 0,
+                "min_y": 0,
+                "width": 16,
+                "height": 16,
+                "canvas_x": 0,
+                "canvas_y": 0,
+                "oams": [
+                    {"x": 0, "y": 8, "w": 16, "h": 8, "tile": 0},
+                    {"x": 0, "y": 0, "w": 16, "h": 16, "tile": 4},
+                ],
+            }
+        ],
+        "header_bytes": _make_minimal_ncgr(8)[:48].hex(),
+    }
+    json_path.write_text(json.dumps(meta), encoding="utf-8")
+
+    # 1. Unedited PNG preserves occluded_tiles byte-for-byte
+    out_unedited = tmp_path / "unedited.NCGR"
+    build_ncgr_sprite(png_path, json_path, out_unedited)
+    tiles_u = _extract_ncgr_tiles(out_unedited.read_bytes())
+    assert tiles_u[0:32] == orig_fg_tile0
+    assert tiles_u[32:64] == orig_fg_tile1
+    assert tiles_u[6 * 32 : 7 * 32] == bg_tile6
+    assert tiles_u[7 * 32 : 8 * 32] == bg_tile7
+
+    # 2. Edited PNG: replace left foreground tile with color 5 and transparent holes (background color 3)
+    for y in range(8, 16):
+        for x in range(8):
+            img.putpixel((x, y), 5 if (x + y) % 2 == 0 else 3)
+    edited_png = tmp_path / "overlap_edited.png"
+    img.save(edited_png)
+
+    out_edited = tmp_path / "edited.NCGR"
+    build_ncgr_sprite(edited_png, json_path, out_edited)
+    tiles_e = _extract_ncgr_tiles(out_edited.read_bytes())
+    # Tile 0 must now contain color 5 where edited and 0 (transparent) where background color 3 showed through
+    for py in range(8):
+        for px in range(8):
+            b = tiles_e[py * 4 + px // 2]
+            v = (b >> 4) if (px % 2) else (b & 0x0F)
+            expected_v = 5 if (px + (py + 8)) % 2 == 0 else 0
+            assert v == expected_v, f"Tile 0 pixel ({px},{py}) = {v}, expected {expected_v}"
+    # Tile 1 (unedited) and lower OAM's tiles 6 & 7 must remain intact
+    assert tiles_e[32:64] == orig_fg_tile1
+    assert tiles_e[6 * 32 : 7 * 32] == bg_tile6
+    assert tiles_e[7 * 32 : 8 * 32] == bg_tile7
+
+
+def test_build_ncgr_rgba_black_maps_to_visible_index(tmp_path):
+    """Regression: 4bpp RGBA pure black (0,0,0,255) must map to visible subpalette index 1, not zero-padded index 16."""
+    import json
+    from PIL import Image
+    from src.graphics_engine import build_ncgr_sprite
+
+    nclr_path = "extracted rom/data/menu/obj/icon.NCLR"
+    if not os.path.isfile(nclr_path):
+        pytest.skip(f"Palette not found at '{nclr_path}'")
+
+    png_path = tmp_path / "rgba_black.png"
+    json_path = tmp_path / "rgba_black.json"
+    out_ncgr = tmp_path / "rgba_black.NCGR"
+
+    img = Image.new("RGBA", (8, 8), (0, 0, 0, 0))
+    for y in range(8):
+        for x in range(8):
+            img.putpixel((x, y), (0, 0, 0, 255) if (x + y) % 2 == 0 else (255, 255, 255, 255))
+    img.save(png_path)
+
+    meta = {
+        "format": "NCGR",
+        "is_cell_sheet": True,
+        "is_8bpp": False,
+        "num_tiles": 4,
+        "mapping_mode": 2,
+        "compression_layers": 0,
+        "nclr_path": nclr_path,
+        "components": [
+            {
+                "type": "cell",
+                "cell_idx": 0,
+                "min_x": 0,
+                "min_y": 0,
+                "width": 8,
+                "height": 8,
+                "canvas_x": 0,
+                "canvas_y": 0,
+                "oams": [{"x": 0, "y": 0, "w": 8, "h": 8, "tile": 0, "pal": 0}],
+            }
+        ],
+        "header_bytes": _make_minimal_ncgr(4)[:48].hex(),
+    }
+    json_path.write_text(json.dumps(meta), encoding="utf-8")
+
+    build_ncgr_sprite(png_path, json_path, out_ncgr)
+    tiles_data = _extract_ncgr_tiles(out_ncgr.read_bytes())
+    for py in range(8):
+        for px in range(8):
+            b = tiles_data[py * 4 + px // 2]
+            v = (b >> 4) if (px % 2) else (b & 0x0F)
+            expected = 1 if (px + py) % 2 == 0 else 7
+            assert v == expected, f"Pixel ({px},{py}) = {v}, expected {expected}"
+
+
+def test_translated_cell_sheets_alignment_and_rebuilt_text(tmp_path):
+    """Audit all translated cell sheets for alignment and verify fldicon/icon text & padding fixes."""
+    import json
+    from pathlib import Path
+    from src.graphics_engine import build_ncgr_sprite
+
+    translated_root = Path("translated image")
+    for json_path in sorted(translated_root.rglob("*.json")):
+        meta = json.loads(json_path.read_text(encoding="utf-8"))
+        if meta.get("format") != "NCGR" or not meta.get("is_cell_sheet"):
+            continue
+        mult = 1 << meta.get("mapping_mode", 0)
+        for comp in meta.get("components", []):
+            if comp.get("type") == "uncovered" or comp.get("cell_idx", 0) < 0:
+                continue
+            for o in comp.get("oams", []):
+                assert o["tile"] % mult == 0, (
+                    f"{json_path} cell {comp.get('cell_idx')} has unaligned tile {o['tile']} (mult={mult})"
+                )
+
+    def _tile_nibbles(tiles_bytes: bytes, tile_idx: int) -> set[int]:
+        tb = tiles_bytes[tile_idx * 32 : (tile_idx + 1) * 32]
+        return {(b & 0x0F) for b in tb} | {(b >> 4) for b in tb}
+
+    for stem, expected_tiles in [("menu/obj/fldicon", 64), ("menu/obj/icon", 364)]:
+        png_p = translated_root / f"{stem}.png"
+        json_p = translated_root / f"{stem}.json"
+        if not png_p.is_file() or not json_p.is_file():
+            pytest.skip(f"Translated asset not found: {png_p}")
+        out_ncgr = tmp_path / f"{Path(stem).stem}.NCGR"
+        out_ncer = tmp_path / f"{Path(stem).stem}.NCER"
+        info = build_ncgr_sprite(png_p, json_p, out_ncgr)
+        rebuild_ncer_from_metadata(json_p, out_ncer)
+        assert info["num_tiles"] == expected_tiles
+        tiles_data = _extract_ncgr_tiles(out_ncgr.read_bytes())
+        assert len(tiles_data) == expected_tiles * 32
+
+        if stem.endswith("fldicon"):
+            # ОЗ (tiles 40..41) and ДЕЙСТВИЕ (tiles 0..3) must not be solid 0xCC padding
+            assert tiles_data[40 * 32 : 41 * 32] != bytes([0xCC] * 32)
+            assert tiles_data[41 * 32 : 42 * 32] != bytes([0xCC] * 32)
+            assert tiles_data[3 * 32 : 4 * 32] != bytes([0xCC] * 32)
+            assert 1 in _tile_nibbles(tiles_data, 0), "fldicon tile 0 (ДЕЙСТВИЕ) missing black outline index 1"
+            # ПРЫЖОК overlapping tiles 49..50 must differ from original English WARP occluded_tiles
+            meta = json.loads(json_p.read_text(encoding="utf-8"))
+            assert tiles_data[49 * 32 : 50 * 32] != bytes.fromhex(meta["occluded_tiles"]["49"])
+            assert tiles_data[50 * 32 : 51 * 32] != bytes.fromhex(meta["occluded_tiles"]["50"])
+        elif stem.endswith("icon"):
+            assert 1 in _tile_nibbles(tiles_data, 248), "icon tile 248 (ПРЫЖОК) missing black outline index 1"
+            meta = json.loads(json_p.read_text(encoding="utf-8"))
+            assert tiles_data[249 * 32 : 250 * 32] != bytes.fromhex(meta["occluded_tiles"]["249"])
+            assert tiles_data[250 * 32 : 251 * 32] != bytes.fromhex(meta["occluded_tiles"]["250"])
+
+

@@ -96,6 +96,24 @@ def _is_oam_tile_occluded(oams: list[dict[str, Any]], k: int, tx: int, ty: int) 
     return False
 
 
+def _is_oam_tile_occluded_by_higher(oams: list[dict[str, Any]], k: int, tx: int, ty: int) -> bool:
+    """Checks whether the tile at (tx, ty) of oams[k] overlaps with any higher-priority OAM (j < k)."""
+    if k <= 0 or len(oams) <= 1:
+        return False
+    o_k = oams[k]
+    tx0 = o_k["x"] + tx * 8
+    ty0 = o_k["y"] + ty * 8
+    tx1 = tx0 + 8
+    ty1 = ty0 + 8
+    for j in range(k):
+        o_j = oams[j]
+        jx0, jy0 = o_j["x"], o_j["y"]
+        jx1, jy1 = jx0 + o_j["w"], jy0 + o_j["h"]
+        if not (tx1 <= jx0 or jx1 <= tx0 or ty1 <= jy0 or jy1 <= ty0):
+            return True
+    return False
+
+
 def _parse_ncer_labels(labl_payload: bytes, max_count: int) -> list[str]:
     """Parses NUL-terminated label strings from a Nitro NCER LABL chunk payload.
 
@@ -619,25 +637,57 @@ def build_ncgr_sprite(
     num_tiles = meta["num_tiles"]
     tile_bytes = 64 if is_8bpp else 32
     is_cell_sheet = meta.get("is_cell_sheet", False)
+    mapping_mode = meta.get("mapping_mode", 0)
+    tile_multiplier = 1 << mapping_mode
+
+    nclr_path = meta.get("nclr_path")
+    if nclr_path and os.path.isfile(nclr_path):
+        with open(nclr_path, "rb") as f:
+            pal_data = f.read()
+        colors = parse_nclr_palette(pal_data)
+    else:
+        colors = []
+        for i in range(256):
+            v = min(255, i * 255 // (15 if not is_8bpp else 255))
+            colors.extend([v, v, v])
 
     with Image.open(png_path_str) as orig_img:
         if orig_img.mode == "P":
             img = orig_img.copy()
+            img_pal = img.getpalette()
+            if img_pal and not (nclr_path and os.path.isfile(nclr_path)):
+                colors = list(img_pal)
+            pal_rgb = [(colors[i * 3], colors[i * 3 + 1], colors[i * 3 + 2]) for i in range(len(colors) // 3)]
         else:
             rgba_img = orig_img.convert("RGBA")
-            nclr_path = meta.get("nclr_path")
-            if nclr_path and os.path.isfile(nclr_path):
-                with open(nclr_path, "rb") as f:
-                    pal_data = f.read()
-                colors = parse_nclr_palette(pal_data)
-            else:
-                colors = []
-                for i in range(256):
-                    v = min(255, i * 255 // (15 if not is_8bpp else 255))
-                    colors.extend([v, v, v])
-
             pal_rgb = [(colors[i * 3], colors[i * 3 + 1], colors[i * 3 + 2]) for i in range(len(colors) // 3)]
             color_cache: dict[tuple[int, int, int], int] = {}
+
+            if is_8bpp:
+                valid_indices = list(range(1, len(pal_rgb)))
+            else:
+                base_pal = meta.get("base_palette_index", 0)
+                if is_cell_sheet:
+                    used_subpals = sorted(
+                        {
+                            base_pal + o.get("pal", 0)
+                            for comp in meta.get("components", [])
+                            if comp.get("type") != "uncovered" and comp.get("cell_idx", 0) >= 0
+                            for o in comp.get("oams", [])
+                        }
+                    )
+                    if not used_subpals:
+                        used_subpals = [base_pal]
+                else:
+                    used_subpals = [base_pal]
+                valid_indices = [
+                    sp * 16 + i
+                    for sp in used_subpals
+                    for i in range(1, 16)
+                    if sp * 16 + i < len(pal_rgb)
+                ]
+                if not valid_indices:
+                    valid_indices = list(range(1, min(16, len(pal_rgb))))
 
             def match_color(r: int, g: int, b: int, a: int) -> int:
                 if a < 128:
@@ -645,10 +695,9 @@ def build_ncgr_sprite(
                 rgb = (r, g, b)
                 if rgb in color_cache:
                     return color_cache[rgb]
-                max_pal = len(pal_rgb) if (is_8bpp or len(pal_rgb) > 16) else 16
                 best_dist = float("inf")
-                best_idx = 0
-                for idx in range(max_pal):
+                best_idx = valid_indices[0] if valid_indices else 1
+                for idx in valid_indices:
                     pc = pal_rgb[idx]
                     dist = (r - pc[0]) ** 2 + (g - pc[1]) ** 2 + (b - pc[2]) ** 2
                     if dist < best_dist:
@@ -664,14 +713,35 @@ def build_ncgr_sprite(
                     r, g, b, a = rgba_img.getpixel((x, y))
                     img.putpixel((x, y), match_color(r, g, b, a))
 
+    out_num_tiles = num_tiles
     if is_cell_sheet:
+        for comp in meta["components"]:
+            if comp.get("type") == "uncovered" or comp.get("cell_idx", 0) < 0:
+                continue
+            for o in comp.get("oams", []):
+                raw_tile = o["tile"]
+                if tile_multiplier > 1 and raw_tile % tile_multiplier != 0:
+                    raise GraphicsEngineError(
+                        f"Cell {comp.get('cell_idx', '?')} OAM tile {raw_tile} is not aligned "
+                        f"to mapping_mode={mapping_mode} (tile_multiplier={tile_multiplier})."
+                    )
+
+        aligned_num_tiles = num_tiles
+        if tile_multiplier > 1 and num_tiles % tile_multiplier != 0:
+            aligned_num_tiles = ((num_tiles + tile_multiplier - 1) // tile_multiplier) * tile_multiplier
+        out_num_tiles = aligned_num_tiles
+
         pad_val = meta.get("padding_byte", 0xCC)
         tiles_data = bytearray(bytes([pad_val]) * (num_tiles * tile_bytes))
+        if aligned_num_tiles > num_tiles:
+            tiles_data.extend(b"\x00" * ((aligned_num_tiles - num_tiles) * tile_bytes))
+
         occluded_tiles = meta.get("occluded_tiles", {})
         if occluded_tiles:
             for t_str, hex_val in occluded_tiles.items():
                 t_idx = int(t_str)
-                tiles_data[t_idx * tile_bytes : (t_idx + 1) * tile_bytes] = bytes.fromhex(hex_val)
+                if 0 <= t_idx < num_tiles:
+                    tiles_data[t_idx * tile_bytes : (t_idx + 1) * tile_bytes] = bytes.fromhex(hex_val)
 
         tile_source_priority: dict[int, int] = {}
 
@@ -730,6 +800,160 @@ def build_ncgr_sprite(
 
                         tiles_data[t_idx * tile_bytes : (t_idx + 1) * tile_bytes] = t_bytes
                         tile_source_priority[t_idx] = prio
+
+        # Pass 2: Extract edited foreground-overlapping tiles via background subtraction
+        def _get_tile_pixel(t_index: int, px: int, py: int) -> int:
+            if t_index < 0 or (t_index + 1) * tile_bytes > len(tiles_data):
+                return 0
+            base = t_index * tile_bytes
+            if is_8bpp:
+                return tiles_data[base + py * 8 + px]
+            b = tiles_data[base + py * 4 + px // 2]
+            return (b >> 4) if (px % 2) else (b & 0x0F)
+
+        def _sample_bg_pixel(cell_oams: list[dict[str, Any]], k: int, sx: int, sy: int) -> int:
+            for j in range(k + 1, len(cell_oams)):
+                oj = cell_oams[j]
+                jx0, jy0 = oj["x"], oj["y"]
+                jw, jh = oj["w"], oj["h"]
+                if not (jx0 <= sx < jx0 + jw and jy0 <= sy < jy0 + jh):
+                    continue
+                lx = sx - jx0
+                ly = sy - jy0
+                w_tj = jw // 8
+                h_tj = jh // 8
+                ctx = lx // 8
+                cty = ly // 8
+                cpx = lx % 8
+                cpy = ly % 8
+                src_tx = (w_tj - 1 - ctx) if oj.get("hflip", 0) else ctx
+                src_ty = (h_tj - 1 - cty) if oj.get("vflip", 0) else cty
+                src_px = (7 - cpx) if oj.get("hflip", 0) else cpx
+                src_py = (7 - cpy) if oj.get("vflip", 0) else cpy
+                bg_t = oj["tile"] + src_ty * w_tj + src_tx
+                bg_px = _get_tile_pixel(bg_t, src_px, src_py)
+                if bg_px != 0:
+                    return bg_px
+            return 0
+
+        base_pal_idx = meta.get("base_palette_index", 0)
+
+        def _same_color(a: int, b: int, pal_offset: int = 0) -> bool:
+            if a == b:
+                return True
+            if is_8bpp:
+                return False
+            if a == 0 or b == 0:
+                return False
+            idx_a = pal_offset + a
+            idx_b = pal_offset + b
+            if idx_a < len(pal_rgb) and idx_b < len(pal_rgb):
+                return pal_rgb[idx_a] == pal_rgb[idx_b]
+            return False
+
+        fg_candidates: dict[int, list[tuple[dict[str, Any], int, dict[str, Any], int, int]]] = {}
+        for comp in meta["components"]:
+            if comp.get("type") == "uncovered" or comp.get("cell_idx", 0) < 0:
+                continue
+            oams = comp["oams"]
+            for k, o in enumerate(oams):
+                w_t = o["w"] // 8
+                h_t = o["h"] // 8
+                raw_tile = o["tile"]
+                for ty in range(h_t):
+                    for tx in range(w_t):
+                        t_idx = raw_tile + ty * w_t + tx
+                        if t_idx >= num_tiles or t_idx in tile_source_priority:
+                            continue
+                        canvas_tx = (w_t - 1 - tx) if o.get("hflip", 0) else tx
+                        canvas_ty = (h_t - 1 - ty) if o.get("vflip", 0) else ty
+                        if _is_oam_tile_occluded(oams, k, canvas_tx, canvas_ty) and not _is_oam_tile_occluded_by_higher(
+                            oams, k, canvas_tx, canvas_ty
+                        ):
+                            fg_candidates.setdefault(t_idx, []).append((comp, k, o, canvas_tx, canvas_ty))
+
+        for t_idx, occs in fg_candidates.items():
+            # Guard: preserve original occluded_tiles byte-for-byte when PNG pixels still match
+            if str(t_idx) in occluded_tiles:
+                matches_stored = True
+                for comp, k, o, canvas_tx, canvas_ty in occs:
+                    cx = comp["canvas_x"]
+                    cy = comp["canvas_y"]
+                    min_x = comp["min_x"]
+                    min_y = comp["min_y"]
+                    ox = o["x"] - min_x
+                    oy = o["y"] - min_y
+                    eff_pal = base_pal_idx + o.get("pal", 0)
+                    pal_off = eff_pal * 16 if (not is_8bpp and len(pal_rgb) > (eff_pal + 1) * 16) else 0
+                    for py in range(8):
+                        for px in range(8):
+                            canvas_px = (7 - px) if o.get("hflip", 0) else px
+                            canvas_py = (7 - py) if o.get("vflip", 0) else py
+                            px_x = cx + ox + canvas_tx * 8 + canvas_px
+                            px_y = cy + oy + canvas_ty * 8 + canvas_py
+                            sx = o["x"] + canvas_tx * 8 + canvas_px
+                            sy = o["y"] + canvas_ty * 8 + canvas_py
+                            png_val = (
+                                img.getpixel((px_x, px_y))
+                                if (0 <= px_x < img.width and 0 <= px_y < img.height)
+                                else 0
+                            )
+                            if not is_8bpp:
+                                png_val = png_val % 16
+                            stored_fg = _get_tile_pixel(t_idx, px, py)
+                            bg_val = _sample_bg_pixel(comp["oams"], k, sx, sy)
+                            expected = stored_fg if stored_fg != 0 else bg_val
+                            if not _same_color(png_val, expected, pal_off):
+                                matches_stored = False
+                                break
+                        if not matches_stored:
+                            break
+                    if not matches_stored:
+                        break
+                if matches_stored:
+                    continue
+
+            t_bytes = bytearray(tile_bytes)
+            for py in range(8):
+                for px in range(8):
+                    fg_vals: list[int] = []
+                    for comp, k, o, canvas_tx, canvas_ty in occs:
+                        cx = comp["canvas_x"]
+                        cy = comp["canvas_y"]
+                        min_x = comp["min_x"]
+                        min_y = comp["min_y"]
+                        ox = o["x"] - min_x
+                        oy = o["y"] - min_y
+                        eff_pal = base_pal_idx + o.get("pal", 0)
+                        pal_off = eff_pal * 16 if (not is_8bpp and len(pal_rgb) > (eff_pal + 1) * 16) else 0
+                        canvas_px = (7 - px) if o.get("hflip", 0) else px
+                        canvas_py = (7 - py) if o.get("vflip", 0) else py
+                        px_x = cx + ox + canvas_tx * 8 + canvas_px
+                        px_y = cy + oy + canvas_ty * 8 + canvas_py
+                        sx = o["x"] + canvas_tx * 8 + canvas_px
+                        sy = o["y"] + canvas_ty * 8 + canvas_py
+                        png_val = (
+                            img.getpixel((px_x, px_y))
+                            if (0 <= px_x < img.width and 0 <= px_y < img.height)
+                            else 0
+                        )
+                        if not is_8bpp:
+                            png_val = png_val % 16
+                        bg_val = _sample_bg_pixel(comp["oams"], k, sx, sy)
+                        if not _same_color(png_val, bg_val, pal_off):
+                            fg_vals.append(png_val)
+
+                    val = max(dict.fromkeys(fg_vals), key=fg_vals.count) if fg_vals else 0
+                    if is_8bpp:
+                        t_bytes[py * 8 + px] = val & 0xFF
+                    else:
+                        val = val % 16
+                        if px % 2 == 0:
+                            t_bytes[py * 4 + px // 2] |= val
+                        else:
+                            t_bytes[py * 4 + px // 2] |= val << 4
+
+            tiles_data[t_idx * tile_bytes : (t_idx + 1) * tile_bytes] = t_bytes
     else:
         tiles_per_row = meta.get("tiles_per_row", 16)
         tiles_data = bytearray()
@@ -776,7 +1000,7 @@ def build_ncgr_sprite(
         f.write(payload)
 
     return {
-        "num_tiles": num_tiles,
+        "num_tiles": out_num_tiles,
         "is_8bpp": is_8bpp,
         "total_bytes": len(payload),
     }
@@ -882,6 +1106,11 @@ def build_ncer_file(
             vflip = int(bool(o.get("vflip", 0)))
             pal = int(o.get("pal", 0)) & 0x0F
             raw_tile = o.get("tile", 0)
+            if tile_multiplier > 1 and raw_tile % tile_multiplier != 0:
+                raise GraphicsEngineError(
+                    f"Cell {comp.get('cell_idx', '?')} OAM tile {raw_tile} is not aligned "
+                    f"to mapping_mode={mapping_mode} (tile_multiplier={tile_multiplier})."
+                )
             tile_val = (raw_tile // tile_multiplier) & 0x3FF
 
             if "attr0" in o or "a0" in o:
