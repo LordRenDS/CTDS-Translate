@@ -1,0 +1,243 @@
+{
+  "format": "NCGR",
+  "is_cell_sheet": true,
+  "is_8bpp": false,
+  "num_tiles": 93,
+  "sheet_width": 256,
+  "sheet_height": 48,
+  "compression_layers": 1,
+  "ncgr_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\special\\cell\\the_end.NCGR",
+  "ncer_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\special\\cell\\the_end.NCER",
+  "nclr_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\special\\cell\\58_thendcol.NCLR",
+  "base_palette_index": 0,
+  "occluded_tiles": {},
+  "padding_byte": 204,
+  "mapping_mode": 0,
+  "labels": [
+    "TheEnd",
+    "ShootingStar"
+  ],
+  "components": [
+    {
+      "type": "cell",
+      "cell_idx": 0,
+      "cell_attr": 35,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 136,
+      "height": 40,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 32,
+          "tile": 0,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 32,
+          "tile": 32,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 128,
+          "y": 0,
+          "w": 8,
+          "h": 32,
+          "tile": 64,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 0,
+          "y": 32,
+          "w": 32,
+          "h": 8,
+          "tile": 68,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 32,
+          "y": 32,
+          "w": 32,
+          "h": 8,
+          "tile": 72,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 64,
+          "y": 32,
+          "w": 32,
+          "h": 8,
+          "tile": 76,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 96,
+          "y": 32,
+          "w": 32,
+          "h": 8,
+          "tile": 80,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        },
+        {
+          "x": 128,
+          "y": 32,
+          "w": 8,
+          "h": 8,
+          "tile": 84,
+          "pal": 0,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0
+        }
+      ],
+      "label": "TheEnd",
+      "canvas_x": 8,
+      "canvas_y": 4
+    },
+    {
+      "type": "cell",
+      "cell_idx": 1,
+      "cell_attr": 10,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 40,
+      "height": 24,
+      "oams": [
+        {
+          "x": 8,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 85,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 86,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        },
+        {
+          "x": 24,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 87,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        },
+        {
+          "x": 32,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 88,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "w": 8,
+          "h": 8,
+          "tile": 89,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "w": 8,
+          "h": 8,
+          "tile": 90,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "w": 8,
+          "h": 8,
+          "tile": 91,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "w": 8,
+          "h": 8,
+          "tile": 92,
+          "pal": 1,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "ShootingStar",
+      "canvas_x": 152,
+      "canvas_y": 12
+    }
+  ],
+  "header_bytes": "5247434efffe010130090000100001005241484320090000ffffffff0300000010000000000000000009000018000000"
+}
