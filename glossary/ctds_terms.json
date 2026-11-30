@@ -891,10 +891,24 @@
   },
   {
     "source": "Sun Keep",
+    "ru": "Святилище Солнца",
+    "category": "location",
+    "gender": "n",
+    "notes": "Ancient shrine used to charge the Moon Stone (DS: Sun Shrine)"
+  },
+  {
+    "source": "Sun Shrine",
+    "ru": "Святилище Солнца",
+    "category": "location",
+    "gender": "n",
+    "notes": "Ancient shrine across eras used to charge the Moon Stone (SNES: Sun Keep)"
+  },
+  {
+    "source": "Sun Temple",
     "ru": "Храм Солнца",
     "category": "location",
     "gender": "m",
-    "notes": "Ancient shrine used to charge the Moon Stone"
+    "notes": "2300 A.D. southern island dungeon where Son of Sun guards the Moon Stone (SNES: Sun Palace)"
   },
   {
     "source": "Enlightened",

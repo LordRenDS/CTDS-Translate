@@ -133,7 +133,9 @@ def test_expanded_canon_glossary_terms():
         "dimensional vortex": "Вихрь измерений",
         "reptites": "Рептиты",
         "time's eclipse": "Затмение Времён",
-        "sun keep": "Храм Солнца",
+        "sun keep": "Святилище Солнца",
+        "sun shrine": "Святилище Солнца",
+        "sun temple": "Храм Солнца",
     }
 
     for en_term, ru_expected in expected_terms.items():

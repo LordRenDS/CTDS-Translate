@@ -14,6 +14,7 @@ from scripts.audit_script_translations import (
     KNOWN_MALE_SPEAKERS,
     MASCULINE_1P_VERBS,
     audit_date_consistency,
+    audit_location_consistency,
     audit_script_directory,
     audit_script_entry,
     audit_script_file,
@@ -1020,6 +1021,80 @@ def test_detects_single_line_width_overflow_under_max_lines() -> None:
         ),
     }
     assert audit_script_entry(good_entry, file_path="msg/big/kmes1.json", glyph_widths=big_widths) == []
+
+
+def test_audit_location_consistency(tmp_path: Path) -> None:
+    """Flags location-name collisions in w_map/map and Sun Shrine vs Sun Temple mismatches."""
+    big_dir = tmp_path / "msg" / "big"
+    big_dir.mkdir(parents=True)
+
+    def _write(path: Path, rows: list[dict[str, object]]) -> None:
+        path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+
+    # 1. Failing case 1: collision in w_map.json and map.json
+    _write(
+        big_dir / "w_map.json",
+        [
+            {"id": 22, "original_en": "Sun Shrine", "translation": "Храм Солнца"},
+            {"id": 49, "original_en": "Sun Temple", "translation": "Храм Солнца"},
+        ],
+    )
+    _write(
+        big_dir / "map.json",
+        [
+            {"id": 26, "original_en": "Sun Shrine", "translation": "Храм Солнца"},
+            {"id": 61, "original_en": "Sun Temple", "translation": "Храм Солнца"},
+        ],
+    )
+    # Failing case 2: Sun Shrine / Sun Temple canonical mismatch in ex_itemget.json
+    _write(
+        big_dir / "ex_itemget.json",
+        [
+            {"id": 307, "original_en": "Event:\n   Sun Temple", "translation": "Событие:\n   Святилище Солнца"},
+            {"id": 308, "original_en": "Event:\n   Sun Shrine", "translation": "Событие:\n   Храм Солнца"},
+        ],
+    )
+
+    v_bad = audit_location_consistency(tmp_path)
+    assert any("w_map.json" in v and "Храм Солнца" in v for v in v_bad), (
+        f"Expected w_map.json collision violation, got: {v_bad}"
+    )
+    assert any("map.json" in v and "Храм Солнца" in v for v in v_bad), (
+        f"Expected map.json collision violation, got: {v_bad}"
+    )
+    assert any("ex_itemget.json #307" in v for v in v_bad), (
+        f"Expected ex_itemget.json #307 Sun Temple mismatch, got: {v_bad}"
+    )
+    assert any("ex_itemget.json #308" in v for v in v_bad), (
+        f"Expected ex_itemget.json #308 Sun Shrine mismatch, got: {v_bad}"
+    )
+
+    # 2. Passing case: distinct translations across eras and files
+    _write(
+        big_dir / "w_map.json",
+        [
+            {"id": 22, "original_en": "Sun Shrine", "translation": "Святилище Солнца"},
+            {"id": 49, "original_en": "Sun Temple", "translation": "Храм Солнца"},
+        ],
+    )
+    _write(
+        big_dir / "map.json",
+        [
+            {"id": 26, "original_en": "Sun Shrine", "translation": "Святилище Солнца"},
+            {"id": 47, "original_en": "Sun Shrine", "translation": "Святилище Солнца"},
+            {"id": 61, "original_en": "Sun Temple", "translation": "Храм Солнца"},
+            {"id": 62, "original_en": "Sun Shrine", "translation": "Святилище Солнца"},
+        ],
+    )
+    _write(
+        big_dir / "ex_itemget.json",
+        [
+            {"id": 307, "original_en": "Event:\n   Sun Temple", "translation": "Событие:\n   Храм Солнца"},
+            {"id": 308, "original_en": "Event:\n   Sun Shrine", "translation": "Событие:\n   Святилище Солнца"},
+        ],
+    )
+    assert audit_location_consistency(tmp_path) == []
+
 
 
 

@@ -34,6 +34,7 @@ __all__ = [
     "KNOWN_MALE_SPEAKERS",
     "MASCULINE_1P_VERBS",
     "audit_date_consistency",
+    "audit_location_consistency",
     "audit_script_directory",
     "audit_script_entry",
     "audit_script_file",
@@ -956,6 +957,75 @@ def audit_date_consistency(
     return violations
 
 
+def audit_location_consistency(
+    dir_path: str | Path,
+    field: str = "translation",
+) -> list[str]:
+    """Verifies distinct location names in w_map/map and canonical Sun Shrine vs Sun Temple usage.
+
+    Args:
+        dir_path: Root translation directory.
+        field: JSON field containing translated text (default "translation").
+
+    Returns:
+        List of location consistency violation strings.
+    """
+    root_path = Path(dir_path)
+    violations: list[str] = []
+
+    map_files = (
+        root_path / "msg" / "big" / "w_map.json",
+        root_path / "msg" / "big" / "map.json",
+    )
+    for path_obj in map_files:
+        if not path_obj.is_file():
+            continue
+        ru_to_en: dict[str, set[str]] = {}
+        ru_to_entries: dict[str, list[tuple[int, str, str]]] = {}
+        for idx, entry in enumerate(_load_json_entries(path_obj)):
+            eid = entry.get("id", idx)
+            orig_en = str(entry.get("original_en") or "").strip()
+            actual = str(entry.get(field) or "").strip()
+            if not orig_en or not actual:
+                continue
+            key = actual.lower()
+            ru_to_en.setdefault(key, set()).add(orig_en.lower())
+            ru_to_entries.setdefault(key, []).append((eid, orig_en, actual))
+        for key, en_set in ru_to_en.items():
+            if len(en_set) > 1:
+                items = ru_to_entries[key]
+                ru_label = items[0][2]
+                details = ", ".join(f"#{eid} '{en}'" for eid, en, _ in items)
+                violations.append(
+                    f"[{path_obj.name}] Location name collision for '{ru_label}': {details}"
+                )
+
+    canonical_check_files = (
+        root_path / "msg" / "big" / "w_map.json",
+        root_path / "msg" / "big" / "map.json",
+        root_path / "msg" / "big" / "ex_itemget.json",
+    )
+    for path_obj in canonical_check_files:
+        if not path_obj.is_file():
+            continue
+        for idx, entry in enumerate(_load_json_entries(path_obj)):
+            eid = entry.get("id", idx)
+            orig_en = str(entry.get("original_en") or "")
+            actual = str(entry.get(field) or "")
+            en_low = orig_en.lower()
+            ru_low = actual.lower()
+            if "sun shrine" in en_low and ("святилище солнца" not in ru_low or "храм солнца" in ru_low):
+                violations.append(
+                    f"[{path_obj.name} #{eid}] Sun Shrine must use 'Святилище Солнца' (got '{actual.strip()}')"
+                )
+            if "sun temple" in en_low and ("храм солнца" not in ru_low or "святилище солнца" in ru_low):
+                violations.append(
+                    f"[{path_obj.name} #{eid}] Sun Temple must use 'Храм Солнца' (got '{actual.strip()}')"
+                )
+
+    return violations
+
+
 def audit_script_directory(
     dir_path: str | Path,
     glyph_widths: dict[str, int] | None = None,
@@ -1012,6 +1082,10 @@ def audit_script_directory(
     date_violations = audit_date_consistency(root_path, field=field)
     if date_violations:
         all_violations.extend(date_violations)
+
+    location_violations = audit_location_consistency(root_path, field=field)
+    if location_violations:
+        all_violations.extend(location_violations)
 
     return {
         "total_files": total_files,
