@@ -1,0 +1,818 @@
+{
+  "format": "NCGR",
+  "is_cell_sheet": true,
+  "is_8bpp": false,
+  "num_tiles": 77,
+  "sheet_width": 256,
+  "sheet_height": 64,
+  "compression_layers": 1,
+  "ncgr_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\special\\cell\\other.NCGR",
+  "ncer_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\special\\cell\\other.NCER",
+  "nclr_path": "D:\\Workspace\\Programing\\translate\\CTDS\\extracted rom\\data\\special\\cell\\05_racecol.NCLR",
+  "base_palette_index": 0,
+  "occluded_tiles": {},
+  "padding_byte": 204,
+  "mapping_mode": 0,
+  "labels": [
+    "Goal",
+    "Start",
+    "Goal_Eng",
+    "Start_Eng",
+    "Goal_Fra",
+    "Start_Fra",
+    "MiniPlayer",
+    "MiniEnemy",
+    "BoostFrame",
+    "BoostProgress",
+    "BoostDisable",
+    "BootsEnable",
+    "Rest",
+    "WP",
+    "Rest_Eng",
+    "WP_Eng",
+    "Rest_Fra",
+    "WP_Fra",
+    "Number0",
+    "Number1",
+    "Number2",
+    "Number3",
+    "Number4",
+    "Number5",
+    "Number6",
+    "Number7",
+    "Number8",
+    "Number9"
+  ],
+  "components": [
+    {
+      "type": "cell",
+      "cell_idx": 0,
+      "cell_attr": 9,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 32,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "tile": 0,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
+        }
+      ],
+      "label": "Goal",
+      "canvas_x": 8,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 1,
+      "cell_attr": 9,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 32,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "tile": 8,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
+        }
+      ],
+      "label": "Start",
+      "canvas_x": 48,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 2,
+      "cell_attr": 9,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 32,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "tile": 16,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
+        }
+      ],
+      "label": "Goal_Eng",
+      "canvas_x": 88,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 3,
+      "cell_attr": 9,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 32,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "tile": 24,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
+        }
+      ],
+      "label": "Start_Eng",
+      "canvas_x": 128,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 4,
+      "cell_attr": 9,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 32,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "tile": 32,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
+        }
+      ],
+      "label": "Goal_Fra",
+      "canvas_x": 168,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 5,
+      "cell_attr": 9,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 32,
+      "height": 16,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "tile": 40,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 2
+        }
+      ],
+      "label": "Start_Fra",
+      "canvas_x": 208,
+      "canvas_y": 8
+    },
+    {
+      "type": "cell",
+      "cell_idx": 6,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 48,
+          "pal": 8,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "MiniPlayer",
+      "canvas_x": 8,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 7,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 49,
+          "pal": 13,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "MiniEnemy",
+      "canvas_x": 24,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 8,
+      "cell_attr": 7,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 24,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 8,
+          "tile": 50,
+          "pal": 11,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 0
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 52,
+          "pal": 11,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "BoostFrame",
+      "canvas_x": 40,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 9,
+      "cell_attr": 5,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 8,
+          "tile": 53,
+          "pal": 11,
+          "rot": 1,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 0
+        }
+      ],
+      "label": "BoostProgress",
+      "canvas_x": 72,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 10,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 55,
+          "pal": 11,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "BoostDisable",
+      "canvas_x": 96,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 11,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 55,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "BootsEnable",
+      "canvas_x": 112,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 12,
+      "cell_attr": 5,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 8,
+          "tile": 56,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 0
+        }
+      ],
+      "label": "Rest",
+      "canvas_x": 128,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 13,
+      "cell_attr": 5,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 8,
+          "tile": 58,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 0
+        }
+      ],
+      "label": "WP",
+      "canvas_x": 152,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 14,
+      "cell_attr": 5,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 8,
+          "tile": 60,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 0
+        }
+      ],
+      "label": "Rest_Eng",
+      "canvas_x": 176,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 15,
+      "cell_attr": 5,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 8,
+          "tile": 62,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 0
+        }
+      ],
+      "label": "WP_Eng",
+      "canvas_x": 200,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 16,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 64,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Rest_Fra",
+      "canvas_x": 224,
+      "canvas_y": 32
+    },
+    {
+      "type": "cell",
+      "cell_idx": 17,
+      "cell_attr": 5,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 16,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 8,
+          "tile": 65,
+          "pal": 10,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 1,
+          "size_code": 0
+        }
+      ],
+      "label": "WP_Fra",
+      "canvas_x": 8,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 18,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 67,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number0",
+      "canvas_x": 32,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 19,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 68,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number1",
+      "canvas_x": 48,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 20,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 69,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number2",
+      "canvas_x": 64,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 21,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 70,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number3",
+      "canvas_x": 80,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 22,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 71,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number4",
+      "canvas_x": 96,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 23,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 72,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number5",
+      "canvas_x": 112,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 24,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 73,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number6",
+      "canvas_x": 128,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 25,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 74,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number7",
+      "canvas_x": 144,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 26,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 75,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number8",
+      "canvas_x": 160,
+      "canvas_y": 48
+    },
+    {
+      "type": "cell",
+      "cell_idx": 27,
+      "cell_attr": 3,
+      "min_x": 0,
+      "min_y": 0,
+      "width": 8,
+      "height": 8,
+      "oams": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 8,
+          "tile": 76,
+          "pal": 15,
+          "rot": 0,
+          "hflip": 0,
+          "vflip": 0,
+          "shape": 0,
+          "size_code": 0
+        }
+      ],
+      "label": "Number9",
+      "canvas_x": 176,
+      "canvas_y": 48
+    }
+  ],
+  "header_bytes": "5247434efffe0101d00900001000010052414843c0090000ffffffff030000001000000000000000a009000018000000"
+}
