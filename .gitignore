@@ -19,6 +19,7 @@
 *.egg-info/
 /build/
 .venv/
+/.agents/mcp_config.json
 # docs
 /docs/superpowers/
 /.superpowers/
