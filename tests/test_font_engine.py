@@ -19,6 +19,9 @@ from src.font_engine import (
     GRID_COLOR_CELL,
     GRID_COLOR_WIDTH,
 )
+import pytest
+
+pytestmark = pytest.mark.font
 
 ORIGINAL_ROM = os.path.join("rom", "Chrono Trigger (Europe) (En,Fr).nds")
 

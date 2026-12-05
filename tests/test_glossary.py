@@ -3,6 +3,9 @@
 import json
 from collections import defaultdict
 from pathlib import Path
+import pytest
+
+pytestmark = pytest.mark.translation
 
 GLOSSARY_PATH: Path = (
     Path(__file__).resolve().parent.parent / "glossary" / "ctds_terms.json"

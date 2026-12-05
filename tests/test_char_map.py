@@ -11,6 +11,9 @@ from src.char_map import (
     glyph_to_bytes,
     bytes_to_glyph,
 )
+import pytest
+
+pytestmark = pytest.mark.text
 
 
 class TestCharMap(unittest.TestCase):

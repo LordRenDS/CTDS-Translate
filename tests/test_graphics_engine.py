@@ -15,6 +15,8 @@ from src.graphics_engine import (
     build_nsc_header,
 )
 
+pytestmark = pytest.mark.graphics
+
 
 def test_decompress_and_compress_stream():
     payload = b"NCG\x00\x10\x00\x00\x00" + b"\x12\x34\x56\x78" * 8

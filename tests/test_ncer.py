@@ -14,6 +14,8 @@ from src.graphics_engine import (
     WH_TO_OAM_SHAPE_SIZE,
 )
 
+pytestmark = pytest.mark.graphics
+
 ORIG_NCER = "extracted rom/data/title/obj/obj_logo_new.NCER"
 ORIG_NCGR = "extracted rom/data/title/obj/obj_logo_new.NCGR"
 ORIG_NCLR = "extracted rom/data/title/obj/obj_logo_new.NCLR"

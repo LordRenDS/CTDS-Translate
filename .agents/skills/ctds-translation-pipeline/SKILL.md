@@ -391,5 +391,5 @@ graph TD
     D --> E["5. Inject Cyrillic Font Glyphs<br/><code>python src/cli.py inject-cyrillic-font</code>"]
     E --> F["6. Insert Translated Text<br/><code>python src/cli.py insert-text --json-dir 'ai translated text'</code>"]
     F --> G["7. Build Localized ROM<br/><code>python src/cli.py build-rom --out 'rom/Chrono Trigger (Russian).nds'</code>"]
-    G --> H["8. Run Automated Test Suite<br/><code>pytest tests/</code>"]
+    G --> H["8. Run Domain Test Suite<br/><code>pytest -m translation</code> / <code>pytest -m graphics</code> / <code>pytest -m 'not slow'</code>"]
 ```

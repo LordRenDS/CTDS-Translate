@@ -17,6 +17,8 @@ import pytest
 
 from src.text.metrics import calculate_line_width_px, load_glyph_metrics
 
+pytestmark = pytest.mark.translation
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 AI_MSG_DIR = REPO_ROOT / "ai translated text" / "msg" / "big"
 

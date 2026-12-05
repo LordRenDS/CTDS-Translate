@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 import pytest
 
+pytestmark = pytest.mark.translation
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 EXTRACTED_MSG_DIR = REPO_ROOT / "extracted text" / "msg"
 AI_MSG_DIR = REPO_ROOT / "ai translated text" / "msg"

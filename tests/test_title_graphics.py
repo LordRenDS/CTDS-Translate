@@ -13,6 +13,8 @@ from src.graphics_engine import (
     rebuild_ncer_from_metadata,
 )
 
+pytestmark = pytest.mark.graphics
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 TRANSLATED_PNG = PROJECT_ROOT / "translated image" / "title" / "obj" / "obj_logo_new.png"

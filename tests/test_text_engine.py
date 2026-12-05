@@ -13,6 +13,9 @@ from src.text_engine import (
     dump_all_msg,
     insert_all_msg,
 )
+import pytest
+
+pytestmark = pytest.mark.text
 
 ORIGINAL_ROM = os.path.join("rom", "Chrono Trigger (Europe) (En,Fr).nds")
 

@@ -70,16 +70,21 @@ python src/cli.py build-rom --extracted "extracted rom" --base "rom/Chrono Trigg
 Every modification to code, fonts, graphics, or dialogue scripts must be verified prior to committing:
 
 ### 3.1. Automated Unit & Integration Testing (`pytest`)
-- Run the full test suite via `pytest` from the workspace root.
-- A **100% pass rate** is mandatory. Regressions in NCER roundtripping, font metric tables, text validation, or ROM rebuilding must be resolved immediately.
-- Specific test suites:
-  - `tests/test_title_graphics.py`: Title menu sprite constraints, OAM boundaries, RGBA/P mode handling, French cell preservation, and roundtrip stability.
-  - `tests/test_ncer.py`: NCER binary serialization, CEBK/LABL/TXEU chunk validation, and roundtrip reconstruction.
-  - `tests/test_text_validator.py`: VWF width calculation, window preset constraints, and dialogue pagination.
-  - `tests/test_graphics_engine.py`: Screen tilemap decompression, LZ10 layers, and tile deduplication.
-  - `tests/test_font_engine.py`: 2bpp font parsing, Cyrillic glyph injection, and VWF metric tables.
-  - `tests/test_roundtrip.py`: End-to-end ROM unpacking, dumping, inserting, and rebuilding integrity.
-  - `tests/test_script_auditor.py`: Choice tag invariants, line length caps, subpage overflows, and banned terms.
+- **Domain-Scoped Testing First**: Always run tests for the specific area you modified using pytest markers defined in `pyproject.toml`. Only escalate to `pytest -m "not slow"` or the full `pytest` suite (which includes 128 MB ROM E2E roundtrips) when targeted tests fail, cross-domain code changed, or before a release.
+
+| Marker / Command | Scope | Typical Duration |
+| :--- | :--- | :---: |
+| `pytest -m translation` | Translation integrity, glossary canon, and static script QA auditor | ~2s |
+| `pytest -m text` | Text codec (`char_map`, `text_engine`) and VWF validator/reflow | ~3.5s |
+| `pytest -m "translation or text"` | Combined text/translation changes (scripts + validator/codec) | ~5.5s |
+| `pytest -m font` | 2bpp font engine and Cyrillic glyph injection | ~2.5s |
+| `pytest -m graphics` | 2D screens, sprites, NCER cell banks, and title logo OAM constraints | ~15s |
+| `pytest -m rom` | Core exceptions, ROM manager, VCDIFF (`.xdelta`) patcher, CLI help | ~0.5s |
+| `pytest -m tools` | Ghidra/ARM9 reverse-engineering helper scripts | <0.2s |
+| `pytest -m "not slow"` | All unit & integration tests excluding full 128 MB ROM E2E roundtrips | ~25s |
+| `pytest` (or `pytest -m e2e`) | Full suite including 128 MB ROM unpack/rebuild E2E roundtrips | >2m |
+
+- A **100% pass rate** in the relevant domain is mandatory. Regressions in NCER roundtripping, font metric tables, text validation, or ROM rebuilding must be resolved immediately.
 
 ### 3.2. Text Validation & Dialogue Budgeting
 - Before committing translated JSON scripts, run:
@@ -97,7 +102,7 @@ Every modification to code, fonts, graphics, or dialogue scripts must be verifie
 - Ephemeral scratch scripts in `<brain-dir>/scratch/` must never substitute permanent tooling.
 - Before committing fixes for any reported issue, the agent must run:
   1. `python src/cli.py audit-scripts --json-dir "ai translated text"` (must return 0 violations).
-  2. Full test suite via `pytest` (100% pass rate).
+  2. Relevant domain tests: `pytest -m translation` for text/glossary edits, or `pytest -m "translation or text"` when validator/codec code changed (100% pass rate; escalate to `pytest -m "not slow"` or full `pytest` only if errors appear).
 
 ---
 

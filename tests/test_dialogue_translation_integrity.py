@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 import pytest
 
+pytestmark = pytest.mark.translation
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 AI_MSG_DIR = REPO_ROOT / "ai translated text" / "msg" / "big"
 
