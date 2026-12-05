@@ -13,10 +13,11 @@
 !/translated text/.gitkeep
 # tools
 /.zed/
-.agents/plugins/sync.ps1
+.agents/plugins/*
 # other
 *cache*/
 *.egg-info/
+*.bak
 /build/
 .venv/
 /.agents/mcp_config.json
