@@ -801,7 +801,7 @@
     "id": 133,
     "original_en": "{ROBO}: A reptite in the village worked very hard to\nmake that for you. It is no wonder it tastes so good.",
     "original_fr": "{ROBO} : Un villageois l'a préparé avec ardeur pour\ntoi. Il est normal qu'il soit savoureux.",
-    "translation": "{ROBO}: Рептит в деревне очень старалась, готовя\nэто для вас. Неудивительно, что это вкусно."
+    "translation": "{ROBO}: Жительница деревни очень старалась,\nготовя это для вас. Неудивительно, что это вкусно."
   },
   {
     "id": 134,
@@ -915,7 +915,7 @@
     "id": 152,
     "original_en": "{MAGUS}: I trust this will suffice.",
     "original_fr": "{MAGUS} : ...\nCeci devrait te convenir.",
-    "translation": "{MAGUS}: Надеюсь, этого будет довольно."
+    "translation": "{MAGUS}: Надеюсь, этого хватит."
   },
   {
     "id": 153,

@@ -1497,5 +1497,509 @@
     "category": "skill",
     "gender": "m",
     "notes": "Marle + Robo dual tech"
+  },
+  {
+    "source": "Millennia Wood",
+    "ru": "Вековой лес",
+    "category": "location",
+    "gender": "m",
+    "notes": "Lost Sanctum forest area (65,000,000 B.C. and 600 A.D.)"
+  },
+  {
+    "source": "Great Southern Swamp",
+    "ru": "Великое болото",
+    "category": "location",
+    "gender": "n",
+    "notes": "Lost Sanctum southern swamp area (65,000,000 B.C. and 600 A.D.)"
+  },
+  {
+    "source": "Southern Glade",
+    "ru": "Южная поляна",
+    "category": "location",
+    "gender": "f",
+    "notes": "Lost Sanctum southern glade area (600 A.D.)"
+  },
+  {
+    "source": "Winding Passage",
+    "ru": "Извилистый проход",
+    "category": "location",
+    "gender": "m",
+    "notes": "Lost Sanctum cave passage (65,000,000 B.C.)"
+  },
+  {
+    "source": "Lightless Cave",
+    "ru": "Тёмная пещера",
+    "category": "location",
+    "gender": "f",
+    "notes": "Lost Sanctum dark cave (65,000,000 B.C.)"
+  },
+  {
+    "source": "Primeval Fortress",
+    "ru": "Древняя крепость",
+    "category": "location",
+    "gender": "f",
+    "notes": "Lost Sanctum monster fortress (65,000,000 B.C.)"
+  },
+  {
+    "source": "Mount Emerald",
+    "ru": "Изумрудная гора",
+    "category": "location",
+    "gender": "f",
+    "notes": "Lost Sanctum mountain peak (65,000,000 B.C. and 600 A.D.)"
+  },
+  {
+    "source": "Great Bridge",
+    "ru": "Великий мост",
+    "category": "location",
+    "gender": "m",
+    "notes": "Lost Sanctum bridge spanning Mount Emerald (600 A.D.)"
+  },
+  {
+    "source": "Tower of the Ancients",
+    "ru": "Башня Древних",
+    "category": "location",
+    "gender": "f",
+    "notes": "Lost Sanctum tower across the Great Bridge (600 A.D.)"
+  },
+  {
+    "source": "Golden Sand",
+    "ru": "Золотой песок",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum key item for growing the golden tree"
+  },
+  {
+    "source": "Golden Hammer",
+    "ru": "Золотой молот",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum key item crafted from the golden tree"
+  },
+  {
+    "source": "Prismastone",
+    "ru": "Призма-камень",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum key item from Mount Emerald"
+  },
+  {
+    "source": "Saintstone",
+    "ru": "Священный камень",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum key item forged by merging two Prismastones"
+  },
+  {
+    "source": "Reptmark",
+    "ru": "Метка рептитов",
+    "category": "item",
+    "gender": "f",
+    "notes": "Lost Sanctum talisman required to enter the sanctuary"
+  },
+  {
+    "source": "Waystone",
+    "ru": "Путевой камень",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum luminous stone for Lightless Cave"
+  },
+  {
+    "source": "Godwood",
+    "ru": "Древо богов",
+    "category": "item",
+    "gender": "n",
+    "notes": "Lost Sanctum lumber for building the Great Bridge"
+  },
+  {
+    "source": "Steel Ingot",
+    "ru": "Стальной слиток",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum steel lump for building the Great Bridge"
+  },
+  {
+    "source": "Sturdy Vines",
+    "ru": "Крепкие лианы",
+    "category": "item",
+    "gender": "p",
+    "notes": "Lost Sanctum vines for crafting the Mount Emerald ladder"
+  },
+  {
+    "source": "Hearty Lunch",
+    "ru": "Сытный обед",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum meal for the hungry Nu"
+  },
+  {
+    "source": "Rusted Blade",
+    "ru": "Ржавый клинок",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum rusted katana reforged into Icewyrm"
+  },
+  {
+    "source": "Lumicite Shard",
+    "ru": "Люмицит",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum mineral (<=80px Bestiary limit; matches Reptite smith dialogue and French 'Lumilithe')"
+  },
+  {
+    "source": "Valor Crest",
+    "ru": "Герб доблести",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum accessory reward (65,000,000 B.C.)"
+  },
+  {
+    "source": "Champion's Badge",
+    "ru": "Знак чемпиона",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum accessory reward (600 A.D.)"
+  },
+  {
+    "source": "Dragon's Tear",
+    "ru": "Слеза дракона",
+    "category": "item",
+    "gender": "f",
+    "notes": "Lost Sanctum accessory reward"
+  },
+  {
+    "source": "Saurian Leathers",
+    "ru": "Кожа ящера",
+    "category": "item",
+    "gender": "f",
+    "notes": "Lost Sanctum armor reward"
+  },
+  {
+    "source": "Elemental Aegis",
+    "ru": "Стихийная эгида",
+    "category": "item",
+    "gender": "f",
+    "notes": "Lost Sanctum armor forged from Lumicite Shard (abbreviated 'Стихийн. эгида' in compact inventory)"
+  },
+  {
+    "source": "Primeval Blade",
+    "ru": "Древний клинок",
+    "category": "item",
+    "gender": "m",
+    "notes": "Weapon; monster drop/charm item"
+  },
+  {
+    "source": "Vajra Sword",
+    "ru": "Ваджра",
+    "category": "item",
+    "gender": "f",
+    "notes": "Weapon; monster drop/charm item"
+  },
+  {
+    "source": "Dreamstone Bow",
+    "ru": "Лук снов",
+    "category": "item",
+    "gender": "m",
+    "notes": "Weapon; monster drop/charm item"
+  },
+  {
+    "source": "Dreamstone Gun",
+    "ru": "Пистолет снов",
+    "category": "item",
+    "gender": "m",
+    "notes": "Weapon; monster drop/charm item"
+  },
+  {
+    "source": "Magma Hand",
+    "ru": "Магма-рука",
+    "category": "item",
+    "gender": "f",
+    "notes": "Weapon; monster drop/charm item"
+  },
+  {
+    "source": "Heavy Hand",
+    "ru": "Тяжёлая рука",
+    "category": "item",
+    "gender": "f",
+    "notes": "Weapon; monster drop/charm item"
+  },
+  {
+    "source": "Mop",
+    "ru": "Швабра",
+    "category": "item",
+    "gender": "f",
+    "notes": "Weapon; monster drop/charm item"
+  },
+  {
+    "source": "Slasher II",
+    "ru": "Рассекатель II",
+    "category": "item",
+    "gender": "m",
+    "notes": "Weapon; monster drop/charm item"
+  },
+  {
+    "source": "Nova Armor",
+    "ru": "Доспех Нова",
+    "category": "item",
+    "gender": "m",
+    "notes": "Armor; monster drop/charm item"
+  },
+  {
+    "source": "Prismatic Dress",
+    "ru": "Радужное платье",
+    "category": "item",
+    "gender": "n",
+    "notes": "Armor; monster drop/charm item"
+  },
+  {
+    "source": "White Plate",
+    "ru": "Белый панцирь",
+    "category": "item",
+    "gender": "m",
+    "notes": "Armor; monster drop/charm item"
+  },
+  {
+    "source": "Black Plate",
+    "ru": "Чёрный панцирь",
+    "category": "item",
+    "gender": "m",
+    "notes": "Armor; monster drop/charm item"
+  },
+  {
+    "source": "Blue Plate",
+    "ru": "Синий панцирь",
+    "category": "item",
+    "gender": "m",
+    "notes": "Armor; monster drop/charm item"
+  },
+  {
+    "source": "Red Plate",
+    "ru": "Красный панцирь",
+    "category": "item",
+    "gender": "m",
+    "notes": "Armor; monster drop/charm item"
+  },
+  {
+    "source": "Prismatic Helm",
+    "ru": "Радужный шлем",
+    "category": "item",
+    "gender": "m",
+    "notes": "Helm; monster drop/charm item"
+  },
+  {
+    "source": "Guardian Helm",
+    "ru": "Шлем стража",
+    "category": "item",
+    "gender": "m",
+    "notes": "Helm; monster drop/charm item"
+  },
+  {
+    "source": "Vigilant's Hat",
+    "ru": "Шляпа дозора",
+    "category": "item",
+    "gender": "f",
+    "notes": "Helm; monster drop/charm item"
+  },
+  {
+    "source": "Ozzie Pants",
+    "ru": "Трусы Оззи",
+    "category": "item",
+    "gender": "pl",
+    "notes": "Helm; monster drop/charm item"
+  },
+  {
+    "source": "Haste Helm",
+    "ru": "Шлем спешки",
+    "category": "item",
+    "gender": "m",
+    "notes": "Helm; monster drop/charm item"
+  },
+  {
+    "source": "Rainbow Helm",
+    "ru": "Радужный шлем",
+    "category": "item",
+    "gender": "m",
+    "notes": "Helm; monster drop/charm item"
+  },
+  {
+    "source": "Mermaid Helm",
+    "ru": "Шлем русалки",
+    "category": "item",
+    "gender": "m",
+    "notes": "Helm; monster drop/charm item"
+  },
+  {
+    "source": "Barrier Ring",
+    "ru": "Кольцо барьера",
+    "category": "item",
+    "gender": "n",
+    "notes": "Accessory; monster drop/charm item"
+  },
+  {
+    "source": "Golden Earring",
+    "ru": "Золотая серьга",
+    "category": "item",
+    "gender": "f",
+    "notes": "Accessory; monster drop/charm item"
+  },
+  {
+    "source": "Golden Stud",
+    "ru": "Золотая брошь",
+    "category": "item",
+    "gender": "f",
+    "notes": "Accessory; monster drop/charm item"
+  },
+  {
+    "source": "Third Eye",
+    "ru": "Третий глаз",
+    "category": "item",
+    "gender": "m",
+    "notes": "Accessory; monster drop/charm item"
+  },
+  {
+    "source": "Muscle Ring",
+    "ru": "Кольцо мускулов",
+    "category": "item",
+    "gender": "n",
+    "notes": "Accessory; monster drop/charm item"
+  },
+  {
+    "source": "Flea Bustier",
+    "ru": "Бюстье Фли",
+    "category": "item",
+    "gender": "n",
+    "notes": "Accessory; monster drop/charm item"
+  },
+  {
+    "source": "Power Crest",
+    "ru": "Герб силы",
+    "category": "item",
+    "gender": "m",
+    "notes": "Accessory; monster drop/charm item"
+  },
+  {
+    "source": "Ambrosia",
+    "ru": "Амброзия",
+    "category": "item",
+    "gender": "f",
+    "notes": "Consumable; monster drop/charm item"
+  },
+  {
+    "source": "Slops",
+    "ru": "Помои",
+    "category": "item",
+    "gender": "pl",
+    "notes": "Arena monster food; monster drop/charm item"
+  },
+  {
+    "source": "Flameclaw",
+    "ru": "Коготь пламени",
+    "category": "item",
+    "gender": "m",
+    "notes": "Arena monster item; monster drop/charm item"
+  },
+  {
+    "source": "Duskeye",
+    "ru": "Око тьмы",
+    "category": "item",
+    "gender": "n",
+    "notes": "Arena monster item; monster drop/charm item"
+  },
+  {
+    "source": "Luxwing",
+    "ru": "Крыло света",
+    "category": "item",
+    "gender": "n",
+    "notes": "Arena monster item; monster drop/charm item"
+  },
+  {
+    "source": "Hawk Talon",
+    "ru": "Коготь ястреба",
+    "category": "item",
+    "gender": "m",
+    "notes": "Arena monster item; monster drop/charm item"
+  },
+  {
+    "source": "Shield Cloak",
+    "ru": "Плащ щита",
+    "category": "item",
+    "gender": "m",
+    "notes": "Arena monster item; monster drop/charm item"
+  },
+  {
+    "source": "Feral Wrath",
+    "ru": "Дикая ярость",
+    "category": "item",
+    "gender": "f",
+    "notes": "Arena monster item; monster drop/charm item"
+  },
+  {
+    "source": "Smoked Meat",
+    "ru": "Копчёное мясо",
+    "category": "item",
+    "gender": "n",
+    "notes": "Lost Sanctum item; monster drop/charm item"
+  },
+  {
+    "source": "Dried Mushroom",
+    "ru": "Сушёный гриб",
+    "category": "item",
+    "gender": "m",
+    "notes": "Lost Sanctum item; monster drop/charm item"
+  },
+  {
+    "source": "Petal",
+    "ru": "Лепесток",
+    "category": "item",
+    "gender": "m",
+    "notes": "Prehistoric trading item; monster drop/charm item"
+  },
+  {
+    "source": "Fang",
+    "ru": "Клык",
+    "category": "item",
+    "gender": "m",
+    "notes": "Prehistoric trading item; monster drop/charm item"
+  },
+  {
+    "source": "Horn",
+    "ru": "Рог",
+    "category": "item",
+    "gender": "m",
+    "notes": "Prehistoric trading item; monster drop/charm item"
+  },
+  {
+    "source": "Feather",
+    "ru": "Перо",
+    "category": "item",
+    "gender": "n",
+    "notes": "Prehistoric trading item; monster drop/charm item"
+  },
+  {
+    "source": "2 Petals",
+    "ru": "2 лепестка",
+    "category": "item",
+    "gender": "pl",
+    "notes": "Prehistoric trading item; monster drop/charm item"
+  },
+  {
+    "source": "2 Fangs",
+    "ru": "2 клыка",
+    "category": "item",
+    "gender": "pl",
+    "notes": "Prehistoric trading item; monster drop/charm item"
+  },
+  {
+    "source": "2 Horns",
+    "ru": "2 рога",
+    "category": "item",
+    "gender": "pl",
+    "notes": "Prehistoric trading item; monster drop/charm item"
+  },
+  {
+    "source": "2 Feathers",
+    "ru": "2 пера",
+    "category": "item",
+    "gender": "pl",
+    "notes": "Prehistoric trading item; monster drop/charm item"
   }
 ]

@@ -14,6 +14,7 @@ from scripts.audit_script_translations import (
     KNOWN_MALE_SPEAKERS,
     MASCULINE_1P_VERBS,
     audit_date_consistency,
+    audit_item_consistency,
     audit_location_consistency,
     audit_script_directory,
     audit_script_entry,
@@ -472,6 +473,10 @@ def test_detects_choice_prompt_line_count_parity() -> None:
         "Просветлённые живут высоко над облаками.",
         "Приземлённые мёрзнут на поверхности.",
         "Земнородные не смеют сюда подниматься.",
+        "{MAGUS}: Надеюсь, этого будет довольно.",
+        "{GLYPH:384} Получен Осколок люмицита!",
+        "Слэш: Слэшер II!",
+        "Рубиновое ружьё.",
     ],
 )
 def test_detects_non_canonical_glossary_terms(bad_text: str) -> None:
@@ -509,6 +514,10 @@ def test_detects_non_canonical_glossary_terms(bad_text: str) -> None:
         "Логово Тиранно таит немало опасностей.",
         "Принцесса Лина и Колокол Лины на площади Лины.",
         "Блоха в траве прыгает высоко.",
+        "{MAGUS}: Надеюсь, этого хватит.",
+        "{GLYPH:384} Получен Люмицит!",
+        "Слэш: Рассекатель II!",
+        "Рубиновый пистолет.",
     ],
 )
 def test_allows_canonical_glossary_terms_and_exceptions(good_text: str) -> None:
@@ -1094,6 +1103,237 @@ def test_audit_location_consistency(tmp_path: Path) -> None:
         ],
     )
     assert audit_location_consistency(tmp_path) == []
+
+
+def test_detects_lost_sanctum_and_awkward_banned_patterns() -> None:
+    """Flags awkward 'выгада-' phrasing and non-canonical Lost Sanctum / item variants."""
+    bad_samples = [
+        ("вы ведь ничего не выгадаете от этого.", "выгада"),
+        ("Спросите моего друга в Лесу тысячелетий.", "Лес тысячелетий"),
+        ("На поляне Великого южного болота.", "Великое южное болото"),
+        ("Он покоится на Изумрудном пике.", "Изумрудный пик"),
+        ("Знаете ли вы о Камне призмы?", "Камень призмы"),
+        ("{GLYPH:384} Получен Камень святого!", "Камень святого"),
+        ("Без священного Знака рептитов вход заказан.", "Знак рептитов"),
+        ("{GLYPH:384} Получен Путеводный камень!", "Путеводный камень"),
+        ("{GLYPH:384} Получено Божественное древо!", "Божественное древо"),
+        ("Эта божественная древесина подойдёт.", "Божественное древо"),
+        ("{GLYPH:384} Получены Прочные лозы!", "Прочные лозы"),
+        ("Это Гребень доблести, древнее сокровище.", "Гребень доблести"),
+        ("{GLYPH:384} Получен Элементальный эгид!", "Элементальный эгид"),
+        ("{GLYPH:384} Получен Доспех ящера!", "Доспех ящера"),
+        ("{GLYPH:384} Получена Броня сверхновой!", "Броня сверхновой"),
+        ("{GLYPH:384} Получен Осколок радуги!", "Осколок радуги"),
+        ("{GLYPH:384} Получен Белый нагрудник!", "нагрудник"),
+        ("{GLYPH:384} Получен Чёрный нагрудник!", "нагрудник"),
+    ]
+    for idx, (text, expected_substr) in enumerate(bad_samples, start=1):
+        violations = audit_script_entry({"id": idx, "translation": text})
+        assert any(expected_substr.lower() in v.lower() for v in violations), (
+            f"Expected violation containing '{expected_substr}' for {text!r}, got: {violations}"
+        )
+
+    clean_samples = [
+        "Вы ведь ничего от этого не выиграете.",
+        "Спросите моего друга в Вековом лесу.",
+        "На поляне Великого болота.",
+        "Он покоится на Изумрудной горе.",
+        "Знаете ли вы о Призма-камне?",
+        "{GLYPH:384} Получен Священный камень!",
+        "Без священной Метки рептитов вход заказан.",
+        "{GLYPH:384} Получен Путевой камень!",
+        "{GLYPH:384} Получено Древо богов!",
+        "{GLYPH:384} Получены Крепкие лианы!",
+        "Это Герб доблести, древнее сокровище.",
+        "{GLYPH:384} Получена Стихийная эгида!",
+        "{GLYPH:384} Получена Кожа ящера!",
+        "{GLYPH:384} Получен Доспех Нова!",
+        "{GLYPH:384} Получен Радужный осколок!",
+        "{GLYPH:384} Получен Белый панцирь!",
+        "{GLYPH:384} Получен Чёрный панцирь!",
+    ]
+    for idx, text in enumerate(clean_samples, start=100):
+        assert audit_script_entry({"id": idx, "translation": text}) == []
+
+
+def test_audit_item_consistency(tmp_path: Path) -> None:
+    """Flags cross-file inventory mismatches and Obtained <Item>! mismatches against inventory."""
+    big_dir = tmp_path / "msg" / "big"
+    small_dir = tmp_path / "msg" / "small"
+    big_dir.mkdir(parents=True)
+    small_dir.mkdir(parents=True)
+
+    def _write(path: Path, rows: list[dict[str, object]]) -> None:
+        path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+
+    # 1. Failing case: cross-file mismatch + Obtained <Item>! mismatches
+    _write(
+        big_dir / "item.json",
+        [
+            {"id": 128, "original_en": "{TAG:3E}Nova Armor", "translation": "{TAG:3E}Доспех Нова"},
+            {"id": 134, "original_en": "{TAG:3E}White Plate", "translation": "{TAG:3E}Белый панцирь"},
+            {"id": 149, "original_en": "{TAG:3E}Elemental Aegis", "translation": "{TAG:3E}Стихийн. эгида"},
+            {"id": 241, "original_en": "{TAG:3E}Champion's Badge", "translation": "{TAG:3E}Знак чемпиона"},
+            {"id": 311, "original_en": "{TAG:3E}Rainbow Shard", "translation": "{TAG:3E}Радужн. осколок"},
+        ],
+    )
+    _write(
+        big_dir / "ex_item.json",
+        [
+            {"id": 236, "original_en": "{TAG:3E}Champion's Badge", "translation": "{TAG:3E}Знак героя"},
+        ],
+    )
+    _write(
+        small_dir / "sfc_item.json",
+        [
+            {"id": 134, "original_en": "éWhite Plate", "translation": "éБелый нагрудник"},
+        ],
+    )
+    _write(
+        big_dir / "exms2.json",
+        [
+            {"id": 72, "original_en": "{GLYPH:384}\nObtained Champion's Badge!", "translation": "{GLYPH:384} Получен Знак героя!"},
+            {"id": 94, "original_en": "{GLYPH:384}\nObtained Elemental Aegis!", "translation": "{GLYPH:384} Получен Элементальный эгид!"},
+        ],
+    )
+    _write(
+        big_dir / "mess0.json",
+        [
+            {"id": 104, "original_en": "{GLYPH:384}\nWhite Vest upgraded!\nObtained White Plate!", "translation": "{GLYPH:384} Белый жилет улучшен! Получен Белый нагрудник!"},
+        ],
+    )
+
+    v_bad = audit_item_consistency(tmp_path)
+    assert any("ex_item.json" in v and "Champion's Badge" in v for v in v_bad), f"Expected ex_item mismatch, got: {v_bad}"
+    assert any("sfc_item.json" in v and "White Plate" in v for v in v_bad), f"Expected sfc_item mismatch, got: {v_bad}"
+    assert any("exms2.json #72" in v for v in v_bad), f"Expected exms2 #72 mismatch, got: {v_bad}"
+    assert any("exms2.json #94" in v for v in v_bad), f"Expected exms2 #94 mismatch, got: {v_bad}"
+    assert any("mess0.json #104" in v for v in v_bad), f"Expected mess0 #104 mismatch, got: {v_bad}"
+
+    # 2. Passing case: exact match and recognized full-form expansions
+    _write(
+        big_dir / "ex_item.json",
+        [
+            {"id": 236, "original_en": "{TAG:3E}Champion's Badge", "translation": "{TAG:3E}Знак чемпиона"},
+        ],
+    )
+    _write(
+        small_dir / "sfc_item.json",
+        [
+            {"id": 134, "original_en": "éWhite Plate", "translation": "éБелый панцирь"},
+        ],
+    )
+    _write(
+        big_dir / "exms2.json",
+        [
+            {"id": 72, "original_en": "{GLYPH:384}\nObtained Champion's Badge!", "translation": "{GLYPH:384} Получен Знак чемпиона!"},
+            {"id": 94, "original_en": "{GLYPH:384}\nObtained Elemental Aegis!", "translation": "{GLYPH:384} Получена Стихийная эгида!"},
+            {"id": 202, "original_en": "{GLYPH:384}\nObtained Nova Armor!", "translation": "{GLYPH:384} Получен Доспех Нова!"},
+        ],
+    )
+    _write(
+        big_dir / "mess0.json",
+        [
+            {"id": 104, "original_en": "{GLYPH:384}\nWhite Vest upgraded!\nObtained White Plate!", "translation": "{GLYPH:384} Белый жилет улучшен! Получен Белый\nпанцирь!"},
+            {"id": 53, "original_en": "{GLYPH:384}\nObtained Rainbow Shard!", "translation": "{GLYPH:384} Получен Радужный осколок!"},
+        ],
+    )
+    assert audit_item_consistency(tmp_path) == []
+
+
+def test_audit_lost_sanctum_location_consistency(tmp_path: Path) -> None:
+    """Flags non-canonical Lost Sanctum location names in exms1/exms2 dialogues."""
+    big_dir = tmp_path / "msg" / "big"
+    big_dir.mkdir(parents=True)
+
+    def _write(path: Path, rows: list[dict[str, object]]) -> None:
+        path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+
+    _write(
+        big_dir / "exms1.json",
+        [
+            {"id": 76, "original_en": "Try my friend in the Millennia Wood.", "translation": "Спросите друга в Лесу тысячелетий."},
+            {"id": 90, "original_en": "Mount\nEmerald, east of the Great Southern Swamp.", "translation": "На Изумрудном пике к востоку от Великого южного болота."},
+        ],
+    )
+    _write(
+        big_dir / "exms2.json",
+        [
+            {"id": 97, "original_en": "Mount\nEmerald, east through the southern glade.", "translation": "На Изумрудном пике к востоку от тропы."},
+        ],
+    )
+
+    v_bad = audit_location_consistency(tmp_path)
+    assert any("exms1.json #76" in v and "Вековой лес" in v for v in v_bad), f"Expected exms1 #76 violation, got: {v_bad}"
+    assert any("exms1.json #90" in v and "Великое болото" in v for v in v_bad), f"Expected exms1 #90 swamp violation, got: {v_bad}"
+    assert any("exms1.json #90" in v and "Изумрудная гора" in v for v in v_bad), f"Expected exms1 #90 mount violation, got: {v_bad}"
+    assert any("exms2.json #97" in v and "Изумрудная гора" in v for v in v_bad), f"Expected exms2 #97 mount violation, got: {v_bad}"
+    assert any("exms2.json #97" in v and "Южная поляна" in v for v in v_bad), f"Expected exms2 #97 glade violation, got: {v_bad}"
+
+    _write(
+        big_dir / "exms1.json",
+        [
+            {"id": 76, "original_en": "Try my friend in the Millennia Wood.", "translation": "Спросите друга в Вековом\nлесу."},
+            {"id": 90, "original_en": "Mount\nEmerald, east of the Great Southern Swamp.", "translation": "На Изумрудной горе, к востоку от\nВеликого болота."},
+        ],
+    )
+    _write(
+        big_dir / "exms2.json",
+        [
+            {"id": 76, "original_en": "Try my friend in the Millennia Wood.", "translation": "Спросите друга в Вековом\nлесу."},
+        ],
+    )
+    _write(
+        big_dir / "exms2.json",
+        [
+            {"id": 97, "original_en": "Mount\nEmerald, east through the southern glade.", "translation": "На Изумрудной горе, к востоку от\nЮжной поляны."},
+        ],
+    )
+    assert audit_location_consistency(tmp_path) == []
+
+
+def test_audit_bestiary_drop_width_and_speed_capsule(tmp_path: Path) -> None:
+    """Flags monster drop/charm items >80px (Bestiary clipping) and verifies ITEM_ABBREV_EXPANSIONS."""
+    big_dir = tmp_path / "msg" / "big"
+    big_dir.mkdir(parents=True)
+
+    def _write(path: Path, rows: list[dict[str, object]]) -> None:
+        path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+
+    # ex_itemget uses ig_id = item_id for <250 and item_id - 10 for >=270
+    ex_itemget_rows = [{"id": i, "original_en": "Dummy", "translation": "Пустышка"} for i in range(330)]
+    ex_itemget_rows[268] = {"id": 268, "original_en": "Shop:\n   Lost Sanctum\nWon:\n   Yakra XIII", "translation": ""}
+    ex_itemget_rows[328] = {"id": 328, "original_en": "Won:\n   Wonder Rock", "translation": ""}
+    _write(big_dir / "ex_itemget.json", ex_itemget_rows)
+
+    # 1. Failing case: wide drop/charm names > 80px
+    _write(
+        big_dir / "item.json",
+        [
+            {"id": 278, "original_en": "{TAG:3E}Speed Capsule", "translation": "{TAG:3E}Капсула скорости"},
+            {"id": 338, "original_en": "{TAG:3E}Lumicite Shard", "translation": "{TAG:3E}Осколок люмицита"},
+        ],
+    )
+    v_bad = audit_item_consistency(tmp_path)
+    assert any("item.json #278" in v and "80px" in v for v in v_bad), f"Expected #278 width violation, got: {v_bad}"
+    assert any("item.json #338" in v and "80px" in v for v in v_bad), f"Expected #338 width violation, got: {v_bad}"
+
+    # 2. Passing case: <=80px drop names + full expansion in Obtained dialogue
+    _write(
+        big_dir / "item.json",
+        [
+            {"id": 278, "original_en": "{TAG:3E}Speed Capsule", "translation": "{TAG:3E}Капсула скор."},
+            {"id": 338, "original_en": "{TAG:3E}Lumicite Shard", "translation": "{TAG:3E}Люмицит"},
+        ],
+    )
+    _write(
+        big_dir / "mess0.json",
+        [
+            {"id": 143, "original_en": "{GLYPH:384}\nObtained Speed Capsule!", "translation": "{GLYPH:384} Получена Капсула скорости!"},
+        ],
+    )
+    assert audit_item_consistency(tmp_path) == []
+
 
 
 

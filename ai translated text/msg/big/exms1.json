@@ -387,7 +387,7 @@
     "id": 64,
     "original_en": "You...you'd do that?\nI certainly cannot protest, but...to speak frankly,\nyou stand to gain nothing by helping us, you know?{WAIT_KEY}\nThey've far greater numbers this time.\nAnd strong as you may be, surely there's no need for\nyou to risk your lives. This is not even your village.{WAIT_KEY}\nYou've risked a great deal on our behalf already,\nand we're grateful for it. But that is enough.\nYou needn't fight all our battles for us.",
     "original_fr": "V... Vraiment ?! Ça nous tirerait du pétrin, mais... Pour\nparler franchement, vous n'avez pas quoi que ce soit\n{TAG:3C} gagner {TAG:3C} nous porter secours, n'est-ce pas ?{WAIT_KEY}\nCette fois, ils sont très nombreux. Même avec une force\ncomme la vôtre, vous ne devriez pas protéger le village\nau péril de vos vies.{WAIT_KEY}\nVous nous avez déj{TAG:3C} amplement aidés jusqu'{TAG:3C} présent.\nNous vous sommes très reconnaissants.",
-    "translation": "Вы... вы сделаете это ради нас? Я не смею\nвозражать, но по правде говоря, вы ведь ничего не\nвыгадаете от этого.{WAIT_KEY}На сей раз их куда больше. И сколь бы сильны вы ни\nбыли, зачем рисковать жизнями? Это ведь даже не\nваша деревня.{WAIT_KEY}Вы и так многим рискнули ради нас, и мы\nблагодарны. Но довольно. Вы не обязаны\nсражаться за нас во всех битвах."
+    "translation": "Вы... вы сделаете это ради нас? Я не смею\nвозражать, но по правде говоря, вы ведь ничего от\nэтого не выиграете.{WAIT_KEY}На сей раз их куда больше. И сколь бы сильны вы ни\nбыли, зачем рисковать жизнями? Это ведь даже не\nваша деревня.{WAIT_KEY}Вы и так многим рискнули ради нас, и мы\nблагодарны. Но довольно. Вы не обязаны\nсражаться за нас во всех битвах."
   },
   {
     "id": 65,
@@ -435,13 +435,13 @@
     "id": 72,
     "original_en": "This is the Valor Crest, an ancient treasure of our\nvillage. Please, accept it as a token of our gratitude.\nYou are our saviors.",
     "original_fr": "Voici le meilleur cadeau que nous pouvons vous offrir.\nIl s'agit de l'antique trésor secret du village, le blason\ndes braves !{WAIT_KEY}\nVous nous avez sauvés ! Je vous prie de l'accepter.",
-    "translation": "Это Гребень доблести, древнее сокровище нашей\nдеревни. Примите его как знак нашей признательно-\nсти."
+    "translation": "Это Герб доблести, древнее сокровище нашей\nдеревни. Примите его в знак нашей глубокой\nпризнательности."
   },
   {
     "id": 73,
     "original_en": "{GLYPH:384}\nObtained Valor Crest!",
     "original_fr": "{GLYPH:384}\nVous obtenez le blason des braves !",
-    "translation": "{GLYPH:384} Получен Гребень доблести!"
+    "translation": "{GLYPH:384} Получен Герб доблести!"
   },
   {
     "id": 74,
@@ -453,13 +453,13 @@
     "id": 75,
     "original_en": "Looking for the Golden Hammer, you say? Well, there's\na patch of golden sand in the flower meadow down in\nthe Great Southern Swamp. Guess that's not what\nyou're looking for, though, is it?",
     "original_fr": "Un maillet doré ? Je n'en ai jamais entendu parler.\nPar contre, je sais qu'on peut trouver du sable doré\ndans le champ de fleurs du grand marécage au sud\nd'ici, si ça peut vous aider...",
-    "translation": "Ищете Золотой молот? На цветочной поляне\nВеликого южного болота есть золотой песок. Но вы\nведь не его ищете, верно?"
+    "translation": "Ищете Золотой молот? На цветочной поляне\nВеликого болота есть золотой песок. Но вы ведь не\nего ищете, верно?"
   },
   {
     "id": 76,
     "original_en": "Lumber, eh?\nTry my friend in the Millennia Wood.\nHe might be able to help.",
     "original_fr": "Du bois ? Adressez-vous {TAG:3C} mon ami dans la forêt\nmillénaire. Il devrait pouvoir vous aider.",
-    "translation": "Нужна древесина? Спросите моего друга в Лесу\nтысячелетий. Возможно, он сможет помочь."
+    "translation": "Нужна древесина? Спросите моего друга в Вековом\nлесу. Возможно, он сможет помочь."
   },
   {
     "id": 77,
@@ -543,13 +543,13 @@
     "id": 90,
     "original_en": "I've need of your help.\nMy daughter has taken gravely ill, you see.{WAIT_KEY}\nDo you know of the Prismastone?\nIt's said to hold the power to cure affliction.{WAIT_KEY}\nThe tales say it sits at the peak of Mount Emerald,\neast of the Great Southern Swamp. But a guardian\nblocks the way up the mountain, and I cannot go.\nPlease, will you not retrieve it for me?",
     "original_fr": "Ma fille est gravement malade...{WAIT_KEY}\nOn dit que la pierre irisée a le pouvoir de guérir tous les\nmaux. Selon la légende, elle se trouve au sommet du\nmont verdoyant, {TAG:3C} l'est du grand marécage, mais une\nétrange créature bloque la route.{WAIT_KEY}\nPourriez-vous me la ramener ?",
-    "translation": "Мне нужна ваша помощь. Моя дочь тяжело\nзаболела...{WAIT_KEY}Знаете ли вы о Камне призмы? Говорят, он способен\nисцелять недуги.{WAIT_KEY}Он покоится на Изумрудном пике на востоке. Но\nстраж преграждает путь, и мне не пройти. Прошу,\nпринесите камень!"
+    "translation": "Мне нужна ваша помощь. Моя дочь тяжело\nзаболела...{WAIT_KEY}Знаете ли вы о Призма-камне? Говорят, он способен\nисцелять недуги.{WAIT_KEY}Он покоится на Изумрудной горе, к востоку от\nВеликого болота. Но путь преграждает страж, и мне\nне пройти. Прошу, принесите камень!"
   },
   {
     "id": 91,
     "original_en": "The Prismastone—you've found it!\nMay I borrow it?",
     "original_fr": "Oui, c'est vraiment la pierre irisée ! Pourrais-je vous\nl'emprunter ?",
-    "translation": "Камень призмы — вы нашли его! Позволите мне\nодолжить его?"
+    "translation": "Призма-камень — вы нашли его! Позволите мне\nодолжить его?"
   },
   {
     "id": 92,
@@ -627,7 +627,7 @@
     "id": 104,
     "original_en": "You need something that will shine in the darkness?\nWell, the Prismastone is said to absorb light.{WAIT_KEY}\nPerhaps if you left a stone like that in the sun on\nsome high peak for a long time, it would absorb\nenough light to shine on its very own.",
     "original_fr": "Une pierre qui peut percer les ténèbres ?{WAIT_KEY}\nOn raconte que les gemmes comme la pierre irisée\npeuvent absorber la lumière.{WAIT_KEY}\nSi on laissait très longtemps une telle pierre dans un\nendroit ensoleillé comme le sommet d'une montagne,\nalors elle pourrait peut-être briller assez...",
-    "translation": "Нужно что-то, что озарит тьму? Говорят, Камень\nпризмы впитывает свет.{WAIT_KEY}Если оставить такой камень на солнце на высокой\nвершине надолго, он накопит света и засияет сам."
+    "translation": "Нужно что-то, что озарит тьму? Говорят,\nПризма-камень впитывает свет.{WAIT_KEY}Если оставить такой камень на солнце на высокой\nвершине надолго, он накопит света и засияет сам."
   },
   {
     "id": 105,
@@ -645,7 +645,7 @@
     "id": 107,
     "original_en": "Oh, that stone—it shines like the sun!{WAIT_KEY}\nWith that, you should be able to find your way even\nin the deepest darkness! Won't you go and see what\nlies within that darkened cave beyond the Great\nSouthern Swamp?",
     "original_fr": "Oh, cette pierre...! Quel éclat remarquable !{WAIT_KEY}\nAvec elle, vous devriez pouvoir percer même les\nténèbres les plus profondes ! Pourriez-vous aller\nvoir ce qu'il y a au-del{TAG:3C} du passage serpentin {TAG:3C}\nl'ouest du grand marécage ?",
-    "translation": "О, этот камень... Он сияет словно солнце!{WAIT_KEY}С ним вы найдёте путь даже в кромешной тьме!\nЗаглянете в ту тёмную пещеру за Великим южным\nболотом?"
+    "translation": "О, этот камень... Он сияет словно солнце!{WAIT_KEY}С ним вы найдёте путь даже в кромешной тьме!\nЗаглянете в ту тёмную пещеру за Великим болотом?"
   },
   {
     "id": 108,
@@ -687,13 +687,13 @@
     "id": 114,
     "original_en": "Oh, I'd love to see such a gem.\nAnd you already have the Prismastone!\nWon't you try to make my dream come true?",
     "original_fr": "J'aimerais bien la voir ne serait-ce qu'une fois...\nPourriez-vous réaliser mon souhait, vous qui\npossédez cette pierre irisée ?",
-    "translation": "О, как бы мне хотелось взглянуть на такой\nсамоцвет! А у вас ведь уже есть Камень призмы,\nверно?"
+    "translation": "О, как бы мне хотелось взглянуть на такой\nсамоцвет! А у вас ведь уже есть Призма-камень,\nверно?"
   },
   {
     "id": 115,
     "original_en": "It couldn't be!\nThis is the gem I spoke of?\nMy, it certainly is gorgeous!{WAIT_KEY}\nBut wherever did you find another Prismastone?\nThere shouldn't have been more than one in the world.",
     "original_fr": "Hein, quoi ?! C'est la pierre miraculeuse dont je vous\navais parlé ? Ouah, elle est magnifique...{WAIT_KEY}\nOù avez-vous bien pu trouver une autre pierre irisée ?\nIl ne devrait pourtant bien en avoir qu'une seule !",
-    "translation": "Не может быть! Это тот самый камень, о котором я\nговорила? Боже мой, какая красота!{WAIT_KEY}Но где же вы отыскали второй Камень призмы?\nВедь в мире не должно было быть больше одного!"
+    "translation": "Не может быть! Это тот самый камень, о котором я\nговорила? Боже мой, какая красота!{WAIT_KEY}Но где же вы отыскали второй Призма-камень?\nВедь в мире не должно было быть больше одного!"
   },
   {
     "id": 116,
@@ -735,19 +735,19 @@
     "id": 122,
     "original_en": "Set the Prismastone here?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous placer la pierre irisée ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Установить Камень призмы здесь?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Установить Призма-камень здесь?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 123,
     "original_en": "Take the Prismastone?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous prendre la pierre irisée ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Забрать Камень призмы?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Забрать Призма-камень?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 124,
     "original_en": "{GLYPH:384}\nObtained Saintstone!",
     "original_fr": "{GLYPH:384}\nVous obtenez la pierre miraculeuse !",
-    "translation": "{GLYPH:384} Получен Камень святого!"
+    "translation": "{GLYPH:384} Получен Священный камень!"
   },
   {
     "id": 125,
@@ -909,13 +909,13 @@
     "id": 151,
     "original_en": "{GLYPH:384}\nObtained Godwood!",
     "original_fr": "{GLYPH:384}\nVous obtenez le bois divin !",
-    "translation": "{GLYPH:384} Получено Божественное древо!"
+    "translation": "{GLYPH:384} Получено Древо богов!"
   },
   {
     "id": 152,
     "original_en": "{GLYPH:384}\nObtained Reptmark!",
     "original_fr": "{GLYPH:384}\nVous obtenez la clef de l'autel !",
-    "translation": "{GLYPH:384} Получен Знак рептита!"
+    "translation": "{GLYPH:384} Получена Метка рептитов!"
   },
   {
     "id": 153,
@@ -1281,13 +1281,13 @@
     "id": 213,
     "original_en": "{GLYPH:384}\nObtained Prismastone!",
     "original_fr": "{GLYPH:384}\nVous obtenez la pierre irisée !",
-    "translation": "{GLYPH:384} Получен Камень призмы!"
+    "translation": "{GLYPH:384} Получен Призма-камень!"
   },
   {
     "id": 214,
     "original_en": "Place the Saintstone here?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous placer la pierre miraculeuse {TAG:3C} cet endroit ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Положить Камень святого сюда?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Положить Священный камень сюда?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 215,
@@ -1521,7 +1521,7 @@
     "id": 253,
     "original_en": "Agree to look for the Prismastone?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Accepter de récupérer la pierre irisée ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Согласиться поискать Камень призмы?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Согласиться поискать Призма-камень?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 254,
@@ -1539,7 +1539,7 @@
     "id": 256,
     "original_en": "That stone—is that the Prismastone?",
     "original_fr": "Se pourrait-il que cette pierre que vous avez soit la\nlégendaire pierre irisée ?",
-    "translation": "Этот камень... Неужто это Камень призмы?"
+    "translation": "Этот камень... Неужто это Призма-камень?"
   },
   {
     "id": 257,
@@ -1665,19 +1665,19 @@
     "id": 277,
     "original_en": "Thank you so much for offering to help!\nThe Prismastone should be at the peak of Mount\nEmerald, east of the Great Southern Swamp.",
     "original_fr": "Merci encore d'avoir accepté de m'aider.{WAIT_KEY}\nOn raconte que la pierre irisée se trouve au sommet du\nmont verdoyant, {TAG:3C} l'est du grand marécage.",
-    "translation": "Спасибо огромное за согласие помочь! Камень\nпризмы должен быть на вершине Изумрудной горы,\nк востоку от Великого южного болота."
+    "translation": "Спасибо огромное за помощь! Призма-камень\nдолжен быть на вершине Изумрудной горы,\nк востоку от Великого болота."
   },
   {
     "id": 278,
     "original_en": "I'll be waiting to hear what you find in that cave.\nIt lies through a narrow tunnel just beyond the\nGreat Southern Swamp.",
     "original_fr": "Je vous laisse vous occuper d'explorer le fond de ce\npassage serpentin, {TAG:3C} l'ouest du grand marécage.",
-    "translation": "Буду с нетерпением ждать вестей из пещеры. Она\nлежит за узким проходом на западе."
+    "translation": "Буду с нетерпением ждать вестей из пещеры. Она\nлежит за узким проходом сразу за Великим\nболотом."
   },
   {
     "id": 279,
     "original_en": "You want to hear the secret of the Prismastone again?{WAIT_KEY}\nIt's said that if two such gems are enshrined together\nin this village's sanctuary, a divine power will merge\nthem to form a stone of even greater power.{WAIT_KEY}\nIf you ever happen to encounter a stone like that,\nbring it to me to see, won't you?",
     "original_fr": "Vous voulez que je vous dise encore une fois le\nprécieux secret de la pierre irisée ?{WAIT_KEY}\nIl para¡t que si vous placez deux pierres irisées\nsur l'autel du village, vous obtiendrez une pierre\nmiraculeuse encore plus puissante.",
-    "translation": "Хотите снова услышать тайну Камня призмы?{WAIT_KEY}Говорят, если положить два камня в святилище,\nбожественная сила сольёт их в ещё более\nмогущественный.{WAIT_KEY}Если вам когда-нибудь попадётся такой камень,\nпринесите показать мне, договорились?"
+    "translation": "Хотите снова услышать тайну Призма-камня?{WAIT_KEY}Говорят, если положить два камня в святилище,\nбожественная сила сольёт их в ещё более\nмогущественный.{WAIT_KEY}Если вам когда-нибудь попадётся такой камень,\nпринесите показать мне, договорились?"
   },
   {
     "id": 280,
@@ -1713,7 +1713,7 @@
     "id": 285,
     "original_en": "I like exploring dark places. I go to the cave west of\nthe Great Southern Swamp all the time.",
     "original_fr": "J'adore les endroits sombres. Je vais souvent explorer\nla grotte {TAG:3C} l'ouest du grand marécage.",
-    "translation": "Я люблю исследовать тёмные места. Я часто хожу\nв пещеру к западу от Великого южного болота."
+    "translation": "Я люблю исследовать тёмные места. Я часто хожу\nв пещеру к западу от Великого болота."
   },
   {
     "id": 286,

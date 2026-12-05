@@ -34,6 +34,7 @@ __all__ = [
     "KNOWN_MALE_SPEAKERS",
     "MASCULINE_1P_VERBS",
     "audit_date_consistency",
+    "audit_item_consistency",
     "audit_location_consistency",
     "audit_script_directory",
     "audit_script_entry",
@@ -229,6 +230,86 @@ BANNED_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
             re.IGNORECASE,
         ),
         "non-unified era suffix ('до н. э.' / 'н. э.' / 'нашей эры') found (use unified signed year format, e.g. '-65 000 000 г.', '1000 г.', or 'Доист.' for Prehistory)",
+    ),
+    (
+        re.compile(r"\bвыгада\w*", re.IGNORECASE),
+        "awkward verb 'выгадать' found (use 'выиграть' or 'получить')",
+    ),
+    (
+        re.compile(r"\bЛес[ауе]?\s+тысячелет\w*", re.IGNORECASE),
+        "non-canonical location 'Лес тысячелетий' found (use 'Вековой лес')",
+    ),
+    (
+        re.compile(r"\bВелик\w+\s+южн\w+\s+болот\w*", re.IGNORECASE),
+        "non-canonical location 'Великое южное болото' found (use 'Великое болото')",
+    ),
+    (
+        re.compile(r"\bИзумрудн\w+\s+пик\w*", re.IGNORECASE),
+        "non-canonical location 'Изумрудный пик' found (use 'Изумрудная гора')",
+    ),
+    (
+        re.compile(r"\bКам(?:ень|ня|ню|нем|не)\s+призмы\b", re.IGNORECASE),
+        "non-canonical item 'Камень призмы' found (use 'Призма-камень')",
+    ),
+    (
+        re.compile(r"\bКам(?:ень|ня|ню|нем|не)\s+святого\b", re.IGNORECASE),
+        "non-canonical item 'Камень святого' found (use 'Священный камень')",
+    ),
+    (
+        re.compile(r"\bЗнак\w*\s+рептит\w*", re.IGNORECASE),
+        "non-canonical item 'Знак рептитов' found (use 'Метка рептитов')",
+    ),
+    (
+        re.compile(r"\bПутеводн\w+\s+кам(?:ень|ня|ню|нем|не)\b", re.IGNORECASE),
+        "non-canonical item 'Путеводный камень' found (use 'Путевой камень')",
+    ),
+    (
+        re.compile(r"\bБожественн\w+\s+древ\w*", re.IGNORECASE),
+        "non-canonical item 'Божественное древо/древесина' found (use 'Древо богов')",
+    ),
+    (
+        re.compile(r"\bПрочн\w+\s+лоз\w*", re.IGNORECASE),
+        "non-canonical item 'Прочные лозы' found (use 'Крепкие лианы')",
+    ),
+    (
+        re.compile(r"\bГреб(?:ень|ня|ню|нем|не)\s+доблести\b", re.IGNORECASE),
+        "non-canonical item 'Гребень доблести' found (use 'Герб доблести')",
+    ),
+    (
+        re.compile(r"\bЭлементальн\w+\s+эгид\w*", re.IGNORECASE),
+        "non-canonical item 'Элементальный эгид' found (use 'Стихийная эгида')",
+    ),
+    (
+        re.compile(r"\bДоспех\w*\s+ящера\b", re.IGNORECASE),
+        "non-canonical item 'Доспех ящера' found (use 'Кожа ящера')",
+    ),
+    (
+        re.compile(r"\bБрон[яиюе]\s+сверхновой\b", re.IGNORECASE),
+        "non-canonical item 'Броня сверхновой' found (use 'Доспех Нова')",
+    ),
+    (
+        re.compile(r"\bОскол\w+\s+радуги\b", re.IGNORECASE),
+        "non-canonical item 'Осколок радуги' found (use 'Радужный осколок')",
+    ),
+    (
+        re.compile(r"\b(?:Белы[йм]|Чёрны[йм])\s+нагрудник\w*", re.IGNORECASE),
+        "non-canonical armor 'Белый/Чёрный нагрудник' found (use 'Белый панцирь' / 'Чёрный панцирь')",
+    ),
+    (
+        re.compile(r"\bбудет\s+довольно\b", re.IGNORECASE),
+        "awkward calque 'будет довольно' found (use 'хватит' or 'будет достаточно')",
+    ),
+    (
+        re.compile(r"\bОскол\w*\s+люмицит\w*", re.IGNORECASE),
+        "non-canonical / too-wide item 'Осколок люмицита' found (clips to 'Осколок' in Bestiary; use 'Люмицит')",
+    ),
+    (
+        re.compile(r"\bСлэшер\s+II\b", re.IGNORECASE),
+        "non-canonical weapon 'Слэшер II' found (use 'Рассекатель II')",
+    ),
+    (
+        re.compile(r"\bРубинов\w+\s+ружь\w*", re.IGNORECASE),
+        "non-canonical weapon 'Рубиновое ружьё' found (use 'Рубиновый пистолет')",
     ),
 )
 
@@ -1023,6 +1104,167 @@ def audit_location_consistency(
                     f"[{path_obj.name} #{eid}] Sun Temple must use 'Храм Солнца' (got '{actual.strip()}')"
                 )
 
+    lost_sanctum_locations: tuple[tuple[str, re.Pattern[str], str], ...] = (
+        ("millennia wood", re.compile(r"веков\w+\s+лес\w*", re.IGNORECASE), "Вековой лес"),
+        ("great southern swamp", re.compile(r"велик\w+\s+болот\w*", re.IGNORECASE), "Великое болото"),
+        ("mount emerald", re.compile(r"изумрудн\w+\s+гор\w*", re.IGNORECASE), "Изумрудная гора"),
+        ("southern glade", re.compile(r"южн\w+\s+полян\w*", re.IGNORECASE), "Южная поляна"),
+    )
+    for fname in ("exms1.json", "exms2.json"):
+        path_obj = root_path / "msg" / "big" / fname
+        if not path_obj.is_file():
+            continue
+        for idx, entry in enumerate(_load_json_entries(path_obj)):
+            eid = entry.get("id", idx)
+            orig_en = re.sub(r"\s+", " ", str(entry.get("original_en") or "")).lower()
+            actual = re.sub(r"\s+", " ", str(entry.get(field) or "")).strip()
+            if not orig_en or not actual:
+                continue
+            for en_loc, ru_pat, canonical in lost_sanctum_locations:
+                if en_loc in orig_en and not ru_pat.search(actual):
+                    violations.append(
+                        f"[{path_obj.name} #{eid}] Lost Sanctum location mismatch: "
+                        f"expected '{canonical}' in '{actual}'"
+                    )
+
+    return violations
+
+
+ITEM_ABBREV_EXPANSIONS: dict[str, tuple[str, ...]] = {
+    "стихийн. эгида": ("стихийн. эгида", "стихийная эгида"),
+    "радужн. осколок": ("радужн. осколок", "радужный осколок"),
+    "золот. самоцвет": ("золот. самоцвет", "золотой самоцвет"),
+    "серебр. самоцвет": ("серебр. самоцвет", "серебряный самоцвет"),
+    "серебрян. серьга": ("серебрян. серьга", "серебряная серьга"),
+    "серебрян. брошь": ("серебрян. брошь", "серебряная брошь"),
+    "капсула скор.": ("капсула скор.", "капсула скорости"),
+    "рубин. пистолет": ("рубин. пистолет", "рубиновый пистолет"),
+}
+
+BESTIARY_ITEM_MAX_WIDTH_PX = 80
+
+_OBTAINED_ITEM_RE: re.Pattern[str] = re.compile(
+    r"\bObtained\s+(?:an?\s+|the\s+)?([^!.?\n{]+)[!.]",
+    re.IGNORECASE,
+)
+
+
+def _strip_item_prefix(text: str, is_small: bool = False) -> str:
+    cleaned = re.sub(r"\{TAG:3E\}", "", text)
+    if is_small and cleaned.startswith("é"):
+        cleaned = cleaned[1:]
+    return cleaned.strip()
+
+
+def audit_item_consistency(
+    dir_path: str | Path,
+    field: str = "translation",
+    glyph_widths: dict[str, int] | None = None,
+) -> list[str]:
+    """Verifies item name parity across item tables, Obtained <Item>! dialogues, and Bestiary drop width.
+
+    Args:
+        dir_path: Root translation directory.
+        field: JSON field containing translated text (default "translation").
+        glyph_widths: Optional big-font glyph width table for Bestiary drop width check.
+
+    Returns:
+        List of item consistency violation strings.
+    """
+    root_path = Path(dir_path)
+    violations: list[str] = []
+
+    if glyph_widths is None:
+        base_font = Path("extracted fonts/msg/big/msgcmn.json")
+        cyr_font = Path("assets/fonts/cyrillic_big.json")
+        if base_font.is_file():
+            with contextlib.suppress(Exception):
+                glyph_widths = load_glyph_metrics(
+                    str(base_font),
+                    str(cyr_font) if cyr_font.is_file() else None,
+                )
+
+    item_path = root_path / "msg" / "big" / "item.json"
+    ex_item_path = root_path / "msg" / "big" / "ex_item.json"
+    ex_itemget_path = root_path / "msg" / "big" / "ex_itemget.json"
+    sfc_item_path = root_path / "msg" / "small" / "sfc_item.json"
+
+    itemget_by_id: dict[int, str] = {}
+    if ex_itemget_path.is_file():
+        for idx, entry in enumerate(_load_json_entries(ex_itemget_path)):
+            eid = entry.get("id", idx)
+            itemget_by_id[int(eid)] = str(entry.get("original_en") or "")
+
+    canonical_items: dict[str, tuple[str, str]] = {}
+    if item_path.is_file():
+        for idx, entry in enumerate(_load_json_entries(item_path)):
+            eid = int(entry.get("id", idx))
+            orig_en = _strip_item_prefix(str(entry.get("original_en") or ""))
+            actual = _strip_item_prefix(str(entry.get(field) or ""))
+            if not orig_en or orig_en == "Dummy" or not actual:
+                continue
+            canonical_items.setdefault(orig_en.lower(), (orig_en, actual))
+
+            if glyph_widths is not None and itemget_by_id:
+                ig_id = eid if eid < 250 else (eid - 10 if eid >= 270 else -1)
+                ig_en = itemget_by_id.get(ig_id, "")
+                if "Won:" in ig_en or "Charm:" in ig_en:
+                    w_px = calculate_line_width_px(actual, glyph_widths)
+                    if w_px > BESTIARY_ITEM_MAX_WIDTH_PX:
+                        violations.append(
+                            f"[item.json #{eid}] Bestiary drop/charm item '{orig_en}' -> '{actual}' "
+                            f"is {w_px}px (exceeds {BESTIARY_ITEM_MAX_WIDTH_PX}px Bestiary single-line limit)"
+                        )
+
+    for secondary_path, is_small in ((ex_item_path, False), (sfc_item_path, True)):
+        if not secondary_path.is_file():
+            continue
+        for idx, entry in enumerate(_load_json_entries(secondary_path)):
+            eid = entry.get("id", idx)
+            orig_en = _strip_item_prefix(str(entry.get("original_en") or ""), is_small=is_small)
+            actual = _strip_item_prefix(str(entry.get(field) or ""), is_small=is_small)
+            if not orig_en or orig_en == "Dummy" or not actual:
+                continue
+            key = orig_en.lower()
+            if key in canonical_items:
+                _, canon_ru = canonical_items[key]
+                if actual != canon_ru:
+                    violations.append(
+                        f"[{secondary_path.name} #{eid}] Item name mismatch for '{orig_en}': "
+                        f"'{actual}' vs item.json '{canon_ru}'"
+                    )
+            else:
+                canonical_items.setdefault(key, (orig_en, actual))
+
+    if not canonical_items:
+        return violations
+
+    skip_names = {"item.json", "ex_item.json", "sfc_item.json"}
+    for jf in sorted(root_path.rglob("*.json")):
+        if jf.name.startswith("debug_") or jf.name in skip_names:
+            continue
+        for idx, entry in enumerate(_load_json_entries(jf)):
+            eid = entry.get("id", idx)
+            orig_en = str(entry.get("original_en") or "")
+            actual = str(entry.get(field) or "")
+            if not orig_en or not actual:
+                continue
+            norm_actual = re.sub(r"\s+", " ", actual).strip().lower()
+            for match in _OBTAINED_ITEM_RE.finditer(orig_en):
+                item_key = match.group(1).strip().lower()
+                if item_key not in canonical_items:
+                    continue
+                item_en, canon_ru = canonical_items[item_key]
+                accepted = ITEM_ABBREV_EXPANSIONS.get(
+                    canon_ru.lower(),
+                    (canon_ru.lower(),),
+                )
+                if not any(variant in norm_actual for variant in accepted):
+                    violations.append(
+                        f"[{jf.name} #{eid}] Obtained item mismatch for '{item_en}': "
+                        f"expected '{canon_ru}' in '{actual.strip()}'"
+                    )
+
     return violations
 
 
@@ -1086,6 +1328,10 @@ def audit_script_directory(
     location_violations = audit_location_consistency(root_path, field=field)
     if location_violations:
         all_violations.extend(location_violations)
+
+    item_violations = audit_item_consistency(root_path, field=field, glyph_widths=glyph_widths)
+    if item_violations:
+        all_violations.extend(item_violations)
 
     return {
         "total_files": total_files,

@@ -627,7 +627,7 @@
     "id": 104,
     "original_en": "{GLYPH:384}\nWhite Vest upgraded!\nObtained White Plate!",
     "original_fr": "{GLYPH:384}\nLa veste blanche est devenue plus puissante !\nVous obtenez un plastron blanc !",
-    "translation": "{GLYPH:384} Белый жилет улучшен! Получен Белый нагрудник!"
+    "translation": "{GLYPH:384} Белый жилет улучшен! Получен Белый панцирь!"
   },
   {
     "id": 105,
@@ -639,7 +639,7 @@
     "id": 106,
     "original_en": "{GLYPH:384}\nBlack Vest upgraded!\nObtained Black Plate!",
     "original_fr": "{GLYPH:384}\nLa veste noire est devenue plus puissante !\nVous obtenez un plastron noir !",
-    "translation": "{GLYPH:384} Чёрный жилет улучшен! Получен Чёрный нагрудник!"
+    "translation": "{GLYPH:384} Чёрный жилет улучшен! Получен Чёрный панцирь!"
   },
   {
     "id": 107,

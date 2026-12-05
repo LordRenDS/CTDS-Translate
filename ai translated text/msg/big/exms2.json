@@ -435,7 +435,7 @@
     "id": 72,
     "original_en": "{GLYPH:384}\nObtained Champion's Badge!",
     "original_fr": "{GLYPH:384}\nVous obtenez l'emblème du preux !",
-    "translation": "{GLYPH:384} Получен Знак героя!"
+    "translation": "{GLYPH:384} Получен Знак чемпиона!"
   },
   {
     "id": 73,
@@ -447,13 +447,13 @@
     "id": 74,
     "original_en": "You want to enter the sanctuary?\nWell, you are our heroes...\nBut there are customs to be obeyed.{WAIT_KEY}\nEntrance is forbidden without the blessed Reptmark.\nWould you be kind enough to fetch it from the northern\nwood first?{WAIT_KEY}\nIf you retrieve the crest, I will allow you inside.",
     "original_fr": "Vous voulez pénétrer dans la salle de l'autel ? C'est bien\nparce que c'est vous qui le demandez...{WAIT_KEY}\nSelon la coutume du village, il vous faudra l'emblème\nsaurien pour y accéder. Vous devriez pouvoir le trouver\ndans la forêt du nord. Si vous me le rapportez, je vous\nlaisserai passer.",
-    "translation": "Хотите войти в святилище? Что ж, вы наши герои...\nНо обычаи должно блюсти.{WAIT_KEY}Вход заказан без священного Знака рептитов. Не\nбудете ли вы добры принести его из северного\nлеса?{WAIT_KEY}Коль добудете герб, я пропущу вас внутрь."
+    "translation": "Хотите войти в святилище? Что ж, вы наши герои...\nНо обычаи должно блюсти.{WAIT_KEY}Вход заказан без священной Метки рептитов. Не\nбудете ли вы добры принести её из северного\nлеса?{WAIT_KEY}Коль добудете метку, я пропущу вас внутрь."
   },
   {
     "id": 75,
     "original_en": "Yes, yes, this is it!\nVery well, then, into the sanctuary!",
     "original_fr": "Oh, vous l'avez trouvé ! Eh bien, entrez.",
-    "translation": "Да-да, это он! Что ж, добро пожаловать в\nсвятилище!"
+    "translation": "Да-да, это она! Что ж, добро пожаловать в\nсвятилище!"
   },
   {
     "id": 76,
@@ -489,7 +489,7 @@
     "id": 81,
     "original_en": "You befriended him?\nOh, I knew I was right to ask you!{WAIT_KEY}\nLet me give you this for going out of your way to help\nhim.",
     "original_fr": "Vous étiez bien les gens forts qu'attendait cette\ncréature ? Je m'en doutais !{WAIT_KEY}\nJe veux vous offrir ceci en guise de remerciement.",
-    "translation": "Вы подружились с ним? О, я знал, что не ошибся,\nобратившись к вам!{WAIT_KEY}Примите это в благодарность за вашу заботу."
+    "translation": "Вы подружились с ним? О, я знала, что не ошиблась,\nобратившись к вам!{WAIT_KEY}Примите это в благодарность за вашу заботу."
   },
   {
     "id": 82,
@@ -531,7 +531,7 @@
     "id": 88,
     "original_en": "I noticed the golden tree in the Millennia Wood was\ngone when I went exploring not long ago. Cut down\nby ogans, no doubt. They're always felling trees to\ncraft those hammers of theirs.",
     "original_fr": "En m'aventurant dans la forêt du nord récemment,\nj'ai découvert que l'arbre doré avait disparu. C'est\nprobablement l'{TAG:61}uvre des ogans.{WAIT_KEY}\nLes ogans excellent dans la fabrication de maillets {TAG:3C}\npartir de troncs d'arbres.",
-    "translation": "Недавно я заметил, что золотое дерево в Лесу\nтысячелетий исчезло. Небось оганы срубили! Они\nвечно валят деревья для своих молотов."
+    "translation": "Недавно я заметил, что золотое дерево в Вековом\nлесу исчезло. Небось оганы срубили! Они вечно\nвалят деревья для своих молотов."
   },
   {
     "id": 89,
@@ -567,7 +567,7 @@
     "id": 94,
     "original_en": "{GLYPH:384}\nObtained Elemental Aegis!",
     "original_fr": "{GLYPH:384}\nVous obtenez une cotte élémentaire !",
-    "translation": "{GLYPH:384} Получен Элементальный эгид!"
+    "translation": "{GLYPH:384} Получена Стихийная эгида!"
   },
   {
     "id": 95,
@@ -585,7 +585,7 @@
     "id": 97,
     "original_en": "He may have always prattled on a bit much, but still...\nIt's lonely without him around.{WAIT_KEY}\nHe's building his bridge on Mount Emerald, east\nthrough the southern glade. Please, go and make\nsure he's all right.",
     "original_fr": "Même si mon voisin m'embête, je me sens un peu seul\ndepuis qu'il est parti si soudainement.{WAIT_KEY}\nJe parie qu'il est en train de construire un pont quelque\npart sur le mont verdoyant {TAG:3C} l'est de la clairière.\nJe vous en prie, allez voir ce qui lui est arrivé.",
-    "translation": "Пусть он и трепал языком без умолку, но всё же...\nБез него здесь пусто и тоскливо.{WAIT_KEY}Он строит мост на Изумрудном пике к востоку от\nюжной поляны. Прошу, сходите и проверьте, всё ли с\nним ладно."
+    "translation": "Пусть он и трепал языком без умолку, но всё же...\nБез него здесь пусто и тоскливо.{WAIT_KEY}Он строит мост на Изумрудной горе, к востоку от\nЮжной поляны. Прошу, сходите и проверьте, всё ли с\nним ладно."
   },
   {
     "id": 98,
@@ -693,7 +693,7 @@
     "id": 115,
     "original_en": "{GLYPH:384}\nObtained Saurian Leathers!",
     "original_fr": "{GLYPH:384}\nVous obtenez une peau de dinosaure !",
-    "translation": "{GLYPH:384} Получен Доспех ящера!"
+    "translation": "{GLYPH:384} Получена Кожа ящера!"
   },
   {
     "id": 116,
@@ -711,13 +711,13 @@
     "id": 118,
     "original_en": "Is that the Prismastone?{WAIT_KEY}\nNow there's something that's stood the test of time!\nIf you could somehow hold that up next to the same\nstone from millions of years ago, I doubt you could\neven tell which was which!",
     "original_fr": "La pierre irisée ? Cette pierre magnifique qui date d'il y\na très longtemps, c'est ça ? Je parie qu'elle a toujours\nla même apparence, même après toutes ces années.",
-    "translation": "Это Камень призмы?{WAIT_KEY}Вот уж что прошло сквозь века! Сравни его с таким\nже камнем миллионы лет назад, вряд ли отличишь\nодин от другого!"
+    "translation": "Это Призма-камень?{WAIT_KEY}Вот уж что прошло сквозь века! Сравни его с таким\nже камнем миллионы лет назад, вряд ли отличишь\nодин от другого!"
   },
   {
     "id": 119,
     "original_en": "You'll need sturdy vines to make a sturdy ladder.\nYou ought to be able to find some growing in a\nthicket down in the southern glade.",
     "original_fr": "Pour fabriquer une échelle, il faudrait du lierre\nrésistant. Vous devriez pouvoir en trouver dans\nles fourrés de la clairière au sud d'ici.",
-    "translation": "Для крепкой лестницы нужны прочные лозы. Их\nможно отыскать в зарослях на южной поляне."
+    "translation": "Для надёжной лестницы нужны Крепкие лианы. Их\nможно отыскать в зарослях на Южной поляне."
   },
   {
     "id": 120,
@@ -741,7 +741,7 @@
     "id": 123,
     "original_en": "Ah, that godwood should do quite nicely for the lumber!",
     "original_fr": "Hum ? Ce bois divin pourra me servir !",
-    "translation": "О, эта божественная древесина отлично подойдёт\nдля брусьев!"
+    "translation": "О, это Древо богов отлично подойдёт для брусьев!"
   },
   {
     "id": 124,
@@ -813,13 +813,13 @@
     "id": 135,
     "original_en": "Set the Prismastone here?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous placer la pierre irisée ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Установить Камень призмы здесь?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Установить Призма-камень здесь?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 136,
     "original_en": "Take the Prismastone?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Voulez-vous prendre la pierre irisée ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Забрать Камень призмы?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Забрать Призма-камень?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 137,
@@ -981,7 +981,7 @@
     "id": 163,
     "original_en": "{GLYPH:384}\nObtained Sturdy Vines!",
     "original_fr": "{GLYPH:384}\nVous obtenez du lierre résistant !",
-    "translation": "{GLYPH:384} Получены Прочные лозы!"
+    "translation": "{GLYPH:384} Получены Крепкие лианы!"
   },
   {
     "id": 164,
@@ -1047,7 +1047,7 @@
     "id": 174,
     "original_en": "{LUCCA}: Hmm...\nThere's no way for us to tie the vines to the top.\nWe need a way to climb up there, and I don't think\nthere is one in this era.",
     "original_fr": "{LUCCA} : Le lierre n'atteint pas le haut de la falaise.\nSi seulement nous pouvions grimper plus haut...\nToutefois, il est impossible de le faire {TAG:3C} cette\népoque.",
-    "translation": "{LUCCA}: Хм... Нам никак не привязать лозы на\nвершине. Нужен способ забраться туда, а в этой\nэпохе его явно нет."
+    "translation": "{LUCCA}: Хм... Нам никак не привязать лианы на\nвершине. Нужен способ забраться туда, а в этой\nэпохе его явно нет."
   },
   {
     "id": 175,
@@ -1203,7 +1203,7 @@
     "id": 200,
     "original_en": "{GLYPH:384}\nObtained Waystone!",
     "original_fr": "{GLYPH:384}\nVous obtenez la pierre guide !",
-    "translation": "{GLYPH:384} Получен Путеводный камень!"
+    "translation": "{GLYPH:384} Получен Путевой камень!"
   },
   {
     "id": 201,
@@ -1215,7 +1215,7 @@
     "id": 202,
     "original_en": "{GLYPH:384}\nObtained Nova Armor!",
     "original_fr": "{GLYPH:384}\nVous obtenez une armure nova !",
-    "translation": "{GLYPH:384} Получена Броня сверхновой!"
+    "translation": "{GLYPH:384} Получен Доспех Нова!"
   },
   {
     "id": 203,
@@ -1335,7 +1335,7 @@
     "id": 222,
     "original_en": "Oh, you're so kind!\nI appreciate it, truly.",
     "original_fr": "Je vous remercie !",
-    "translation": "О, вы так добры! Я искренне признателен вам."
+    "translation": "О, вы так добры! Я искренне признательна вам."
   },
   {
     "id": 223,
@@ -1371,7 +1371,7 @@
     "id": 228,
     "original_en": "I appreciate it. He should be somewhere on Mount\nEmerald, east of the southern glade.",
     "original_fr": "Merci bien ! Il devrait être quelque part sur le mont\nverdoyant {TAG:3C} l'est de la clairière. Je m'en remets {TAG:3C}\nvous !",
-    "translation": "Премного благодарен. Он должен быть на\nИзумрудном пике, к востоку от южной поляны."
+    "translation": "Премного благодарен. Он должен быть на\nИзумрудной горе, к востоку от Южной поляны."
   },
   {
     "id": 229,

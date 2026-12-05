@@ -1047,7 +1047,7 @@
     "id": 174,
     "original_en": "{TAG:3E}Speed Capsule",
     "original_fr": "Gélule de rapidité",
-    "translation": "{TAG:3E}Капсула скорости"
+    "translation": "{TAG:3E}Капсула скор."
   },
   {
     "id": 175,
@@ -1101,7 +1101,7 @@
     "id": 183,
     "original_en": "{TAG:3E}Nova Armor -OR- {TAG:3E}Moonbeam Armor",
     "original_fr": "{TAG:3E}Armure nova ou {TAG:3E}armure lunaire",
-    "translation": "{TAG:3E}Броня Нова/Лучей"
+    "translation": "{TAG:3E}Доспех Нова/Лучей"
   },
   {
     "id": 184,
@@ -1509,7 +1509,7 @@
     "id": 251,
     "original_en": "{TAG:3E}Lumicite Shard",
     "original_fr": "{TAG:3E}Lumilithe",
-    "translation": "{TAG:3E}Осколок люмицита"
+    "translation": "{TAG:3E}Люмицит"
   },
   {
     "id": 252,

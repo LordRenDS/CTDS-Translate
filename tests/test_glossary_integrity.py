@@ -211,3 +211,82 @@ def test_canonical_triple_and_shared_tech_glossary_entries():
         )
 
 
+def test_lost_sanctum_glossary_entries():
+    """Verify Lost Sanctum locations and items are registered canonically in ctds_terms.json."""
+    with open(GLOSSARY_PATH, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    terms = {t["source"].lower(): t for t in data if isinstance(t, dict)}
+
+    expected_terms = {
+        "lost sanctum": "Забытое Святилище",
+        "millennia wood": "Вековой лес",
+        "great southern swamp": "Великое болото",
+        "southern glade": "Южная поляна",
+        "winding passage": "Извилистый проход",
+        "lightless cave": "Тёмная пещера",
+        "primeval fortress": "Древняя крепость",
+        "mount emerald": "Изумрудная гора",
+        "great bridge": "Великий мост",
+        "tower of the ancients": "Башня Древних",
+        "golden sand": "Золотой песок",
+        "golden hammer": "Золотой молот",
+        "prismastone": "Призма-камень",
+        "saintstone": "Священный камень",
+        "reptmark": "Метка рептитов",
+        "waystone": "Путевой камень",
+        "godwood": "Древо богов",
+        "steel ingot": "Стальной слиток",
+        "sturdy vines": "Крепкие лианы",
+        "hearty lunch": "Сытный обед",
+        "rusted blade": "Ржавый клинок",
+        "lumicite shard": "Люмицит",
+        "valor crest": "Герб доблести",
+        "champion's badge": "Знак чемпиона",
+        "dragon's tear": "Слеза дракона",
+        "saurian leathers": "Кожа ящера",
+        "elemental aegis": "Стихийная эгида",
+    }
+
+    for en_term, ru_expected in expected_terms.items():
+        assert en_term in terms, f"Missing Lost Sanctum glossary entry: {en_term}"
+        assert terms[en_term]["ru"] == ru_expected, (
+            f"Expected '{ru_expected}' for '{en_term}', got: '{terms[en_term]['ru']}'"
+        )
+
+
+def test_monster_drop_items_in_glossary():
+    """Verify every Won:/Charm: monster drop item is registered in ctds_terms.json and matches item.json."""
+    import re
+    from scripts.audit_script_translations import ITEM_ABBREV_EXPANSIONS
+
+    item_path = REPO_ROOT / "ai translated text" / "msg" / "big" / "item.json"
+    ex_itemget_path = REPO_ROOT / "ai translated text" / "msg" / "big" / "ex_itemget.json"
+    items = json.loads(item_path.read_text(encoding="utf-8"))
+    itemget = json.loads(ex_itemget_path.read_text(encoding="utf-8"))
+    with open(GLOSSARY_PATH, "r", encoding="utf-8") as f:
+        glossary_data = json.load(f)
+    terms = {t["source"].lower(): t for t in glossary_data if isinstance(t, dict)}
+
+    for entry in items:
+        eid = entry["id"]
+        en = re.sub(r"\{TAG:3E\}", "", str(entry.get("original_en") or "")).strip()
+        ru = re.sub(r"\{TAG:3E\}", "", str(entry.get("translation") or "")).strip()
+        if not en or en == "Dummy":
+            continue
+        ig_id = eid if eid < 250 else eid - 10
+        if not (0 <= ig_id < len(itemget)):
+            continue
+        ig_en = str(itemget[ig_id].get("original_en") or "")
+        if "Won:" not in ig_en and "Charm:" not in ig_en:
+            continue
+
+        assert en.lower() in terms, f"Missing monster drop/charm item in glossary: {en!r} (item.json #{eid})"
+        gloss_ru = terms[en.lower()]["ru"].lower()
+        accepted = ITEM_ABBREV_EXPANSIONS.get(ru.lower(), (ru.lower(),))
+        assert gloss_ru in accepted, (
+            f"Glossary mismatch for {en!r}: glossary={terms[en.lower()]['ru']!r} vs item.json={ru!r}"
+        )
+
+
+
