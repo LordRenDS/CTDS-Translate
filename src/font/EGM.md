@@ -24,7 +24,7 @@ Proprietary 2bpp Nintendo DS `.fnt` font parser, PNG/JSON rasterizer, binary pac
 - `[cyrillic_injector.py:FALLBACK_SYSTEM_FONTS]` Candidate system TTF/TTC font paths for fallback rendering.
 - `[cyrillic_injector.py:render_cyrillic_glyph_2bpp]` Renders a Cyrillic character to `(width, bpr, bitmap_bytes)` (also exported internally as `_render_cyrillic_glyph_2bpp`).
 - `[cyrillic_injector.py:load_cyrillic_glyphs_from_assets]` Loads pre-rendered Cyrillic glyphs from `cyrillic_small` or `cyrillic_big` PNG+JSON assets.
-- `[cyrillic_injector.py:inject_cyrillic_into_fnt]` Extends a `.fnt` binary with 66 Cyrillic glyphs starting at index `450` (aliased as `inject_cyrillic_font`).
+- `[cyrillic_injector.py:inject_cyrillic_into_fnt]` Idempotently extends or updates a `.fnt` binary with 66 Cyrillic glyphs at indices `450..515` (aliased as `inject_cyrillic_font`).
 - `[rasterizer.py:dump_fnt_to_png_and_json]` Dumps `.fnt` bytes to an indexed PNG sheet and JSON metadata (aliased as `dump_fnt`).
 - `[rasterizer.py:build_fnt_from_png_and_json]` Rebuilds `.fnt` bytes from a PNG sheet and JSON metadata (aliased as `build_fnt`).
 - `[rasterizer.py:dump_all_fonts]` Recursively dumps all `.fnt` files under `data_dir` to `output_dir`.
@@ -38,7 +38,7 @@ Proprietary 2bpp Nintendo DS `.fnt` font parser, PNG/JSON rasterizer, binary pac
 - `[formats.py:sample_pixel_2bpp]` Returns `0` for out-of-bounds coordinates, unsupported image modes, palette indices `>= 4` in mode `"P"`, alpha `< 32`, or colored guide pixels (`max(r,g,b) - min(r,g,b) > 20`); maps luminance to `0` (`<32`), `1` (`>200`), `2` (`>=130`), or `3` (`32..129`).
 - `[formats.py:pack_fnt_binary]` Packs `<4s` zero bytes, `FONT_MAGIC`, `<BBHH` header fields, `<{len(char_map)}H` char map, `<{glyph_count}I` offset table (`0` for `None`), and `<BB` `(width, bpr)` plus bitmap bytes per glyph.
 - `[cyrillic_injector.py:inject_cyrillic_into_fnt]` Requires `len(original_fnt_bytes) >= 14` and `FONT_MAGIC` (else raises `FontError`); assumes a 127-entry `uint16` char map (`14..0x10C`) and `uint32` offset table starting at `0x10C`.
-- `[cyrillic_injector.py:inject_cyrillic_into_fnt]` Pads the glyph table with `None` up to `cyrillic_base_glyph = 450`, then appends 66 Cyrillic glyphs (`450..481` uppercase, `482..513` lowercase, `514..515` `Ё`/`ё`).
+- `[cyrillic_injector.py:inject_cyrillic_into_fnt]` Extracts only `offsets[:450]` (stripping any prior duplicate trailing glyph rows when re-run on an already-injected `.fnt`), pads the glyph table with `None` up to `cyrillic_base_glyph = 450`, and overwrites/appends 66 Cyrillic glyphs at indices `450..515` (`450..481` uppercase, `482..513` lowercase, `514..515` `Ё`/`ё`).
 - `[cyrillic_injector.py:render_cyrillic_glyph_2bpp]` Clamps glyph width to `[3, 12]`, renders a 1px drop shadow (value `3`) at `(0,1)`, `(1,0)`, `(1,1)` around body pixels (value `1`), and packs 4 2bpp pixels per byte LSB-first with `bpr = (width + 3) // 4`.
 - `[cyrillic_injector.py:load_cyrillic_glyphs_from_assets]` Selects `"cyrillic_small"` when `cell_h <= 8` else `"cyrillic_big"`, returning `None` on missing assets or `OSError`/`JSONDecodeError`/`KeyError`/`ValueError`.
 - `[rasterizer.py:dump_fnt_to_png_and_json]` Requires `grid_mode in ("both", "cells", "none")` (else raises `FontError`) and outputs a `16`-column (`GRID_COLUMNS`) mode `"P"` PNG with `PALETTE_2BPP`.

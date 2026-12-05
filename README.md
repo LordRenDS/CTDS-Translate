@@ -7,7 +7,7 @@ A comprehensive translation and romhacking toolset for **Chrono Trigger DS** (Ni
 - **ROM Management**: Unpack and rebuild Nintendo DS `.nds` ROM images with NitroFS filesystem integrity.
 - **Text Engine**: Extract script dialogue from binary `.msg` files to structured JSON and compile translated JSON back to binary.
 - **Font Engine**: Extract 2bpp `.fnt` font files to PNG glyph sheets and JSON metrics, inject custom Cyrillic pixel-art glyphs, and compile fonts back to binary.
-- **Text Validator & Reflow**: Calibrated variable-width font (VWF) pixel width validator with 24 window presets, automatic dialogue line breaking, hyphenation, and pagination (`{PAGE}`).
+- **Text Validator & Reflow**: Calibrated variable-width font (VWF) pixel width validator with 29 window presets (plus entry-level overrides), automatic dialogue line breaking, hyphenation, and pagination (`{PAGE}`).
 - **Graphics Engine**: Full support for Nintendo DS 2D graphics formats:
   - **NCGR**: Character / Tile Graphics (4bpp & 8bpp tiles)
   - **NSCR**: Screen Tilemaps (background plane assembly)
@@ -21,6 +21,7 @@ A comprehensive translation and romhacking toolset for **Chrono Trigger DS** (Ni
 - Dependencies:
   - `ndspy>=4.0.0`
   - `pillow>=9.5.0`
+  - `pyxdelta>=0.3.0`
 - Development dependencies:
   - `pytest>=7.0.0`
   - `ruff>=0.1.0`
@@ -43,7 +44,7 @@ pip install -e ".[dev]"
 The codebase is organized into modular subpackages under `src/`:
 
 - `src/core/`: Domain exceptions and base types (`CtdsError`, `RomError`, `GraphicsError`, `FontError`, `ValidationError`).
-- `src/rom/`: ROM unpacking, rebuilding, and integrity verification.
+- `src/rom/`: ROM unpacking, rebuilding, VCDIFF (`.xdelta`) patch generation/verification, and integrity verification.
 - `src/font/`: Font binary parsing, PNG rasterization, and glyph injection.
 - `src/text/`: Dialogue script extraction, VWF metrics calculation, window presets, and reflow algorithms.
 - `src/graphics/`: LZ10 compression, NCLR palette matching, NCGR/NSCR tilemaps, and NCER sprite engines.
@@ -70,6 +71,11 @@ Run the CLI using `python src/cli.py <subcommand> [options]`.
 - **Build Patched ROM**:
   ```bash
   python src/cli.py build-rom --extracted "extracted rom" --base "rom/Chrono Trigger (Europe) (En,Fr).nds" --out "rom/Chrono Trigger (Russian).nds"
+  ```
+
+- **Create `.xdelta` Patch**:
+  ```bash
+  python src/cli.py create-patch --original "rom/Chrono Trigger (Europe) (En,Fr).nds" --modified "rom/Chrono Trigger (Russian).nds" --out-dir "rom/patch" --verify
   ```
 
 ### Script & Dialogue Operations

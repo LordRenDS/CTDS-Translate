@@ -317,6 +317,71 @@ class TestFontEngine(unittest.TestCase):
         ret = main(["inject-cyrillic-font", "--rom-data", data_dir, "--assets-dir", "assets/fonts"])
         self.assertEqual(ret, 0)
 
+    def test_inject_cyrillic_re_injection_is_idempotent(self):
+        """Verify calling inject_cyrillic_into_fnt twice overwrites Cyrillic slots instead of appending."""
+        for rel_path in ("msg/big/msgcmn.fnt", "msg/small/msgcmn.fnt"):
+            with self.subTest(rel_path=rel_path):
+                orig_bytes = self._get_rom_file(rel_path)
+                first = inject_cyrillic_into_fnt(orig_bytes)
+                second = inject_cyrillic_into_fnt(first)
+
+                self.assertEqual(second, first)
+
+                import struct
+                _, _, glyph_count, _ = struct.unpack("<BBHH", second[8:14])
+                self.assertEqual(glyph_count, 516)
+
+    def test_inject_cyrillic_cli_overwrites_and_cleans_duplicates(self):
+        """Verify CLI inject-cyrillic-font overwrites existing Cyrillic glyphs and trims prior duplicates."""
+        import struct
+        from src.cli import main
+        from src.font.formats import pack_fnt_binary, parse_fnt_header
+
+        data_dir = os.path.join(self.temp_dir, "data_reinject")
+        big_dir = os.path.join(data_dir, "msg", "big")
+        os.makedirs(big_dir, exist_ok=True)
+
+        orig_bytes = self._get_rom_file("msg/big/msgcmn.fnt")
+        expected = inject_cyrillic_into_fnt(orig_bytes)
+
+        # Simulate a previously injected font with a modified glyph at 450 and an extra duplicate block (582 glyphs)
+        hdr = parse_fnt_header(expected)
+        cell_h = hdr.cell_height
+        glyphs = []
+        for off in hdr.offsets:
+            if off == 0:
+                glyphs.append(None)
+            else:
+                w = expected[off]
+                bpr = expected[off + 1]
+                glyphs.append((w, bpr, expected[off + 2 : off + 2 + bpr * cell_h]))
+        glyphs[450] = (4, 1, b"\x00" * cell_h)
+        glyphs.extend([(4, 1, b"\xFF" * cell_h)] * 66)
+
+        bloated = pack_fnt_binary(
+            default_width=hdr.default_width,
+            height_words=hdr.height_words,
+            glyph_count=len(glyphs),
+            char_map=hdr.char_map,
+            glyphs=glyphs,
+            reserved=hdr.reserved,
+            zeros=hdr.zeros,
+        )
+
+        fnt_path = os.path.join(big_dir, "msgcmn.fnt")
+        with open(fnt_path, "wb") as f:
+            f.write(bloated)
+
+        ret = main(["inject-cyrillic-font", "--rom-data", data_dir])
+        self.assertEqual(ret, 0)
+
+        with open(fnt_path, "rb") as f:
+            repaired = f.read()
+
+        _, _, glyph_count, _ = struct.unpack("<BBHH", repaired[8:14])
+        self.assertEqual(glyph_count, 516)
+        self.assertEqual(repaired, expected)
+
 
 if __name__ == "__main__":
     unittest.main()

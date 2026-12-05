@@ -209,16 +209,18 @@ def inject_cyrillic_into_fnt(
     ttf_font_path: str | None = None,
     assets_dir: str | None = None,
 ) -> bytes:
-    """Extends a .fnt binary with 66 Cyrillic glyphs (А..Я, а..я, Ё, ё) starting at glyph index 450.
+    """Extends or updates a .fnt binary with 66 Cyrillic glyphs (А..Я, а..я, Ё, ё) at glyph indices 450..515.
 
-    Preserves the standard 127-entry char_map (0x0E..0x10C) so that the uint32 glyph offset
-    table starts at fixed offset 0x10C expected by the Chrono Trigger DS ARM9 engine.
+    Preserves glyphs 0..449 and the standard 127-entry char_map (0x0E..0x10C) so that the
+    uint32 glyph offset table starts at fixed offset 0x10C expected by the Chrono Trigger DS
+    ARM9 engine. If Cyrillic glyphs were already injected (indices 450+), they are overwritten
+    in place and any duplicate trailing glyph blocks are removed.
 
     By default, loads pixel-crafted glyph templates from assets/fonts/ (matching the original
     game font style). If ttf_font_path is explicitly provided, it rasterizes the TTF instead.
 
     Args:
-        original_fnt_bytes: Clean original .fnt binary data.
+        original_fnt_bytes: Clean or previously injected .fnt binary data.
         ttf_font_path: Optional path to a TTF font file for Cyrillic rasterization override.
         assets_dir: Optional path to directory containing custom cyrillic_small/big templates.
 
@@ -243,9 +245,11 @@ def inject_cyrillic_into_fnt(
     char_map = list(struct.unpack("<127H", original_fnt_bytes[14:0x10C]))
     offsets = list(struct.unpack(f"<{orig_glyph_count}I", original_fnt_bytes[0x10C : 0x10C + orig_glyph_count * 4]))
 
-    # Extract all existing glyph data blocks
+    # Extract existing glyph blocks up to CYRILLIC_BASE_GLYPH (450) so re-running
+    # injection overwrites slots 450..515 and strips any prior duplicate rows.
+    cyrillic_base_glyph = 450
     glyphs: list[tuple[int, int, bytes] | None] = []
-    for off in offsets:
+    for off in offsets[:cyrillic_base_glyph]:
         if off == 0:
             glyphs.append(None)
         else:
@@ -255,7 +259,6 @@ def inject_cyrillic_into_fnt(
             glyphs.append((w, bpr, bm))
 
     # Pad glyphs list up to CYRILLIC_BASE_GLYPH (450) to prevent collisions with game control codes
-    cyrillic_base_glyph = 450
     while len(glyphs) < cyrillic_base_glyph:
         glyphs.append(None)
 

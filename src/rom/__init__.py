@@ -6,9 +6,12 @@ from src.rom.manager import (
     unpack_rom,
     verify_rom_integrity,
 )
+from src.rom.patcher import apply_xdelta_patch, create_xdelta_patch
 
 __all__ = [
+    "apply_xdelta_patch",
     "build_rom",
+    "create_xdelta_patch",
     "get_nitrofs_paths",
     "unpack_rom",
     "verify_rom_integrity",

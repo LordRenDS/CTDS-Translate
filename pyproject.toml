@@ -11,6 +11,7 @@ requires-python = ">=3.10"
 dependencies = [
     "ndspy>=4.0.0",
     "pillow>=9.5.0",
+    "pyxdelta>=0.3.0",
 ]
 
 [project.optional-dependencies]

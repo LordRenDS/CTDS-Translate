@@ -2,15 +2,18 @@
 
 ## Overview
 
-Nintendo DS ROM extraction, deterministic NitroFS folder/file table reconstruction, base-ROM patching, and binary integrity verification built on `ndspy`.
+Nintendo DS ROM extraction, deterministic NitroFS folder/file table reconstruction, base-ROM patching, VCDIFF (`.xdelta`) patch generation/verification, and binary integrity verification built on `ndspy` and `pyxdelta`/`xdelta3`.
 
 ## Interface
 
-- `[__init__.py:__all__]` Re-exports `build_rom`, `get_nitrofs_paths`, `unpack_rom`, and `verify_rom_integrity`.
+- `[__init__.py:__all__]` Re-exports `apply_xdelta_patch`, `build_rom`, `create_xdelta_patch`, `get_nitrofs_paths`, `unpack_rom`, and `verify_rom_integrity`.
 - `[manager.py:get_nitrofs_paths]` `get_nitrofs_paths(rom: ndspy.rom.NintendoDSRom) -> list[str]` returns NitroFS POSIX file paths.
 - `[manager.py:unpack_rom]` `unpack_rom(nds_path: str | os.PathLike[str], output_dir: str | os.PathLike[str]) -> dict[str, Any]` extracts ROM binaries, overlays, and NitroFS files and returns metadata (`name`, `id_code`, `arm9_size`, `arm7_size`, `file_count`).
 - `[manager.py:build_rom]` `build_rom(extracted_dir: str | os.PathLike[str], output_nds_path: str | os.PathLike[str], base_nds_path: str | os.PathLike[str] | None = None) -> None` rebuilds an NDS ROM from extracted assets with optional base ROM template preservation.
 - `[manager.py:verify_rom_integrity]` `verify_rom_integrity(original_nds_path: str | os.PathLike[str], rebuilt_nds_path: str | os.PathLike[str]) -> bool` compares two NDS ROMs for exact binary and NitroFS path/content equality.
+- `[patcher.py:VCDIFF_MAGIC]` `b"\xd6\xc3\xc4\x00"` expected 4-byte VCDIFF header magic.
+- `[patcher.py:create_xdelta_patch]` `create_xdelta_patch(original_nds, modified_nds, output_dir="rom/patch", patch_name=None, verify=False, xdelta_bin=None) -> dict[str, Any]` generates a VCDIFF `.xdelta` patch and optionally verifies it by decoding and comparing SHA-256.
+- `[patcher.py:apply_xdelta_patch]` `apply_xdelta_patch(original_nds, patch_path, output_nds, xdelta_bin=None) -> str` decodes a `.xdelta` patch against the base ROM into `output_nds`.
 
 ## Invariants
 
@@ -20,6 +23,8 @@ Nintendo DS ROM extraction, deterministic NitroFS folder/file table reconstructi
 - `[manager.py:build_rom]` Raises `RomError` if `extracted_dir` is not an existing directory, `base_nds_path` is provided and invalid/unreadable, or `rom.saveToFile(output_nds_path)` fails.
 - `[manager.py:build_rom]` When `base_nds_path` is provided: updates overlays only if filename matches `(\d+)\.bin$`, `ov_id` exists in `overlays`, and bytes changed (preserving `overlays[ov_id].compressed` and regenerating `rom.arm9OverlayTable` via `ndspy.code.saveOverlayTable` only when modified); updates NitroFS `data/` files only for existing `path_to_id` entries with `fid < len(rom.files)` and changed bytes. Otherwise builds `filenames` and `files` via `_create_folder_from_dir` from `start_id=0`.
 - `[manager.py:verify_rom_integrity]` Returns `False` if either path is missing or fails to load; requires exact equality of `arm9`, `arm7`, `iconBanner`, `arm9OverlayTable` (`None` coalesced to `b""`), file count, every `rom.files` entry, and `get_nitrofs_paths(r1) == get_nitrofs_paths(r2)`.
+- `[patcher.py:create_xdelta_patch]` Raises `RomError` if either input file is missing, both paths resolve to the same file, encoding fails, output is empty or lacks `VCDIFF_MAGIC` (`b"\xd6\xc3\xc4\x00"`), or `verify=True` produces a SHA-256 mismatch.
+- `[patcher.py:apply_xdelta_patch]` Raises `RomError` when `original_nds` or `patch_path` is missing, when no backend is available, or when decoded output is not created; resolves backend in priority order: explicit `xdelta_bin` -> `pyxdelta` -> `xdelta3`/`xdelta` on `PATH`.
 
 ## Side Effects
 
@@ -27,6 +32,8 @@ Nintendo DS ROM extraction, deterministic NitroFS folder/file table reconstructi
 - `[manager.py:_create_folder_from_dir]` Reads directory listings and binary contents under `dir_path`.
 - `[manager.py:build_rom]` Reads `base_nds_path` (if provided) and assets under `extracted_dir`; creates parent directory of `output_nds_path`; writes the rebuilt `.nds` file via `rom.saveToFile`.
 - `[manager.py:verify_rom_integrity]` Reads `original_nds_path` and `rebuilt_nds_path` from disk via `ndspy.rom.NintendoDSRom.fromFile`.
+- `[patcher.py:create_xdelta_patch]` Creates `output_dir` (or parent directory of explicit `.xdelta` file), removes any prior patch at target path, writes the `.xdelta` file, and (when `verify=True`) decodes to a temporary file.
+- `[patcher.py:apply_xdelta_patch]` Creates parent directory of `output_nds` and writes the decoded ROM file.
 
 ## Verification
 

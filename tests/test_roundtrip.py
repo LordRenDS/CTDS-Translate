@@ -46,6 +46,7 @@ class TestCLIAndRoundtrip(unittest.TestCase):
             "build-font",
             "inject-cyrillic-font",
             "build-rom",
+            "create-patch",
             "roundtrip",
         ]
         for subcmd in subcommands:

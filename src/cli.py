@@ -33,7 +33,7 @@ from src.graphics import (
     find_tiles_for_screen,
     rebuild_ncer_from_metadata,
 )
-from src.rom import build_rom, unpack_rom, verify_rom_integrity
+from src.rom import build_rom, create_xdelta_patch, unpack_rom, verify_rom_integrity
 from src.text import (
     WINDOW_PRESETS,
     load_glyph_metrics,
@@ -156,6 +156,39 @@ def cmd_build_rom(args: argparse.Namespace) -> int:
         base_nds_path=args.base if args.base and os.path.isfile(args.base) else None,
     )
     print(f"Successfully built ROM: {args.out}")
+    return 0
+
+
+def cmd_create_patch(args: argparse.Namespace) -> int:
+    """Handles the 'create-patch' subcommand."""
+    if not os.path.isfile(args.original):
+        print(f"Error: Original ROM file not found: {args.original}")
+        return 1
+    if not os.path.isfile(args.modified):
+        print(f"Error: Modified ROM file not found: {args.modified}")
+        return 1
+
+    print(
+        f"Creating xdelta3 patch: '{args.original}' + '{args.modified}' -> '{args.out_dir}'..."
+    )
+    info = create_xdelta_patch(
+        original_nds=args.original,
+        modified_nds=args.modified,
+        output_dir=args.out_dir,
+        patch_name=args.name,
+        verify=args.verify,
+        xdelta_bin=args.xdelta_bin,
+    )
+    size_mib = info["patch_size"] / (1024 * 1024)
+    print(
+        f"Successfully created patch: {info['patch_path']} "
+        f"({info['patch_size']:,} bytes / {size_mib:.2f} MiB, backend: {info['backend']})"
+    )
+    print(f"  Original SHA-256 : {info['original_sha256']}")
+    print(f"  Modified SHA-256 : {info['modified_sha256']}")
+    print(f"  Patch SHA-256    : {info['patch_sha256']}")
+    if info["verified"]:
+        print("  Verified         : OK (decoded patch matches modified ROM SHA-256)")
     return 0
 
 
@@ -749,6 +782,52 @@ def create_parser() -> argparse.ArgumentParser:
         help="Base .nds ROM to preserve original header/timings (default: 'rom/Chrono Trigger (Europe) (En,Fr).nds')",
     )
 
+    # create-patch
+    p_create_patch = subparsers.add_parser(
+        "create-patch",
+        help="Create an xdelta3 (.xdelta) binary patch between original and modified ROMs",
+    )
+    p_create_patch.add_argument(
+        "--original",
+        "--base",
+        "-s",
+        dest="original",
+        default="rom/Chrono Trigger (Europe) (En,Fr).nds",
+        help="Path to clean original .nds ROM (default: 'rom/Chrono Trigger (Europe) (En,Fr).nds')",
+    )
+    p_create_patch.add_argument(
+        "--modified",
+        "--target",
+        "-m",
+        dest="modified",
+        default="rom/Chrono Trigger (Russian).nds",
+        help="Path to modified .nds ROM (default: 'rom/Chrono Trigger (Russian).nds')",
+    )
+    p_create_patch.add_argument(
+        "--out-dir",
+        "--out",
+        "-o",
+        dest="out_dir",
+        default="rom/patch",
+        help="Output directory (or explicit .xdelta file path) for generated patch (default: 'rom/patch')",
+    )
+    p_create_patch.add_argument(
+        "--name",
+        default=None,
+        help="Optional custom patch filename (defaults to modified ROM stem + '.xdelta')",
+    )
+    p_create_patch.add_argument(
+        "--verify",
+        action="store_true",
+        default=False,
+        help="Decode the generated patch in a temporary directory and verify SHA-256 against modified ROM",
+    )
+    p_create_patch.add_argument(
+        "--xdelta-bin",
+        default=None,
+        help="Optional explicit path to an xdelta3 executable (overrides built-in pyxdelta backend)",
+    )
+
     # roundtrip
     p_roundtrip = subparsers.add_parser(
         "roundtrip",
@@ -1037,6 +1116,7 @@ def main(argv: list[str] | None = None) -> int:
         "build-font": cmd_build_font,
         "inject-cyrillic-font": cmd_inject_cyrillic_font,
         "build-rom": cmd_build_rom,
+        "create-patch": cmd_create_patch,
         "roundtrip": cmd_roundtrip,
         "audit-scripts": cmd_audit_scripts,
         "validate-text-length": cmd_validate_text_length,
