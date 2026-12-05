@@ -4,6 +4,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 GLOSSARY_PATH = REPO_ROOT / "glossary" / "ctds_terms.json"
 
@@ -20,6 +22,8 @@ if str(PLUGIN_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(PLUGIN_SCRIPTS))
 
 from glossary_tool import Glossary  # noqa: E402
+
+pytestmark = pytest.mark.translation
 
 
 def test_glossary_file_exists_and_loads():

@@ -9,6 +9,8 @@ from src.core.exceptions import (
     ValidationError,
 )
 
+pytestmark = pytest.mark.rom
+
 
 def test_exception_inheritance() -> None:
     assert issubclass(RomError, CtdsError)

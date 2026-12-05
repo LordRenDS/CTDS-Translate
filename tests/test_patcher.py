@@ -13,6 +13,9 @@ from unittest.mock import patch
 from src.cli import create_parser, main
 from src.core.exceptions import RomError
 from src.rom.patcher import VCDIFF_MAGIC, apply_xdelta_patch, create_xdelta_patch
+import pytest
+
+pytestmark = pytest.mark.rom
 
 
 class TestXdeltaPatcher(unittest.TestCase):

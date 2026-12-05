@@ -20,6 +20,8 @@ from tools.ghidra.nds_overlay_manager import (
     print_overlay_summary,
 )
 
+pytestmark = pytest.mark.tools
+
 
 def test_nds_memory_blocks_structure():
     """Verify that all required memory blocks are properly defined."""

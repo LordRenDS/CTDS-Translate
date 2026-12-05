@@ -43,4 +43,6 @@ CTDS is a Python 3.10+ localization, binary asset extraction/repacking, and Nint
 
 ## System Verification
 
-- Run: `pytest`
+- Targeted domains (run first): `pytest -m translation`, `pytest -m text`, `pytest -m font`, `pytest -m graphics`, `pytest -m rom`, `pytest -m tools`
+- All non-E2E tests: `pytest -m "not slow"`
+- Full suite (includes 128 MB ROM E2E roundtrips): `pytest`

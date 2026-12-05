@@ -19,7 +19,7 @@ When investigating, fixing, or responding to user bug reports, translation inacc
 ## 3. Batch Reflow Safeguards
 - Never run indiscriminate batch reflow (`validate-text-length --fix` or `reflow.py`) across the workspace without verifying dialogue choice line invariants:
   $$N_{\text{RU}} = N_{\text{EN}} \quad \text{(Choice prompt line count parity)}$$
-- Always execute `python src/cli.py audit-scripts --json-dir "ai translated text"` and `pytest` after any text modification before claiming completion.
+- Always execute `python src/cli.py audit-scripts --json-dir "ai translated text"` and `pytest -m translation` (or `pytest -m "translation or text"` when validator/codec changed; escalate to full `pytest` only if errors appear) after any text modification before claiming completion.
 
 ## 4. Gender & Speaker Verification Protocol
 - Dialogue lines spoken by female characters (Marle, Lucca, Ayla, Queen Leene, Schala, Crono's Mother, Taban's Wife) must be strictly audited for feminine past-tense verb agreement (`-ла`, `-лась`).

@@ -12,6 +12,9 @@ from src.rom_manager import (
     unpack_rom,
     verify_rom_integrity,
 )
+import pytest
+
+pytestmark = pytest.mark.rom
 
 ORIGINAL_ROM = os.path.join("rom", "Chrono Trigger (Europe) (En,Fr).nds")
 

@@ -24,6 +24,17 @@ dev = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+addopts = ["--strict-markers"]
+markers = [
+    "translation: Translation integrity, glossary canon, and script QA auditor tests (~2s)",
+    "text: Text codec (char_map, text_engine) and VWF text validator/reflow tests (~3.5s)",
+    "font: 2bpp font engine and Cyrillic glyph injection tests (~2.5s)",
+    "graphics: 2D screen, sprite, NCER cell bank, and title logo tests (~15s)",
+    "rom: Core exceptions, ROM manager, and VCDIFF (.xdelta) patcher tests (~0.5s)",
+    "tools: Reverse-engineering and Ghidra helper script tests (<0.2s)",
+    "e2e: End-to-end CLI pipeline tests unpacking/rebuilding the full 128 MB ROM",
+    "slow: Long-running tests (>10s, e.g. full 128 MB ROM unpack/rebuild roundtrips)",
+]
 
 [tool.ruff]
 line-length = 120

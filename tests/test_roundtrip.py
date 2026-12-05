@@ -9,6 +9,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+import pytest
+
 import ndspy.rom
 from src.cli import create_parser, main
 from src.font_engine import dump_fnt_to_png_and_json
@@ -25,6 +27,7 @@ class TestCLIAndRoundtrip(unittest.TestCase):
         if not os.path.isfile(ORIGINAL_ROM):
             raise unittest.SkipTest(f"Original clean ROM not found at '{ORIGINAL_ROM}'")
 
+    @pytest.mark.rom
     def test_cli_help_all_subcommands(self):
         """Verify that --help works without error for the main CLI and all subcommands."""
         parser = create_parser()
@@ -56,6 +59,7 @@ class TestCLIAndRoundtrip(unittest.TestCase):
                 self.assertEqual(cm.exception.code, 0)
                 self.assertIn(f"ctds {subcmd}", fake_out.getvalue())
 
+    @pytest.mark.rom
     def test_cli_no_args_shows_help(self):
         """Verify that invoking main() with no arguments shows help and returns 0."""
         with patch("sys.stdout", new=io.StringIO()) as fake_out:
@@ -63,12 +67,16 @@ class TestCLIAndRoundtrip(unittest.TestCase):
             self.assertEqual(ret, 0)
             self.assertIn("Available commands", fake_out.getvalue())
 
+    @pytest.mark.e2e
+    @pytest.mark.slow
     def test_full_pipeline_roundtrip_cli(self):
         """Verify that running the roundtrip CLI command executes cleanly and verifies integrity."""
         with tempfile.TemporaryDirectory() as temp_dir:
             ret = main(["roundtrip", "--nds", ORIGINAL_ROM, "--temp-dir", temp_dir])
             self.assertEqual(ret, 0)
 
+    @pytest.mark.e2e
+    @pytest.mark.slow
     def test_full_pipeline_roundtrip_subprocess(self):
         """Verify that running python -m src.cli roundtrip via subprocess succeeds with exit code 0."""
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -90,6 +98,8 @@ class TestCLIAndRoundtrip(unittest.TestCase):
             )
             self.assertIn("SUCCESS: Roundtrip verification completed", result.stdout)
 
+    @pytest.mark.e2e
+    @pytest.mark.slow
     def test_e2e_translation_and_font_injection(self):
         """Verify full workflow: Unpack -> Translate dialogue -> Inject Cyrillic font -> Rebuild ROM -> Validate."""
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -173,6 +183,8 @@ class TestCLIAndRoundtrip(unittest.TestCase):
             rebuilt_system_bytes = rebuilt_rom.getFileByName("msg/big/system.msg")
             self.assertEqual(rebuilt_system_bytes, orig_system_bytes)
 
+    @pytest.mark.e2e
+    @pytest.mark.slow
     def test_cli_dump_and_build_font(self):
         """Verify CLI subcommands dump-font and build-font."""
         with tempfile.TemporaryDirectory() as temp_dir:

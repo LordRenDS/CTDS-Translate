@@ -23,6 +23,8 @@ from scripts.audit_script_translations import (
 )
 from src.cli import main
 
+pytestmark = pytest.mark.translation
+
 
 def test_detects_banned_terms() -> None:
     """Flags strings containing banned MT terms: техников, уровень владения, Медленно Увеличивает."""

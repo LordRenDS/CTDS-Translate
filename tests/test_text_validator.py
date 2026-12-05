@@ -23,6 +23,8 @@ from src.text_validator import (
 )
 from src.cli import create_parser, cmd_validate_text_length
 
+pytestmark = pytest.mark.text
+
 
 def test_load_glyph_metrics():
     """Verify loading glyph metrics from base font and Cyrillic overlay."""
