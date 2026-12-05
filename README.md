@@ -1,3 +1,5 @@
+**English** | [Русский](README.ru.md)
+
 # Chrono Trigger DS (CTDS) Translation Toolset
 
 A comprehensive translation and romhacking toolset for **Chrono Trigger DS** (Nintendo DS, European En/Fr release).
@@ -14,6 +16,59 @@ A comprehensive translation and romhacking toolset for **Chrono Trigger DS** (Ni
   - **NCLR**: Color Palettes (BGR555 / RGB conversions)
   - **NCER**: Cell / Sprite Bank metadata and OAM piece layout reconstruction
   - **LZ10**: Bios decompression and byte-aligned compression
+
+## Applying the Translation Patch
+
+To play the Russian localization, you need to apply the distributed `.xdelta` (VCDIFF) patch to a clean European Nintendo DS ROM dump. **No copyrighted ROM files are included in this repository.**
+
+### Required Base ROM
+
+- **Title**: `Chrono Trigger (Europe) (En,Fr).nds` (128 MiB / `134,217,728` bytes, Game ID: `YQUP`)
+- **Checksums** (verify your clean dump before patching):
+  - **CRC32**: `82B3787C`
+  - **MD5**: `4f3e02394f359aa0b9b4cf680d00e49f`
+  - **SHA-256**: `89809681bc0210a5d973d84110104bc138bce60048d394d42d2a1dcb6a404b2e`
+
+### Method 1 — Delta Patcher (Windows / Linux / macOS, Recommended)
+
+1. Download **Delta Patcher** (GUI wrapper for `xdelta3`).
+2. In **Original file**, select your clean `Chrono Trigger (Europe) (En,Fr).nds`.
+3. In **XDelta patch**, select the downloaded `Chrono Trigger (Russian).xdelta` file.
+4. Click **Apply patch** (the patched `.nds` file will be saved next to the original or at your chosen destination).
+
+### Method 2 — RomPatcher.js (Web Browser, No Installation)
+
+1. Open [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) in any modern browser.
+2. Select `Chrono Trigger (Europe) (En,Fr).nds` in **ROM file** and `Chrono Trigger (Russian).xdelta` in **Patch file**.
+3. Click **Apply patch** and save the resulting `.nds` ROM.
+
+### Method 3 — UniPatcher (Android)
+
+1. Install **UniPatcher** from Google Play / F-Droid.
+2. Choose the `.xdelta` patch file, the clean `Chrono Trigger (Europe) (En,Fr).nds` ROM, and the output path, then tap **Apply**.
+
+### Method 4 — `xdelta3` CLI or Python API
+
+```bash
+xdelta3 -d -s "Chrono Trigger (Europe) (En,Fr).nds" "Chrono Trigger (Russian).xdelta" "Chrono Trigger (Russian).nds"
+```
+
+Or using this repository's Python helper (with `pyxdelta` or `xdelta3` installed):
+
+```python
+from src.rom.patcher import apply_xdelta_patch
+
+apply_xdelta_patch(
+    original_nds="rom/Chrono Trigger (Europe) (En,Fr).nds",
+    patch_path="rom/patch/Chrono Trigger (Russian).xdelta",
+    output_nds="rom/Chrono Trigger (Russian).nds",
+)
+```
+
+### Troubleshooting
+
+- **Source checksum / XDelta decode error**: Make sure you are using the **Europe (`En,Fr`)** dump (`YQUP`), not the USA (`YQPE`) or Japan (`YQUJ`) release.
+- **Emulators & Hardware**: Tested on **melonDS**, **DeSmuME**, and real Nintendo DS / 3DS hardware via **TWiLight Menu++**.
 
 ## Requirements
 
@@ -32,8 +87,8 @@ A comprehensive translation and romhacking toolset for **Chrono Trigger DS** (Ni
 Clone the repository and set up a virtual environment:
 
 ```bash
-git clone https://github.com/your-username/CTDS.git
-cd CTDS
+git clone https://github.com/LordRenDS/CTDS-Translate.git
+cd CTDS-Translate
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
@@ -138,13 +193,21 @@ Run the CLI using `python src/cli.py <subcommand> [options]`.
 
 ## Running Tests
 
-Run the full pytest suite from the repository root:
+Run targeted tests for the domain you modified first; run the full suite (which includes 128 MB ROM E2E roundtrips) only if errors appear, cross-domain code changed, or before a release:
 
-```bash
-pytest
-```
+| Command | Scope | Typical Duration |
+| :--- | :--- | :---: |
+| `pytest -m translation` | Translation integrity, glossary canon, and static QA auditor | ~2s |
+| `pytest -m text` | Text codec (`char_map`, `text_engine`) and VWF validator/reflow | ~3.5s |
+| `pytest -m "translation or text"` | Combined text and translation checks | ~5.5s |
+| `pytest -m font` | 2bpp font engine and Cyrillic glyph injection | ~2.5s |
+| `pytest -m graphics` | 2D screens, sprites, NCER cell banks, and title logo OAM checks | ~15s |
+| `pytest -m rom` | Core exceptions, ROM manager, `.xdelta` patcher, CLI help | ~0.5s |
+| `pytest -m tools` | Ghidra/ARM9 reverse-engineering helpers | <0.2s |
+| `pytest -m "not slow"` | All unit & integration tests excluding full 128 MB ROM roundtrips | ~25s |
+| `pytest` (or `pytest -m e2e`) | Full suite including 128 MB ROM unpack/rebuild E2E roundtrips | >2m |
 
-Run specific test modules:
+Run specific test modules directly:
 
 ```bash
 pytest tests/test_core_exceptions.py -v
