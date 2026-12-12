@@ -29,6 +29,7 @@ __all__ = [
     "BANNED_PATTERNS",
     "FEMININE_PAST_VERBS",
     "HANGING_PUNCT_START",
+    "KNOWN_FEMALE_BLOCKS",
     "KNOWN_FEMALE_SPEAKERS",
     "KNOWN_MALE_BLOCKS",
     "KNOWN_MALE_SPEAKERS",
@@ -311,6 +312,10 @@ BANNED_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
         re.compile(r"\bРубинов\w+\s+ружь\w*", re.IGNORECASE),
         "non-canonical weapon 'Рубиновое ружьё' found (use 'Рубиновый пистолет')",
     ),
+    (
+        re.compile(r"\bмастерств\w*[^.!?]{0,60}\bвладел\w*\b", re.IGNORECASE),
+        "awkward calque pairing 'мастерство' with 'владел' found (use 'умел' / 'достигал' / 'обладал')",
+    ),
 )
 
 CYRILLIC_CHAR_RE: re.Pattern[str] = re.compile(r"[А-Яа-яЁё]")
@@ -338,8 +343,12 @@ FEMININE_PAST_VERBS: re.Pattern[str] = re.compile(
     re.IGNORECASE,
 )
 
+_MASC_1P_VERB_STEMS = (
+    r"(?:был|видел|сказал|пошёл|думал|хотел|забыл|слышал|слыхал|"
+    r"решил|пришёл|смог|знал|нашёл|ждал|понял|взял|отдал|просил|спросил)"
+)
 MASCULINE_1P_VERBS: re.Pattern[str] = re.compile(
-    r"\bя\s+(?:(?:не|так|очень|уже|тоже|сразу)\s+)?(?:был|видел|сказал|пошёл|думал|хотел|забыл|слышал|решил|пришёл|смог|знал|нашёл|ждал|понял|взял|отдал|просил|спросил)\b",
+    rf"(?:\bя\s+(?:(?:не|так|очень|уже|тоже|сразу)\s+)?{_MASC_1P_VERB_STEMS}\b|\b{_MASC_1P_VERB_STEMS}\s+я\b)",
     re.IGNORECASE,
 )
 
@@ -356,6 +365,11 @@ FEMALE_SPEAKER_PREFIX: re.Pattern[str] = re.compile(
 KNOWN_MALE_BLOCKS: set[tuple[str, int]] = {
     ("cmes0.json", 77),
     ("cmes0", 77),
+}
+
+KNOWN_FEMALE_BLOCKS: set[tuple[str, int]] = {
+    ("mest5.json", 114),
+    ("mest5", 114),
 }
 
 KNOWN_MALE_SPEAKERS: frozenset[str] = frozenset({
@@ -625,6 +639,8 @@ def audit_script_entry(
             f_stem = Path(file_path).stem.lower()
             if (f_name, entry_id) in KNOWN_MALE_BLOCKS or (f_stem, entry_id) in KNOWN_MALE_BLOCKS:
                 is_male = True
+            if (f_name, entry_id) in KNOWN_FEMALE_BLOCKS or (f_stem, entry_id) in KNOWN_FEMALE_BLOCKS:
+                is_female = True
         speaker = entry.get("speaker")
         if isinstance(speaker, str):
             speaker_clean = speaker.strip()
@@ -726,6 +742,24 @@ def audit_script_entry(
                 violations.append(
                     f"Element icon '☀' (Light 0x5D) count mismatch in {fname}: "
                     f"EN={expected_light} vs RU={actual_light}"
+                )
+
+        # Check 8: Non-choice indented {TAG:38} line parity (e.g. letter signatures)
+        en_indented = sum(
+            1
+            for line in orig_en.split("\n")
+            if line.startswith("{TAG:38}") and not CHOICE_OPEN_TAGS.search(line)
+        )
+        if en_indented > 0:
+            ru_indented = sum(
+                1
+                for line in text.split("\n")
+                if line.startswith("{TAG:38}") and not CHOICE_OPEN_TAGS.search(line)
+            )
+            if ru_indented < en_indented:
+                violations.append(
+                    f"Collapsed indented line: EN has {en_indented} non-choice '{{TAG:38}}' "
+                    f"line(s) vs RU={ru_indented} (signature or indented line must stay on its own line)"
                 )
 
     return violations

@@ -1337,6 +1337,89 @@ def test_audit_bestiary_drop_width_and_speed_capsule(tmp_path: Path) -> None:
     assert audit_item_consistency(tmp_path) == []
 
 
+def test_detects_female_block_and_inverted_masculine_1p_verbs() -> None:
+    """Flags inverted masculine 1st-person verbs ('Слыхал я') in KNOWN_FEMALE_BLOCKS."""
+    assert "KNOWN_FEMALE_BLOCKS" in audit_script_translations.__all__
+    known_female_blocks = audit_script_translations.KNOWN_FEMALE_BLOCKS
+    assert ("mest5.json", 114) in known_female_blocks
+
+    assert MASCULINE_1P_VERBS.search("Слыхал я, в Порре оно нынче нарасхват.")
+    assert MASCULINE_1P_VERBS.search("Так думал я раньше.")
+    assert MASCULINE_1P_VERBS.search("Я слыхал об этом.")
+
+    v_bad = audit_script_entry(
+        {"id": 114, "translation": "Слыхал я, в Порре оно нынче нарасхват."},
+        file_path="ai translated text/msg/big/mest5.json",
+    )
+    assert any("gender mismatch" in v.lower() and "слыхал я" in v.lower() for v in v_bad), (
+        f"Expected gender mismatch for 'Слыхал я' in mest5.json #114, got: {v_bad}"
+    )
+
+    v_good = audit_script_entry(
+        {"id": 114, "translation": "Слыхала я, в Порре оно нынче нарасхват."},
+        file_path="ai translated text/msg/big/mest5.json",
+    )
+    assert v_good == [], f"Unexpected violation for feminine verb: {v_good}"
+
+
+def test_detects_mastery_possessed_calque() -> None:
+    """Flags awkward 'мастерство ... владел' calque while allowing natural weapon mastery."""
+    v_bad = audit_script_entry(
+        {
+            "id": 22,
+            "translation": "Сайрус: Но твоё воинское мастерство превосходит\nвсё, чем я когда-либо владел.",
+        }
+    )
+    assert any("мастерство" in v.lower() and "владел" in v.lower() for v in v_bad), (
+        f"Expected 'мастерство ... владел' calque violation, got: {v_bad}"
+    )
+
+    v_good = audit_script_entry(
+        {
+            "id": 22,
+            "translation": "Сайрус: Но твоё воинское мастерство превосходит\nвсё, что я когда-либо умел.",
+        }
+    )
+    assert v_good == [], f"Unexpected violation for natural phrasing: {v_good}"
+
+    v_weapon = audit_script_entry(
+        {"id": 101, "translation": "Ты владеешь мечом лучше меня, и всегда владел."}
+    )
+    assert v_weapon == [], f"Unexpected violation for natural weapon phrasing: {v_weapon}"
+
+
+def test_detects_collapsed_indented_signature_line() -> None:
+    """Flags non-choice indented {TAG:38} lines collapsed onto the preceding line."""
+    en_text = (
+        "Blood is the sap that flows through the limbs of\n"
+        "a family tree. And come what may in future days,\n"
+        "we will forever be joined by that.\n"
+        "{TAG:38}{TAG:38} -Queen Guardia XXI, Leene."
+    )
+    ru_collapsed = (
+        "Кровь — древесный сок семейного древа. И что бы\n"
+        "ни сулили грядущие дни, мы навеки едины этим\n"
+        "началом. {TAG:38}{TAG:38}— Лина, королева Гардии XXI»."
+    )
+    ru_separate = (
+        "Кровь — сок семейного древа. Что бы ни сулили\n"
+        "грядущие дни, мы навеки едины этим началом.\n"
+        "{TAG:38}{TAG:38}— Лина, королева Гардии XXI»."
+    )
+
+    v_bad = audit_script_entry(
+        {"id": 44, "original_en": en_text, "translation": ru_collapsed}
+    )
+    assert any("{TAG:38}" in v and "indented" in v.lower() for v in v_bad), (
+        f"Expected collapsed indented {{TAG:38}} violation, got: {v_bad}"
+    )
+
+    v_good = audit_script_entry(
+        {"id": 44, "original_en": en_text, "translation": ru_separate}
+    )
+    assert v_good == [], f"Unexpected violation when signature line is preserved: {v_good}"
+
+
 
 
 
