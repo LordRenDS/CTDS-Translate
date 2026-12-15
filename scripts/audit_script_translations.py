@@ -37,6 +37,7 @@ __all__ = [
     "audit_date_consistency",
     "audit_item_consistency",
     "audit_location_consistency",
+    "audit_monster_uniqueness",
     "audit_script_directory",
     "audit_script_entry",
     "audit_script_file",
@@ -1302,6 +1303,55 @@ def audit_item_consistency(
     return violations
 
 
+def audit_monster_uniqueness(
+    dir_path: str | Path,
+    field: str = "translation",
+) -> list[str]:
+    """Audits enemy/bestiary name files for duplicate Russian names across distinct English enemies.
+
+    Args:
+        dir_path: Root translation directory.
+        field: JSON field containing translated text (default "translation").
+
+    Returns:
+        List of enemy uniqueness violation strings.
+    """
+    root_path = Path(dir_path)
+    violations: list[str] = []
+
+    target_files = (
+        root_path / "msg" / "big" / "ex_mon.json",
+        root_path / "msg" / "big" / "monster.json",
+        root_path / "msg" / "small" / "sfc_mon.json",
+        root_path / "msg" / "big" / "wireless_mon.json",
+        root_path / "msg" / "big" / "wireless_mon2.json",
+    )
+
+    for path in target_files:
+        if not path.is_file():
+            continue
+        by_ru: dict[str, list[tuple[int | str, str, str, str]]] = {}
+        for idx, entry in enumerate(_load_json_entries(path)):
+            eid = entry.get("id", idx)
+            raw_en = re.sub(r"\s+", " ", str(entry.get("original_en") or "")).strip()
+            raw_ru = re.sub(r"\s+", " ", str(entry.get(field) or "")).strip()
+            if not raw_en or raw_en == "Dummy" or not raw_ru:
+                continue
+            by_ru.setdefault(raw_ru.lower(), []).append((eid, raw_en.lower(), raw_en, raw_ru))
+
+        for items in by_ru.values():
+            distinct_en = {item[1] for item in items}
+            if len(distinct_en) > 1:
+                sample_ru = items[0][3]
+                details = ", ".join(f"#{eid} '{orig_en}'" for eid, _, orig_en, _ in items)
+                violations.append(
+                    f"[{path.name}] Duplicate enemy translation '{sample_ru}' "
+                    f"used for distinct English names: {details}"
+                )
+
+    return violations
+
+
 def audit_script_directory(
     dir_path: str | Path,
     glyph_widths: dict[str, int] | None = None,
@@ -1366,6 +1416,10 @@ def audit_script_directory(
     item_violations = audit_item_consistency(root_path, field=field, glyph_widths=glyph_widths)
     if item_violations:
         all_violations.extend(item_violations)
+
+    monster_violations = audit_monster_uniqueness(root_path, field=field)
+    if monster_violations:
+        all_violations.extend(monster_violations)
 
     return {
         "total_files": total_files,

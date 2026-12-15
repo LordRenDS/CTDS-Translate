@@ -16,6 +16,7 @@ from scripts.audit_script_translations import (
     audit_date_consistency,
     audit_item_consistency,
     audit_location_consistency,
+    audit_monster_uniqueness,
     audit_script_directory,
     audit_script_entry,
     audit_script_file,
@@ -1420,7 +1421,83 @@ def test_detects_collapsed_indented_signature_line() -> None:
     assert v_good == [], f"Unexpected violation when signature line is preserved: {v_good}"
 
 
+def test_audit_monster_uniqueness(tmp_path: Path) -> None:
+    """Flags distinct English enemy names sharing an identical Russian translation."""
+    big_dir = tmp_path / "msg" / "big"
+    small_dir = tmp_path / "msg" / "small"
+    big_dir.mkdir(parents=True)
+    small_dir.mkdir(parents=True)
 
+    def _write(path: Path, rows: list[dict[str, object]]) -> None:
+        path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
 
+    # 1. Failing case: collisions across ex_mon, monster, sfc_mon, wireless_mon
+    _write(
+        big_dir / "ex_mon.json",
+        [
+            {"id": 197, "original_en": "Lavos Spawn (Mouth)", "translation": "Порождение (Пасть)"},
+            {"id": 220, "original_en": "Elder Lavos Spawn (Mouth)", "translation": "Порождение (Пасть)"},
+        ],
+    )
+    _write(
+        big_dir / "monster.json",
+        [
+            {"id": 161, "original_en": "Dalton", "translation": "Дальтон"},
+            {"id": 162, "original_en": "King Dalton", "translation": "Дальтон"},
+        ],
+    )
+    _write(
+        small_dir / "sfc_mon.json",
+        [
+            {"id": 66, "original_en": "Watcher", "translation": "Страж"},
+            {"id": 212, "original_en": "Guardian", "translation": "Страж"},
+        ],
+    )
+    _write(
+        big_dir / "wireless_mon.json",
+        [
+            {"id": 24, "original_en": "Spearman", "translation": "Копейщик"},
+            {"id": 25, "original_en": "Lancer", "translation": "Копейщик"},
+        ],
+    )
 
+    v_bad = audit_monster_uniqueness(tmp_path)
+    assert any("ex_mon.json" in v and "Порождение (Пасть)" in v for v in v_bad), v_bad
+    assert any("monster.json" in v and "Дальтон" in v for v in v_bad), v_bad
+    assert any("sfc_mon.json" in v and "Страж" in v for v in v_bad), v_bad
+    assert any("wireless_mon.json" in v and "Копейщик" in v for v in v_bad), v_bad
+
+    # 2. Passing case: distinct EN names get distinct RU names; same EN parts share RU name
+    _write(
+        big_dir / "ex_mon.json",
+        [
+            {"id": 197, "original_en": "Lavos Spawn (Mouth)", "translation": "Порождение (Пасть)"},
+            {"id": 220, "original_en": "Elder Lavos Spawn (Mouth)", "translation": "Древн. порождение (Пасть)"},
+        ],
+    )
+    _write(
+        big_dir / "monster.json",
+        [
+            {"id": 161, "original_en": "Dalton", "translation": "Дальтон"},
+            {"id": 162, "original_en": "King Dalton", "translation": "Король Дальтон"},
+            {"id": 215, "original_en": "Lavos Spawn", "translation": "Порождение"},
+            {"id": 216, "original_en": "Lavos Spawn", "translation": "Порождение"},
+        ],
+    )
+    _write(
+        small_dir / "sfc_mon.json",
+        [
+            {"id": 66, "original_en": "Watcher", "translation": "Наблюдатель"},
+            {"id": 212, "original_en": "Guardian", "translation": "Страж"},
+        ],
+    )
+    _write(
+        big_dir / "wireless_mon.json",
+        [
+            {"id": 24, "original_en": "Spearman", "translation": "Копьеносец"},
+            {"id": 25, "original_en": "Lancer", "translation": "Копейщик"},
+        ],
+    )
+
+    assert audit_monster_uniqueness(tmp_path) == []
 

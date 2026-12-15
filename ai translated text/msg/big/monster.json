@@ -399,7 +399,7 @@
     "id": 66,
     "original_en": "Watcher",
     "original_fr": "Vagabond",
-    "translation": "Страж"
+    "translation": "Наблюдатель"
   },
   {
     "id": 67,
@@ -663,13 +663,13 @@
     "id": 110,
     "original_en": "Elder Lavos Spawn",
     "original_fr": "Pupe de Lavos",
-    "translation": "Порождение"
+    "translation": "Древнее порожд."
   },
   {
     "id": 111,
     "original_en": "Elder Lavos Spawn",
     "original_fr": "Carapace",
-    "translation": "Порождение"
+    "translation": "Древнее порожд."
   },
   {
     "id": 112,
@@ -975,7 +975,7 @@
     "id": 162,
     "original_en": "King Dalton",
     "original_fr": "Roi Dalton",
-    "translation": "Дальтон"
+    "translation": "Король Дальтон"
   },
   {
     "id": 163,
@@ -987,7 +987,7 @@
     "id": 164,
     "original_en": "Metal Mutant",
     "original_fr": "Mutant métallique",
-    "translation": "Мутант"
+    "translation": "Металл-мутант"
   },
   {
     "id": 165,
@@ -1047,7 +1047,7 @@
     "id": 174,
     "original_en": "Frog King",
     "original_fr": "Roi des crapauds",
-    "translation": "Король-жаб"
+    "translation": "Король жаб"
   },
   {
     "id": 175,
@@ -1455,7 +1455,7 @@
     "id": 242,
     "original_en": "Roundillo Bomber",
     "original_fr": "Bombe maboule",
-    "translation": "Бомбардир"
+    "translation": "Раундилло-бомбер"
   },
   {
     "id": 243,
@@ -1617,7 +1617,7 @@
     "id": 269,
     "original_en": "Kingfrog",
     "original_fr": "Sieur Batracien",
-    "translation": "Король-жаб"
+    "translation": "Царь-жаба"
   },
   {
     "id": 270,
@@ -1767,7 +1767,7 @@
     "id": 294,
     "original_en": "Once-King Dalton ",
     "original_fr": "Dalton le Grand",
-    "translation": "Дальтон"
+    "translation": "Экс-король"
   },
   {
     "id": 295,
@@ -1797,7 +1797,7 @@
     "id": 299,
     "original_en": "Marle Statue",
     "original_fr": "Statue de Marle",
-    "translation": "Статуя"
+    "translation": "Статуя Марл"
   },
   {
     "id": 300,
@@ -1827,7 +1827,7 @@
     "id": 304,
     "original_en": "Magus Statue",
     "original_fr": "Statue de Magus",
-    "translation": "Статуя"
+    "translation": "Статуя Магуса"
   },
   {
     "id": 305,

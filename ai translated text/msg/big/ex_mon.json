@@ -255,7 +255,7 @@
     "id": 42,
     "original_en": "Roundillo Bomber",
     "original_fr": "Bombe maboule",
-    "translation": "Бомбардир"
+    "translation": "Раундилло-бомбер"
   },
   {
     "id": 43,
@@ -693,7 +693,7 @@
     "id": 115,
     "original_en": "Watcher",
     "original_fr": "Vagabond",
-    "translation": "Страж"
+    "translation": "Наблюдатель"
   },
   {
     "id": 116,
@@ -705,7 +705,7 @@
     "id": 117,
     "original_en": "Metal Mutant",
     "original_fr": "Mutant métallique",
-    "translation": "Мутант"
+    "translation": "Металл-мутант"
   },
   {
     "id": 118,
@@ -843,7 +843,7 @@
     "id": 140,
     "original_en": "Kingfrog",
     "original_fr": "Sieur Batracien",
-    "translation": "Король-жаб"
+    "translation": "Царь-жаба"
   },
   {
     "id": 141,
@@ -1173,7 +1173,7 @@
     "id": 195,
     "original_en": "King Dalton",
     "original_fr": "Roi Dalton",
-    "translation": "Дальтон"
+    "translation": "Король Дальтон"
   },
   {
     "id": 196,
@@ -1323,13 +1323,13 @@
     "id": 220,
     "original_en": "Elder Lavos Spawn (Mouth)",
     "original_fr": "Pupe de Lavos (gueule)",
-    "translation": "Порождение (Пасть)"
+    "translation": "Древн. порождение (Пасть)"
   },
   {
     "id": 221,
     "original_en": "Elder Lavos Spawn (Shell)",
     "original_fr": "Pupe de Lavos (carapace)",
-    "translation": "Порождение (Панцирь)"
+    "translation": "Древн. порождение (Панцирь)"
   },
   {
     "id": 222,
@@ -1455,7 +1455,7 @@
     "id": 242,
     "original_en": "Once-King Dalton ",
     "original_fr": "Dalton le Grand",
-    "translation": "Дальтон"
+    "translation": "Экс-король Дальтон"
   },
   {
     "id": 243,
