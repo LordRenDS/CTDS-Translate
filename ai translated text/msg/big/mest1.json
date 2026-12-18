@@ -543,13 +543,13 @@
     "id": 90,
     "original_en": "{MAGUS}: Ah, the Masamune...\nThen you've come for me.{GLYPH:405}06{GLYPH:406}{GLYPH:407}\nLet us hope no others interfere this time.{GLYPH:405}08{GLYPH:406}{GLYPH:408}",
     "original_fr": "{MAGUS} : Oh... Grandléon...{GLYPH:405}06{GLYPH:406}{GLYPH:407}\nEspérons que personne ne nous fera obstacle, cette\nfois.{GLYPH:405}08{GLYPH:406}{GLYPH:408}",
-    "translation": "{MAGUS}: Ах, Масамунэ... Значит, ты пришёл за мной.{GLYPH:405}06{GLYPH:406}{GLYPH:407}Будем надеяться, на этот раз никто не помешает.{GLYPH:405}08{GLYPH:406}{GLYPH:408}"
+    "translation": "{MAGUS}: Ах, Масамунэ... Значит, ты пришёл за мной.{GLYPH:405}06{GLYPH:406}{GLYPH:407}\nБудем надеяться, на этот раз никто не помешает.{GLYPH:405}08{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 91,
     "original_en": "{MAGUS}: Again, the bitter black winds begin to\nhowl.{GLYPH:405}06{GLYPH:406}{GLYPH:407}\nVery well.{GLYPH:405}06{GLYPH:406}{GLYPH:408}",
     "original_fr": "{MAGUS} : Le vent sombre se lamente de nouveau...{GLYPH:405}06{GLYPH:406}{GLYPH:407}\nViens, je t'attends...{GLYPH:405}06{GLYPH:406}{GLYPH:408}",
-    "translation": "{MAGUS}: Вновь завыли ледяные чёрные ветры.{GLYPH:405}06{GLYPH:406}{GLYPH:407}Ну что ж.{GLYPH:405}06{GLYPH:406}{GLYPH:408}"
+    "translation": "{MAGUS}: Вновь завыли ледяные чёрные ветры.{GLYPH:405}06{GLYPH:406}{GLYPH:407}\nНу что ж.{GLYPH:405}06{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 92,
@@ -693,13 +693,13 @@
     "id": 115,
     "original_en": "{LUCCA}: Phew...\nThis one's a bit stubborn.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\n{ROBO}: My apologies, {LUCCA}...{GLYPH:405}06{GLYPH:406}{GLYPH:407}\n{LUCCA}: You don't have to apologize.\nIt was humans who put all these weapons\non you in the first place.{GLYPH:405}0f{GLYPH:406}{GLYPH:408}",
     "original_fr": "{LUCCA} : Dis donc, celui-l{TAG:3C} est plutôt coriace.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\n{ROBO} : Je suis désolé, {LUCCA}...{GLYPH:405}06{GLYPH:406}{GLYPH:407}\n{LUCCA} : Ce n'est pas ta faute. Ce sont des humains\nqui t'ont muni d'armes, après tout.{GLYPH:405}0f{GLYPH:406}{GLYPH:408}",
-    "translation": "{LUCCA}: Фух... Этот винт никак не поддаётся.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}{ROBO}: Прошу прощения, {LUCCA}...{GLYPH:405}06{GLYPH:406}{GLYPH:407}{LUCCA}: Да брось, тебе-то за что извиняться? Это\nлюди понавешали на тебя всё это оружие.{GLYPH:405}0f{GLYPH:406}{GLYPH:408}"
+    "translation": "{LUCCA}: Фух... Этот винт никак не поддаётся.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\n{ROBO}: Прошу прощения, {LUCCA}...{GLYPH:405}06{GLYPH:406}{GLYPH:407}\n{LUCCA}: Да брось, тебе-то за что извиняться? Это\nлюди понавешали на тебя всё это оружие.{GLYPH:405}0f{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 116,
     "original_en": "{LUCCA}: That idiot's the one who should be\napologizing, sitting around sleeping all the time.\nI should wake him up and make him help!{GLYPH:405}0e{GLYPH:406}{GLYPH:407}\nVoice: Don't you dare!{GLYPH:405}04{GLYPH:406}{GLYPH:408}",
     "original_fr": "{LUCCA} : Pfft, il dort comme une souche, cet idiot.\nJe me demande si je ne devrais pas le réveiller pour\nqu'il me donne un coup de main...{GLYPH:405}0f{GLYPH:406}{GLYPH:407}\nNon !{GLYPH:405}04{GLYPH:406}{GLYPH:408}",
-    "translation": "{LUCCA}: Извиняться должен вон тот бездельник,\nдрыхнущий без задних ног! Надо разбудить его,\nпусть помогает!{GLYPH:405}0e{GLYPH:406}{GLYPH:407}Голос: И не вздумай!{GLYPH:405}04{GLYPH:406}{GLYPH:408}"
+    "translation": "{LUCCA}: Извиняться должен вон тот бездельник,\nдрыхнущий без задних ног! Надо разбудить его,\nпусть помогает!{GLYPH:405}0e{GLYPH:406}{GLYPH:407}\nГолос: И не вздумай!{GLYPH:405}04{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 117,
@@ -789,7 +789,7 @@
     "id": 131,
     "original_en": "{MAGUS}: Fiends and humans alike are nigh\ndestroyed.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nSave you and I, the ones who remain are but sheep.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nThe victor of this battle shall have the world as\nhis prize.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nNo—he shall have the future!{GLYPH:405}06{GLYPH:406}{GLYPH:408}",
     "original_fr": "{MAGUS} : Les mystiques et les humains ont pour la\nplupart péri...{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nEn dehors de toi et moi, ceux qui ont survécu ne sont\nque des vers...{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nAprès cette bataille, celui d'entre nous qui sera\ntoujours en vie aura le monde entre ses mains...{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nNon, je devrais plutôt dire, le Futur...{GLYPH:405}06{GLYPH:406}{GLYPH:408}",
-    "translation": "{MAGUS}: И мистики, и люди почти истреблены.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}Кроме нас двоих, все выжившие — лишь стадо овец.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}Победитель этой битвы получит мир в награду.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}Нет... он получит будущее!{GLYPH:405}06{GLYPH:406}{GLYPH:408}"
+    "translation": "{MAGUS}: И мистики, и люди почти истреблены.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nКроме нас двоих, все выжившие — лишь стадо овец.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nПобедитель этой битвы получит мир в награду.{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nНет... он получит будущее!{GLYPH:405}06{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 132,
@@ -807,7 +807,7 @@
     "id": 134,
     "original_en": "{MAGUS}: Ah, the Masamune...{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nVery well.{GLYPH:405}06{GLYPH:406}{GLYPH:408}",
     "original_fr": "{MAGUS} : Oh... Grandléon...{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nViens, je t'attends...{GLYPH:405}06{GLYPH:406}{GLYPH:408}",
-    "translation": "{MAGUS}: Ах, Масамунэ...{GLYPH:405}0c{GLYPH:406}{GLYPH:407}Ну что ж.{GLYPH:405}06{GLYPH:406}{GLYPH:408}"
+    "translation": "{MAGUS}: Ах, Масамунэ...{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nНу что ж.{GLYPH:405}06{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 135,

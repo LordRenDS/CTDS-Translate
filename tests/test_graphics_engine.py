@@ -757,6 +757,109 @@ def test_worldobj_0000_multi_palette_dump(tmp_path):
         assert len(bank1_pixels) > 0
 
 
+def test_build_ncgr_sprite_rgba_respects_oam_subpalette(tmp_path):
+    """Verify RGBA cell-sheet quantization matches each OAM strictly against its own subpalette."""
+    import struct
+    from PIL import Image
+    from src.graphics.palette import rgb_to_bgr555
+    from src.graphics_engine import build_ncgr_sprite
+
+    # Build a 2-subpalette (32 colors) 4bpp NCLR with inverted bright/dark indices
+    # Subpal 0 (pal=0): index 1 = dark (16, 0, 0), index 15 = bright (255, 255, 246)
+    # Subpal 1 (pal=1): index 1 = bright (255, 255, 255), index 15 = dark (0, 0, 32)
+    pal_colors = [(0, 0, 0)] * 32
+    pal_colors[1] = (16, 0, 0)
+    pal_colors[15] = (255, 255, 246)
+    pal_colors[16 + 1] = (255, 255, 255)
+    pal_colors[16 + 15] = (0, 0, 32)
+
+    pal_bytes = b"".join(struct.pack("<H", rgb_to_bgr555(r, g, b)) for r, g, b in pal_colors)
+    ttlp = struct.pack("<4sIIIII", b"TTLP", 24 + len(pal_bytes), 3, 0, len(pal_bytes), 16) + pal_bytes
+    nclr_data = struct.pack("<4sIIHH", b"RLCN", 0xFEFF, 0x0100, 16 + len(ttlp), 16) + b""
+    # Use standard RLCN header: magic(4) bom(2) ver(2) file_size(4) header_size(2) num_blocks(2)
+    nclr_data = struct.pack("<4sHHIIHH", b"RLCN", 0xFEFF, 0x0100, 16 + len(ttlp), 16, 1, 0)[:16]
+    # Actually 4s H H I H H = 16 bytes
+    nclr_data = struct.pack("<4sHHIHH", b"RLCN", 0xFEFF, 0x0100, 16 + len(ttlp), 16, 1) + ttlp
+
+    nclr_path = tmp_path / "test.NCLR"
+    nclr_path.write_bytes(nclr_data)
+
+    # 2 tiles (8x8 each): tile 0 in Cell 0 (pal=0), tile 1 in Cell 1 (pal=1)
+    header_bytes = (
+        struct.pack("<4sHHIHH", b"RGCN", 0xFEFF, 0x0100, 16 + 32 + 64, 16, 1)
+        + struct.pack("<4sIHHIIIII", b"RAHC", 32 + 64, 1, 2, 3, 0, 0, 64, 24)
+    )
+    meta = {
+        "format": "NCGR",
+        "is_cell_sheet": True,
+        "is_8bpp": False,
+        "num_tiles": 2,
+        "num_cells": 2,
+        "sheet_width": 32,
+        "sheet_height": 16,
+        "compression_layers": 0,
+        "ncgr_path": str(tmp_path / "test.NCGR"),
+        "nclr_path": str(nclr_path),
+        "base_palette_index": 0,
+        "occluded_tiles": {},
+        "padding_byte": 0,
+        "mapping_mode": 0,
+        "components": [
+            {
+                "type": "cell",
+                "cell_idx": 0,
+                "min_x": 0,
+                "min_y": 0,
+                "width": 8,
+                "height": 8,
+                "canvas_x": 0,
+                "canvas_y": 0,
+                "oams": [{"x": 0, "y": 0, "w": 8, "h": 8, "tile": 0, "pal": 0, "rot": 0, "hflip": 0, "vflip": 0}],
+            },
+            {
+                "type": "cell",
+                "cell_idx": 1,
+                "min_x": 0,
+                "min_y": 0,
+                "width": 8,
+                "height": 8,
+                "canvas_x": 16,
+                "canvas_y": 0,
+                "oams": [{"x": 0, "y": 0, "w": 8, "h": 8, "tile": 1, "pal": 1, "rot": 0, "hflip": 0, "vflip": 0}],
+            },
+        ],
+        "header_bytes": header_bytes.hex(),
+    }
+    meta_path = tmp_path / "test.json"
+    meta_path.write_text(json.dumps(meta), encoding="utf-8")
+
+    # Paint Cell 0 with (255,255,255) at (0,0) and (9,1,1) at (1,0)
+    # Paint Cell 1 with (255,255,255) at (16,0) and (0,0,32) at (17,0)
+    img = Image.new("RGBA", (32, 16), (0, 0, 0, 0))
+    img.putpixel((0, 0), (255, 255, 255, 255))
+    img.putpixel((1, 0), (9, 1, 1, 255))
+    img.putpixel((16, 0), (255, 255, 255, 255))
+    img.putpixel((17, 0), (0, 0, 32, 255))
+    png_path = tmp_path / "test.png"
+    img.save(png_path)
+
+    out_ncgr = tmp_path / "out.NCGR"
+    build_ncgr_sprite(png_path, meta_path, out_ncgr)
+
+    raw = out_ncgr.read_bytes()
+    tiles = raw[48:]  # 16 (RGCN) + 32 (RAHC)
+    # Tile 0 byte 0: low nibble = px 0 (bright -> index 15 in subpal 0), high nibble = px 1 (dark -> index 1 in subpal 0)
+    t0_px0 = tiles[0] & 0x0F
+    t0_px1 = (tiles[0] >> 4) & 0x0F
+    # Tile 1 byte 0: low nibble = px 0 (bright -> index 1 in subpal 1), high nibble = px 1 (dark -> index 15 in subpal 1)
+    t1_px0 = tiles[32] & 0x0F
+    t1_px1 = (tiles[32] >> 4) & 0x0F
+
+    assert (t0_px0, t0_px1) == (15, 1), f"Cell 0 matched wrong subpalette: {(t0_px0, t0_px1)}"
+    assert (t1_px0, t1_px1) == (1, 15), f"Cell 1 matched wrong subpalette: {(t1_px0, t1_px1)}"
+
+
+
 
 
 

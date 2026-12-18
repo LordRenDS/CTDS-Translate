@@ -2805,3 +2805,36 @@ def test_dynamic_glyph_width_reservation_and_nu_naming_reflow():
     assert len(wrapped_lines) == 2
     assert all(calculate_line_width_px(ln, big_metrics) <= 238 for ln in wrapped_lines)
 
+
+def test_glyph_407_408_preserves_leading_newline_after_delimiter():
+    """Verify {GLYPH:407} and non-final {GLYPH:408} preserve/restore \\n before subsequent text."""
+    widths = {chr(c): 6 for c in range(32, 127)}
+    for ch in "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя":
+        widths[ch] = 6
+
+    src_407 = "Табан: Уф!{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nКороль: Нет, Табан."
+    for force_flag in (False, True):
+        out, warnings = wrap_text_block(
+            src_407,
+            widths,
+            max_width_px=238,
+            max_lines=3,
+            reflow=True,
+            force=force_flag,
+        )
+        assert warnings == []
+        assert "{GLYPH:407}\nКороль:" in out, f"force={force_flag}: {out!r}"
+
+    # Non-final {GLYPH:408} followed by text must also keep \n, whereas trailing {GLYPH:408} must not add \n
+    src_408 = "...ленн...{GLYPH:405}08{GLYPH:406}{GLYPH:408}\nГленн!{GLYPH:408}"
+    out_408, warnings_408 = wrap_text_block(
+        src_408,
+        widths,
+        max_width_px=238,
+        max_lines=3,
+        reflow=True,
+    )
+    assert warnings_408 == []
+    assert out_408 == "...ленн...{GLYPH:405}08{GLYPH:406}{GLYPH:408}\nГленн!{GLYPH:408}"
+
+

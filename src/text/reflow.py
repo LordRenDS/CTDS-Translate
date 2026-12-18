@@ -1021,7 +1021,15 @@ def wrap_text_block(
     for i, f_sub in enumerate(formatted_subpages):
         result_parts.append(f_sub)
         if i < len(delimiters):
-            result_parts.append(delimiters[i])
+            delim = delimiters[i]
+            result_parts.append(delim)
+            if (
+                delim in ("{GLYPH:407}", "{GLYPH:408}")
+                and i + 1 < len(formatted_subpages)
+                and formatted_subpages[i + 1]
+                and not formatted_subpages[i + 1].startswith("\n")
+            ):
+                result_parts.append("\n")
 
     formatted_text = "".join(result_parts)
     return formatted_text, all_warnings

@@ -337,6 +337,7 @@ PREC_STRIP_REGEX: re.Pattern[str] = re.compile(r"(?:\{TAG:38\}|®|[ \t])+$")
 
 # 3. Sub-page boundary split pattern
 SUBPAGE_SPLIT: re.Pattern[str] = re.compile(r"\{WAIT_KEY\}|\{PAGE\}|\{GLYPH:407\}|\{GLYPH:408\}")
+GLYPH_PAGE_DELIM_MISSING_NL: re.Pattern[str] = re.compile(r"(\{GLYPH:40[78]\})(?!\n|\r\n|$)")
 
 # 4. Russian gender-specific verb & agreement patterns
 FEMININE_PAST_VERBS: re.Pattern[str] = re.compile(
@@ -578,6 +579,12 @@ def audit_script_entry(
                 violations.append(
                     f"Choice option {{GLYPH:{open_id}}} contains internal newline: '{inner.strip()}'"
                 )
+
+    # 2c. Auto-scroll / auto-advance delimiters {GLYPH:407}/{GLYPH:408} missing trailing newline
+    for m in GLYPH_PAGE_DELIM_MISSING_NL.finditer(text):
+        violations.append(
+            f"Missing newline after {m.group(1)} (must be followed by \\n before next text or engine drops the first character)"
+        )
 
     max_lines = effective_preset.max_lines
 

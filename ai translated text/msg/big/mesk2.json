@@ -687,7 +687,7 @@
     "id": 114,
     "original_en": "{MARLE}: You're the man from the End of Time.{WAIT_KEY}\nGaspar: You left behind the Time Egg.\nThe Time Egg, you see, is...{WAIT_KEY}\nBlah, blah, blah...\nBlah, blah, blah...{GLYPH:407}\nBlah, blah, blah...\nBlah, blah, blah...{GLYPH:407}\nBlah, blah, blah...\nBlah, blah, blah...\n{GLYPH:405}06{GLYPH:406}Do you understand?",
     "original_fr": "{MARLE} : Le vieil homme de la Fin des temps...{WAIT_KEY}\nHasch : Vous avez oublié l'{TAG:61}uf de temps ! Il sert {TAG:3C}...{WAIT_KEY}\nBla, bla, bla...\nBla, bla, bla...{GLYPH:407}\nBla, bla, bla...\nBla, bla, bla...{GLYPH:407}\nBla, bla, bla...\nBla, bla, bla...{GLYPH:405}06{GLYPH:406}\nVoil{TAG:3C} tout.",
-    "translation": "{MARLE}: Вы тот старик с Конца Времён.{WAIT_KEY}Гаспар: Вы оставили Яйцо Времени. Видите ли, Яйцо\nВремени...{WAIT_KEY}Бла-бла-бла... Бла-бла-бла...{GLYPH:407}Бла-бла-бла... Бла-бла-бла...{GLYPH:407}Бла-бла-бла... Бла-бла-бла... {GLYPH:405}06{GLYPH:406}Вам всё понятно?"
+    "translation": "{MARLE}: Вы тот старик с Конца Времён.{WAIT_KEY}Гаспар: Вы оставили Яйцо Времени. Видите ли, Яйцо\nВремени...{WAIT_KEY}Бла-бла-бла... Бла-бла-бла...{GLYPH:407}\nБла-бла-бла... Бла-бла-бла...{GLYPH:407}\nБла-бла-бла... Бла-бла-бла... {GLYPH:405}06{GLYPH:406}Вам всё понятно?"
   },
   {
     "id": 115,
@@ -837,7 +837,7 @@
     "id": 139,
     "original_en": "Taban: Phew!\nMade it just in time!\nShall I fire a few off?{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nKing: No, Taban, not now.\nActually, I could really use your—{GLYPH:405}08{GLYPH:406}{GLYPH:408}",
     "original_fr": "Taban : Votre Majesté ! Je suis arrivé {TAG:3C} temps !\nJe vais lancer un feu d'artifice !{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nRoi de Gardia : Non, Taban. Je suis désolé, mais ce n'est\npas le moment...{GLYPH:405}08{GLYPH:406}{GLYPH:408}",
-    "translation": "Табан: Уф! Успел как раз вовремя! Запустить\nпарочку?{GLYPH:405}0c{GLYPH:406}{GLYPH:407}Король: Нет, Табан, не сейчас. По правде говоря,\nмне бы очень пригодилась...{GLYPH:405}08{GLYPH:406}{GLYPH:408}"
+    "translation": "Табан: Уф! Успел как раз вовремя! Запустить\nпарочку?{GLYPH:405}0c{GLYPH:406}{GLYPH:407}\nКороль: Нет, Табан, не сейчас. По правде говоря,\nмне бы очень пригодилась...{GLYPH:405}08{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 140,

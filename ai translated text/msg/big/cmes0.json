@@ -3,7 +3,7 @@
     "id": 0,
     "original_en": "{CRONO}...\n\n\n{GLYPH:405}09{GLYPH:406}{GLYPH:407}\n{CRONO}!\n\n{GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{CRONO}, are you still sleeping?{GLYPH:405}09{GLYPH:406}{GLYPH:408}",
     "original_fr": "{CRONO}...{GLYPH:405}0e{GLYPH:406}{GLYPH:407}\n{CRONO} !{GLYPH:405}0e{GLYPH:406}{GLYPH:407}\nRéveille-toi !{GLYPH:405}09{GLYPH:406}{GLYPH:408}",
-    "translation": "{CRONO}... {GLYPH:405}09{GLYPH:406}{GLYPH:407}{CRONO}! {GLYPH:405}0a{GLYPH:406}{GLYPH:407}{CRONO}, ты всё ещё спишь?{GLYPH:405}09{GLYPH:406}{GLYPH:408}"
+    "translation": "{CRONO}... {GLYPH:405}09{GLYPH:406}{GLYPH:407}\n{CRONO}! {GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{CRONO}, ты всё ещё спишь?{GLYPH:405}09{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 1,
@@ -21,7 +21,7 @@
     "id": 3,
     "original_en": "Mother: You must have been so excited about the\nMillennial Fair that you couldn't sleep last night,\ncould you?{GLYPH:405}11{GLYPH:406}{GLYPH:407}\nWell, you'd better not let that giddiness get you into\nany trouble. I want you to behave yourself today!\n{GLYPH:405}0e{GLYPH:406}{GLYPH:408}",
     "original_fr": "Gina : Je parie que tu étais tellement excité {TAG:3C} l'idée\nd'aller {TAG:3C} la fête du millénaire de la fondation du\nroyaume que tu n'arrivais pas {TAG:3C} t'endormir hier\nsoir.{GLYPH:405}11{GLYPH:406}{WAIT_KEY}\nNe laisse pas ton enthousiasme t'attirer des ennuis !\nTu as intérêt {TAG:3C} ne pas faire de bêtises !{GLYPH:405}0e{GLYPH:406}{GLYPH:408}",
-    "translation": "Мама: Ты, наверное, так ждал Ярмарку Тысячеле-\nтия, что не мог уснуть прошлой ночью, верно?{GLYPH:405}11{GLYPH:406}{GLYPH:407}Ну, смотри, чтобы это легкомыслие не довело тебя\nдо беды! Веди себя сегодня прилично! {GLYPH:405}0e{GLYPH:406}{GLYPH:408}"
+    "translation": "Мама: Ты, наверное, так ждал Ярмарку Тысячеле-\nтия, что не мог уснуть прошлой ночью, верно?{GLYPH:405}11{GLYPH:406}{GLYPH:407}\nНу, смотри, чтобы это легкомыслие не довело тебя\nдо беды! Веди себя сегодня прилично! {GLYPH:405}0e{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 4,
@@ -1191,7 +1191,7 @@
     "id": 198,
     "original_en": "{GLYPH:392}!{GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!{GLYPH:405}0a{GLYPH:406}{GLYPH:408}",
     "original_fr": "{GLYPH:392} !!{GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{GLYPH:392} ! {GLYPH:392} !\n{GLYPH:392} ! {GLYPH:392} !\n{GLYPH:392} ! {GLYPH:392} !\n{GLYPH:392} ! {GLYPH:392} !!{GLYPH:405}0a{GLYPH:406}{GLYPH:408}",
-    "translation": "{GLYPH:392}!{GLYPH:405}0a{GLYPH:406}{GLYPH:407}{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!{GLYPH:405}0a{GLYPH:406}{GLYPH:408}"
+    "translation": "{GLYPH:392}!{GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!\n{GLYPH:392}! {GLYPH:392}!{GLYPH:405}0a{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 199,
@@ -1287,7 +1287,7 @@
     "id": 214,
     "original_en": "{CRONO}...\n\n\n{GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{CRONO}!\n\n{GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{CRONO}—!{GLYPH:405}09{GLYPH:406}{GLYPH:408}",
     "original_fr": "{CRONO}...{GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{CRONO} !{GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{CRONO} !!{GLYPH:405}09{GLYPH:406}{GLYPH:408}",
-    "translation": "{CRONO}... {GLYPH:405}0a{GLYPH:406}{GLYPH:407}{CRONO}! {GLYPH:405}0a{GLYPH:406}{GLYPH:407}{CRONO}—!{GLYPH:405}09{GLYPH:406}{GLYPH:408}"
+    "translation": "{CRONO}... {GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{CRONO}! {GLYPH:405}0a{GLYPH:406}{GLYPH:407}\n{CRONO}—!{GLYPH:405}09{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 215,

@@ -651,7 +651,26 @@ def build_ncgr_sprite(
             v = min(255, i * 255 // (15 if not is_8bpp else 255))
             colors.extend([v, v, v])
 
+    base_ncgr = os.path.basename(str(meta.get("ncgr_path", "")))
+    is_world_obj_0000 = (base_ncgr == "WorldObj_0000.NCGR" or base_ncgr == "WorldObj_0000")
+    is_face = (base_ncgr == "face.NCGR" or base_ncgr == "face")
+    base_pal_idx = meta.get("base_palette_index", 0)
+
+    def _effective_oam_pal(comp: dict[str, Any], oam: dict[str, Any]) -> int:
+        cell_idx = comp.get("cell_idx", 0)
+        if is_face and 0 <= cell_idx < 7:
+            return cell_idx + oam.get("pal", 0)
+        if is_world_obj_0000:
+            return min(7, cell_idx // 8) + oam.get("pal", 0)
+        return base_pal_idx + oam.get("pal", 0)
+
+    rgba_img: Image.Image | None = None
+    img: Image.Image | None = None
+    subpal_caches: dict[int, dict[tuple[int, int, int], int]] = {}
+    subpal_valid_cache: dict[int, list[int]] = {}
+
     with Image.open(png_path_str) as orig_img:
+        img_w, img_h = orig_img.size
         if orig_img.mode == "P":
             img = orig_img.copy()
             img_pal = img.getpalette()
@@ -661,57 +680,79 @@ def build_ncgr_sprite(
         else:
             rgba_img = orig_img.convert("RGBA")
             pal_rgb = [(colors[i * 3], colors[i * 3 + 1], colors[i * 3 + 2]) for i in range(len(colors) // 3)]
-            color_cache: dict[tuple[int, int, int], int] = {}
 
-            if is_8bpp:
-                valid_indices = list(range(1, len(pal_rgb)))
-            else:
-                base_pal = meta.get("base_palette_index", 0)
-                if is_cell_sheet:
-                    used_subpals = sorted(
-                        {
-                            base_pal + o.get("pal", 0)
-                            for comp in meta.get("components", [])
-                            if comp.get("type") != "uncovered" and comp.get("cell_idx", 0) >= 0
-                            for o in comp.get("oams", [])
-                        }
-                    )
-                    if not used_subpals:
-                        used_subpals = [base_pal]
+            if is_8bpp or not is_cell_sheet:
+                color_cache: dict[tuple[int, int, int], int] = {}
+                if is_8bpp:
+                    valid_indices = list(range(1, len(pal_rgb)))
                 else:
-                    used_subpals = [base_pal]
-                valid_indices = [
-                    sp * 16 + i
-                    for sp in used_subpals
-                    for i in range(1, 16)
-                    if sp * 16 + i < len(pal_rgb)
-                ]
-                if not valid_indices:
-                    valid_indices = list(range(1, min(16, len(pal_rgb))))
+                    valid_indices = [
+                        base_pal_idx * 16 + i
+                        for i in range(1, 16)
+                        if base_pal_idx * 16 + i < len(pal_rgb)
+                    ]
+                    if not valid_indices:
+                        valid_indices = list(range(1, min(16, len(pal_rgb))))
 
-            def match_color(r: int, g: int, b: int, a: int) -> int:
-                if a < 128:
-                    return 0
-                rgb = (r, g, b)
-                if rgb in color_cache:
-                    return color_cache[rgb]
-                best_dist = float("inf")
-                best_idx = valid_indices[0] if valid_indices else 1
-                for idx in valid_indices:
-                    pc = pal_rgb[idx]
-                    dist = (r - pc[0]) ** 2 + (g - pc[1]) ** 2 + (b - pc[2]) ** 2
-                    if dist < best_dist:
-                        best_dist = dist
-                        best_idx = idx
-                color_cache[rgb] = best_idx
-                return best_idx
+                def match_color(r: int, g: int, b: int, a: int) -> int:
+                    if a < 128:
+                        return 0
+                    rgb = (r, g, b)
+                    if rgb in color_cache:
+                        return color_cache[rgb]
+                    best_dist = float("inf")
+                    best_idx = valid_indices[0] if valid_indices else 1
+                    for idx in valid_indices:
+                        pc = pal_rgb[idx]
+                        dist = (r - pc[0]) ** 2 + (g - pc[1]) ** 2 + (b - pc[2]) ** 2
+                        if dist < best_dist:
+                            best_dist = dist
+                            best_idx = idx
+                    color_cache[rgb] = best_idx
+                    return best_idx
 
-            img = Image.new("P", orig_img.size, 0)
-            img.putpalette(colors)
-            for y in range(orig_img.height):
-                for x in range(orig_img.width):
-                    r, g, b, a = rgba_img.getpixel((x, y))
-                    img.putpixel((x, y), match_color(r, g, b, a))
+                img = Image.new("P", orig_img.size, 0)
+                img.putpalette(colors)
+                for y in range(orig_img.height):
+                    for x in range(orig_img.width):
+                        r, g, b, a = rgba_img.getpixel((x, y))
+                        img.putpixel((x, y), match_color(r, g, b, a))
+
+    def _get_png_pixel_for_oam(px_x: int, px_y: int, eff_pal: int) -> int:
+        if not (0 <= px_x < img_w and 0 <= px_y < img_h):
+            return 0
+        if img is not None:
+            val = img.getpixel((px_x, px_y))
+            return val if is_8bpp else (val % 16)
+        assert rgba_img is not None
+        r, g, b, a = rgba_img.getpixel((px_x, px_y))
+        if a < 128:
+            return 0
+        cache = subpal_caches.setdefault(eff_pal, {})
+        rgb = (r, g, b)
+        if rgb in cache:
+            return cache[rgb]
+        valid = subpal_valid_cache.get(eff_pal)
+        if valid is None:
+            valid = [
+                eff_pal * 16 + i
+                for i in range(1, 16)
+                if eff_pal * 16 + i < len(pal_rgb)
+            ]
+            if not valid:
+                valid = list(range(1, min(16, len(pal_rgb))))
+            subpal_valid_cache[eff_pal] = valid
+        best_dist = float("inf")
+        best_idx = valid[0] if valid else 1
+        for idx in valid:
+            pc = pal_rgb[idx]
+            dist = (r - pc[0]) ** 2 + (g - pc[1]) ** 2 + (b - pc[2]) ** 2
+            if dist < best_dist:
+                best_dist = dist
+                best_idx = idx
+        res = best_idx % 16
+        cache[rgb] = res
+        return res
 
     out_num_tiles = num_tiles
     if is_cell_sheet:
@@ -761,6 +802,7 @@ def build_ncgr_sprite(
                 raw_tile = o["tile"]
                 is_flipped = bool(o.get("hflip", 0) or o.get("vflip", 0))
                 prio = 1 if is_flipped else 2
+                eff_pal = _effective_oam_pal(comp, o)
 
                 for ty in range(h_t):
                     for tx in range(w_t):
@@ -784,15 +826,10 @@ def build_ncgr_sprite(
                                 canvas_py = (7 - py) if o.get("vflip", 0) else py
                                 px_x = cx + ox + canvas_tx * 8 + canvas_px
                                 px_y = cy + oy + canvas_ty * 8 + canvas_py
-                                val = (
-                                    img.getpixel((px_x, px_y))
-                                    if (0 <= px_x < img.width and 0 <= px_y < img.height)
-                                    else 0
-                                )
+                                val = _get_png_pixel_for_oam(px_x, px_y, eff_pal)
                                 if is_8bpp:
                                     t_bytes[py * 8 + px] = val & 0xFF
                                 else:
-                                    val = val % 16
                                     if px % 2 == 0:
                                         t_bytes[py * 4 + px // 2] |= val
                                     else:
@@ -835,8 +872,6 @@ def build_ncgr_sprite(
                 if bg_px != 0:
                     return bg_px
             return 0
-
-        base_pal_idx = meta.get("base_palette_index", 0)
 
         def _same_color(a: int, b: int, pal_offset: int = 0) -> bool:
             if a == b:
@@ -883,7 +918,7 @@ def build_ncgr_sprite(
                     min_y = comp["min_y"]
                     ox = o["x"] - min_x
                     oy = o["y"] - min_y
-                    eff_pal = base_pal_idx + o.get("pal", 0)
+                    eff_pal = _effective_oam_pal(comp, o)
                     pal_off = eff_pal * 16 if (not is_8bpp and len(pal_rgb) > (eff_pal + 1) * 16) else 0
                     for py in range(8):
                         for px in range(8):
@@ -893,13 +928,7 @@ def build_ncgr_sprite(
                             px_y = cy + oy + canvas_ty * 8 + canvas_py
                             sx = o["x"] + canvas_tx * 8 + canvas_px
                             sy = o["y"] + canvas_ty * 8 + canvas_py
-                            png_val = (
-                                img.getpixel((px_x, px_y))
-                                if (0 <= px_x < img.width and 0 <= px_y < img.height)
-                                else 0
-                            )
-                            if not is_8bpp:
-                                png_val = png_val % 16
+                            png_val = _get_png_pixel_for_oam(px_x, px_y, eff_pal)
                             stored_fg = _get_tile_pixel(t_idx, px, py)
                             bg_val = _sample_bg_pixel(comp["oams"], k, sx, sy)
                             expected = stored_fg if stored_fg != 0 else bg_val
@@ -924,7 +953,7 @@ def build_ncgr_sprite(
                         min_y = comp["min_y"]
                         ox = o["x"] - min_x
                         oy = o["y"] - min_y
-                        eff_pal = base_pal_idx + o.get("pal", 0)
+                        eff_pal = _effective_oam_pal(comp, o)
                         pal_off = eff_pal * 16 if (not is_8bpp and len(pal_rgb) > (eff_pal + 1) * 16) else 0
                         canvas_px = (7 - px) if o.get("hflip", 0) else px
                         canvas_py = (7 - py) if o.get("vflip", 0) else py
@@ -932,13 +961,7 @@ def build_ncgr_sprite(
                         px_y = cy + oy + canvas_ty * 8 + canvas_py
                         sx = o["x"] + canvas_tx * 8 + canvas_px
                         sy = o["y"] + canvas_ty * 8 + canvas_py
-                        png_val = (
-                            img.getpixel((px_x, px_y))
-                            if (0 <= px_x < img.width and 0 <= px_y < img.height)
-                            else 0
-                        )
-                        if not is_8bpp:
-                            png_val = png_val % 16
+                        png_val = _get_png_pixel_for_oam(px_x, px_y, eff_pal)
                         bg_val = _sample_bg_pixel(comp["oams"], k, sx, sy)
                         if not _same_color(png_val, bg_val, pal_off):
                             fg_vals.append(png_val)

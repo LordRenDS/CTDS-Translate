@@ -1501,3 +1501,33 @@ def test_audit_monster_uniqueness(tmp_path: Path) -> None:
 
     assert audit_monster_uniqueness(tmp_path) == []
 
+
+def test_audit_script_entry_flags_missing_newline_after_glyph_407_408():
+    """Ensure {GLYPH:407} and non-final {GLYPH:408} without following \\n are flagged."""
+    from scripts.audit_script_translations import audit_script_entry
+
+    bad_407 = {
+        "id": 139,
+        "original_en": "Taban: Phew!{GLYPH:407}\nKing: No, Taban.",
+        "translation": "Табан: Уф!{GLYPH:407}Король: Нет, Табан.",
+    }
+    v_407 = audit_script_entry(bad_407, "mesk2.json")
+    assert any("{GLYPH:407}" in v for v in v_407), v_407
+
+    bad_408 = {
+        "id": 5,
+        "original_en": "Gle...{GLYPH:408}\nGlenn!",
+        "translation": "Гле...{GLYPH:408}Гленн!",
+    }
+    v_408 = audit_script_entry(bad_408, "kmes2.json")
+    assert any("{GLYPH:408}" in v for v in v_408), v_408
+
+    good = {
+        "id": 139,
+        "original_en": "Taban: Phew!{GLYPH:407}\nKing: No, Taban.{GLYPH:408}",
+        "translation": "Табан: Уф!{GLYPH:407}\nКороль: Нет, Табан.{GLYPH:408}",
+    }
+    v_good = audit_script_entry(good, "mesk2.json")
+    assert not any("{GLYPH:407}" in v or "{GLYPH:408}" in v for v in v_good), v_good
+
+
