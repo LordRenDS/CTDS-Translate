@@ -298,8 +298,8 @@
       "index": 32,
       "font_glyph_id": 482,
       "char": "а",
-      "width": 4,
-      "bpr": 1,
+      "width": 5,
+      "bpr": 2,
       "grid_x": 0,
       "grid_y": 2
     },
