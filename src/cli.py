@@ -33,7 +33,13 @@ from src.graphics import (
     find_tiles_for_screen,
     rebuild_ncer_from_metadata,
 )
-from src.rom import build_rom, create_xdelta_patch, unpack_rom, verify_rom_integrity
+from src.rom import (
+    build_rom,
+    create_xdelta_patch,
+    patch_name_entry_binaries,
+    unpack_rom,
+    verify_rom_integrity,
+)
 from src.text import (
     WINDOW_PRESETS,
     load_glyph_metrics,
@@ -81,6 +87,17 @@ def cmd_insert_text(args: argparse.Namespace) -> int:
     print(f"Inserting text from '{args.json_dir}' -> '{args.rom_data}'...")
     count = insert_all_msg(args.json_dir, args.rom_data)
     print(f"Successfully compiled and inserted {count} .msg files.")
+    return 0
+
+
+def cmd_patch_name_entry(args: argparse.Namespace) -> int:
+    """Handles the 'patch-name-entry' subcommand."""
+    print(f"Patching name entry binaries in '{args.extracted}' (base: '{args.base}')...")
+    info = patch_name_entry_binaries(args.extracted, args.base)
+    print(
+        "Successfully patched overlay9_0012.bin and arm9.bin "
+        f"(compressed arm9 size: {info['arm9_compressed_size']} bytes)."
+    )
     return 0
 
 
@@ -1082,6 +1099,22 @@ def create_parser() -> argparse.ArgumentParser:
             help="Rebuild corresponding .NCER cell bank binaries when rebuilding cell sheet sprites",
         )
 
+    # patch-name-entry
+    p_patch_name = subparsers.add_parser(
+        "patch-name-entry",
+        help="Patch overlay9_0012.bin and arm9.bin for Russian 6-page keyboard and default names",
+    )
+    p_patch_name.add_argument(
+        "--extracted",
+        default="extracted rom",
+        help="Path to extracted ROM directory (default: 'extracted rom')",
+    )
+    p_patch_name.add_argument(
+        "--base",
+        default="rom/Chrono Trigger (Europe) (En,Fr).nds",
+        help="Path to clean base ROM (default: 'rom/Chrono Trigger (Europe) (En,Fr).nds')",
+    )
+
     return parser
 
 
@@ -1124,6 +1157,7 @@ def main(argv: list[str] | None = None) -> int:
         "dump-graphics": cmd_dump_graphics,
         "build-graphics": cmd_build_graphics,
         "insert-graphics": cmd_build_graphics,
+        "patch-name-entry": cmd_patch_name_entry,
     }
 
     handler = command_handlers.get(args.command)

@@ -66,9 +66,37 @@ def test_ui_tag_parity(rel_path):
         if rel_path == "big/menu.json" and src_item["id"] in (27, 28, 29):
             continue
 
+        # Known exception: ID 3 in system.json repurposes unused Hiragana slots (0x829F..0x82E0)
+        # for the Russian name-entry Cyrillic charmap; verified by test_system_cyrillic_name_entry_charmap.
+        if rel_path in ("big/system.json", "small/system.json") and src_item["id"] == 3:
+            continue
+
         src_tags = sorted(tag_regex.findall(src_text))
         dst_tags = sorted(tag_regex.findall(dst_text))
 
         assert src_tags == dst_tags, (
             f"Tag mismatch in {rel_path} ID {src_item['id']}: expected {src_tags}, got {dst_tags}"
         )
+
+
+def test_system_cyrillic_name_entry_charmap():
+    """Verify system.json ID 3 maps 66 Cyrillic letters (83 tokens total) and menu.json tab labels match."""
+    from src.char_map import detokenize_string
+
+    expected_cyrillic = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя"
+    token_re = re.compile(r"\{[^}]+\}|.")
+
+    for rel_path, font_type in [("big/system.json", "big"), ("small/system.json", "small")]:
+        data = json.loads((AI_MSG_DIR / rel_path).read_text(encoding="utf-8"))
+        entry = next(item for item in data if item["id"] == 3)
+        trans = entry["translation"]
+        assert trans.startswith(expected_cyrillic), f"{rel_path} ID 3 must start with Cyrillic 66-letter map"
+        tokens = token_re.findall(trans)
+        assert len(tokens) == 83, f"{rel_path} ID 3 must have 83 tokens, got {len(tokens)}"
+        detokenize_string(trans, font_type=font_type)
+
+    menu_data = json.loads((AI_MSG_DIR / "big/menu.json").read_text(encoding="utf-8"))
+    by_id = {item["id"]: item["translation"] for item in menu_data}
+    assert by_id[134] == "АБВ"
+    assert by_id[135] == "ABC"
+    assert by_id[136] == "Â {TAG:3C}"
