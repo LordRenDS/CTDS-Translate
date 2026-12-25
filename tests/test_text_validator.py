@@ -2076,7 +2076,7 @@ def test_subpage_wait_key_resets_line_width():
     text = "aaa aaa{WAIT_KEY}bbb bbb"
     formatted, warnings = wrap_text_block(text, widths, max_width_px=65, max_lines=3, reflow=True)
     assert warnings == []
-    assert formatted == "aaa aaa{WAIT_KEY}bbb bbb"
+    assert formatted == "aaa aaa{WAIT_KEY}\nbbb bbb"
 
     # Multi-line sub-page following {WAIT_KEY}:
     # "ccc ccc ccc" = 30 + 5 + 30 + 5 + 30 = 100px (> 65px)
@@ -2084,7 +2084,7 @@ def test_subpage_wait_key_resets_line_width():
     text2 = "aaa aaa{WAIT_KEY}ccc ccc ccc"
     formatted2, warnings2 = wrap_text_block(text2, widths, max_width_px=65, max_lines=3, reflow=True)
     assert warnings2 == []
-    assert formatted2 == "aaa aaa{WAIT_KEY}ccc ccc\nccc"
+    assert formatted2 == "aaa aaa{WAIT_KEY}\nccc ccc\nccc"
 
 
 def test_subpage_line_count_independent_check():
@@ -2120,13 +2120,13 @@ def test_wait_key_does_not_collapse_into_space():
     formatted, warnings = wrap_text_block(text, widths, max_width_px=200, reflow=True)
     assert "{WAIT_KEY}" in formatted
     assert "words Second" not in formatted
-    assert formatted == "First block words{WAIT_KEY}Second block words"
+    assert formatted == "First block words{WAIT_KEY}\nSecond block words"
 
     # Also verify under force=True that {WAIT_KEY} is never collapsed into a space
     formatted_force, _ = wrap_text_block(text, widths, max_width_px=200, reflow=True, force=True)
     assert "{WAIT_KEY}" in formatted_force
     assert "words Second" not in formatted_force
-    assert formatted_force == "First block words{WAIT_KEY}Second block words"
+    assert formatted_force == "First block words{WAIT_KEY}\nSecond block words"
 
 
 
@@ -2574,7 +2574,7 @@ def test_validate_file_preserves_target_prompt_lines_on_fix(tmp_path):
     assert rep["warnings"] == []
 
     updated = json.loads(file_path.read_text(encoding="utf-8"))
-    subpage_choice = updated[0]["translation"].split("{WAIT_KEY}")[1]
+    subpage_choice = updated[0]["translation"].split("{WAIT_KEY}")[1].lstrip("\n")
     prompt_before_choice = subpage_choice.split("\n{TAG:38}")[0]
     assert len(prompt_before_choice.split("\n")) == 2
 
@@ -2836,5 +2836,53 @@ def test_glyph_407_408_preserves_leading_newline_after_delimiter():
     )
     assert warnings_408 == []
     assert out_408 == "...ленн...{GLYPH:405}08{GLYPH:406}{GLYPH:408}\nГленн!{GLYPH:408}"
+
+
+def test_wait_key_preserves_leading_newline_after_delimiter():
+    """Verify non-final {WAIT_KEY} restores \\n before subsequent text (except {GLYPH:384})."""
+    widths = {chr(c): 6 for c in range(32, 127)}
+    for ch in "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя":
+        widths[ch] = 6
+
+    src_with_nl = "Только одной бродить ужасно скучно, правда?{WAIT_KEY}\nСлушай, давай погуляем вместе?"
+    src_no_nl = "Только одной бродить ужасно скучно, правда?{WAIT_KEY}Слушай, давай погуляем вместе?"
+    for src in (src_with_nl, src_no_nl):
+        for force_flag in (False, True):
+            out, warnings = wrap_text_block(
+                src,
+                widths,
+                max_width_px=238,
+                max_lines=3,
+                reflow=True,
+                force=force_flag,
+            )
+            assert warnings == []
+            assert "{WAIT_KEY}\nСлушай," in out, f"force={force_flag}: {out!r}"
+
+    # {WAIT_KEY}{GLYPH:384} must NOT insert \n between {WAIT_KEY} and {GLYPH:384}
+    src_glyph384 = "Повеселись на ярмарке!{WAIT_KEY}{GLYPH:384} Получено 200 З!"
+    out_384, warnings_384 = wrap_text_block(
+        src_glyph384,
+        widths,
+        max_width_px=238,
+        max_lines=3,
+        reflow=True,
+    )
+    assert warnings_384 == []
+    assert "{WAIT_KEY}{GLYPH:384}" in out_384
+    assert "{WAIT_KEY}\n{GLYPH:384}" not in out_384
+
+    # Trailing {WAIT_KEY} must NOT append \n
+    src_trailing = "Привет!{WAIT_KEY}"
+    out_tr, warnings_tr = wrap_text_block(
+        src_trailing,
+        widths,
+        max_width_px=238,
+        max_lines=3,
+        reflow=True,
+    )
+    assert warnings_tr == []
+    assert out_tr == "Привет!{WAIT_KEY}"
+
 
 

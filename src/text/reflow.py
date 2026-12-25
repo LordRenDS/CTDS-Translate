@@ -1024,10 +1024,11 @@ def wrap_text_block(
             delim = delimiters[i]
             result_parts.append(delim)
             if (
-                delim in ("{GLYPH:407}", "{GLYPH:408}")
+                delim in ("{WAIT_KEY}", "{GLYPH:407}", "{GLYPH:408}")
                 and i + 1 < len(formatted_subpages)
                 and formatted_subpages[i + 1]
                 and not formatted_subpages[i + 1].startswith("\n")
+                and not (delim == "{WAIT_KEY}" and formatted_subpages[i + 1].startswith("{GLYPH:384}"))
             ):
                 result_parts.append("\n")
 

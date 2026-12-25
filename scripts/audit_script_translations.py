@@ -338,6 +338,7 @@ PREC_STRIP_REGEX: re.Pattern[str] = re.compile(r"(?:\{TAG:38\}|®|[ \t])+$")
 # 3. Sub-page boundary split pattern
 SUBPAGE_SPLIT: re.Pattern[str] = re.compile(r"\{WAIT_KEY\}|\{PAGE\}|\{GLYPH:407\}|\{GLYPH:408\}")
 GLYPH_PAGE_DELIM_MISSING_NL: re.Pattern[str] = re.compile(r"(\{GLYPH:40[78]\})(?!\n|\r\n|$)")
+WAIT_KEY_MISSING_NL: re.Pattern[str] = re.compile(r"(\{WAIT_KEY\})(?!\n|\r\n|\{GLYPH:384\}|$)")
 
 # 4. Russian gender-specific verb & agreement patterns
 FEMININE_PAST_VERBS: re.Pattern[str] = re.compile(
@@ -584,6 +585,12 @@ def audit_script_entry(
     for m in GLYPH_PAGE_DELIM_MISSING_NL.finditer(text):
         violations.append(
             f"Missing newline after {m.group(1)} (must be followed by \\n before next text or engine drops the first character)"
+        )
+
+    # 2d. Page-break delimiter {WAIT_KEY} missing trailing newline (causes DS word-wrap lookahead across sub-pages)
+    for m in WAIT_KEY_MISSING_NL.finditer(text):
+        violations.append(
+            f"Missing newline after {m.group(1)} (must be followed by \\n before next text or engine merges words across sub-page boundary and wraps prematurely)"
         )
 
     max_lines = effective_preset.max_lines

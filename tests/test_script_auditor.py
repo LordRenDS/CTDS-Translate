@@ -99,7 +99,7 @@ def test_detects_subpage_line_overflow() -> None:
     # 4 lines on first subpage (> 3 lines)
     entry_overflow = {
         "id": 1,
-        "translation": "Строка 1\nСтрока 2\nСтрока 3\nСтрока 4{WAIT_KEY}Строка 5\nСтрока 6",
+        "translation": "Строка 1\nСтрока 2\nСтрока 3\nСтрока 4{WAIT_KEY}\nСтрока 5\nСтрока 6",
     }
     v_overflow = audit_script_entry(entry_overflow, preset="dialogue")
     assert any("sub-page" in v.lower() or "overflow" in v.lower() or "lines" in v.lower() for v in v_overflow), (
@@ -109,7 +109,7 @@ def test_detects_subpage_line_overflow() -> None:
     # 4 lines on second subpage (> 3 lines)
     entry_overflow_p2 = {
         "id": 2,
-        "translation": "Строка 1\nСтрока 2{WAIT_KEY}Строка 3\nСтрока 4\nСтрока 5\nСтрока 6",
+        "translation": "Строка 1\nСтрока 2{WAIT_KEY}\nСтрока 3\nСтрока 4\nСтрока 5\nСтрока 6",
     }
     v_overflow_p2 = audit_script_entry(entry_overflow_p2, preset="dialogue")
     assert any("sub-page" in v.lower() or "overflow" in v.lower() or "lines" in v.lower() for v in v_overflow_p2), (
@@ -119,7 +119,7 @@ def test_detects_subpage_line_overflow() -> None:
     # Clean dialogue subpages: exactly 3 lines or less per subpage
     entry_clean = {
         "id": 3,
-        "translation": "Строка 1\nСтрока 2\nСтрока 3{WAIT_KEY}Строка 4\nСтрока 5",
+        "translation": "Строка 1\nСтрока 2\nСтрока 3{WAIT_KEY}\nСтрока 4\nСтрока 5",
     }
     assert len(audit_script_entry(entry_clean, preset="dialogue")) == 0
 
@@ -425,8 +425,8 @@ def test_detects_choice_prompt_line_count_parity() -> None:
     # 4. Choice prompt on a second subpage after {WAIT_KEY}
     entry_subpage_choice = {
         "id": 100,
-        "original_en": "First page info.{WAIT_KEY}Will you take this quest?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
-        "translation": "Информация на первой странице.{WAIT_KEY}Возьмёте это задание?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}",
+        "original_en": "First page info.{WAIT_KEY}\nWill you take this quest?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
+        "translation": "Информация на первой странице.{WAIT_KEY}\nВозьмёте это задание?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}",
     }
     assert len(audit_script_entry(entry_subpage_choice)) == 0
 
@@ -444,7 +444,7 @@ def test_detects_choice_prompt_line_count_parity() -> None:
         "Пришёл Далтон и отдал приказ.",
         "На сцене появилась Дива Блоха!",
         "Блоха: Я самый прекрасный из всех!",
-        "Привет.{WAIT_KEY}Блоха: Не смей перечить!",
+        "Привет.{WAIT_KEY}\nБлоха: Не смей перечить!",
         "Бюстье Блохи даёт защиту от магии.",
         "В замке Гуардия начался бал.",
         "Гуардии нужны новые защитники.",
@@ -601,7 +601,7 @@ def test_detects_female_speaker_masculine_verbs_and_azala_agreement() -> None:
     v_subpage = audit_script_entry(
         {
             "id": 5,
-            "translation": "{CRONO}: Мы пришли.{WAIT_KEY}{MARLE}: Я видел всё своими глазами!",
+            "translation": "{CRONO}: Мы пришли.{WAIT_KEY}\n{MARLE}: Я видел всё своими глазами!",
         }
     )
     assert any("я видел" in v.lower() for v in v_subpage), f"Got: {v_subpage}"
@@ -619,7 +619,7 @@ def test_detects_female_speaker_masculine_verbs_and_azala_agreement() -> None:
         audit_script_entry(
             {
                 "id": 7,
-                "translation": "{CRONO}: Мы пришли.{WAIT_KEY}{MARLE}: Я видела всё своими глазами!",
+                "translation": "{CRONO}: Мы пришли.{WAIT_KEY}\n{MARLE}: Я видела всё своими глазами!",
             }
         )
         == []
@@ -1013,7 +1013,7 @@ def test_detects_single_line_width_overflow_under_max_lines() -> None:
         "id": 50,
         "translation": (
             "Ню... Что? В чём дело? Я же так крепко спал, ню!\n"
-            "Дайте поспать бедному Ню!{WAIT_KEY}"
+            "Дайте поспать бедному Ню!{WAIT_KEY}\n"
             "Я сменю имя герою по имени {GLYPH:386}, только верните меня\n"
             "в мир снов, ню."
         ),
@@ -1027,7 +1027,7 @@ def test_detects_single_line_width_overflow_under_max_lines() -> None:
         "id": 50,
         "translation": (
             "Ню... Что? В чём дело? Я же так крепко спал, ню!\n"
-            "Дайте поспать бедному Ню!{WAIT_KEY}"
+            "Дайте поспать бедному Ню!{WAIT_KEY}\n"
             "Я сменю имя герою по имени {GLYPH:386}, только\n"
             "верните меня в мир снов, ню."
         ),
@@ -1529,5 +1529,42 @@ def test_audit_script_entry_flags_missing_newline_after_glyph_407_408():
     }
     v_good = audit_script_entry(good, "mesk2.json")
     assert not any("{GLYPH:407}" in v or "{GLYPH:408}" in v for v in v_good), v_good
+
+
+def test_wait_key_missing_newline_flagged():
+    """Ensure non-final {WAIT_KEY} without following \\n (except before {GLYPH:384}) is flagged."""
+    from scripts.audit_script_translations import audit_script_entry
+
+    bad = {
+        "id": 43,
+        "original_en": "Hello.{WAIT_KEY}\nHow are you?",
+        "translation": "Привет.{WAIT_KEY}Как дела?",
+    }
+    v_bad = audit_script_entry(bad, "mesk0.json")
+    assert any("{WAIT_KEY}" in v and "newline" in v.lower() for v in v_bad), v_bad
+
+    good_cases = [
+        {
+            "id": 43,
+            "original_en": "Hello.{WAIT_KEY}\nHow are you?",
+            "translation": "Привет.{WAIT_KEY}\nКак дела?",
+        },
+        {
+            "id": 13,
+            "original_en": "Have fun!{WAIT_KEY}{GLYPH:384}\n\nObtained 200 G!",
+            "translation": "Привет!{WAIT_KEY}{GLYPH:384} Получено 200 З!",
+        },
+        {
+            "id": 99,
+            "original_en": "Hi!{WAIT_KEY}",
+            "translation": "Привет!{WAIT_KEY}",
+        },
+    ]
+    for case in good_cases:
+        v_good = audit_script_entry(case, "mesk0.json")
+        assert not any("{WAIT_KEY}" in v and "newline" in v.lower() for v in v_good), (
+            f"Unexpected violation for {case['translation']!r}: {v_good}"
+        )
+
 
 

@@ -75,13 +75,13 @@
     "id": 12,
     "original_en": "Dalton: Of course she is, you blundering idiot!\nWere she not, we'd all be in trouble.{WAIT_KEY}\nYou!\nWhat are you doing there?",
     "original_fr": "Dalton : J'espère bien ! Vous avez intérêt {TAG:3C} le\nbichonner !{WAIT_KEY}\nQui sont ces gens ?",
-    "translation": "Дальтон: Само собой, безмозглый ты болван! А не\nто нам всем не поздоровилось бы.{WAIT_KEY}Эй, ты! Что ты там вынюхиваешь?"
+    "translation": "Дальтон: Само собой, безмозглый ты болван! А не\nто нам всем не поздоровилось бы.{WAIT_KEY}\nЭй, ты! Что ты там вынюхиваешь?"
   },
   {
     "id": 13,
     "original_en": "Dalton: Hm? Those clothes...{WAIT_KEY}\nYou must be the ones the prophet said would come to\ninterfere!",
     "original_fr": "Dalton : Hum ? Ces tenues...{WAIT_KEY}\nJe vois, vous êtes donc ceux qui veulent contrecarrer\nnos plans, comme l'a prédit le prophète...",
-    "translation": "Дальтон: Хм? Эти лохмотья...{WAIT_KEY}Вы, должно быть, те самые наглецы, о чьём\nвмешательстве предупреждал Пророк!"
+    "translation": "Дальтон: Хм? Эти лохмотья...{WAIT_KEY}\nВы, должно быть, те самые наглецы, о чьём\nвмешательстве предупреждал Пророк!"
   },
   {
     "id": 14,
@@ -453,7 +453,7 @@
     "id": 75,
     "original_en": "{AYLA}: {AYLA} healthy!{WAIT_KEY}\nBut {GLYPH:386} want sick, then sick.",
     "original_fr": "{AYLA} : {AYLA} pas être malade !{WAIT_KEY}\nMais si {GLYPH:386} vouloir que {AYLA} faire\nsemblant, d'accord.",
-    "translation": "{AYLA}: {AYLA} здоровая!{WAIT_KEY}Но раз {GLYPH:386} хотеть больной — будет больной."
+    "translation": "{AYLA}: {AYLA} здоровая!{WAIT_KEY}\nНо раз {GLYPH:386} хотеть больной — будет больной."
   },
   {
     "id": 76,
@@ -507,7 +507,7 @@
     "id": 84,
     "original_en": "{AYLA}: ...{WAIT_KEY}\n{AYLA} no like lie.",
     "original_fr": "{AYLA} : ...{WAIT_KEY}\n{AYLA} pas aimer mentir...",
-    "translation": "{AYLA}: ...{WAIT_KEY}{AYLA} не любить врать."
+    "translation": "{AYLA}: ...{WAIT_KEY}\n{AYLA} не любить врать."
   },
   {
     "id": 85,
@@ -657,7 +657,7 @@
     "id": 109,
     "original_en": "Mwa ha ha...{WAIT_KEY}\nAt last!\nIt is ready!",
     "original_fr": "Ha, ha, ha...{WAIT_KEY}\nC'est enfin terminé !",
-    "translation": "Ха-ха-ха...{WAIT_KEY}Наконец-то! Всё готово!"
+    "translation": "Ха-ха-ха...{WAIT_KEY}\nНаконец-то! Всё готово!"
   },
   {
     "id": 110,
@@ -669,7 +669,7 @@
     "id": 111,
     "original_en": "Dalton: The Aero-Dalton Imperial!{WAIT_KEY}\nAnd those meddlesome interlopers shall be her\nfirst victims!",
     "original_fr": "Dalton : Le Trône Céleste de Dalton !{WAIT_KEY}\nBien ! Voil{TAG:3C} mes premiers sacrifices !",
-    "translation": "Дальтон: «Аэро-Дальтон Империал»!{WAIT_KEY}И эти назойливые букашки станут его первыми\nжертвами!"
+    "translation": "Дальтон: «Аэро-Дальтон Империал»!{WAIT_KEY}\nИ эти назойливые букашки станут его первыми\nжертвами!"
   },
   {
     "id": 112,
@@ -705,7 +705,7 @@
     "id": 117,
     "original_en": "Dalton: Aero-Dalton Imperial!{WAIT_KEY}\nAway!",
     "original_fr": "Dalton : En avant, Trône Céleste !",
-    "translation": "Дальтон: «Аэро-Дальтон Империал»!{WAIT_KEY}На взлёт!"
+    "translation": "Дальтон: «Аэро-Дальтон Империал»!{WAIT_KEY}\nНа взлёт!"
   },
   {
     "id": 118,
@@ -819,7 +819,7 @@
     "id": 136,
     "original_en": "{MARLE}: It's all your fault!{WAIT_KEY}\n{CRONO}...{WAIT_KEY}\nGive back {CRONO}!",
     "original_fr": "{MARLE} : Tout est de votre faute...!{WAIT_KEY}\n{CRONO}...{WAIT_KEY}\nRendez-moi {CRONO} !!",
-    "translation": "{MARLE}: Это всё из-за тебя!{WAIT_KEY}{CRONO}...{WAIT_KEY}Верни {CRONO}!"
+    "translation": "{MARLE}: Это всё из-за тебя!{WAIT_KEY}\n{CRONO}...{WAIT_KEY}\nВерни {CRONO}!"
   },
   {
     "id": 137,
@@ -1017,19 +1017,19 @@
     "id": 169,
     "original_en": "{LUCCA}: !{WAIT_KEY}\nOur things!",
     "original_fr": "{LUCCA} : !!{WAIT_KEY}\nVoil{TAG:3C} nos objets !",
-    "translation": "{LUCCA}: !{WAIT_KEY}Наши вещи!"
+    "translation": "{LUCCA}: !{WAIT_KEY}\nНаши вещи!"
   },
   {
     "id": 170,
     "original_en": "{ROBO}: !{WAIT_KEY}\nOur possessions!",
     "original_fr": "{ROBO} : !!{WAIT_KEY}\nCe sont nos objets !",
-    "translation": "{ROBO}: !{WAIT_KEY}Наше имущество!"
+    "translation": "{ROBO}: !{WAIT_KEY}\nНаше имущество!"
   },
   {
     "id": 171,
     "original_en": "{AYLA}: !{WAIT_KEY}\nFind {AYLA} stuff!",
     "original_fr": "{AYLA} : !!{WAIT_KEY}\n{AYLA} trouver objets !",
-    "translation": "{AYLA}: !{WAIT_KEY}{AYLA} найти свои вещи!"
+    "translation": "{AYLA}: !{WAIT_KEY}\n{AYLA} найти свои вещи!"
   },
   {
     "id": 172,

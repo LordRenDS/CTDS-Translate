@@ -81,7 +81,7 @@
     "id": 13,
     "original_en": "What's this?{WAIT_KEY}\nA plant, you say?\nWhat's a plant?",
     "original_fr": "Qu'est-ce que c'est ?{WAIT_KEY}\nUne plante ? C'est quoi une plante ?",
-    "translation": "Что это?{WAIT_KEY}Растение, говорите? А что такое «растение»?"
+    "translation": "Что это?{WAIT_KEY}\nРастение, говорите? А что такое «растение»?"
   },
   {
     "id": 14,
@@ -99,7 +99,7 @@
     "id": 16,
     "original_en": "There should still be some food at Arris Dome to\nthe northeast, if you can get through Site 16 alive.{WAIT_KEY}\nThe specters that haunt the place can't be harmed\nby weapons, like guns or blades.",
     "original_fr": "Il para¡t qu'on pourrait obtenir de la nourriture en\nallant au dôme d'Arris, au nord-est d'ici. Cependant,\nil faudrait d'abord traverser les ruines nÎ 16...{WAIT_KEY}\nCertaines des créatures qui y vivent ne peuvent pas\nêtre éliminées avec des attaques physiques...",
-    "translation": "К северо-востоку отсюда, в куполе Аррис, ещё\nдолжны оставаться припасы — если вы, конечно,\nсумеете пройти через Зону 16 живыми.{WAIT_KEY}Обитающие там призраки неуязвимы для обычного\nоружия вроде мечей или пуль."
+    "translation": "К северо-востоку отсюда, в куполе Аррис, ещё\nдолжны оставаться припасы — если вы, конечно,\nсумеете пройти через Зону 16 живыми.{WAIT_KEY}\nОбитающие там призраки неуязвимы для обычного\nоружия вроде мечей или пуль."
   },
   {
     "id": 17,
@@ -123,7 +123,7 @@
     "id": 20,
     "original_en": "*wheeze*... *pant*...{WAIT_KEY}\nI made it through the ruins with a cutting from\nthe sapling that grew from that seed.{WAIT_KEY}\nAmazing what you can do when you think you're\ndead anyway.",
     "original_fr": "Ouf, ouf...{WAIT_KEY}\nJe suis parvenu {TAG:3C} traverser les ruines en transportant\nle jeune arbre qui a poussé des graines. C'est fou ce\nqu'on peut accomplir quand on est prêt {TAG:3C} mourir...",
-    "translation": "*хрип*... *фух*...{WAIT_KEY}Я сумел прорваться через руины с черенком ростка,\nпробившегося из того самого семени.{WAIT_KEY}Поразительно, на что способен человек, когда\nтерять ему уже абсолютно нечего."
+    "translation": "*хрип*... *фух*...{WAIT_KEY}\nЯ сумел прорваться через руины с черенком ростка,\nпробившегося из того самого семени.{WAIT_KEY}\nПоразительно, на что способен человек, когда\nтерять ему уже абсолютно нечего."
   },
   {
     "id": 21,
@@ -189,7 +189,7 @@
     "id": 31,
     "original_en": "Old Man: Pardon me, I didn't even tell you my name.\nI'm Doan, a descendant of the former director of this\ninformation center—in the days when it still was one.{WAIT_KEY}\nThis dome's substructure holds a supercomputer and\na food storage facility. But the robot guards are still\nactive and will not let us through.{WAIT_KEY}\nIronic, is it not?\nWe starve right atop our own stores of food.",
     "original_fr": "Vieil homme : Je m'appelle Don. Désolé de ne pas m'être\nprésenté plus tôt. Je suis un descendant du directeur\nde cet ancien centre d'information.{WAIT_KEY}\nDans le sous-sol de ce dôme, vous trouverez entre\nautres un ordinateur {TAG:3C} grande capacité et un entrepôt\nde provisions.{WAIT_KEY}\nMalheureusement, le robot gardien est toujours actif et\nnous ne pouvons pas nous en approcher. Quelle ironie...",
-    "translation": "Старик: Прошу прощения, я не представился. Я —\nДоан, потомок директора этого инфоцентра... в те\nвремена, когда он ещё работал.{WAIT_KEY}В нижних ярусах купола расположены склады еды и\nсуперкомпьютер. Но охранные роботы активны и\nникого туда не пускают.{WAIT_KEY}Ирония судьбы, не правда ли? Мы медленно\nумираем от голода прямо над собственными\nхранилищами с едой."
+    "translation": "Старик: Прошу прощения, я не представился. Я —\nДоан, потомок директора этого инфоцентра... в те\nвремена, когда он ещё работал.{WAIT_KEY}\nВ нижних ярусах купола расположены склады еды и\nсуперкомпьютер. Но охранные роботы активны и\nникого туда не пускают.{WAIT_KEY}\nИрония судьбы, не правда ли? Мы медленно\nумираем от голода прямо над собственными\nхранилищами с едой."
   },
   {
     "id": 32,
@@ -219,7 +219,7 @@
     "id": 36,
     "original_en": "Doan: Hmm.{WAIT_KEY}\nIt's nice to see such spirited young people for a\nchange.",
     "original_fr": "Don : ...{WAIT_KEY}\nIl y a longtemps que je n'ai pas vu de jeunes gens si\npleins de vie.",
-    "translation": "Доан: Хм...{WAIT_KEY}Отрадно хоть разок увидеть столь решительных\nмолодых людей."
+    "translation": "Доан: Хм...{WAIT_KEY}\nОтрадно хоть разок увидеть столь решительных\nмолодых людей."
   },
   {
     "id": 37,
@@ -255,7 +255,7 @@
     "id": 42,
     "original_en": "You can reach the continent to the south through\nthe sewers, but I wouldn't advise it. That's where\nDeath Peak sits—the source of all this devastation.{WAIT_KEY}\nAnd besides, even someone as strong as you would\nnever stand a chance against the mutants that live\ndown in those sewers.",
     "original_fr": "Je vous déconseille d'aller sur l'autre continent : c'est\nl{TAG:3C} que se trouve le mont des défunts, la source du\ncataclysme...{WAIT_KEY}\nDe toute façon, il faudrait pour ça que vous traversiez\nl'égout, et vous n'êtes probablement pas de taille\ncontre les puissants mutants qui y vivent...",
-    "translation": "На южный континент можно попасть через\nколлекторы, но я бы не советовал. Там высится Пик\nСмерти — самый корень всей этой разрухи.{WAIT_KEY}Да и к тому же даже таким умелым бойцам, как\nвы, не выстоять против мутантов, заполонивших\nподземные трубы."
+    "translation": "На южный континент можно попасть через\nколлекторы, но я бы не советовал. Там высится Пик\nСмерти — самый корень всей этой разрухи.{WAIT_KEY}\nДа и к тому же даже таким умелым бойцам, как\nвы, не выстоять против мутантов, заполонивших\nподземные трубы."
   },
   {
     "id": 43,
@@ -309,7 +309,7 @@
     "id": 51,
     "original_en": "My husband left for the food storage facility down\nbelow.{WAIT_KEY}\nWe haven't seen him since.",
     "original_fr": "Mon mari est descendu au sous-sol pour essayer de\ntrouver l'entrepôt de provisions...{WAIT_KEY}\nOn ne l'a pas revu depuis...",
-    "translation": "Мой муж отправился вниз, к хранилищам с едой...{WAIT_KEY}С тех пор мы его не видели."
+    "translation": "Мой муж отправился вниз, к хранилищам с едой...{WAIT_KEY}\nС тех пор мы его не видели."
   },
   {
     "id": 52,
@@ -555,7 +555,7 @@
     "id": 92,
     "original_en": "Doan: Hmm...{WAIT_KEY}\nYou're a strange bunch.\nYou're...different from us, somehow.",
     "original_fr": "Don : Hum...{WAIT_KEY}\nVous êtes bien étranges. Différents de nous, pour une\nraison ou une autre...",
-    "translation": "Доан: Хм...{WAIT_KEY}Странные вы ребята. Вы... совсем не такие, как мы."
+    "translation": "Доан: Хм...{WAIT_KEY}\nСтранные вы ребята. Вы... совсем не такие, как мы."
   },
   {
     "id": 93,
@@ -567,7 +567,7 @@
     "id": 94,
     "original_en": "Doan: Hope...\nThere's a word I haven't heard in some time.\nIt does have a comforting ring to it, though.{WAIT_KEY}\nI don't know what kind of seed this is,\nbut I'll do my best to grow it.",
     "original_fr": "Don : Joyeux ? Je n'ai jamais entendu ce mot, mais il est\nagréable {TAG:3C} l'oreille...{WAIT_KEY}\nJe ne sais pas quelle sorte de graines elles sont, mais\nnous les planterons pour voir.",
-    "translation": "Доан: Надежда... Давно я не слышал этого слова. Но\nзвучит оно тепло и ободряюще.{WAIT_KEY}Не знаю, что это за семя, но я приложу все силы,\nчтобы взрастить его."
+    "translation": "Доан: Надежда... Давно я не слышал этого слова. Но\nзвучит оно тепло и ободряюще.{WAIT_KEY}\nНе знаю, что это за семя, но я приложу все силы,\nчтобы взрастить его."
   },
   {
     "id": 95,
@@ -591,7 +591,7 @@
     "id": 98,
     "original_en": "Doan: It's the key to a jetbike parked at the Site 32\nruins.{WAIT_KEY}\nI used to ride it when I was young.\nHopefully it still works.",
     "original_fr": "Don : C'est la clef de la moto que j'utilisais quand j'étais\njeune. Je l'ai laissée {TAG:3C} l'entrée des ruines. J'espère\nqu'elle fonctionne toujours...",
-    "translation": "Доан: Это ключ от реактивного байка, стоящего в\nразвалинах Зоны 32.{WAIT_KEY}Я гонял на нём в молодости. Надеюсь, он всё ещё на\nходу."
+    "translation": "Доан: Это ключ от реактивного байка, стоящего в\nразвалинах Зоны 32.{WAIT_KEY}\nЯ гонял на нём в молодости. Надеюсь, он всё ещё на\nходу."
   },
   {
     "id": 99,
@@ -603,7 +603,7 @@
     "id": 100,
     "original_en": "So my husband, he's...gone.{WAIT_KEY}\nBut he left me precious gifts.\nThat seed...and our child.",
     "original_fr": "Alors mon mari est...{WAIT_KEY}\nIl m'a laissé quelque chose de précieux : ces graines\net... cet enfant.",
-    "translation": "Значит, моего мужа больше... нет.{WAIT_KEY}Но он оставил мне бесценные дары. Это семя... и\nнаше дитя."
+    "translation": "Значит, моего мужа больше... нет.{WAIT_KEY}\nНо он оставил мне бесценные дары. Это семя... и\nнаше дитя."
   },
   {
     "id": 101,
@@ -639,7 +639,7 @@
     "id": 106,
     "original_en": "Old Man: It is not a question of where, my friends,\nso much as when. This is the End of Time.{WAIT_KEY}\nTravelers lost in time's flow turn up\nhere, much like driftwood on a beach.\nMight I ask when you are from?",
     "original_fr": "Vieil homme : Cet endroit est la Fin des temps...{WAIT_KEY}\nC'est ici qu'aboutissent ceux qui se perdent dans la\nrivière du temps. D'où venez-vous ?",
-    "translation": "Старик: Вопрос не в том, «где» вы, друзья мои, а\nв том, «когда». Это Конец Времён.{WAIT_KEY}Скитальцы во времени оказываются здесь, точно\nобломки кораблекрушения на отмели. Позвольте\nузнать, из какой вы эпохи?"
+    "translation": "Старик: Вопрос не в том, «где» вы, друзья мои, а\nв том, «когда». Это Конец Времён.{WAIT_KEY}\nСкитальцы во времени оказываются здесь, точно\nобломки кораблекрушения на отмели. Позвольте\nузнать, из какой вы эпохи?"
   },
   {
     "id": 107,
@@ -657,7 +657,7 @@
     "id": 109,
     "original_en": "Old Man: When four or more entities of varying\norigins enter a temporal rift together, the\ntorsion exerted on time's flow pushes them to\nthe point of least resistance: here.{WAIT_KEY}\nThere have been a number of folks turning up\nhere unintended recently like yourselves. I fear\nsomething is having a powerful effect on the\nvery fabric of time.",
     "original_fr": "Vieil homme : Quand plus de trois personnes provenant\nd'époques différentes pénètrent dans une distorsion\nspatio-temporelle, le continuum espace-temps se tord...{WAIT_KEY}\nToutefois, il y a beaucoup de ces distorsions depuis\nquelque temps. Des gens apparaissent ici {TAG:3C} l'improviste,\ncomme vous...{WAIT_KEY}\nIl y a peut-être quelque chose qui influe sur la trame\ntout entière du temps...",
-    "translation": "Старик: Когда четверо или более существ разного\nпроисхождения одновременно входят во временной\nразлом, напряжение хронопотока выталкивает их в\nточку наименьшего сопротивления — сюда.{WAIT_KEY}В последнее время здесь не по своей воле\nпоявилось немало таких же скитальцев. Боюсь,\nнечто оказывает сокрушительное воздействие на\nсаму ткань времени."
+    "translation": "Старик: Когда четверо или более существ разного\nпроисхождения одновременно входят во временной\nразлом, напряжение хронопотока выталкивает их в\nточку наименьшего сопротивления — сюда.{WAIT_KEY}\nВ последнее время здесь не по своей воле\nпоявилось немало таких же скитальцев. Боюсь,\nнечто оказывает сокрушительное воздействие на\nсаму ткань времени."
   },
   {
     "id": 110,
@@ -675,7 +675,7 @@
     "id": 112,
     "original_en": "Old Man: It is a bleak place, isn't it?{WAIT_KEY}\nBut not to worry. For all its desolation,\nit is well connected. There are roads here\nto any time you could ever wish to visit.{WAIT_KEY}\nShould you so desire, you can call upon your\nfriends at any time. But you can never travel\nin groups of more than three.",
     "original_fr": "Vieil homme : Hum, je dois admettre que cet endroit n'est\nen effet pas très accueillant...{WAIT_KEY}\nVous n'avez pas {TAG:3C} vous inquiéter. D'ici, vous pouvez\naccéder {TAG:3C} toutes les époques...{WAIT_KEY}\nEn cas de besoin, faites appel {TAG:3C} vos compagnons.\nCependant, les voyages temporels sont très instables.{WAIT_KEY}\nVous devriez toujours agir en groupe de trois\npersonnes au plus.",
-    "translation": "Старик: Унылое местечко, не правда ли?{WAIT_KEY}Но не тревожьтесь. При всей своей пустоте оно\nсвязано со всем сущим. Отсюда ведут тропы в\nлюбую эпоху, какую вы только пожелаете посетить.{WAIT_KEY}Если захотите, вы сможете позвать своих друзей в\nлюбой момент. Но путешествовать сквозь время\nможно лишь отрядом не более трёх человек."
+    "translation": "Старик: Унылое местечко, не правда ли?{WAIT_KEY}\nНо не тревожьтесь. При всей своей пустоте оно\nсвязано со всем сущим. Отсюда ведут тропы в\nлюбую эпоху, какую вы только пожелаете посетить.{WAIT_KEY}\nЕсли захотите, вы сможете позвать своих друзей в\nлюбой момент. Но путешествовать сквозь время\nможно лишь отрядом не более трёх человек."
   },
   {
     "id": 113,
@@ -717,7 +717,7 @@
     "id": 119,
     "original_en": "Old Man: Well, that is the way of things.{WAIT_KEY}\nShould you desire to switch party members, you\ncan do so via the main menu whenever you wish.",
     "original_fr": "Vieil homme : C'est {TAG:3C} peu près tout. En passant par\nl'option {TAG:64} Formation {TAG:65} du menu, vous pouvez changer\nles membres de votre équipe quand vous le voulez.\nNe l'oubliez surtout pas !",
-    "translation": "Старик: Ну вот, таков уж порядок вещей.{WAIT_KEY}Если пожелаете сменить состав отряда, вы можете\nсделать это через главное меню в любое время."
+    "translation": "Старик: Ну вот, таков уж порядок вещей.{WAIT_KEY}\nЕсли пожелаете сменить состав отряда, вы можете\nсделать это через главное меню в любое время."
   },
   {
     "id": 120,
@@ -729,13 +729,13 @@
     "id": 121,
     "original_en": "Old Man: You saw the pillars of light when you\narrived, yes? Each connects this place to a\ndifferent era.{WAIT_KEY}\nOnce you've been through a Gate, you can\nuse it to return here whenever you wish.\nStep back into the light and press the\n{GLYPH:409} Button, and you will return to the Gate.{WAIT_KEY}\nBut beware the Gate connected to that bucket.",
     "original_fr": "Vieil homme : Il y a des colonnes de lumière l{TAG:3C} où vous\nêtes arrivés, n'est-ce pas ? Elles relient les distorsions\ndimensionnelles {TAG:3C} la Fin des temps.{WAIT_KEY}\nVous devriez pouvoir venir ici {TAG:3C} partir de n'importe quel\nportail que vous avez déj{TAG:3C} utilisé. Pour retraverser le\nportail, placez-vous dans la colonne de lumière et\nappuyez sur le bouton {GLYPH:409}.{WAIT_KEY}\nCependant, gare au portail auquel vous pouvez accéder\npar ce seau, l{TAG:3C}-bas...",
-    "translation": "Старик: Вы ведь заметили столбы света, когда\nприбыли? Каждый из них ведёт в отдельную эпоху.{WAIT_KEY}Побывав во Вратах хоть раз, вы сможете\nвозвращаться сюда, когда заблагорассудится.\nШагните в луч и нажмите кнопку {GLYPH:409}, чтобы\nперенестись во Врата.{WAIT_KEY}Но остерегайтесь Врат, ведущих в то ведро."
+    "translation": "Старик: Вы ведь заметили столбы света, когда\nприбыли? Каждый из них ведёт в отдельную эпоху.{WAIT_KEY}\nПобывав во Вратах хоть раз, вы сможете\nвозвращаться сюда, когда заблагорассудится.\nШагните в луч и нажмите кнопку {GLYPH:409}, чтобы\nперенестись во Врата.{WAIT_KEY}\nНо остерегайтесь Врат, ведущих в то ведро."
   },
   {
     "id": 122,
     "original_en": "Old Man: That Gate leads to 1999 A.D.,\nthe Day of Lavos...{WAIT_KEY}\nIf you wish to see the world destroyed before\nyour very eyes, then by all means, go.\nBut know that you yourselves may share the\nsame fate.",
     "original_fr": "Vieil homme : Ce portail mène {TAG:3C} l'an 1999, au\n{TAG:64} Jour de Lavos {TAG:65}...{WAIT_KEY}\nSi vous voulez voir la destruction du monde, allez-y,\nmais...{WAIT_KEY}\nVous pourriez facilement y laisser la vie.",
-    "translation": "Старик: Те Врата ведут прямиком в 1999 год, в\nДень Лавоса...{WAIT_KEY}Если вам так не терпится увидеть гибель мира\nсобственными глазами — что ж, ступайте. Но\nпомните: вы рискуете разделить его участь."
+    "translation": "Старик: Те Врата ведут прямиком в 1999 год, в\nДень Лавоса...{WAIT_KEY}\nЕсли вам так не терпится увидеть гибель мира\nсобственными глазами — что ж, ступайте. Но\nпомните: вы рискуете разделить его участь."
   },
   {
     "id": 123,
@@ -759,7 +759,7 @@
     "id": 126,
     "original_en": "Old Man: Well, well... It seems I was right.\nPeople who lived long ago all enjoyed such\npowers, you know.{WAIT_KEY}\nYes, long, long ago...{WAIT_KEY}\nWell, I know you must be eager to finish this\nthing you seem so intent on doing, but why not\nfirst pay a visit back to your own era?{WAIT_KEY}\nHaste makes waste, as they say.\nAnd you'll find that even truer here.{WAIT_KEY}\nCome and see me whenever you have the need.\nThink of me as your guide on time's road.",
     "original_fr": "Vieil homme : Oh, je m'en doutais bien. Il y a de cela\ntrès longtemps, tout le monde avait de tels pouvoirs.\nOui, très, très longtemps...{WAIT_KEY}\nOn dirait que vous allez essayer d'accomplir quelque\nchose d'extraordinaire, mais vous devriez peut-être\nretourner d'abord {TAG:3C} votre époque.{WAIT_KEY}\nH{TAG:4A}tez-vous lentement. En vivant ici, on vient {TAG:3C} mieux\ncomprendre la signification d'une telle expression...{WAIT_KEY}\nSi vous avez besoin de mon aide, venez me voir.\nJe vous guiderai {TAG:3C} travers le temps.",
-    "translation": "Старик: Вот как... Похоже, я не ошибся. В далёком\nпрошлом люди владели столь великой силой, знаете\nли.{WAIT_KEY}Да, в очень далёком прошлом...{WAIT_KEY}Понимаю, вам не терпится завершить задуманное,\nно почему бы сначала не наведаться в родную\nэпоху?{WAIT_KEY}Поспешишь — людей насмешишь, как говорится. А во\nвремени эта истина куда суровее.{WAIT_KEY}Заглядывайте ко мне при любой нужде. Считайте\nменя своим проводником на дорогах вечности."
+    "translation": "Старик: Вот как... Похоже, я не ошибся. В далёком\nпрошлом люди владели столь великой силой, знаете\nли.{WAIT_KEY}\nДа, в очень далёком прошлом...{WAIT_KEY}\nПонимаю, вам не терпится завершить задуманное,\nно почему бы сначала не наведаться в родную\nэпоху?{WAIT_KEY}\nПоспешишь — людей насмешишь, как говорится. А во\nвремени эта истина куда суровее.{WAIT_KEY}\nЗаглядывайте ко мне при любой нужде. Считайте\nменя своим проводником на дорогах вечности."
   },
   {
     "id": 127,
@@ -1041,7 +1041,7 @@
     "id": 173,
     "original_en": "If I just keep saving up money, someday it'll come in\nhandy.{WAIT_KEY}\nThat's what that guy who left to cross the ruins used\nto say.",
     "original_fr": "îpargnez votre argent, un jour, il vous sera utile.{WAIT_KEY}\nC'était ce que disait le monsieur qui est allé dans l'autre\ndôme.",
-    "translation": "Если продолжать копить деньги, когда-нибудь они\nточно пригодятся.{WAIT_KEY}Так всегда говорил тот парень, что ушёл через\nруины."
+    "translation": "Если продолжать копить деньги, когда-нибудь они\nточно пригодятся.{WAIT_KEY}\nТак всегда говорил тот парень, что ушёл через\nруины."
   },
   {
     "id": 174,
@@ -1053,7 +1053,7 @@
     "id": 175,
     "original_en": "Old Man: ...{WAIT_KEY}\nI see. How terrible...{WAIT_KEY}\nThere's little I can do for you, but let me honor him\nwith a song.{WAIT_KEY}\nI'll call it...\"Memories of {CRONO}.\"",
     "original_fr": "Vieil homme : ...{WAIT_KEY}\nJe vois...{WAIT_KEY}\nJe ne peux pas faire grand-chose, mais je vais vous\noffrir cette mélodie. Je l'appelle...{WAIT_KEY}\n{TAG:64} En mémoire de {CRONO} {TAG:65}...",
-    "translation": "Старик: ...{WAIT_KEY}Понимаю. Какая трагедия...{WAIT_KEY}Мало чем я могу вам помочь, но позвольте почтить\nего память песней.{WAIT_KEY}Я назову её... «Воспоминания о {CRONO}»."
+    "translation": "Старик: ...{WAIT_KEY}\nПонимаю. Какая трагедия...{WAIT_KEY}\nМало чем я могу вам помочь, но позвольте почтить\nего память песней.{WAIT_KEY}\nЯ назову её... «Воспоминания о {CRONO}»."
   },
   {
     "id": 176,
@@ -1107,7 +1107,7 @@
     "id": 184,
     "original_en": "Old Man: The Guru of Time, you say?{WAIT_KEY}\nI know of him.\nBut what business have you with the Guru of Time?",
     "original_fr": "Vieil homme : Le sage du temps...?{WAIT_KEY}\nOui, j'ai déj{TAG:3C} entendu parler de lui, mais que lui\nvoulez-vous donc ?",
-    "translation": "Старик: Мудрец Времени, говорите?{WAIT_KEY}Я слыхал о нём. Но какое дело у вас к Мудрецу\nВремени?"
+    "translation": "Старик: Мудрец Времени, говорите?{WAIT_KEY}\nЯ слыхал о нём. Но какое дело у вас к Мудрецу\nВремени?"
   },
   {
     "id": 185,
@@ -1137,7 +1137,7 @@
     "id": 189,
     "original_en": "Old Man: Ah, yes...to break death's hold over one you\nhold dearer still. You are not the first to wish such\na thing, nor will you be the last.{WAIT_KEY}\n{CRONO} must be happy indeed, knowing such dear\nfriends as you.",
     "original_fr": "Vieil homme : Rendre la vie {TAG:3C} ceux qui ont péri...\nCombien de gens ont voulu y arriver jusqu'{TAG:3C}\nmaintenant ?{WAIT_KEY}\n{CRONO} a de la chance...{WAIT_KEY}\nIl a des amis qui tiennent {TAG:3C} lui...",
-    "translation": "Старик: Ах, да... вырвать из цепких лап смерти\nтого, кто дороже самой жизни. Вы не первые, кто\nжаждет подобного, и уж точно не последние.{WAIT_KEY}{CRONO} поистине счастлив, раз обрёл столь\nпреданных и любящих друзей."
+    "translation": "Старик: Ах, да... вырвать из цепких лап смерти\nтого, кто дороже самой жизни. Вы не первые, кто\nжаждет подобного, и уж точно не последние.{WAIT_KEY}\n{CRONO} поистине счастлив, раз обрёл столь\nпреданных и любящих друзей."
   },
   {
     "id": 190,
@@ -1173,7 +1173,7 @@
     "id": 195,
     "original_en": "Old Man: That is the Chrono Trigger—a Time Egg.\nShould you wish to try and hatch it, the one who\ncrafted your Wings of Time can tell you the way.{WAIT_KEY}\nBut know that it may not necessarily hatch the\nresults which you desire.{WAIT_KEY}\nThe Chrono Trigger represents potential.\nResults require action.{WAIT_KEY}\nAs long as you keep {CRONO} in your heart and\npursue what you seek, the results should follow.\nBut I can make no guarantees.",
     "original_fr": "Vieil homme : C'est le Chrono Trigger... Un {TAG:61}uf de temps.\nDemandez {TAG:3C} celui qui a construit les ailes qui vous\npermettent de parcourir le temps comment le faire\néclore...{WAIT_KEY}\nCependant, il est possible que tout ne se passe pas\ncomme vous le voulez. Cet {TAG:61}uf a le potentiel de changer\nles choses, mais sans vous, il n'est qu'une coquille vide :\nseules vos actions détermineront son vrai pouvoir.{WAIT_KEY}\nNe l'oubliez pas. Si vous tenez {TAG:3C} {CRONO}, alors\npeut-être...",
-    "translation": "Старик: Это Хроно Триггер — Яйцо Времени. Если\nзахотите пробудить его ото сна, создатель ваших\nКрыльев Времени подскажет верный путь.{WAIT_KEY}Но помните: пробуждение вовсе не гарантирует\nжелаемого исхода.{WAIT_KEY}Хроно Триггер дарует лишь возможность. Результат\nтребует решительных действий.{WAIT_KEY}Пока вы храните память о {CRONO} в сердцах и\nнеустанно идёте к цели, успех возможен. Но\nручаться за исход я не могу."
+    "translation": "Старик: Это Хроно Триггер — Яйцо Времени. Если\nзахотите пробудить его ото сна, создатель ваших\nКрыльев Времени подскажет верный путь.{WAIT_KEY}\nНо помните: пробуждение вовсе не гарантирует\nжелаемого исхода.{WAIT_KEY}\nХроно Триггер дарует лишь возможность. Результат\nтребует решительных действий.{WAIT_KEY}\nПока вы храните память о {CRONO} в сердцах и\nнеустанно идёте к цели, успех возможен. Но\nручаться за исход я не могу."
   },
   {
     "id": 196,
@@ -1185,31 +1185,31 @@
     "id": 197,
     "original_en": "{MARLE}: Wait, then...{WAIT_KEY}\nDoes that mean you're Gaspar?\nThe Guru of Time?",
     "original_fr": "{MARLE} : Alors...{WAIT_KEY}\nC'est vous, Hasch, le sage du temps ?",
-    "translation": "{MARLE}: Погодите, значит...{WAIT_KEY}Вы и есть Гаспар? Мудрец Времени?!"
+    "translation": "{MARLE}: Погодите, значит...{WAIT_KEY}\nВы и есть Гаспар? Мудрец Времени?!"
   },
   {
     "id": 198,
     "original_en": "{LUCCA}: It's you, isn't it?{WAIT_KEY}\nYou're Gaspar, the Guru of Time!",
     "original_fr": "{LUCCA} : Alors...!{WAIT_KEY}\nVous êtes le sage du temps... Hasch ?!",
-    "translation": "{LUCCA}: Это же вы, верно?!{WAIT_KEY}Вы — Гаспар, Мудрец Времени!"
+    "translation": "{LUCCA}: Это же вы, верно?!{WAIT_KEY}\nВы — Гаспар, Мудрец Времени!"
   },
   {
     "id": 199,
     "original_en": "{ROBO}: I have arrived at a hypothesis.{WAIT_KEY}\nSir, are you Gaspar, the Guru of Time?",
     "original_fr": "{ROBO} : Ce qui veut dire que...{WAIT_KEY}\nVous êtes Hasch, le sage du temps ?!",
-    "translation": "{ROBO}: Я пришёл к логическому заключению.{WAIT_KEY}Сударь, вы и есть Гаспар, Мудрец Времени?"
+    "translation": "{ROBO}: Я пришёл к логическому заключению.{WAIT_KEY}\nСударь, вы и есть Гаспар, Мудрец Времени?"
   },
   {
     "id": 200,
     "original_en": "{FROG}: Then...{WAIT_KEY}\nThen, you are Gaspar, the Guru of Time!",
     "original_fr": "{FROG} : Hein ?!{WAIT_KEY}\nCe qui veut dire que...{WAIT_KEY}\nVous êtes Hasch, le sage du temps ?!",
-    "translation": "{FROG}: Значит...{WAIT_KEY}Значит, вы и есть Гаспар, Мудрец Времени!"
+    "translation": "{FROG}: Значит...{WAIT_KEY}\nЗначит, вы и есть Гаспар, Мудрец Времени!"
   },
   {
     "id": 201,
     "original_en": "Old Man: Ah ha ha...{WAIT_KEY}\nYes, I believe that is what they used to call me.{WAIT_KEY}\nBut that was long, long ago.",
     "original_fr": "Vieil homme : Hum...{WAIT_KEY}\nJ'ai aussi l'impression que j'ai porté ce nom...\nOui, il y a de cela très longtemps...",
-    "translation": "Старик: Ха-ха-ха...{WAIT_KEY}Да, кажется, когда-то меня так и величали.{WAIT_KEY}Но было это давным-давно."
+    "translation": "Старик: Ха-ха-ха...{WAIT_KEY}\nДа, кажется, когда-то меня так и величали.{WAIT_KEY}\nНо было это давным-давно."
   },
   {
     "id": 202,
@@ -1227,7 +1227,7 @@
     "id": 204,
     "original_en": "{LUCCA}: ...{WAIT_KEY}\nI mean, he was always a pain, but now that he's gone...{WAIT_KEY}\nDon't...don't go getting any crazy ideas, now!\nI just thought of him like...like a brother!{WAIT_KEY}\n...",
     "original_fr": "{LUCCA} : ...{WAIT_KEY}\nIl nous a causé bien du souci, mais maintenant qu'il\nn'est plus l{TAG:3C}...{WAIT_KEY}\nNe... Ne vous méprenez pas ! Je l'ai toujours considéré\ncomme mon petit frère !{WAIT_KEY}\n...",
-    "translation": "{LUCCA}: ...{WAIT_KEY}То есть с ним всегда хватало хлопот, но теперь,\nкогда его не стало...{WAIT_KEY}Только... только без глупых мыслей! Он был мне...\nкак брат, понятно?!{WAIT_KEY}..."
+    "translation": "{LUCCA}: ...{WAIT_KEY}\nТо есть с ним всегда хватало хлопот, но теперь,\nкогда его не стало...{WAIT_KEY}\nТолько... только без глупых мыслей! Он был мне...\nкак брат, понятно?!{WAIT_KEY}\n..."
   },
   {
     "id": 205,
@@ -1239,7 +1239,7 @@
     "id": 206,
     "original_en": "{FROG}: That fool...{WAIT_KEY}\nNo man so young should have to die.",
     "original_fr": "{FROG} : Cet idiot...{WAIT_KEY}\nLes plus jeunes ne devraient pas partir les premiers...",
-    "translation": "{FROG}: Глупец...{WAIT_KEY}Никому не должно погибать в столь юные лета."
+    "translation": "{FROG}: Глупец...{WAIT_KEY}\nНикому не должно погибать в столь юные лета."
   },
   {
     "id": 207,
@@ -1251,7 +1251,7 @@
     "id": 208,
     "original_en": "{MAGUS}: That boy's existence is of no consequence.{WAIT_KEY}\nMy attention is focused elsewhere.",
     "original_fr": "{MAGUS} : Peu importe s'il est l{TAG:3C} ou non, du moment\nque je peux vaincre Lavos...",
-    "translation": "{MAGUS}: Судьба этого мальчишки не имеет значения.{WAIT_KEY}Мой взор устремлён к иным целям."
+    "translation": "{MAGUS}: Судьба этого мальчишки не имеет значения.{WAIT_KEY}\nМой взор устремлён к иным целям."
   },
   {
     "id": 209,
@@ -1287,19 +1287,19 @@
     "id": 214,
     "original_en": "{MAGUS}: ...{WAIT_KEY}\nYour death was owed to weakness.",
     "original_fr": "{MAGUS} : ...{WAIT_KEY}\nTu as péri parce que tu étais faible.",
-    "translation": "{MAGUS}: ...{WAIT_KEY}Твоя смерть была лишь следствием слабости."
+    "translation": "{MAGUS}: ...{WAIT_KEY}\nТвоя смерть была лишь следствием слабости."
   },
   {
     "id": 215,
     "original_en": "Old Man: So, all went well...{WAIT_KEY}\nNo, don't thank me.\nI merely placed a piece upon the board.\nIt was not my hand that moved it.{WAIT_KEY}\nIf you would thank someone, thank the ones who\ncared enough to see their friend returned to them.{WAIT_KEY}\nBy the way, the Wings of Time have come looking\nfor you. They seem to have a heart and mind all\ntheir own.",
     "original_fr": "Vieil homme : Oh, tout s'est bien passé, on dirait...{WAIT_KEY}\nNon, non, je n'ai pas fait grand-chose. Je ne vous ai\noffert qu'une opportunité. Si vous voulez remercier\nquelqu'un, remerciez vos compagnons, ils tiennent\ntant {TAG:3C} vous.{WAIT_KEY}\nVotre vaisseau vous a aussi suivi jusqu'ici.\nIl a peut-être un c{TAG:61}ur, lui aussi, qui sait...",
-    "translation": "Старик: Значит, всё прошло успешно...{WAIT_KEY}Нет, не благодарите меня. Я лишь поставил фигуру\nна доску. Но двигала её совсем другая рука.{WAIT_KEY}Если и благодарить кого-то, так тех, чья любовь\nбыла столь сильна, что вернула друга из небытия.{WAIT_KEY}Кстати говоря, Крылья Времени прилетели за вами.\nПохоже, у этого корабля есть собственные сердце и\nразум."
+    "translation": "Старик: Значит, всё прошло успешно...{WAIT_KEY}\nНет, не благодарите меня. Я лишь поставил фигуру\nна доску. Но двигала её совсем другая рука.{WAIT_KEY}\nЕсли и благодарить кого-то, так тех, чья любовь\nбыла столь сильна, что вернула друга из небытия.{WAIT_KEY}\nКстати говоря, Крылья Времени прилетели за вами.\nПохоже, у этого корабля есть собственные сердце и\nразум."
   },
   {
     "id": 216,
     "original_en": "Old Man: You wish to fight Lavos, correct?{WAIT_KEY}\nMany paths lie before you.\nYou might choose to leap into that bucket,\nor fly the Wings of Time to the Day of Lavos.{WAIT_KEY}\nOr there is the Black Omen, which now straddles\ntime, seeking to summon Lavos yet again.\nSuch folly! Lusting so greedily after power\nthat the power wields you...{WAIT_KEY}\nIt is up to you to decide when and where you\nwill face Lavos. However, do not think that\nyou stand alone.{WAIT_KEY}\nI have had glimpses, albeit vague, of events,\npeople, and places that will empower you.",
     "original_fr": "Vieil homme : Vous comptez combattre Lavos...{WAIT_KEY}\nSauterez-vous dans le portail du seau l{TAG:3C}-bas ?\nIrez-vous au {TAG:64} Jour de Lavos {TAG:65} {TAG:3C} bord de votre\nvaisseau...?{WAIT_KEY}\nOu encore sur cette énorme forteresse volante qui\nest apparue {TAG:3C} travers les {TAG:4A}ges...? Quelqu'un {TAG:3C} bord\nessaie aussi d'éveiller Lavos une fois de plus...{WAIT_KEY}\nUne {TAG:4A}me insensée qui dépendait de son pouvoir et qui\na été dévorée par ce dernier... Si vous allez sur ce\nsombre cauchemar, vous y combattrez probablement\naussi Lavos.{WAIT_KEY}\nÂ vous de décider où et quand vous voulez l'affronter.\nCependant, je vous en prie, ne combattez pas seuls...{WAIT_KEY}\nJe n'arrive pas {TAG:3C} les voir clairement, mais il y a\ncertaines choses qui pourront vous venir en\naide...",
-    "translation": "Старик: Вы желаете бросить вызов Лавосу, так?{WAIT_KEY}Перед вами лежит множество путей. Вы можете\nпрыгнуть в то ведро или полететь на Крыльях\nВремени в День Лавоса.{WAIT_KEY}Или штурмовать Чёрное Знамение, парящее ныне\nнад эпохами в надежде вновь пробудить Лавоса.\nКакое безумие! Жаждать власти столь слепо, что\nсама власть подчиняет тебя себе...{WAIT_KEY}Лишь вам решать, когда и где встретиться с\nЛавосом. Однако не думайте, будто вы одни в\nэтой битве.{WAIT_KEY}Мне открылись видения — смутные образы\nсобытий, людей и мест, способных даровать вам\nсилу."
+    "translation": "Старик: Вы желаете бросить вызов Лавосу, так?{WAIT_KEY}\nПеред вами лежит множество путей. Вы можете\nпрыгнуть в то ведро или полететь на Крыльях\nВремени в День Лавоса.{WAIT_KEY}\nИли штурмовать Чёрное Знамение, парящее ныне\nнад эпохами в надежде вновь пробудить Лавоса.\nКакое безумие! Жаждать власти столь слепо, что\nсама власть подчиняет тебя себе...{WAIT_KEY}\nЛишь вам решать, когда и где встретиться с\nЛавосом. Однако не думайте, будто вы одни в\nэтой битве.{WAIT_KEY}\nМне открылись видения — смутные образы\nсобытий, людей и мест, способных даровать вам\nсилу."
   },
   {
     "id": 217,
@@ -1341,43 +1341,43 @@
     "id": 223,
     "original_en": "Old Man: Speak to your companions.\nSome among you may well know the figures\nbehind the events which I have seen.{WAIT_KEY}\nBorrow the might of all these lives throughout\nthe ages. Let their strength become your own!\nFor only then can you hope to defeat the\nenemy you face.{WAIT_KEY}\nSuch is the power required, should you wish to\nchange the future.{WAIT_KEY}\nI will remain here, and bear witness to the world's fate.",
     "original_fr": "Vieil homme : Vos compagnons devraient en savoir\nplus si cela concerne leur époque. Vous devriez le\nleur demander, pour voir...{WAIT_KEY}\nCombattez en faisant appel aux gens de toutes les\népoques, non, en faisant appel {TAG:3C} tous les êtres\nvivants de cette planète...!{WAIT_KEY}\nSans eux, vous ne pourrez pas vaincre Lavos.\nPour changer le Futur, il vous faudra une telle\nquantité d'énergie...{WAIT_KEY}\nJ'observerai d'ici patiemment vos actions et l'avenir de\nla planète...",
-    "translation": "Старик: Поговорите со своими спутниками. Быть\nможет, кто-то из них узнает героев тех событий,\nчто явились мне в видениях.{WAIT_KEY}Обретите силу всех этих жизней, прошедших сквозь\nвека! Пусть их мощь станет вашей! Ибо лишь тогда\nвы сможете одолеть врага, вставшего у вас на\nпути.{WAIT_KEY}Именно такая сила потребуется тем, кто дерзнул\nизменить будущее.{WAIT_KEY}А я останусь здесь — свидетелем судьбы этого\nмира."
+    "translation": "Старик: Поговорите со своими спутниками. Быть\nможет, кто-то из них узнает героев тех событий,\nчто явились мне в видениях.{WAIT_KEY}\nОбретите силу всех этих жизней, прошедших сквозь\nвека! Пусть их мощь станет вашей! Ибо лишь тогда\nвы сможете одолеть врага, вставшего у вас на\nпути.{WAIT_KEY}\nИменно такая сила потребуется тем, кто дерзнул\nизменить будущее.{WAIT_KEY}\nА я останусь здесь — свидетелем судьбы этого\nмира."
   },
   {
     "id": 224,
     "original_en": "Old Man: The Black Omen is gone, and that\nwoman's tortured soul is finally at rest.\nShe has regained her humanity at last.{WAIT_KEY}\nNow is the time for you to enter the Gate\ncontained within that bucket!{WAIT_KEY}\nYou fight not only for yourselves, but for\nall that lives and breathes in this world.{WAIT_KEY}\nThis is a battle between Lavos and the very\nplanet itself!",
     "original_fr": "Vieil homme : Le Songe obscur a disparu et cette femme\npeut maintenant reposer en paix. Elle est redevenue\nhumaine...{WAIT_KEY}\nLe moment est venu de plonger dans le portail du seau,\nl{TAG:3C}-bas...!{WAIT_KEY}\nCe n'est pas que votre combat. C'est aussi celui de tous\nles êtres vivants de cette planète...{WAIT_KEY}\nOui, c'est le combat de la planète contre Lavos...!",
-    "translation": "Старик: Чёрное Знамение пало, и измученная душа\nтой женщины наконец обрела покой. Она вновь\nвернула свой человеческий облик.{WAIT_KEY}Теперь настал час шагнуть во Врата, скрытые в\nтом ведре!{WAIT_KEY}Вы сражаетесь не только за себя, но и за всё, что\nживёт и дышит в этом мире.{WAIT_KEY}Это битва между Лавосом и самой планетой!"
+    "translation": "Старик: Чёрное Знамение пало, и измученная душа\nтой женщины наконец обрела покой. Она вновь\nвернула свой человеческий облик.{WAIT_KEY}\nТеперь настал час шагнуть во Врата, скрытые в\nтом ведре!{WAIT_KEY}\nВы сражаетесь не только за себя, но и за всё, что\nживёт и дышит в этом мире.{WAIT_KEY}\nЭто битва между Лавосом и самой планетой!"
   },
   {
     "id": 225,
     "original_en": "Old Man: Ah!\nYou've been to the Magic Kingdom.{WAIT_KEY}\nWith that pillar of light sealed, you'll be needing\nto find a way to move through time more freely\nshould you wish to return.{WAIT_KEY}\nI recall someone working on such a device.\nThe Wings of Time, I believe he called it.\nThough, sadly, I fear the man's mind left him\nin the course of those long years of research.",
     "original_fr": "Vieil homme : Oh ? Alors, vous êtes allés au royaume de\nla magie...?{WAIT_KEY}\nPuisque la colonne de lumière a été scellée, vous aurez\nbesoin d'ailes pouvant parcourir librement le temps...{WAIT_KEY}\nUn homme s'y intéressait, mais on dirait qu'il a un\npeu perdu l'esprit, absorbé comme il était par ses\nrecherches...",
-    "translation": "Старик: О! Вы побывали в Магическом Королевстве.{WAIT_KEY}Теперь, когда луч света запечатан, вам\nпонадобится способ свободно перемещаться во\nвремени, если захотите вернуться туда.{WAIT_KEY}Помнится, кто-то трудился над подобным судном.\n«Крылья Времени», кажется, так он его называл.\nХотя, увы, боюсь, долгие годы изысканий лишили\nтого беднягу рассудка."
+    "translation": "Старик: О! Вы побывали в Магическом Королевстве.{WAIT_KEY}\nТеперь, когда луч света запечатан, вам\nпонадобится способ свободно перемещаться во\nвремени, если захотите вернуться туда.{WAIT_KEY}\nПомнится, кто-то трудился над подобным судном.\n«Крылья Времени», кажется, так он его называл.\nХотя, увы, боюсь, долгие годы изысканий лишили\nтого беднягу рассудка."
   },
   {
     "id": 226,
     "original_en": "Old Man: Interesting.\nSo he actually completed his Wings of Time.{WAIT_KEY}\nAnd at the cost of his own life, no less.{WAIT_KEY}\nWhy not put those Wings to good use, and pay\na visit to the ancient Magic Kingdom?",
     "original_fr": "Vieil homme : Je vois... Alors, il les avait terminées, ces\nailes qui traversent le temps...{WAIT_KEY}\nIl aura payé de sa vie...{WAIT_KEY}\nPourquoi ne retourneriez-vous pas dans l'ancien\nroyaume de la magie {TAG:3C} bord de ce vaisseau ?",
-    "translation": "Старик: Любопытно. Значит, он всё-таки завершил\nсвои Крылья Времени.{WAIT_KEY}И ценой собственной жизни, надо полагать.{WAIT_KEY}Почему бы не воспользоваться этими Крыльями и не\nнавестить древнее Магическое Королевство?"
+    "translation": "Старик: Любопытно. Значит, он всё-таки завершил\nсвои Крылья Времени.{WAIT_KEY}\nИ ценой собственной жизни, надо полагать.{WAIT_KEY}\nПочему бы не воспользоваться этими Крыльями и не\nнавестить древнее Магическое Королевство?"
   },
   {
     "id": 227,
     "original_en": "Old Man: Dreamstone?{WAIT_KEY}\nYes, I remember that word.\nIt's an incredibly ancient mineral, if I recall.{WAIT_KEY}\nHave you considered searching for some in the\nprehistoric era?",
     "original_fr": "Vieil homme : Une pierre onirique...?{WAIT_KEY}\nCela me dit quelque chose. Il s'agit d'une pierre très,\ntrès ancienne, pour ne pas dire préhistorique...!{WAIT_KEY}\nNe devriez-vous pas pouvoir en trouver en allant dans\nla Préhistoire ?",
-    "translation": "Старик: Камень снов?{WAIT_KEY}Да, припоминаю такое слово. Невероятно древний\nминерал, если память мне не изменяет.{WAIT_KEY}Не думали поискать его в первобытной эпохе?"
+    "translation": "Старик: Камень снов?{WAIT_KEY}\nДа, припоминаю такое слово. Невероятно древний\nминерал, если память мне не изменяет.{WAIT_KEY}\nНе думали поискать его в первобытной эпохе?"
   },
   {
     "id": 228,
     "original_en": "Old Man: Ah, dreamstone.\nI'd forgotten how beautifully it shone.{WAIT_KEY}\nThere is a man who knows the secret to working\nthat stone. He resides near Medina, a village\nof fiends.",
     "original_fr": "Vieil homme : Oh, une pierre onirique ? Quel éclat\nnostalgique...{WAIT_KEY}\nL'homme pouvant la manipuler...? Il a établi son domicile\nprès de Médina, le village des mystiques.",
-    "translation": "Старик: Ах, камень снов... Я и забыл, как\nослепительно он сияет.{WAIT_KEY}Есть человек, знающий секрет обработки этого\nкамня. Он живёт близ Медины — деревни мистиков."
+    "translation": "Старик: Ах, камень снов... Я и забыл, как\nослепительно он сияет.{WAIT_KEY}\nЕсть человек, знающий секрет обработки этого\nкамня. Он живёт близ Медины — деревни мистиков."
   },
   {
     "id": 229,
     "original_en": "Old Man: What luster!\nIs that the Masamune?{WAIT_KEY}\nIn the Middle Ages, there is one who is\nfated to slay {MAGUS} with that blade.\nCan none among you wield it?",
     "original_fr": "Vieil homme : Cet éclat... Gran... Grandléon ?{WAIT_KEY}\nIl devrait y avoir quelqu'un au Moyen-{TAG:5F}ge qui doit\nvaincre le Magistère {TAG:3C} l'aide de cette épée.\nPourriez-vous vous en charger ?",
-    "translation": "Старик: Какой блеск! Неужто это Масамунэ?{WAIT_KEY}В Средних веках живёт тот, от чьего клинка по\nволе судьбы падёт {MAGUS}. Неужели никто из вас не\nспособен поднять его?"
+    "translation": "Старик: Какой блеск! Неужто это Масамунэ?{WAIT_KEY}\nВ Средних веках живёт тот, от чьего клинка по\nволе судьбы падёт {MAGUS}. Неужели никто из вас не\nспособен поднять его?"
   },
   {
     "id": 230,
@@ -1401,31 +1401,31 @@
     "id": 233,
     "original_en": "There's no one here.{WAIT_KEY}\nIs this...the End of Time?",
     "original_fr": "Il n'y a rien... Cet endroit...{WAIT_KEY}\nEst-ce la Fin des temps...?",
-    "translation": "Никого нет...{WAIT_KEY}Неужели это... Конец Времён?"
+    "translation": "Никого нет...{WAIT_KEY}\nНеужели это... Конец Времён?"
   },
   {
     "id": 234,
     "original_en": "{MAGUS}: My generals...{WAIT_KEY}\nSo, they still live.{WAIT_KEY}\nOzzie did maintain a fortress in the style of\nmy own keep. I wonder...",
     "original_fr": "{MAGUS} : ...{WAIT_KEY}\nCes trois-l{TAG:3C} sont donc toujours vivants.{WAIT_KEY}\nAu fait, Vinnie avait un manoir qui ressemblait {TAG:3C} mon\npalais...",
-    "translation": "{MAGUS}: Мои генералы...{WAIT_KEY}Значит, они ещё живы.{WAIT_KEY}Оззи ведь выстроил крепость по подобию моей.\nЛюбопытно..."
+    "translation": "{MAGUS}: Мои генералы...{WAIT_KEY}\nЗначит, они ещё живы.{WAIT_KEY}\nОззи ведь выстроил крепость по подобию моей.\nЛюбопытно..."
   },
   {
     "id": 235,
     "original_en": "{MARLE}: Father...{WAIT_KEY}\nI wonder how you're doing now.",
     "original_fr": "{MARLE} : Mon père...{WAIT_KEY}\nJe me demande comment il va...",
-    "translation": "{MARLE}: Отец...{WAIT_KEY}Как ты там сейчас без меня?"
+    "translation": "{MARLE}: Отец...{WAIT_KEY}\nКак ты там сейчас без меня?"
   },
   {
     "id": 236,
     "original_en": "{ROBO}: A birthplace of machines...{WAIT_KEY}\nDo I have a hometown, too?",
     "original_fr": "{ROBO} : L'endroit où sont nées les machines...?\nSuis-je vraiment né quelque part, moi aussi ?",
-    "translation": "{ROBO}: Родина машин...{WAIT_KEY}Неужели и у меня есть родной дом?"
+    "translation": "{ROBO}: Родина машин...{WAIT_KEY}\nНеужели и у меня есть родной дом?"
   },
   {
     "id": 237,
     "original_en": "{FROG}: The spirit of a proud knight...{WAIT_KEY}\nCould it be?",
     "original_fr": "{FROG} : L'{TAG:4A}me d'un chevalier qui erre...{WAIT_KEY}\nSe pourrait-il que ce soit...",
-    "translation": "{FROG}: Дух благородного рыцаря...{WAIT_KEY}Неужто это он?"
+    "translation": "{FROG}: Дух благородного рыцаря...{WAIT_KEY}\nНеужто это он?"
   },
   {
     "id": 238,
@@ -1437,7 +1437,7 @@
     "id": 239,
     "original_en": "{LUCCA}: Solar energy was used aeons ago,\nlong before Lavos was discovered as a source\nof power.{WAIT_KEY}\nIt might be just the thing we need to combat him.",
     "original_fr": "{LUCCA} : On dit que dans l'Antiquité, on utilisait\nl'énergie solaire avant d'utiliser l'énergie de Lavos...{WAIT_KEY}\nCe pourrait être l'idéal pour l'affronter.",
-    "translation": "{LUCCA}: Энергию солнца использовали ещё в\nнезапамятные времена, задолго до того, как\nоткрыли мощь Лавоса.{WAIT_KEY}Быть может, это именно то оружие, которое\nпоможет нам в битве с ним."
+    "translation": "{LUCCA}: Энергию солнца использовали ещё в\nнезапамятные времена, задолго до того, как\nоткрыли мощь Лавоса.{WAIT_KEY}\nБыть может, это именно то оружие, которое\nпоможет нам в битве с ним."
   },
   {
     "id": 240,
@@ -1515,7 +1515,7 @@
     "id": 252,
     "original_en": "Old Man: As it were, the bucket here has seemed a\nbit...different as of late. It's still connected to the\nDay of Lavos, of course, but...there's more.{WAIT_KEY}\nA great power flows into it from some distant plane,\nfar beyond even the darkened borders of Time's\nEclipse.{WAIT_KEY}\nIt's a power similar to that of Lavos, but not entirely\nthe same—a fearsome presence, to be sure. And yet\nI sense longing and loneliness there as well.{WAIT_KEY}\nIt may well be another terrible foe awaits you in\nthat place. If you have a mind to face it, by all\nmeans go—but I cannot say I recommend it.",
     "original_fr": "Vieil homme : Â vrai dire, il y a quelque chose d'étrange {TAG:3C}\npropos du seau ces derniers temps. Il mène toujours au\n{TAG:64} Jour de Lavos {TAG:65}, mais...{WAIT_KEY}\nC'est comme si une force énorme s'y déversait d'une\nautre dimension lointaine... des ténèbres profondes\ndu temps...{WAIT_KEY}\nOn dirait qu'elle ressemble {TAG:3C} celle de Lavos, mais plus\nredoutable encore. Pourtant, j'y décèle une sorte de\ntriste solitude...{WAIT_KEY}\nUne nouvelle et terrible créature vous attend peut-être\ndans une autre dimension.{WAIT_KEY}\nSi vous êtes prêts {TAG:3C} l'affronter, allez voir ce qu'il en\nest. Cependant, je ne vous le recommande guère.",
-    "translation": "Старик: Видите ли, здешнее ведро в последнее\nвремя ведёт себя... странно. Оно связано с Днём\nЛавоса, но... теперь там есть кое-что ещё.{WAIT_KEY}Колоссальная мощь струится в него из далёкого\nплана бытия, лежащего далеко за сумрачными\nпределами Затмения Времён.{WAIT_KEY}Эта сила схожа с силой Лавоса, но не равна ей —\nпугающее присутствие. И всё же я ощущаю там\nглубокую тоску и одиночество.{WAIT_KEY}Вполне возможно, там вас ждёт ещё один грозный\nвраг. Дерзнёте бросить вызов — ступайте, но\nодобрить такое безрассудство я не могу."
+    "translation": "Старик: Видите ли, здешнее ведро в последнее\nвремя ведёт себя... странно. Оно связано с Днём\nЛавоса, но... теперь там есть кое-что ещё.{WAIT_KEY}\nКолоссальная мощь струится в него из далёкого\nплана бытия, лежащего далеко за сумрачными\nпределами Затмения Времён.{WAIT_KEY}\nЭта сила схожа с силой Лавоса, но не равна ей —\nпугающее присутствие. И всё же я ощущаю там\nглубокую тоску и одиночество.{WAIT_KEY}\nВполне возможно, там вас ждёт ещё один грозный\nвраг. Дерзнёте бросить вызов — ступайте, но\nодобрить такое безрассудство я не могу."
   },
   {
     "id": 253,

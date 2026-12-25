@@ -27,7 +27,7 @@
     "id": 4,
     "original_en": "Chancellor: Are you all right?\nWhere on earth have you been?{WAIT_KEY}\nWe'd heard you were abducted!\nWe had soldiers combing the entire kingdom for you!",
     "original_fr": "Chancelier : Vous n'avez rien ? Où étiez-vous donc\npassée ?!{WAIT_KEY}\nOn nous a dit que vous aviez été enlevée ! Nous avons\nenvoyé des soldats passer le royaume entier au peigne\nfin pour vous retrouver !",
-    "translation": "Канцлер: Вы невредимы?! Где вас носило, ради\nвсего святого?!{WAIT_KEY}До нас дошли вести, что вас похитили! Стража\nпрочесала всё королевство в ваших поисках!"
+    "translation": "Канцлер: Вы невредимы?! Где вас носило, ради\nвсего святого?!{WAIT_KEY}\nДо нас дошли вести, что вас похитили! Стража\nпрочесала всё королевство в ваших поисках!"
   },
   {
     "id": 5,
@@ -159,7 +159,7 @@
     "id": 26,
     "original_en": "King: Silence, Nadia.\nYour duties come before your whims.{WAIT_KEY}\nYou are a Princess before all else.",
     "original_fr": "Roi de Gardia : Ça suffit, Marledia.{WAIT_KEY}\nT{TAG:4A}che de te rappeler que tu es d'abord la princesse de\nce royaume.",
-    "translation": "Король: Помолчи, Надя. Твой долг важнее твоих\nсиюминутных прихотей.{WAIT_KEY}Прежде всего ты — Принцесса."
+    "translation": "Король: Помолчи, Надя. Твой долг важнее твоих\nсиюминутных прихотей.{WAIT_KEY}\nПрежде всего ты — Принцесса."
   },
   {
     "id": 27,
@@ -237,7 +237,7 @@
     "id": 39,
     "original_en": "Soldier: !{WAIT_KEY}\nIt's the terrorists!",
     "original_fr": "Soldat : !!{WAIT_KEY}\nCe sont les insurgés !",
-    "translation": "Стражник: !{WAIT_KEY}Это же те самые смутьяны!"
+    "translation": "Стражник: !{WAIT_KEY}\nЭто же те самые смутьяны!"
   },
   {
     "id": 40,
@@ -261,7 +261,7 @@
     "id": 43,
     "original_en": "Chancellor: You had me worried, Princess!{WAIT_KEY}\nI understand your feelings, of course.\nThe King places his realm above all else.{WAIT_KEY}\nIt was the same even when your mother Queen\nAliza passed away.",
     "original_fr": "Chancelier : J'étais si inquiet, Votre Altesse !{WAIT_KEY}\nJe comprends ce que vous ressentez. Sa Majesté tient\n{TAG:3C} son royaume plus qu'{TAG:3C} tout au monde.{WAIT_KEY}\nOui, même quand votre illustre mère, la reine Alice est\ndécédée, il...",
-    "translation": "Канцлер: Вы заставили меня поволноваться,\nПринцесса!{WAIT_KEY}Разумеется, я прекрасно понимаю ваши чувства.\nКороль ставит благо государства превыше всего на\nсвете.{WAIT_KEY}Всё было точно так же, даже когда угасала ваша\nматушка, королева Ализа."
+    "translation": "Канцлер: Вы заставили меня поволноваться,\nПринцесса!{WAIT_KEY}\nРазумеется, я прекрасно понимаю ваши чувства.\nКороль ставит благо государства превыше всего на\nсвете.{WAIT_KEY}\nВсё было точно так же, даже когда угасала ваша\nматушка, королева Ализа."
   },
   {
     "id": 44,
@@ -285,25 +285,25 @@
     "id": 47,
     "original_en": "Chancellor: It's difficult to speak of even now.{WAIT_KEY}\nYou see, Queen Aliza's condition had been frail\nfor some time, but it took a sudden turn for the\nworse near the end.{WAIT_KEY}\nShe desperately wanted to see your father, just\none last time.",
     "original_fr": "Chancelier : Il m'est difficile de vous dire une chose\npareille, mais...{WAIT_KEY}\nUn jour, l'état de la reine, qui avait toujours eu une\nsanté fragile, s'est soudainement aggravé.{WAIT_KEY}\nVotre mère voulait voir le roi une dernière fois,\nne serait-ce que brièvement, mais le roi...",
-    "translation": "Канцлер: Об этом тяжело вспоминать даже сейчас.{WAIT_KEY}Видите ли, здоровье королевы Ализы давно было\nслабым, но под конец ей внезапно стало совсем\nхудо.{WAIT_KEY}Она отчаянно молила увидеть вашего отца, хотя\nбы в самый последний раз."
+    "translation": "Канцлер: Об этом тяжело вспоминать даже сейчас.{WAIT_KEY}\nВидите ли, здоровье королевы Ализы давно было\nслабым, но под конец ей внезапно стало совсем\nхудо.{WAIT_KEY}\nОна отчаянно молила увидеть вашего отца, хотя\nбы в самый последний раз."
   },
   {
     "id": 48,
     "original_en": "Chancellor: But your father refused.\nSaid he could not leave his work unattended.{WAIT_KEY}\nHe left you, young, innocent, and knowing\nnothing of death, to watch over her alone.",
     "original_fr": "Chancelier : Il a dit qu'il était occupé {TAG:3C} gouverner le\nroyaume et n'est pas allé la voir...{WAIT_KEY}\nVous avez veillé {TAG:3C} son chevet, n'étant encore qu'une\nenfant qui ne comprenait toujours pas ce qu'était la\nmort...",
-    "translation": "Канцлер: Но ваш отец наотрез отказался. Сказал,\nчто не может бросить государственные дела.{WAIT_KEY}Он оставил вас, юную, невинную девочку, ещё\nничего не знающую о смерти, дежурить у её\nсмертного одра в одиночестве."
+    "translation": "Канцлер: Но ваш отец наотрез отказался. Сказал,\nчто не может бросить государственные дела.{WAIT_KEY}\nОн оставил вас, юную, невинную девочку, ещё\nничего не знающую о смерти, дежурить у её\nсмертного одра в одиночестве."
   },
   {
     "id": 49,
     "original_en": "Chancellor: Naturally, the end was not long\nin the coming. She died soon after.{WAIT_KEY}\nOne might well say the King killed her.\nSuch a shame...",
     "original_fr": "Chancelier : Votre mère a rendu l'{TAG:4A}me peu après...{WAIT_KEY}\nOh, c'est tout comme si le roi avait tué la reine de ses\npropres mains...",
-    "translation": "Канцлер: Разумеется, конец не заставил себя долго\nждать. Вскоре она скончалась.{WAIT_KEY}С полной уверенностью можно сказать, что Король\nсвёл её в могилу. Какая трагедия..."
+    "translation": "Канцлер: Разумеется, конец не заставил себя долго\nждать. Вскоре она скончалась.{WAIT_KEY}\nС полной уверенностью можно сказать, что Король\nсвёл её в могилу. Какая трагедия..."
   },
   {
     "id": 50,
     "original_en": "{MARLE}: ...!{WAIT_KEY}\nFather...killed her?",
     "original_fr": "{MARLE} : ...!!{WAIT_KEY}\nMon père aurait... ma mère...",
-    "translation": "{MARLE}: ...!{WAIT_KEY}Отец... свёл её в могилу?!"
+    "translation": "{MARLE}: ...!{WAIT_KEY}\nОтец... свёл её в могилу?!"
   },
   {
     "id": 51,
@@ -339,7 +339,7 @@
     "id": 56,
     "original_en": "King: Don't you look at me like that!\nYou're the one who stormed out of here!{WAIT_KEY}\nAnd letting these...hoodlums in here!\nAre you planning to cause some sort of trouble?",
     "original_fr": "Roi de Gardia : Pourquoi me regardes-tu ainsi ?\nTu t'es enfuie du ch{TAG:4A}teau, après tout !{WAIT_KEY}\nEt que dire du fait que tu amènes ici cette bande\nd'hurluberlus...!{WAIT_KEY}\nAs-tu l'intention d'ouvrir un cirque ?!",
-    "translation": "Король: Не смей так на меня смотреть! Это ты\nхлопнула дверью и сбежала отсюда!{WAIT_KEY}Да ещё и привела в замок этих... бродяг! Задумала\nустроить очередной скандал?"
+    "translation": "Король: Не смей так на меня смотреть! Это ты\nхлопнула дверью и сбежала отсюда!{WAIT_KEY}\nДа ещё и привела в замок этих... бродяг! Задумала\nустроить очередной скандал?"
   },
   {
     "id": 57,
@@ -423,7 +423,7 @@
     "id": 70,
     "original_en": "Sorry 'bout my wife.\nThe old lady runs the kitchens.\nGotta tread softly around here!{WAIT_KEY}\nShe knows how to cook a goose better than anyone,\nbut she's also got a temper that'll cook your goose.\nSeems to run in the family.",
     "original_fr": "Veuillez l'excuser. Ma femme est en charge de la cuisine.{WAIT_KEY}\nC'est un vrai cordon-bleu, mais elle a un tempérament\nviolent... Il para¡t qu'elle le tient d'un de ses ancêtres.",
-    "translation": "Уж простите мою благоверную. Старуха заправляет\nвсей кухней. Тут приходится ходить на цыпочках!{WAIT_KEY}Она умеет зажарить гуся лучше любого шефа, но и\nзадать жару может так, что костей не соберёшь.\nЭто у них семейное."
+    "translation": "Уж простите мою благоверную. Старуха заправляет\nвсей кухней. Тут приходится ходить на цыпочках!{WAIT_KEY}\nОна умеет зажарить гуся лучше любого шефа, но и\nзадать жару может так, что костей не соберёшь.\nЭто у них семейное."
   },
   {
     "id": 71,
@@ -477,7 +477,7 @@
     "id": 79,
     "original_en": "King: It's you!{WAIT_KEY}\nWhere is Nadia?{WAIT_KEY}\nWon't you please tell her to return to the castle?",
     "original_fr": "Oh, c'est vous !{WAIT_KEY}\nOù est la princesse Marledia ?{WAIT_KEY}\nPourriez-vous lui dire de rentrer au ch{TAG:4A}teau ?",
-    "translation": "Король: Это ты!{WAIT_KEY}Где Надя?{WAIT_KEY}Умоляю, скажи ей, чтобы она вернулась в замок!"
+    "translation": "Король: Это ты!{WAIT_KEY}\nГде Надя?{WAIT_KEY}\nУмоляю, скажи ей, чтобы она вернулась в замок!"
   },
   {
     "id": 80,
@@ -543,7 +543,7 @@
     "id": 90,
     "original_en": "I'm Pierre, royal legal counsel.{WAIT_KEY}\nThe King has been terribly distraught since the\nPrincess ran off. It took some time, but I was able\nto convince him that no kidnapping took place.{WAIT_KEY}\nThe Chancellor, on the other hand...\nHe has been acting quite strangely.\nWe were just discussing that now.",
     "original_fr": "Je suis Pierre, l'avocat. Depuis que la princesse\nMarledia a quitté le ch{TAG:4A}teau, le roi a complètement\nsombré dans la mélancolie...{WAIT_KEY}\nIl a daigné m'écouter et il a compris que la princesse\nn'avait pas été enlevée.{WAIT_KEY}\nCela m'aura pris du temps, mais j'aurai enfin accompli ma\nmission.{WAIT_KEY}\nNéanmoins, le chancelier agit toujours de façon bizarre.\nNous discutons de cette affaire.",
-    "translation": "Я Пьер, королевский законник.{WAIT_KEY}Король места себе не находил от горя, пока мне не\nудалось убедить его, что похищения не было.{WAIT_KEY}А вот Канцлер, напротив... Он ведёт себя крайне\nподозрительно. Мы как раз обсуждали это."
+    "translation": "Я Пьер, королевский законник.{WAIT_KEY}\nКороль места себе не находил от горя, пока мне не\nудалось убедить его, что похищения не было.{WAIT_KEY}\nА вот Канцлер, напротив... Он ведёт себя крайне\nподозрительно. Мы как раз обсуждали это."
   },
   {
     "id": 91,
@@ -561,7 +561,7 @@
     "id": 93,
     "original_en": "Those prison guards were an odd bunch.{WAIT_KEY}\nEven we would get cold stares from time to time.\nAnd those eyes... It's like they weren't even human!",
     "original_fr": "Les soldats de la prison étaient vraiment sinistres.{WAIT_KEY}\nParfois, ils nous observaient d'un air glacial. On aurait\njuré que leurs yeux n'étaient pas humains.",
-    "translation": "Те тюремные охранники были странным сбродом.{WAIT_KEY}Даже мы то и дело ловили на себе их ледяные\nвзгляды. А глаза... Словно они и вовсе не были\nлюдьми!"
+    "translation": "Те тюремные охранники были странным сбродом.{WAIT_KEY}\nДаже мы то и дело ловили на себе их ледяные\nвзгляды. А глаза... Словно они и вовсе не были\nлюдьми!"
   },
   {
     "id": 94,
@@ -591,7 +591,7 @@
     "id": 98,
     "original_en": "King: ...{WAIT_KEY}\nWhat have you come here for?\nYou have no business in this place!",
     "original_fr": "...{WAIT_KEY}\nNous n'avons plus rien {TAG:3C} nous dire.",
-    "translation": "Король: ...{WAIT_KEY}Зачем ты явился сюда? Тебе здесь нечего делать!"
+    "translation": "Король: ...{WAIT_KEY}\nЗачем ты явился сюда? Тебе здесь нечего делать!"
   },
   {
     "id": 99,
@@ -609,7 +609,7 @@
     "id": 101,
     "original_en": "King: ...{WAIT_KEY}\nYou brought this for me?",
     "original_fr": "Roi de Gardia : ...{WAIT_KEY}\nTu me l'offres ?",
-    "translation": "Король: ...{WAIT_KEY}Ты принесла это для меня?"
+    "translation": "Король: ...{WAIT_KEY}\nТы принесла это для меня?"
   },
   {
     "id": 102,
@@ -633,7 +633,7 @@
     "id": 105,
     "original_en": "King: How could you?{WAIT_KEY}\nGiving me something this spicy when you know\nquite well I have high blood pressure!",
     "original_fr": "Roi de Gardia : Aaaah...{WAIT_KEY}\nComment oses-tu me donner un plat aussi épicé...?!\nTu sais pourtant que c'est mauvais pour ma tension !",
-    "translation": "Король: Да как ты посмела?!{WAIT_KEY}Притащить мне такую острую дрянь, прекрасно\nзная, что у меня высокое давление!"
+    "translation": "Король: Да как ты посмела?!{WAIT_KEY}\nПритащить мне такую острую дрянь, прекрасно\nзная, что у меня высокое давление!"
   },
   {
     "id": 106,
@@ -681,25 +681,25 @@
     "id": 113,
     "original_en": "Chancellor: Why not give His Grace a gift to soothe\nhis mood?{WAIT_KEY}\nHe seems to have a taste for spiced jerky lately.",
     "original_fr": "Ah, pourquoi ne pas offrir un cadeau au roi ? Son plat\npréféré, par exemple...{WAIT_KEY}\nRécemment, Sa Majesté a un faible pour le jambon épicé.",
-    "translation": "Канцлер: Почему бы не поднести Его Величеству\nугощение, дабы смягчить его гнев?{WAIT_KEY}В последнее время он питал слабость к вяленому\nмясу."
+    "translation": "Канцлер: Почему бы не поднести Его Величеству\nугощение, дабы смягчить его гнев?{WAIT_KEY}\nВ последнее время он питал слабость к вяленому\nмясу."
   },
   {
     "id": 114,
     "original_en": "Spiced jerky?{WAIT_KEY}\nYes, it's an old family recipe, but one I'm\nafraid I don't have. I hear it's quite popular\nin Porre these days.",
     "original_fr": "Du jambon épicé ?{WAIT_KEY}\nAh, un de mes ancêtres en préparait autrefois, mais\nje ne connais pas la recette. De nos jours, c'est une\nspécialité de Palpori.",
-    "translation": "Вяленое мясо?{WAIT_KEY}Да, это старинный семейный рецепт, но у меня его,\nувы, нет. Слыхала я, в Порре оно нынче нарасхват."
+    "translation": "Вяленое мясо?{WAIT_KEY}\nДа, это старинный семейный рецепт, но у меня его,\nувы, нет. Слыхала я, в Порре оно нынче нарасхват."
   },
   {
     "id": 115,
     "original_en": "Chancellor: Urgh!{WAIT_KEY}\nYou'll see!\nI'll have you put to death yet!",
     "original_fr": "Grrr...!{WAIT_KEY}\nTu seras exécuté un de ces jours !",
-    "translation": "Канцлер: У-у-ух!{WAIT_KEY}Вот увидите! Я вас ещё на плаху отправлю!"
+    "translation": "Канцлер: У-у-ух!{WAIT_KEY}\nВот увидите! Я вас ещё на плаху отправлю!"
   },
   {
     "id": 116,
     "original_en": "Chancellor: Grr...{WAIT_KEY}\nI'll see that {CRONO} strung up!",
     "original_fr": "Grrr...!{WAIT_KEY}\n{CRONO} sera exécuté un de ces jours !",
-    "translation": "Канцлер: Гр-р...{WAIT_KEY}Уж я прослежу, чтобы этого {CRONO} вздёрнули на\nвиселице!"
+    "translation": "Канцлер: Гр-р...{WAIT_KEY}\nУж я прослежу, чтобы этого {CRONO} вздёрнули на\nвиселице!"
   },
   {
     "id": 117,
@@ -741,7 +741,7 @@
     "id": 123,
     "original_en": "The trial of the century is about to begin.\nWhose, you ask?{WAIT_KEY}\nWhy, King Guardia's, of course!",
     "original_fr": "Le procès va bientôt commencer. Comment ça, de qui ?{WAIT_KEY}\nMais du roi, bien s{TAG:63}r !",
-    "translation": "Суд века вот-вот начнётся. Над кем, спросите?{WAIT_KEY}Да над самим королём Гардией, разумеется!"
+    "translation": "Суд века вот-вот начнётся. Над кем, спросите?{WAIT_KEY}\nДа над самим королём Гардией, разумеется!"
   },
   {
     "id": 124,
@@ -759,7 +759,7 @@
     "id": 126,
     "original_en": "Same thing on the left.{WAIT_KEY}\nWait, were there stairs over there before?",
     "original_fr": "Il en est de même {TAG:3C} gauche.{WAIT_KEY}\nY a-t-il vraiment toujours eu un escalier l{TAG:3C}-bas...?",
-    "translation": "То же самое слева.{WAIT_KEY}Постойте, а разве здесь раньше была лестница?"
+    "translation": "То же самое слева.{WAIT_KEY}\nПостойте, а разве здесь раньше была лестница?"
   },
   {
     "id": 127,
@@ -795,7 +795,7 @@
     "id": 132,
     "original_en": "King: I owe you an apology.\nI'm terribly ashamed of myself.{WAIT_KEY}\nYou'll all take good care of Nadia, won't you?",
     "original_fr": "Je suis vraiment désolé et embarrassé de ce qui s'est\npassé... Prenez bien soin de Marledia.",
-    "translation": "Король: Я должен извиниться перед вами. Мне\nневыносимо стыдно за себя.{WAIT_KEY}Вы ведь позаботитесь о Наде, правда?"
+    "translation": "Король: Я должен извиниться перед вами. Мне\nневыносимо стыдно за себя.{WAIT_KEY}\nВы ведь позаботитесь о Наде, правда?"
   },
   {
     "id": 133,
@@ -819,13 +819,13 @@
     "id": 136,
     "original_en": "I'm Pierre, the lawyer.{WAIT_KEY}\nSo, where's the real Chancellor?",
     "original_fr": "Je suis Pierre, l'avocat.{WAIT_KEY}\nEt alors, où est le vrai chancelier ?",
-    "translation": "Я Пьер, адвокат.{WAIT_KEY}Так где же настоящий Канцлер?"
+    "translation": "Я Пьер, адвокат.{WAIT_KEY}\nТак где же настоящий Канцлер?"
   },
   {
     "id": 137,
     "original_en": "I'm Pierre, the lawyer.{WAIT_KEY}\nI've been planning the parade with the Chancellor.",
     "original_fr": "Je suis Pierre, l'avocat.{WAIT_KEY}\nJ'organise depuis longtemps le défilé au clair de lune\navec le chancelier.",
-    "translation": "Я Пьер, адвокат.{WAIT_KEY}Мы как раз планировали парад вместе с\nКанцлером."
+    "translation": "Я Пьер, адвокат.{WAIT_KEY}\nМы как раз планировали парад вместе с\nКанцлером."
   },
   {
     "id": 138,
@@ -963,7 +963,7 @@
     "id": 160,
     "original_en": "King: I'll give you permission to leave the castle.\nBut I expect the utmost caution from you.{WAIT_KEY}\nKeep my daughter safe.",
     "original_fr": "Roi de Gardia : Je vais te permettre de sortir du\nch{TAG:4A}teau. Cependant...!{WAIT_KEY}\nJe t'en prie, sois prudente. Et vous, prenez grand soin\nde ma fille.",
-    "translation": "Король: Я дарую вам разрешение покинуть замок. Но\nтребую от вас величайшей осторожности.{WAIT_KEY}Берегите мою дочь."
+    "translation": "Король: Я дарую вам разрешение покинуть замок. Но\nтребую от вас величайшей осторожности.{WAIT_KEY}\nБерегите мою дочь."
   },
   {
     "id": 161,
@@ -1029,7 +1029,7 @@
     "id": 171,
     "original_en": "Melchior: Can't be letting you have all the fun!\nLet me make some armor from that Rainbow Shell!{WAIT_KEY}\nFinally time for me to do something again.\nWatch and learn!",
     "original_fr": "Bosch : Comme si j'allais vous laisser avoir tout le\nplaisir ! Je vais fabriquer des protections avec le\ncoquillage arc-en-ciel.{WAIT_KEY}\nJ'ai été oisif pendant si longtemps, il me tarde de\npasser {TAG:3C} l'action !",
-    "translation": "Мельхиор: Не всё же вам одним веселиться!\nПозвольте мне сковать доспехи из этой Радужной\nраковины!{WAIT_KEY}Наконец-то и моим рукам нашлось достойное дело.\nСмотрите и учитесь!"
+    "translation": "Мельхиор: Не всё же вам одним веселиться!\nПозвольте мне сковать доспехи из этой Радужной\nраковины!{WAIT_KEY}\nНаконец-то и моим рукам нашлось достойное дело.\nСмотрите и учитесь!"
   },
   {
     "id": 172,

@@ -33,7 +33,7 @@
     "id": 5,
     "original_en": "{CRONO}...{WAIT_KEY}\n{CRONO}!{WAIT_KEY}\n{CRONO}, are you still sleeping?",
     "original_fr": "{CRONO}...{WAIT_KEY}\n{CRONO} !{WAIT_KEY}\nRéveille-toi !",
-    "translation": "{CRONO}...{WAIT_KEY}{CRONO}!{WAIT_KEY}{CRONO}, ты всё ещё спишь?"
+    "translation": "{CRONO}...{WAIT_KEY}\n{CRONO}!{WAIT_KEY}\n{CRONO}, ты всё ещё спишь?"
   },
   {
     "id": 6,
@@ -51,7 +51,7 @@
     "id": 8,
     "original_en": "Mother: You must have been so excited about the\nMillennial Fair that you couldn't sleep last night,\ncould you?{WAIT_KEY}\nWell, you'd better not let that giddiness get you into\nany trouble. I want you to behave yourself today!",
     "original_fr": "Gina : Je parie que tu étais tellement excité {TAG:3C} l'idée\nd'aller {TAG:3C} la fête du millénaire de la fondation du\nroyaume que tu n'arrivais pas {TAG:3C} t'endormir hier\nsoir.{WAIT_KEY}\nNe laisse pas ton enthousiasme t'attirer des ennuis !\nTu as intérêt {TAG:3C} ne pas faire de bêtises !",
-    "translation": "Мама: Ты, наверное, так ждал Ярмарку Тысячеле-\nтия, что не мог уснуть прошлой ночью, верно?{WAIT_KEY}Ну, смотри, чтобы это легкомыслие не довело тебя\nдо беды! Веди себя сегодня прилично!"
+    "translation": "Мама: Ты, наверное, так ждал Ярмарку Тысячеле-\nтия, что не мог уснуть прошлой ночью, верно?{WAIT_KEY}\nНу, смотри, чтобы это легкомыслие не довело тебя\nдо беды! Веди себя сегодня прилично!"
   },
   {
     "id": 9,
@@ -63,7 +63,7 @@
     "id": 10,
     "original_en": "Mother: It's about time!\nBy the way, you're going to go see—{WAIT_KEY}\nOh dear, what was her name?\nThat young inventress friend of yours...",
     "original_fr": "Gina : Tu es enfin réveillé ! Ah oui, ton amie, euh,\nl'inventrice...{WAIT_KEY}\nOh, je n'arrive pas {TAG:3C} me souvenir de son nom !\nComment s'appelle-t-elle déj{TAG:3C} ?",
-    "translation": "Мама: Уже пора! Кстати, ты собираешься\nувидеться—{WAIT_KEY}Ой, как же её зовут? Та молодая изобретатель-\nница, твоя подруга..."
+    "translation": "Мама: Уже пора! Кстати, ты собираешься\nувидеться—{WAIT_KEY}\nОй, как же её зовут? Та молодая изобретатель-\nница, твоя подруга..."
   },
   {
     "id": 11,
@@ -111,19 +111,19 @@
     "id": 18,
     "original_en": "{MARLE}: He...he's great.{WAIT_KEY}\nB-better than great.",
     "original_fr": "{MARLE} : Euh... oui, il va bien.",
-    "translation": "{MARLE}: Он... он замечательный.{WAIT_KEY}Л-лучше не бывает."
+    "translation": "{MARLE}: Он... он замечательный.{WAIT_KEY}\nЛ-лучше не бывает."
   },
   {
     "id": 19,
     "original_en": "{LUCCA}: Yeah...{WAIT_KEY}\n...{WAIT_KEY}\nHe's just...{WAIT_KEY}\nHe's just fine.",
     "original_fr": "{LUCCA} : Oui...{WAIT_KEY}\n...{WAIT_KEY}\nIl va...{WAIT_KEY}\nIl va bien.",
-    "translation": "{LUCCA}: Да...{WAIT_KEY}...{WAIT_KEY}Он просто...{WAIT_KEY}С ним всё в порядке."
+    "translation": "{LUCCA}: Да...{WAIT_KEY}\n...{WAIT_KEY}\nОн просто...{WAIT_KEY}\nС ним всё в порядке."
   },
   {
     "id": 20,
     "original_en": "{FROG}: Aye...{WAIT_KEY}\nThe lad is the very...very picture of health.",
     "original_fr": "{FROG} : Ah... Ou-oui !\nIl...{WAIT_KEY}\nIl se porte bien.",
-    "translation": "{FROG}: Ага...{WAIT_KEY}Этот парень просто... воплощение здоровья."
+    "translation": "{FROG}: Ага...{WAIT_KEY}\nЭтот парень просто... воплощение здоровья."
   },
   {
     "id": 21,
@@ -135,31 +135,31 @@
     "id": 22,
     "original_en": "{AYLA}: ...{WAIT_KEY}\n{GLYPH:392}...okay.",
     "original_fr": "{AYLA} : ...{WAIT_KEY}\n{GLYPH:392}... bien.",
-    "translation": "{AYLA}: ...{WAIT_KEY}{GLYPH:392}... ладно."
+    "translation": "{AYLA}: ...{WAIT_KEY}\n{GLYPH:392}... ладно."
   },
   {
     "id": 23,
     "original_en": "{CRONO}'s Mother: Well, I hope he's not causing\nyou too much trouble.{WAIT_KEY}\nYou tell him I said to behave himself, all right?",
     "original_fr": "Gina : J'espère qu'il ne vous cause pas trop d'ennuis.{WAIT_KEY}\nDites-lui que je lui tirerai les oreilles s'il vous embête !",
-    "translation": "Мама {CRONO}: Ну, надеюсь, он не доставляет вам\nслишком много хлопот.{WAIT_KEY}Передайте ему, чтобы вёл себя прилично, ладно?"
+    "translation": "Мама {CRONO}: Ну, надеюсь, он не доставляет вам\nслишком много хлопот.{WAIT_KEY}\nПередайте ему, чтобы вёл себя прилично, ладно?"
   },
   {
     "id": 24,
     "original_en": "{MARLE}: ...{WAIT_KEY}\nListen, um...",
     "original_fr": "{MARLE} : ...{WAIT_KEY}\nEuh...",
-    "translation": "{MARLE}: ...{WAIT_KEY}Послушайте, э-э..."
+    "translation": "{MARLE}: ...{WAIT_KEY}\nПослушайте, э-э..."
   },
   {
     "id": 25,
     "original_en": "{LUCCA}: ...{WAIT_KEY}\nUm, listen, I...uh, I mean...",
     "original_fr": "{LUCCA} : ...{WAIT_KEY}\nEuh...",
-    "translation": "{LUCCA}: ...{WAIT_KEY}Э-э, послушайте, я... э-э, я имею в виду..."
+    "translation": "{LUCCA}: ...{WAIT_KEY}\nЭ-э, послушайте, я... э-э, я имею в виду..."
   },
   {
     "id": 26,
     "original_en": "{FROG}: ...{WAIT_KEY}\nMilady...",
     "original_fr": "{FROG} : ...{WAIT_KEY}\nMadame...",
-    "translation": "{FROG}: ...{WAIT_KEY}Миледи..."
+    "translation": "{FROG}: ...{WAIT_KEY}\nМиледи..."
   },
   {
     "id": 27,
@@ -285,13 +285,13 @@
     "id": 47,
     "original_en": "Mother: Dear me!{WAIT_KEY}\n{CRONO}! How many times have I told you to\nkeep your pets outside?",
     "original_fr": "Gina : ...{WAIT_KEY}\n{CRONO}... Notre maison est trop petite pour un\nanimal de compagnie aussi gros !",
-    "translation": "Мама: Ой, боже мой!{WAIT_KEY}{CRONO}! Сколько раз я тебе уже говорила, что\nдомашних животных нужно держать на улице?"
+    "translation": "Мама: Ой, боже мой!{WAIT_KEY}\n{CRONO}! Сколько раз я тебе уже говорила, что\nдомашних животных нужно держать на улице?"
   },
   {
     "id": 48,
     "original_en": "{FROG}: M-milady...{WAIT_KEY}\nI am no pet. I am an accomplished swordsman,\ngreen as I may appear.",
     "original_fr": "{FROG} : Mais, madame !{WAIT_KEY}\nJe ne suis pas un animal de compagnie ! Malgré mon\napparence, je suis un chevalier.",
-    "translation": "{FROG}: М-миледи...{WAIT_KEY}Я не домашнее животное. Я опытный фехтовальщик,\nхотя и выгляжу совсем неопытным."
+    "translation": "{FROG}: М-миледи...{WAIT_KEY}\nЯ не домашнее животное. Я опытный фехтовальщик,\nхотя и выгляжу совсем неопытным."
   },
   {
     "id": 49,
@@ -315,7 +315,7 @@
     "id": 52,
     "original_en": "{FROG}: ...{WAIT_KEY}\nOn second thought, Sir Knight will suffice.",
     "original_fr": "{FROG} : ...{WAIT_KEY}\nLaissez tomber.",
-    "translation": "{FROG}: ...{WAIT_KEY}Если хорошенько подумать, то «сэр рыцарь»\nвполне подойдёт."
+    "translation": "{FROG}: ...{WAIT_KEY}\nЕсли хорошенько подумать, то «сэр рыцарь»\nвполне подойдёт."
   },
   {
     "id": 53,
@@ -351,7 +351,7 @@
     "id": 58,
     "original_en": "{AYLA}: {GLYPH:392} strong...{WAIT_KEY}\n{GLYPH:392} mom strong, too!",
     "original_fr": "{AYLA} : {GLYPH:392}...{WAIT_KEY}\nMère de {GLYPH:392} être aussi très forte...",
-    "translation": "{AYLA}: {GLYPH:392} сильный...{WAIT_KEY}Мама {GLYPH:392} тоже сильная!"
+    "translation": "{AYLA}: {GLYPH:392} сильный...{WAIT_KEY}\nМама {GLYPH:392} тоже сильная!"
   },
   {
     "id": 59,
@@ -375,7 +375,7 @@
     "id": 62,
     "original_en": "Mother: Ah, such beautiful weather!\nThe Black Omen is sparkling in the sun!{WAIT_KEY}\nWhat a great day for doing laundry!",
     "original_fr": "Gina : Il fait un temps magnifique, aujourd'hui !\nLe Songe obscur brille sous le soleil.{WAIT_KEY}\nC'est le jour parfait pour faire la lessive !",
-    "translation": "Мама: Ах, какая прекрасная погода! Чёрное\nЗнамение сияет на солнце!{WAIT_KEY}Какой чудесный день для стирки!"
+    "translation": "Мама: Ах, какая прекрасная погода! Чёрное\nЗнамение сияет на солнце!{WAIT_KEY}\nКакой чудесный день для стирки!"
   },
   {
     "id": 63,
@@ -399,7 +399,7 @@
     "id": 66,
     "original_en": "Mwa ha ha...{WAIT_KEY}\nI've done it! It's complete!",
     "original_fr": "Ha, ha, ha !{WAIT_KEY}\nJ'ai terminé ! J'ai réussi !!",
-    "translation": "Ха-ха-ха...{WAIT_KEY}Я сделал это! Готово!"
+    "translation": "Ха-ха-ха...{WAIT_KEY}\nЯ сделал это! Готово!"
   },
   {
     "id": 67,
@@ -411,13 +411,13 @@
     "id": 68,
     "original_en": "It's hard to believe our kingdom has stood for a\nthousand years now. Our King is the thirty-third\ndescendant to the throne of Guardia.{WAIT_KEY}\nIt's a miracle he can manage to rule the kingdom when\nhe can't even keep his own daughter in hand.{WAIT_KEY}\nShe's probably throwing a fit at the castle this very\nmoment, demanding he let her go to the fair.",
     "original_fr": "Quand je pense que nous célébrons cette année\nle millénaire de la fondation de notre royaume...\nLe roi Gardia est le 33e du nom.{WAIT_KEY}\nIl para¡t que la princesse est un vrai garçon manqué et\nqu'elle lui cause beaucoup de soucis.{WAIT_KEY}\nSi ça se trouve, elle est en ce moment même en train de\nfaire un caprice pour aller {TAG:3C} la foire.",
-    "translation": "Трудно поверить, что наше королевство\nсуществует уже тысячу лет. Наш король —\nтридцать третий последователь престола Гардии.{WAIT_KEY}Это чудо, что ему удаётся править королевством,\nкогда он даже не может удержать под контролем\nсобственную дочь.{WAIT_KEY}Скорее всего, прямо сейчас она устраивает\nистерику в замке, требуя, чтобы он разрешил ей\nпойти на ярмарку."
+    "translation": "Трудно поверить, что наше королевство\nсуществует уже тысячу лет. Наш король —\nтридцать третий последователь престола Гардии.{WAIT_KEY}\nЭто чудо, что ему удаётся править королевством,\nкогда он даже не может удержать под контролем\nсобственную дочь.{WAIT_KEY}\nСкорее всего, прямо сейчас она устраивает\nистерику в замке, требуя, чтобы он разрешил ей\nпойти на ярмарку."
   },
   {
     "id": 69,
     "original_en": "There was once a great cathedral in the western\nwoods, or so I hear.{WAIT_KEY}\nI wonder what became of it.",
     "original_fr": "Il y a plusieurs centaines d'années, il y avait une\nabbaye dans la forêt {TAG:3C} l'ouest d'ici.{WAIT_KEY}\nJe me demande pourquoi elle n'est plus l{TAG:3C}, aujourd'hui.",
-    "translation": "Когда-то в западных лесах стоял величественный\nсобор, по крайней мере, так я слышал.{WAIT_KEY}Интересно, что с ним стало."
+    "translation": "Когда-то в западных лесах стоял величественный\nсобор, по крайней мере, так я слышал.{WAIT_KEY}\nИнтересно, что с ним стало."
   },
   {
     "id": 70,
@@ -459,7 +459,7 @@
     "id": 76,
     "original_en": "What!? What are you doing here, then?\nYou'll have to wait a thousand years for\nanother Millennial Fair!{WAIT_KEY}\nThe festivities are in Leene Square, just up north.\nMore tents and stalls than you can shake a stick at!",
     "original_fr": "Comment ?! Dépêchez-vous ! Elle a été organisée pour\ncélébrer le millénaire de la fondation de notre royaume !{WAIT_KEY}\nIl y a tout plein d'échoppes sur la place de Lynne, au\nnord d'ici. Une vraie atmosphère de festival !",
-    "translation": "Что!? А что ты тогда здесь делаешь? Тебе\nпридётся ждать целую тысячу лет, пока снова не\nсостоится Ярмарка Тысячелетия!{WAIT_KEY}Праздник проходит на площади Лины, чуть\nсевернее. Там столько палаток и ларьков, что и не\nсосчитать!"
+    "translation": "Что!? А что ты тогда здесь делаешь? Тебе\nпридётся ждать целую тысячу лет, пока снова не\nсостоится Ярмарка Тысячелетия!{WAIT_KEY}\nПраздник проходит на площади Лины, чуть\nсевернее. Там столько палаток и ларьков, что и не\nсосчитать!"
   },
   {
     "id": 77,
@@ -513,7 +513,7 @@
     "id": 85,
     "original_en": "Welcome, welcome! Make yourself at home.\nI suppose you won't be staying long, though.{WAIT_KEY}\nOh, I hope my shift ends soon!\nI want to go to the fair, too!",
     "original_fr": "Bienvenue ! Je ne pensais pas voir autant de clients\naujourd'hui. Moi je n'ai qu'une h{TAG:4A}te, c'est de finir mon\ntravail pour aller {TAG:3C} la foire.",
-    "translation": "Добро пожаловать, добро пожаловать! Чувствуйте\nсебя как дома. Хотя, полагаю, вы здесь надолго не\nзадержитесь.{WAIT_KEY}Ой, надеюсь, моя смена скоро закончится! Я тоже\nхочу пойти на ярмарку!"
+    "translation": "Добро пожаловать, добро пожаловать! Чувствуйте\nсебя как дома. Хотя, полагаю, вы здесь надолго не\nзадержитесь.{WAIT_KEY}\nОй, надеюсь, моя смена скоро закончится! Я тоже\nхочу пойти на ярмарку!"
   },
   {
     "id": 86,
@@ -531,7 +531,7 @@
     "id": 88,
     "original_en": "Our mayor has a soft spot for adventurers.\nHe has established this manor as a library of\nadventuring know-how.{WAIT_KEY}\nThe contents of the chests in this house\nwere placed by him for adventurers to use.\nFeel free to take anything you'd like!",
     "original_fr": "Vous êtes dans la maison du maire. Il adore les\naventuriers ! Il enseigne les bases du combat\naux débutants.{WAIT_KEY}\nIl a même placé quelques coffres dans la maison pour\neux. Vous pouvez prendre leur contenu !",
-    "translation": "Наш мэр питает слабость к искателям приключений.\nОн превратил эту усадьбу в библиотеку знаний о\nприключениях.{WAIT_KEY}Вещи в сундуках этого дома были помещены им\nспециально для искателей приключений. Не\nстесняйтесь брать всё, что вам понравится!"
+    "translation": "Наш мэр питает слабость к искателям приключений.\nОн превратил эту усадьбу в библиотеку знаний о\nприключениях.{WAIT_KEY}\nВещи в сундуках этого дома были помещены им\nспециально для искателей приключений. Не\nстесняйтесь брать всё, что вам понравится!"
   },
   {
     "id": 89,
@@ -543,7 +543,7 @@
     "id": 90,
     "original_en": "That's just a replica. But I recommend you save your\nprogress whenever you find a real one. They tend to\nshow up in dangerous places.{WAIT_KEY}\nOh, and one other thing! You can save at any time\nwhen you're on the world map. Don't let that slip\nyour mind!",
     "original_fr": "Ceci n'est qu'une réplique. Si vous trouvez un vrai point\nde sauvegarde, pensez {TAG:3C} sauvegarder votre partie !\nOn dit que plus un endroit est dangereux, plus ils\napparaissent fréquemment.{WAIT_KEY}\nAh, et n'oubliez pas : vous pouvez sauvegarder votre\npartie n'importe où sur la mappemonde.",
-    "translation": "Это всего лишь копия. Но я советую сохраняться\nвсякий раз, когда найдёшь настоящий. Они обычно\nпоявляются в опасных местах.{WAIT_KEY}Ах да, и ещё одно! Ты можешь сохраняться в любой\nмомент на карте мира. Не забудь об этом!"
+    "translation": "Это всего лишь копия. Но я советую сохраняться\nвсякий раз, когда найдёшь настоящий. Они обычно\nпоявляются в опасных местах.{WAIT_KEY}\nАх да, и ещё одно! Ты можешь сохраняться в любой\nмомент на карте мира. Не забудь об этом!"
   },
   {
     "id": 91,
@@ -555,7 +555,7 @@
     "id": 92,
     "original_en": "Weapons come in a variety of flavors—swords,\nbows, and guns, to name a few.{WAIT_KEY}\nHowever, that doesn't mean you can just pick and\nchoose. You must be proficient with a weapon to use\nit, and everyone's proficiencies are different.{WAIT_KEY}\nArmor is divided into three categories: helms, body\narmor, and accessories. You can only equip armor\nthat fits your own body properly.{WAIT_KEY}\nThe effects of accessories vary greatly, so you'll\nneed to weigh their benefits carefully when deciding\nwhich to equip.{WAIT_KEY}\nOh, and keep in mind that swords inflict greater\ndamage as your Strength increases. Missile weapons,\non the other hand, benefit from better Accuracy.{WAIT_KEY}\nThe higher your Accuracy, the more damage you\nwill deal when attacking with a bow or gun.",
     "original_fr": "Il existe plusieurs types d'armes, comme des sabres,\ndes arbalètes ou des pistolets. Cependant, chaque\npersonne a une spécialité et ne peut utiliser que le\ntype d'arme qui lui est propre.{WAIT_KEY}\nIl y a trois catégories de protections : celles qui se\nportent sur la tête, celles qui se portent sur le corps\net les accessoires.{WAIT_KEY}\nTout comme les armes, vous ne pouvez vous équiper\nque des protections qui vous conviennent.{WAIT_KEY}\nDe nombreux accessoires possèdent des\ncaractéristiques spéciales, alors essayez-en\nplusieurs.{WAIT_KEY}\nSachez aussi qu'augmenter sa force permet d'infliger\nplus de dég{TAG:4A}ts avec des armes de mêlée telles que le\nsabre.{WAIT_KEY}\nLa puissance des armes {TAG:3C} distance, comme l'arbalète et\nle pistolet, dépend quant {TAG:3C} elle de la précision.",
-    "translation": "Оружие бывает самых разных видов — мечи, луки и\nружья, и это лишь малая часть.{WAIT_KEY}Однако каждый владеет только своим типом: Кроно\n— мечами, Марле — луками, Лукка — ружьями. У\nкаждого своя специализация.{WAIT_KEY}Броня делится на три категории: шлемы, нагрудные\nдоспехи и аксессуары. Вы можете надевать только\nто, что подходит.{WAIT_KEY}Эффекты аксессуаров очень разнообразны, поэтому\nтщательно взвешивайте их преимущества, прежде\nчем надевать.{WAIT_KEY}Кстати, мечи наносят больше урона по мере роста\nСилы. Дистанционное же оружие выигрывает от\nТочности.{WAIT_KEY}Чем выше Точность, тем больше урона наносится\nпри атаке из лука или ружья."
+    "translation": "Оружие бывает самых разных видов — мечи, луки и\nружья, и это лишь малая часть.{WAIT_KEY}\nОднако каждый владеет только своим типом: Кроно\n— мечами, Марле — луками, Лукка — ружьями. У\nкаждого своя специализация.{WAIT_KEY}\nБроня делится на три категории: шлемы, нагрудные\nдоспехи и аксессуары. Вы можете надевать только\nто, что подходит.{WAIT_KEY}\nЭффекты аксессуаров очень разнообразны, поэтому\nтщательно взвешивайте их преимущества, прежде\nчем надевать.{WAIT_KEY}\nКстати, мечи наносят больше урона по мере роста\nСилы. Дистанционное же оружие выигрывает от\nТочности.{WAIT_KEY}\nЧем выше Точность, тем больше урона наносится\nпри атаке из лука или ружья."
   },
   {
     "id": 93,
@@ -597,7 +597,7 @@
     "id": 99,
     "original_en": "I can tell you've got potential. You'll learn a number\nof skills, or \"techs,\" as you fight more battles.{WAIT_KEY}\nTechs are special attacks that utilize your\nweapons as well as your own innate potential.\nBut mastering them requires repeated practice\nand training. Keep at it!",
     "original_fr": "Hum... Vous m'avez l'air d'avoir du potentiel. Vous\napprendrez s{TAG:63}rement de nombreuses compétences.{WAIT_KEY}\nMa¡triser de nouvelles attaques spéciales requiert\nbeaucoup de discipline et d'entra¡nement, mais les\noccasions de combattre ne manquent pas, hein ?",
-    "translation": "У тебя есть потенциал. Сражаясь, ты\nнаучишься применять особые навыки —\n«техники».{WAIT_KEY}Техники — особые атаки, раскрывающие\nтвой дар. Тренируйся упорнее, и у тебя всё\nполучится!"
+    "translation": "У тебя есть потенциал. Сражаясь, ты\nнаучишься применять особые навыки —\n«техники».{WAIT_KEY}\nТехники — особые атаки, раскрывающие\nтвой дар. Тренируйся упорнее, и у тебя всё\nполучится!"
   },
   {
     "id": 100,
@@ -675,7 +675,7 @@
     "id": 112,
     "original_en": "These status ailments lower your Defense as well,\nmeaning you'll sustain more damage when they're in\neffect.{WAIT_KEY}\nUse a panacea to remove them during battle, or wait\nuntil the battle ends and you will recover automatically.",
     "original_fr": "Lorsque vous êtes atteint d'une altération d'état, votre\ndéfense diminue et vous subissez plus de dég{TAG:4A}ts. {WAIT_KEY}\nPour guérir une altération d'état, utilisez une panacée\nou attendez simplement que la bataille se termine.",
-    "translation": "Эти состояния также снижают вашу защиту:\nвы получаете больше урона.{WAIT_KEY}Используйте панацею в бою или дождитесь\nконца сражения — здоровье восстановится\nавтоматически."
+    "translation": "Эти состояния также снижают вашу защиту:\nвы получаете больше урона.{WAIT_KEY}\nИспользуйте панацею в бою или дождитесь\nконца сражения — здоровье восстановится\nавтоматически."
   },
   {
     "id": 113,
@@ -687,13 +687,13 @@
     "id": 114,
     "original_en": "When your HP is reduced to 0, you'll be KO'd.{WAIT_KEY}\nAthenian water can revive a fallen party member,\nbut if the entire party is KO'd, you're out of luck.\nBe careful!",
     "original_fr": "Quand vos PV sont {TAG:3C} zéro, vous tombez dans le Coma.\nVous pouvez bien s{TAG:63}r vous en sortir en buvant une\ngorgée de nectar d'Athéna.{WAIT_KEY}\nCependant, si tous les membres de votre équipe\ntombent dans le Coma, c'est la fin. Soyez prudent.",
-    "translation": "Когда ваше здоровье падает до 0, вы\nтеряете сознание.{WAIT_KEY}Афинская вода может оживить союзника. Но\nесли погибнет весь отряд — игра окончена."
+    "translation": "Когда ваше здоровье падает до 0, вы\nтеряете сознание.{WAIT_KEY}\nАфинская вода может оживить союзника. Но\nесли погибнет весь отряд — игра окончена."
   },
   {
     "id": 115,
     "original_en": "Hold down the L Button and R Button to escape from\nbattle. He who fights and runs away lives to fight\nanother day!{WAIT_KEY}\nOf course, he who always runs away will never get\nany stronger, so don't flee from every battle just\nbecause you can.{WAIT_KEY}\nOh, and let me explain the Equipment menu, too.\nThe number next to the Sword icon indicates Attack.\nThe number beside the Shield icon indicates Defense.{WAIT_KEY}\nDefense represents how effectively physical attacks\ncan be resisted. Magic Defense, on the other hand,\nis used to resist magical attacks.{WAIT_KEY}\nIf your Magic Defense is 40, for example,\nmagic damage dealt to you will be reduced\nby 40%.{WAIT_KEY}\nStars in place of a number beside any attribute\nmean that the attribute has reached its highest\npossible value.",
     "original_fr": "Maintenez le bouton R et le bouton L appuyés pour fuir\nun combat. Il est parfois important de le faire. Un repli\nstratégique, en quelque sorte !{WAIT_KEY}\nMais attention, si vous ne faites que fuir, vous\nresterez faible et ne deviendrez jamais plus fort.{WAIT_KEY}\nEt maintenant, je vais vous donner un peu plus\nd'informations au sujet du menu d'équipement.{WAIT_KEY}\nLe nombre après l'icône en forme d'épée indique votre\nattaque, alors que celui après l'icône en forme de\nbouclier représente votre défense.{WAIT_KEY}\nLa défense influe sur les dég{TAG:4A}ts que vous subissez\ndes attaques physiques.{WAIT_KEY}\nPour vous défendre contre les sorts, vous avez besoin\nde défense magique. Par exemple, si vous avez une\ndéfense magique de 40, les dég{TAG:4A}ts infligés par les\nattaques magiques seront réduits de 40%.{WAIT_KEY}\nSi le nombre qui suit une caractéristique se transforme\nen étoiles, c'est qu'il a atteint le maximum.",
-    "translation": "Удерживайте кнопки L и R, чтобы выйти из\nсражения. Тот, кто бежит с поля боя, живёт, чтобы\nсражаться вновь!{WAIT_KEY}Конечно, тот, кто всегда убегает, никогда не\nстанет сильнее, так что не стоит бежать из\nкаждого боя только ради спасения.{WAIT_KEY}Ах да, объясню ещё работу меню «Снаряжение».\nЧисло рядом со значком меча означает атаку, а\nчисло рядом со значком щита — защиту.{WAIT_KEY}Защита показывает, насколько эффективно вы\nвыдерживаете физические атаки. Магическая\nзащита отражает заклинания врагов.{WAIT_KEY}Если магическая защита равна 40, урон от магии,\nнаносимый вам, будет уменьшен на 40%.{WAIT_KEY}Звёздочки вместо числа у любого параметра\nозначают, что он достиг максимального\nвозможного значения."
+    "translation": "Удерживайте кнопки L и R, чтобы выйти из\nсражения. Тот, кто бежит с поля боя, живёт, чтобы\nсражаться вновь!{WAIT_KEY}\nКонечно, тот, кто всегда убегает, никогда не\nстанет сильнее, так что не стоит бежать из\nкаждого боя только ради спасения.{WAIT_KEY}\nАх да, объясню ещё работу меню «Снаряжение».\nЧисло рядом со значком меча означает атаку, а\nчисло рядом со значком щита — защиту.{WAIT_KEY}\nЗащита показывает, насколько эффективно вы\nвыдерживаете физические атаки. Магическая\nзащита отражает заклинания врагов.{WAIT_KEY}\nЕсли магическая защита равна 40, урон от магии,\nнаносимый вам, будет уменьшен на 40%.{WAIT_KEY}\nЗвёздочки вместо числа у любого параметра\nозначают, что он достиг максимального\nвозможного значения."
   },
   {
     "id": 116,
@@ -789,7 +789,7 @@
     "id": 131,
     "original_en": "Fritz: Whew, was I ever in a tight spot...\nI'd gone off on a buying trip, thinking I'd show\nmy dad I didn't need him anymore.{WAIT_KEY}\nThat was all well and good, but then some\nsoldiers showed up at the inn where I was\nstaying to arrest a gang of thieves, and\nmistook me for one of the criminals.{WAIT_KEY}\nThey wouldn't listen to a word I said!\nThey were going to execute me, just like that!\nSo...whew, I owe you one!",
     "original_fr": "Fritz : J'étais dans de beaux draps ! Moi qui pensais\nmontrer {TAG:3C} mon père ce dont j'étais capable en faisant\nun voyage de réapprovisionnement pour le magasin...{WAIT_KEY}\nSur le chemin du retour, une bande de voleurs s'est\nfait arrêter {TAG:3C} l'auberge où je demeurais et on m'a\nemprisonné avec eux !{WAIT_KEY}\nLes soldats n'ont même pas voulu m'écouter et j'ai été\ncondamné {TAG:3C} mort ! Vous m'avez sauvé la vie !",
-    "translation": "Фриц: Уф, ну и в переплёт я попал! Отправился за\nтоваром, решив доказать отцу, что справлюсь сам.{WAIT_KEY}А потом в гостиницу нагрянули солдаты ловить\nшайку воров и приняли меня за одного из них.{WAIT_KEY}И слушать ничего не стали — чуть не казнили! Уф... Я\nперед тобой в долгу!"
+    "translation": "Фриц: Уф, ну и в переплёт я попал! Отправился за\nтоваром, решив доказать отцу, что справлюсь сам.{WAIT_KEY}\nА потом в гостиницу нагрянули солдаты ловить\nшайку воров и приняли меня за одного из них.{WAIT_KEY}\nИ слушать ничего не стали — чуть не казнили! Уф... Я\nперед тобой в долгу!"
   },
   {
     "id": 132,
@@ -825,7 +825,7 @@
     "id": 137,
     "original_en": "Where are you, you say? You some sort of simpleton?\nEven a half-wit should know this land for Guardia!{WAIT_KEY}\nOur kingdom wages war with the Fiendlord's army day\nand night, fighting to restore the realm's peace.",
     "original_fr": "{TAG:64} Où sommes-nous ? {TAG:65} Quelle question stupide !\nDans le royaume de Gardia, pardi !{WAIT_KEY}\nNous nous battons jour et nuit contre l'armée du\nMagistère pour rétablir la paix !",
-    "translation": "Где ты, говоришь? Ты что, какой-то простак? Даже\nполуидиот должен знать, что эта земля — Гардия!{WAIT_KEY}Наше королевство ведёт войну с армией Повелителя\nдемонов день и ночь, сражаясь за восстановление\nмира в королевстве."
+    "translation": "Где ты, говоришь? Ты что, какой-то простак? Даже\nполуидиот должен знать, что эта земля — Гардия!{WAIT_KEY}\nНаше королевство ведёт войну с армией Повелителя\nдемонов день и ночь, сражаясь за восстановление\nмира в королевстве."
   },
   {
     "id": 138,
@@ -873,7 +873,7 @@
     "id": 145,
     "original_en": "I think our hearts are all a little more at ease now.\nWhen Queen Leene disappeared, it was all the King\ncould think of.{WAIT_KEY}\nHe thought it the Fiendlord's doing, and dispatched\nsoldiers to the four corners of the realm to find her.\nBut she's been found, and that's all that matters!",
     "original_fr": "Oh, nous étions tous si inquiets ! Le roi était\ncomplètement abattu.{WAIT_KEY}\nIl pensait que la reine avait été enlevée par le\nMagistère, alors il nous a envoyés {TAG:3C} sa recherche\n{TAG:3C} travers le royaume. Heureusement que nous\nl'avons retrouvée !",
-    "translation": "Теперь на душе стало спокойнее. Когда пропала\nкоролева Лина, король места себе не находил.{WAIT_KEY}Он решил, что это дело рук Повелителя демонов, и\nразослал солдат во все концы. Но её нашли — и это\nглавное!"
+    "translation": "Теперь на душе стало спокойнее. Когда пропала\nкоролева Лина, король места себе не находил.{WAIT_KEY}\nОн решил, что это дело рук Повелителя демонов, и\nразослал солдат во все концы. Но её нашли — и это\nглавное!"
   },
   {
     "id": 146,
@@ -891,7 +891,7 @@
     "id": 148,
     "original_en": "Toma: Cheers, friend.{WAIT_KEY}\nWell then, a promise is a promise!\nIt's about the missing Queen.{WAIT_KEY}\nMy travels have taken me to the cathedral in the\nwestern wood, and there's something most peculiar\nabout that place. It's only a hunch, but—{WAIT_KEY}\nBeg your pardon?\nThey found Queen Leene in the canyon?\nHmm... It seems my suspicions were misplaced.",
     "original_fr": "Toma : Merci bien ! C'est {TAG:3C} propos de la reine qui a\ndisparu...{WAIT_KEY}\nL'abbaye qui a été construite {TAG:3C} l'ouest m'a l'air louche.{WAIT_KEY}\nHein ? Vous dites qu'on a déj{TAG:3C} retrouvé la reine sur la\nmontagne ? Hum... Vraiment...?",
-    "translation": "Тома: Будем здоровы, друг.{WAIT_KEY}Что ж, обещание есть обещание! Речь идёт о\nпропавшей королеве.{WAIT_KEY}Мои путешествия привели меня к собору в западном\nлесу, и в этом месте есть что-то весьма странное.\nЭто всего лишь догадка, но...{WAIT_KEY}Прости, что? Они нашли королеву Лину в каньоне?\nХм... Похоже, мои подозрения оказались напрасными."
+    "translation": "Тома: Будем здоровы, друг.{WAIT_KEY}\nЧто ж, обещание есть обещание! Речь идёт о\nпропавшей королеве.{WAIT_KEY}\nМои путешествия привели меня к собору в западном\nлесу, и в этом месте есть что-то весьма странное.\nЭто всего лишь догадка, но...{WAIT_KEY}\nПрости, что? Они нашли королеву Лину в каньоне?\nХм... Похоже, мои подозрения оказались напрасными."
   },
   {
     "id": 149,
@@ -945,7 +945,7 @@
     "id": 157,
     "original_en": "The Queen's vanishing act had me wondering if all\nthis work would be for naught. After all, what's the\nbell without the Queen, eh?{WAIT_KEY}\nBut it seems they found her in the canyon up north.\nShe's back at the castle now, and I'm back to work.",
     "original_fr": "Cependant, j'étais si inquiet quand la reine a disparu\nque je ne pouvais pas continuer {TAG:3C} forger la cloche.{WAIT_KEY}\nMaintenant qu'on lui a porté secours et qu'elle est saine\net sauve au ch{TAG:4A}teau, je peux me remettre au travail.",
-    "translation": "Исчезновение королевы напугало меня: неужто все\nтруды напрасны? Кому нужен колокол без неё?{WAIT_KEY}Но её нашли в каньоне на севере. Она вернулась в\nзамок, а я — к работе."
+    "translation": "Исчезновение королевы напугало меня: неужто все\nтруды напрасны? Кому нужен колокол без неё?{WAIT_KEY}\nНо её нашли в каньоне на севере. Она вернулась в\nзамок, а я — к работе."
   },
   {
     "id": 158,
@@ -981,7 +981,7 @@
     "id": 163,
     "original_en": "So, you've a mind to buy some weapons and join the\nfight against the Fiendlord's army, have you?\nWonderful!{WAIT_KEY}\nBut remember to equip the weapons you buy.\nNot much meaning elsewise!",
     "original_fr": "Alors, vous allez affronter l'armée du Magistère, vous\naussi ? Voil{TAG:3C} qui est remarquable !{WAIT_KEY}\nMais il ne suffit pas d'acheter des armes et des\nprotections, vous savez ! Il faut aussi s'en\néquiper !",
-    "translation": "Значит, ты решил купить оружие и присоединиться\nк борьбе против армии Повелителя демонов, да?\nЗамечательно!{WAIT_KEY}Но не забудь экипировать купленное оружие. Иначе\nв этом нет особого смысла!"
+    "translation": "Значит, ты решил купить оружие и присоединиться\nк борьбе против армии Повелителя демонов, да?\nЗамечательно!{WAIT_KEY}\nНо не забудь экипировать купленное оружие. Иначе\nв этом нет особого смысла!"
   },
   {
     "id": 164,
@@ -1035,7 +1035,7 @@
     "id": 172,
     "original_en": "{MARLE}: Enough already! I'm a princess, but what's\nthat mean? I can't do anything special.{WAIT_KEY}\nBut you—you're incredible!\nI'd trade my name for your genius in a heartbeat!",
     "original_fr": "{MARLE} : Allez, tu peux me tutoyer ! Et puis, tu es\nun génie, {LUCCA}. Je suis peut-être une princesse,\nmais je n'ai pas de talent particulier.",
-    "translation": "{MARLE}: Да хватит уже! Ну принцесса я, и что с\nтого? Я ведь ничего особенного не умею.{WAIT_KEY}А вот ты — невероятная! Я бы не задумываясь\nпроменяла свой титул на твой гений!"
+    "translation": "{MARLE}: Да хватит уже! Ну принцесса я, и что с\nтого? Я ведь ничего особенного не умею.{WAIT_KEY}\nА вот ты — невероятная! Я бы не задумываясь\nпроменяла свой титул на твой гений!"
   },
   {
     "id": 173,
@@ -1113,13 +1113,13 @@
     "id": 185,
     "original_en": "Have you heard? He's come at last!\nThe Hero—the legendary Hero!{WAIT_KEY}\nHe's gone to see the King already.\nNow the Fiendlord hasn't a chance!",
     "original_fr": "Vous avez entendu la rumeur ? Il est apparu ! Le héros\nde la légende est apparu !{WAIT_KEY}\nOn dit aussi qu'il est allé au ch{TAG:4A}teau pour demander\naudience au roi. Ah, c'en est fini de l'armée du\nMagistère !",
-    "translation": "Вы слышали? Он наконец-то пришёл! Герой —\nлегендарный Герой!{WAIT_KEY}Он уже отправился к королю. Теперь у Повелителя\nдемонов нет ни единого шанса!"
+    "translation": "Вы слышали? Он наконец-то пришёл! Герой —\nлегендарный Герой!{WAIT_KEY}\nОн уже отправился к королю. Теперь у Повелителя\nдемонов нет ни единого шанса!"
   },
   {
     "id": 186,
     "original_en": "There's naught to worry about now, the Hero's come\nto save us. There's no doubting it, he bore the\nHero's Badge!{WAIT_KEY}\nAh... It will be nice to have peace in the realm again!\n",
     "original_fr": "Il n'y a pas de quoi s'inquiéter.{WAIT_KEY}\nLe porteur de la médaille du héros est apparu !\nC'est notre sauveur !{WAIT_KEY}\nLe monde va enfin retrouver la paix. Le ciel soit loué !",
-    "translation": "Теперь не о чем беспокоиться — Герой пришёл нас\nспасти. В этом нет никаких сомнений: на нём был\nзнак Героя!{WAIT_KEY}Ах... Как же будет хорошо, когда в королевстве\nснова воцарится мир!"
+    "translation": "Теперь не о чем беспокоиться — Герой пришёл нас\nспасти. В этом нет никаких сомнений: на нём был\nзнак Героя!{WAIT_KEY}\nАх... Как же будет хорошо, когда в королевстве\nснова воцарится мир!"
   },
   {
     "id": 187,
@@ -1143,7 +1143,7 @@
     "id": 190,
     "original_en": "The Hero delivered us peace, and I delivered\nthe King his bell. All is well again.{WAIT_KEY}\nHurrah for Guardia!\nA toast, to our kingdom!",
     "original_fr": "Gr{TAG:4A}ce au héros, j'ai pu offrir la cloche de Lynne au roi\net la paix va enfin régner.{WAIT_KEY}\nVive Gardia ! Portons un toast !",
-    "translation": "Герой принёс нам мир, а я передал королю его\nколокол. Всё снова в порядке.{WAIT_KEY}Ура, Гардия! Подними тост за наше королевство!"
+    "translation": "Герой принёс нам мир, а я передал королю его\nколокол. Всё снова в порядке.{WAIT_KEY}\nУра, Гардия! Подними тост за наше королевство!"
   },
   {
     "id": 191,
@@ -1155,7 +1155,7 @@
     "id": 192,
     "original_en": "Yahoooo!{WAIT_KEY}\nI'm so excited I can't stop!\nHurrah for the Hero, and hurrah for Guardia!",
     "original_fr": "Hourraaaa !{WAIT_KEY}\nJe suis si ému ! Vive le héros ! Vive Gardia !",
-    "translation": "Урааа!{WAIT_KEY}Я так взволнован, что не могу успокоиться! Ура\nГерою, и ура Гардии!"
+    "translation": "Урааа!{WAIT_KEY}\nЯ так взволнован, что не могу успокоиться! Ура\nГерою, и ура Гардии!"
   },
   {
     "id": 193,
@@ -1197,31 +1197,31 @@
     "id": 199,
     "original_en": "{MARLE}: Hmm...{WAIT_KEY}\nUh...{WAIT_KEY}\n{CRONO}...{WAIT_KEY}\n{GLYPH:392}!",
     "original_fr": "{MARLE} : Oooh...{WAIT_KEY}\nOooh...{WAIT_KEY}\n{CRONO}...{WAIT_KEY}\n{GLYPH:392}...!",
-    "translation": "{MARLE}: Хм...{WAIT_KEY}Э-э...{WAIT_KEY}{CRONO}...{WAIT_KEY}{GLYPH:392}!"
+    "translation": "{MARLE}: Хм...{WAIT_KEY}\nЭ-э...{WAIT_KEY}\n{CRONO}...{WAIT_KEY}\n{GLYPH:392}!"
   },
   {
     "id": 200,
     "original_en": "{LUCCA}: Hold it, {CRONO}!{WAIT_KEY}\n{GLYPH:392}!",
     "original_fr": "{LUCCA} : Non, {CRONO}...{WAIT_KEY}\n{GLYPH:392}...!",
-    "translation": "{LUCCA}: Подожди, {CRONO}!{WAIT_KEY}{GLYPH:392}!"
+    "translation": "{LUCCA}: Подожди, {CRONO}!{WAIT_KEY}\n{GLYPH:392}!"
   },
   {
     "id": 201,
     "original_en": "{ROBO}: Danger, {CRONO}!{WAIT_KEY}\n{GLYPH:392}!",
     "original_fr": "{ROBO} : C'est trop dangereux, {CRONO}...{WAIT_KEY}\n{GLYPH:392}...!",
-    "translation": "{ROBO}: Опасность, {CRONO}!{WAIT_KEY}{GLYPH:392}!"
+    "translation": "{ROBO}: Опасность, {CRONO}!{WAIT_KEY}\n{GLYPH:392}!"
   },
   {
     "id": 202,
     "original_en": "{FROG}: N-nooooo!{WAIT_KEY}\n{CRONO}... {GLYPH:392}!",
     "original_fr": "{FROG} : C'est de l'inconscience...!{WAIT_KEY}\n{CRONO}... {GLYPH:392}...!",
-    "translation": "{FROG}: Н-нет!{WAIT_KEY}{CRONO}... {GLYPH:392}!"
+    "translation": "{FROG}: Н-нет!{WAIT_KEY}\n{CRONO}... {GLYPH:392}!"
   },
   {
     "id": 203,
     "original_en": "{AYLA}: {GLYPH:392}!\nNooo!{WAIT_KEY}\n{GLYPH:392}!",
     "original_fr": "{AYLA} : {GLYPH:392} ! Noon !!{WAIT_KEY}\n{GLYPH:392}...!",
-    "translation": "{AYLA}: {GLYPH:392}! Нет!{WAIT_KEY}{GLYPH:392}!"
+    "translation": "{AYLA}: {GLYPH:392}! Нет!{WAIT_KEY}\n{GLYPH:392}!"
   },
   {
     "id": 204,
@@ -1305,13 +1305,13 @@
     "id": 217,
     "original_en": "You can run using the +Control Pad. If you want to\nwalk, hold the {GLYPH:410} Button while you move.{WAIT_KEY}\nSet Movement to Walk in the Settings menu and you'll\nwalk without having to press the {GLYPH:410} Button!",
     "original_fr": "Si vous préférez marcher, appuyez sur le bouton {GLYPH:410} tout\nen vous déplaçant avec la manette + !{WAIT_KEY}\nEn sélectionnant {TAG:64} Déplacements {TAG:65}, puis {TAG:64} Marcher {TAG:65} {TAG:3C}\npartir de l'option {TAG:64} Réglages {TAG:65} du menu, vous pouvez\nmarcher sans avoir {TAG:3C} appuyer sur le bouton {GLYPH:410}.",
-    "translation": "Бегать можно с помощью +Крестовины. Если вы\nхотите идти пешком, удерживайте кнопку {GLYPH:410} во\nвремя движения.{WAIT_KEY}Установите в меню «Настройки» режим движения\n«Ходьба», и вы сможете ходить, не нажимая\nкнопку {GLYPH:410}!"
+    "translation": "Бегать можно с помощью +Крестовины. Если вы\nхотите идти пешком, удерживайте кнопку {GLYPH:410} во\nвремя движения.{WAIT_KEY}\nУстановите в меню «Настройки» режим движения\n«Ходьба», и вы сможете ходить, не нажимая\nкнопку {GLYPH:410}!"
   },
   {
     "id": 218,
     "original_en": "Did you know you could use the stylus to move around?{WAIT_KEY}\nHold the stylus to the Touch Screen, and you'll walk\nin the stylus's direction from the center of the screen.\nTouch the edge of the screen, and you'll run in that\ndirection.{WAIT_KEY}\nYou can also tap the Touch Screen quickly to talk to\nsomeone or examine an object.",
     "original_fr": "Dites, vous savez que vous pouvez vous déplacer en\nutilisant l'écran tactile ?{WAIT_KEY}\nIl suffit de maintenir le stylet appuyé dans la direction\ndésirée par rapport au centre de l'écran.{WAIT_KEY}\nVous pouvez aussi courir en touchant le bord de l'écran.{WAIT_KEY}\nOh, et en passant, vous pouvez parler aux gens et\nexaminer les environs en touchant brièvement l'écran\ntactile.",
-    "translation": "Знаете ли вы, что можно двигаться стилусом?{WAIT_KEY}Держите стилус у экрана — пойдёте в ту сторону.\nКоснитесь края экрана — побежите.{WAIT_KEY}Быстро коснитесь экрана, чтобы поговорить с\nкем-нибудь или осмотреть объект."
+    "translation": "Знаете ли вы, что можно двигаться стилусом?{WAIT_KEY}\nДержите стилус у экрана — пойдёте в ту сторону.\nКоснитесь края экрана — побежите.{WAIT_KEY}\nБыстро коснитесь экрана, чтобы поговорить с\nкем-нибудь или осмотреть объект."
   },
   {
     "id": 219,
@@ -1323,7 +1323,7 @@
     "id": 220,
     "original_en": "You can jump to the various menu screens by touching\nthe icons on the lower screen.{WAIT_KEY}\nFor example, touch the Inventory icon to open the\nInventory menu.",
     "original_fr": "Vous pouvez utiliser des raccourcis vers les différents\nmenus en touchant les icônes sur l'écran inférieur.{WAIT_KEY}\nPar exemple, si vous touchez l'icône représentant un\nsac, votre inventaire s'affiche immédiatement.",
-    "translation": "Вы можете перейти к различным экранам меню,\nкоснувшись значков на нижнем экране.{WAIT_KEY}Например, коснитесь значка Инвентарь, чтобы\nоткрыть меню Инвентарь."
+    "translation": "Вы можете перейти к различным экранам меню,\nкоснувшись значков на нижнем экране.{WAIT_KEY}\nНапример, коснитесь значка Инвентарь, чтобы\nоткрыть меню Инвентарь."
   },
   {
     "id": 221,
@@ -1347,13 +1347,13 @@
     "id": 224,
     "original_en": "In battle, you must make use of the Attack, Tech,\nand Item commands to defeat your enemies.{WAIT_KEY}\nIf the Game Mode is set to DS, commands will be shown\non the lower screen when a character's turn comes\naround.{WAIT_KEY}\nMove the cursor to the desired command and press the\n{GLYPH:409} Button to select it, or simply tap it with the stylus.",
     "original_fr": "Pendant la bataille, vous devez utiliser les commandes\n{TAG:64} Attaquer {TAG:65}, {TAG:64} Solos {TAG:65} et {TAG:64} Objets {TAG:65} pour vaincre les\nennemis.{WAIT_KEY}\nSi vous jouez en mode DS, les commandes sont\naffichées sur l'écran inférieur.{WAIT_KEY}\nLorsque vient votre tour, choisissez la commande\ndésirée en déplaçant le curseur, puis appuyez sur le\nbouton {GLYPH:409}, ou touchez directement l'écran inférieur.",
-    "translation": "В бою вам нужно использовать команды Атака,\nТехника и Предмет, чтобы победить врагов.{WAIT_KEY}Если режим игры установлен на «DS», команды\nбудут отображаться на нижнем экране, когда\nнаступит ход персонажа.{WAIT_KEY}Наведите курсор на нужную команду и нажмите\nкнопку {GLYPH:409}, чтобы выбрать её, или просто коснитесь\nеё стилусом."
+    "translation": "В бою вам нужно использовать команды Атака,\nТехника и Предмет, чтобы победить врагов.{WAIT_KEY}\nЕсли режим игры установлен на «DS», команды\nбудут отображаться на нижнем экране, когда\nнаступит ход персонажа.{WAIT_KEY}\nНаведите курсор на нужную команду и нажмите\nкнопку {GLYPH:409}, чтобы выбрать её, или просто коснитесь\nеё стилусом."
   },
   {
     "id": 225,
     "original_en": "If the Game Mode is set to Classic, commands will\nappear on the upper screen. Move the cursor to the\ndesired command and press the {GLYPH:409} Button to select it.{WAIT_KEY}\nThe stylus cannot be used to select commands in\nClassic Mode.",
     "original_fr": "Si vous jouez en mode classique, les commandes sont\naffichées sur l'écran supérieur.{WAIT_KEY}\nChoisissez la commande désirée en déplaçant le\ncurseur, puis appuyez sur le bouton {GLYPH:409}.{WAIT_KEY}\nAttention ! En mode classique, vous ne pouvez pas\nchoisir une commande en touchant l'écran inférieur.",
-    "translation": "В Классическом режиме команды отображаются на\nверхнем экране. Выберите команду и нажмите {GLYPH:409}.{WAIT_KEY}В Классическом режиме использовать стилус для\nвыбора команд нельзя."
+    "translation": "В Классическом режиме команды отображаются на\nверхнем экране. Выберите команду и нажмите {GLYPH:409}.{WAIT_KEY}\nВ Классическом режиме использовать стилус для\nвыбора команд нельзя."
   },
   {
     "id": 226,
@@ -1371,13 +1371,13 @@
     "id": 228,
     "original_en": "DS Mode employs both screens, allowing for convenient\nTouch Screen controls.{WAIT_KEY}\nThe upper screen is left uncluttered, while the lower\nscreen displays useful information and allows for\ncommand input via the stylus.{WAIT_KEY}\nDS Mode is geared towards those who wish to\nexperience the game in a new way, using only the\nTouch Screen to play.",
     "original_fr": "En mode DS, les informations sont affichées sur les\ndeux écrans et les commandes ont été réarrangées\npour offrir une meilleure maniabilité.{WAIT_KEY}\nL'écran supérieur contient moins d'informations et a été\nsimplifié. Vous pouvez sélectionner les commandes en\ntouchant l'écran inférieur.{WAIT_KEY}\nCe mode est recommandé {TAG:3C} ceux qui préfèrent utiliser\nl'écran tactile ou {TAG:3C} ceux qui veulent découvrir une\nnouvelle expérience de jeu.",
-    "translation": "В режиме DS используются оба экрана, что\nобеспечивает удобное управление с помощью\nсенсорного экрана.{WAIT_KEY}Верхний экран остаётся свободным, а на нижнем\nотображается полезная информация и можно\nвводить команды с помощью стилуса.{WAIT_KEY}Режим DS предназначен для тех, кто хочет\nиспытать игру по-новому, используя для игры\nисключительно сенсорный экран."
+    "translation": "В режиме DS используются оба экрана, что\nобеспечивает удобное управление с помощью\nсенсорного экрана.{WAIT_KEY}\nВерхний экран остаётся свободным, а на нижнем\nотображается полезная информация и можно\nвводить команды с помощью стилуса.{WAIT_KEY}\nРежим DS предназначен для тех, кто хочет\nиспытать игру по-новому, используя для игры\nисключительно сенсорный экран."
   },
   {
     "id": 229,
     "original_en": "In Classic Mode, the battle screen is presented just\nas it was in the original.{WAIT_KEY}\nThe lower screen is used to display extra information,\nsuch as information about enemies, making it easier\nto keep track of your situation.{WAIT_KEY}\nClassic Mode is recommended for those who wish to\nbask in the nostalgic glory of bygone days, without\ntrying anything new.",
     "original_fr": "En mode classique, l'affichage original a été reproduit.{WAIT_KEY}\nDes informations sur les ennemis sont affichées\nsur l'écran inférieur et il est désormais plus facile\nd'examiner la situation.{WAIT_KEY}\nCe mode est recommandé {TAG:3C} ceux qui veulent apprécier\nl'atmosphère du jeu original ou {TAG:3C} ceux qui veulent se\nsubmerger dans la nostalgie.",
-    "translation": "В классическом режиме бой выглядит точно так же,\nкак в оригинальной игре.{WAIT_KEY}Нижний экран показывает информацию о врагах,\nпозволяя следить за ситуацией.{WAIT_KEY}Этот режим для тех, кто хочет окунуться в\nатмосферу оригинала."
+    "translation": "В классическом режиме бой выглядит точно так же,\nкак в оригинальной игре.{WAIT_KEY}\nНижний экран показывает информацию о врагах,\nпозволяя следить за ситуацией.{WAIT_KEY}\nЭтот режим для тех, кто хочет окунуться в\nатмосферу оригинала."
   },
   {
     "id": 230,

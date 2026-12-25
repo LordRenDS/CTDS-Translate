@@ -33,7 +33,7 @@
     "id": 5,
     "original_en": "Ozzie: Welcome, Glenn! Or should I say, Sir Froggy?\nMwa ha ha! Never expected to see you here.\nAre those your replacements for Cyrus?{WAIT_KEY}\nLord {MAGUS} is a tad busy right now.\nYou'll have to take up your business with me.{WAIT_KEY}\nAfter you take it up with the master swordsman\nSlash, and Flea, the magician, that is. Oh, right...",
     "original_fr": "Vinnie : Sois le bienvenu, Glenn. Non, attends, tu n'es\nqu'une grenouille désormais.{WAIT_KEY}\nSont-ce les remplaçants de Cyrus ?{WAIT_KEY}\nSon Excellence est actuellement en plein milieu d'un\nrituel important. Je serai votre adversaire.{WAIT_KEY}\nSi vous arrivez {TAG:3C} vaincre d'abord Soja, l'épéiste des\nténèbres, Mayo, le mage du néant, ainsi que...",
-    "translation": "Оззи: Добро пожаловать, Гленн! Или величать тебя\nсэром Лягушонком? Ха-ха-ха! Не ожидал тебя здесь.\nЭти оборванцы — твоя замена Сайрусу?{WAIT_KEY}Владыка {MAGUS} сейчас немного занят. Так что все\nдела придётся улаживать со мной.{WAIT_KEY}Точнее, сначала с мастером клинка Слэшем и магом\nФли. Ах да, чуть не забыл..."
+    "translation": "Оззи: Добро пожаловать, Гленн! Или величать тебя\nсэром Лягушонком? Ха-ха-ха! Не ожидал тебя здесь.\nЭти оборванцы — твоя замена Сайрусу?{WAIT_KEY}\nВладыка {MAGUS} сейчас немного занят. Так что все\nдела придётся улаживать со мной.{WAIT_KEY}\nТочнее, сначала с мастером клинка Слэшем и магом\nФли. Ах да, чуть не забыл..."
   },
   {
     "id": 6,
@@ -93,13 +93,13 @@
     "id": 15,
     "original_en": "Okay, but first...{WAIT_KEY}\nPlay with us! Please!\nPretty please!",
     "original_fr": "En échange, jouez...{WAIT_KEY}\nJouez avec nous ! Jouez !",
-    "translation": "Хорошо, но сначала...{WAIT_KEY}Поиграйте с нами! Ну пожалуйста! Очень-очень\nпросим!"
+    "translation": "Хорошо, но сначала...{WAIT_KEY}\nПоиграйте с нами! Ну пожалуйста! Очень-очень\nпросим!"
   },
   {
     "id": 16,
     "original_en": "Hmm...{WAIT_KEY}\nIt seems you've freed my undying slaves.\nSuch insolence...\n",
     "original_fr": "Oh...{WAIT_KEY}\nVous vous êtes débarrassés si facilement de mes\ncadavériques amis.",
-    "translation": "Хм...{WAIT_KEY}Похоже, вы освободили моих бессмертных рабов.\nКакая дерзость..."
+    "translation": "Хм...{WAIT_KEY}\nПохоже, вы освободили моих бессмертных рабов.\nКакая дерзость..."
   },
   {
     "id": 17,
@@ -111,7 +111,7 @@
     "id": 18,
     "original_en": "Slash: I must admit, I'd not even dreamed you\nwould find the courage to come here.{WAIT_KEY}\nHad Cyrus not been with you the last time,\nyour fate would have been the same as all\nthe others.",
     "original_fr": "Soja : Jamais je n'aurais cru que tu parviendrais\njusqu'ici, Glenn.{WAIT_KEY}\nSi Cyrus n'avait pas été l{TAG:3C} la dernière fois, tu aurais\nsubi le même sort...",
-    "translation": "Слэш: Признаться, я даже помыслить не мог, что у\nтебя хватит духу явиться сюда.{WAIT_KEY}Не будь рядом Сайруса в прошлый раз, ты бы\nразделил участь всех остальных."
+    "translation": "Слэш: Признаться, я даже помыслить не мог, что у\nтебя хватит духу явиться сюда.{WAIT_KEY}\nНе будь рядом Сайруса в прошлый раз, ты бы\nразделил участь всех остальных."
   },
   {
     "id": 19,
@@ -231,7 +231,7 @@
     "id": 38,
     "original_en": "Flea: Poor little Froggy!\nYou must be lonely now that Cyrus is gone.{WAIT_KEY}\nAnd to be turned into something so hideous—how\ndreadful!",
     "original_fr": "Mayo : Maintenant que Cyrus n'est plus l{TAG:3C}, tu dois être\nsi triste... D'autant que tu es devenu une hideuse petite\ngrenouille ! Beurk !",
-    "translation": "Фли: Бедный маленький Лягушонок! Ты, должно\nбыть, так одинок без Сайруса.{WAIT_KEY}Да ещё и превращён в такое убожество — какой\nкошмар!"
+    "translation": "Фли: Бедный маленький Лягушонок! Ты, должно\nбыть, так одинок без Сайруса.{WAIT_KEY}\nДа ещё и превращён в такое убожество — какой\nкошмар!"
   },
   {
     "id": 39,
@@ -249,7 +249,7 @@
     "id": 41,
     "original_en": "Flea: But...but, I'm so beautiful!{WAIT_KEY}\nLord {MAGUS}...",
     "original_fr": "Mayo : Comment... avez-vous pu me battre...?\nMa beauté est pourtant sans pareille !{WAIT_KEY}\nSire {MAGUS} ! ©",
-    "translation": "Фли: Но... но я ведь столь прекрасен!{WAIT_KEY}Владыка {MAGUS}..."
+    "translation": "Фли: Но... но я ведь столь прекрасен!{WAIT_KEY}\nВладыка {MAGUS}..."
   },
   {
     "id": 42,
@@ -261,13 +261,13 @@
     "id": 43,
     "original_en": "You've been very naughty.{WAIT_KEY}\nI think you'll have to die!",
     "original_fr": "Un aussi vilain garçon...{WAIT_KEY}\n... mérite la mort !",
-    "translation": "Ты вёл себя очень скверно.{WAIT_KEY}Полагаю, за это придётся умереть!"
+    "translation": "Ты вёл себя очень скверно.{WAIT_KEY}\nПолагаю, за это придётся умереть!"
   },
   {
     "id": 44,
     "original_en": "Nadia...{WAIT_KEY}\nForgive me. I was wrong.\nPlease, return to the castle.",
     "original_fr": "Marledia...{WAIT_KEY}\nJ'avais tort, reviens au ch{TAG:4A}teau...",
-    "translation": "Надя...{WAIT_KEY}Прости меня. Я был неправ. Прошу, вернись в замок."
+    "translation": "Надя...{WAIT_KEY}\nПрости меня. Я был неправ. Прошу, вернись в замок."
   },
   {
     "id": 45,
@@ -393,7 +393,7 @@
     "id": 65,
     "original_en": "Ozzie: Oz...{WAIT_KEY}\nOzzie's in a pickle!",
     "original_fr": "Vinnie : Je...{WAIT_KEY}\nJe suis dans le pétrin !",
-    "translation": "Оззи: Оз...{WAIT_KEY}Оззи попал в переплёт!"
+    "translation": "Оззи: Оз...{WAIT_KEY}\nОззи попал в переплёт!"
   },
   {
     "id": 66,
@@ -441,7 +441,7 @@
     "id": 73,
     "original_en": "Ozzie: Heh heh heh...{WAIT_KEY}\nLord {MAGUS} should have finished summoning Lavos\nby now.",
     "original_fr": "Vinnie : Ga, ha, ha, ha...{WAIT_KEY}\nSon Excellence est probablement déj{TAG:3C} en train\nd'invoquer le grand Lavos...!",
-    "translation": "Оззи: Хе-хе-хе...{WAIT_KEY}Владыка {MAGUS} к этому времени уже наверняка\nзавершил призыв Лавоса."
+    "translation": "Оззи: Хе-хе-хе...{WAIT_KEY}\nВладыка {MAGUS} к этому времени уже наверняка\nзавершил призыв Лавоса."
   },
   {
     "id": 74,
@@ -525,7 +525,7 @@
     "id": 87,
     "original_en": "{MAGUS}: Ah, that frog of so many days ago.{WAIT_KEY}\nHow have you fared since last we met?",
     "original_fr": "{MAGUS} : La grenouille de l'autre fois...?{WAIT_KEY}\nQue penses-tu de ta vie depuis ?",
-    "translation": "{MAGUS}: А, та самая лягушка из далёкого прошлого.{WAIT_KEY}Как тебе жилось всё это время?"
+    "translation": "{MAGUS}: А, та самая лягушка из далёкого прошлого.{WAIT_KEY}\nКак тебе жилось всё это время?"
   },
   {
     "id": 88,
@@ -615,7 +615,7 @@
     "id": 102,
     "original_en": "{MAGUS}: You fools!\nI but summoned him!{WAIT_KEY}\nHe has dwelt within the earth for aeons, absorbing\nthe land's energy and growing ever stronger!",
     "original_fr": "{MAGUS} : Imbéciles ! Je n'ai fait que l'invoquer !{WAIT_KEY}\nIl existe depuis des lustres, loin sous la terre,\ncontinuant de cro¡tre lentement au fur et {TAG:3C}\nmesure qu'il absorbe l'énergie de la planète !",
-    "translation": "{MAGUS}: Глупцы! Я лишь призвал его!{WAIT_KEY}Он спал в недрах земли бесчисленные эпохи,\nпоглощая силу планеты и становясь всё\nмогущественнее!"
+    "translation": "{MAGUS}: Глупцы! Я лишь призвал его!{WAIT_KEY}\nОн спал в недрах земли бесчисленные эпохи,\nпоглощая силу планеты и становясь всё\nмогущественнее!"
   },
   {
     "id": 103,
@@ -813,7 +813,7 @@
     "id": 135,
     "original_en": "What're you lookin' at?{WAIT_KEY}\nMe? I'm Spekkio, the Master of War!\nI watch all kinds of battles from here.",
     "original_fr": "Qu'est-ce que vous me voulez ?{WAIT_KEY}\nMoi ? Je suis Specchio, le dieu de la guerre !\nD'ici, j'observe les conflits de différentes\népoques.",
-    "translation": "Чего уставились?{WAIT_KEY}Я? Я Спеккио, Мастер Войны! Отсюда я наблюдаю\nза битвами всех времён."
+    "translation": "Чего уставились?{WAIT_KEY}\nЯ? Я Спеккио, Мастер Войны! Отсюда я наблюдаю\nза битвами всех времён."
   },
   {
     "id": 136,
@@ -831,7 +831,7 @@
     "id": 138,
     "original_en": "Spekkio: Hm?{WAIT_KEY}\nOh, you've got it in you, don't you?\nThat must be why the old guy let you through.{WAIT_KEY}\nSee, a long, long time before you were born,\nthere was a kingdom where magic flourished.\nEveryone there could use it!{WAIT_KEY}\nBut the people abused their powers, and ended\nup destroyin' the place. After that, there wasn't\nanyone left who could use magic—well, exceptin'\nfiends, of course.{WAIT_KEY}\nBut you have it! That inner strength, I mean.\nMagic needs power of the heart.\nThat's where it flows from.{WAIT_KEY}\nThere're four types of magic: fire, water, light,\nand shadow. Not everyone's got the same type.",
     "original_fr": "Specchio : Hum ?{WAIT_KEY}\nVous possédez le pouvoir de l'{TAG:4A}me...{WAIT_KEY}\nAh, c'est pour ça que le vieillard vous a laissés entrer\nici.{WAIT_KEY}\nBien avant votre naissance, il y avait un royaume qui\nprospérait gr{TAG:4A}ce {TAG:3C} la magie... Tous ceux qui y habitaient\npouvaient s'en servir.{WAIT_KEY}\nCependant, ils en devinrent dépendants et le royaume\nfut détruit... Par la suite, personne ne put utiliser la\nmagie, {TAG:3C} part les mystiques, évidemment.{WAIT_KEY}\nToutefois, vous l'avez, cette force de l'{TAG:4A}me, et c'est\nd'elle que la magie tire son pouvoir.{WAIT_KEY}\nElle est divisée en quatre éléments : lumière, ténèbres,\nfeu et eau.",
-    "translation": "Спеккио: Хм?{WAIT_KEY}Ого, а в вас есть искра, да? Не зря старик впустил\nвас сюда.{WAIT_KEY}Видите ли, давным-давно, задолго до вашего\nрождения, было королевство, где процветала\nмагия. Владели ею буквально все!{WAIT_KEY}Но люди злоупотребили своей мощью и погубили тот\nкрай. С тех пор не осталось никого, кто мог бы\nтворить заклинания... кроме мистиков, разумеется.{WAIT_KEY}Но в вас есть эта сила! Сила духа, я имею в виду.\nМагии нужна мощь сердца. Оттуда она и\nчерпается.{WAIT_KEY}Существует четыре стихии: огонь, вода, свет и\nтьма. И у каждого предрасположенность к своей."
+    "translation": "Спеккио: Хм?{WAIT_KEY}\nОго, а в вас есть искра, да? Не зря старик впустил\nвас сюда.{WAIT_KEY}\nВидите ли, давным-давно, задолго до вашего\nрождения, было королевство, где процветала\nмагия. Владели ею буквально все!{WAIT_KEY}\nНо люди злоупотребили своей мощью и погубили тот\nкрай. С тех пор не осталось никого, кто мог бы\nтворить заклинания... кроме мистиков, разумеется.{WAIT_KEY}\nНо в вас есть эта сила! Сила духа, я имею в виду.\nМагии нужна мощь сердца. Оттуда она и\nчерпается.{WAIT_KEY}\nСуществует четыре стихии: огонь, вода, свет и\nтьма. И у каждого предрасположенность к своей."
   },
   {
     "id": 139,
@@ -855,7 +855,7 @@
     "id": 142,
     "original_en": "Spekkio: What's with this big clunky thing?\nSorry, buddy. But, well...you aren't alive.{WAIT_KEY}\nYou've got great inner strength, for what it's worth.\nIt's just...you aren't descended from the ancient magic\nusers, so you're never goin' to be able to cast spells.{WAIT_KEY}\nYour laser weapons and whatnot should suffice, though.\nThey can inflict shadow damage, kind of like shadow\nmagic.",
     "original_fr": "Specchio : L'élément de cette énorme poupée est...\nDis, tu n'es pas un être vivant.{WAIT_KEY}\nTon {TAG:4A}me est forte, toi aussi, mais puisque tu n'es pas\nun descendant de ces anciens magiciens, tu ne peux\npas utiliser la magie.{WAIT_KEY}\nCependant, tes lasers ont un pouvoir très destructif\nqui ressemble {TAG:3C} celui de l'élément ténèbres.",
-    "translation": "Спеккио: А это ещё что за неуклюжая груда железа?\nИзвини, дружище. Но... ты ведь не живой.{WAIT_KEY}Внутренней мощи в тебе хоть отбавляй, врать не\nстану. Вот только в жилах твоих нет крови древних\nчародеев, так что заклинаниям тебя не научить.{WAIT_KEY}Но твоих лазеров и пушек вполне должно хватить.\nОни бьют тьмой — считай, та же тёмная магия."
+    "translation": "Спеккио: А это ещё что за неуклюжая груда железа?\nИзвини, дружище. Но... ты ведь не живой.{WAIT_KEY}\nВнутренней мощи в тебе хоть отбавляй, врать не\nстану. Вот только в жилах твоих нет крови древних\nчародеев, так что заклинаниям тебя не научить.{WAIT_KEY}\nНо твоих лазеров и пушек вполне должно хватить.\nОни бьют тьмой — считай, та же тёмная магия."
   },
   {
     "id": 143,
@@ -867,13 +867,13 @@
     "id": 144,
     "original_en": "Spekkio: All right. Starting from the door, circle\nclockwise along the walls of my room three times\nand say \"I want to use magic!\" over and over in\nyour head.{WAIT_KEY}\nDon't lose track, now. Three times!\nDon't want you churnin' yourselves into butter.",
     "original_fr": "Specchio : En priant silencieusement {TAG:64} Je veux utiliser\nla magie ! {TAG:65}, faites trois fois le tour de cette pièce dans\nle sens des aiguilles d'une montre, en commençant\ndevant la porte !{WAIT_KEY}\nNe faites pas d'erreur, surtout !",
-    "translation": "Спеккио: Так, слушайте сюда. Начиная от двери,\nобойдите по часовой стрелке вдоль стен моей\nкомнаты три круга и повторяйте про себя: «Хочу\nвладеть магией!»{WAIT_KEY}Смотрите не сбейтесь со счёта! Ровно три круга! Не\nто превратитесь в кусок масла."
+    "translation": "Спеккио: Так, слушайте сюда. Начиная от двери,\nобойдите по часовой стрелке вдоль стен моей\nкомнаты три круга и повторяйте про себя: «Хочу\nвладеть магией!»{WAIT_KEY}\nСмотрите не сбейтесь со счёта! Ровно три круга! Не\nто превратитесь в кусок масла."
   },
   {
     "id": 145,
     "original_en": "Spekkio: No cheatin'!\nI've got my eye on you!{WAIT_KEY}\nDo it over! From the door, clockwise along the wall,\nthree times!",
     "original_fr": "Specchio : Pas de tricherie ! Je vous regarde !{WAIT_KEY}\nRecommencez ! Faites trois fois le tour de la pièce dans\nle sens des aiguilles d'une montre, en commençant\ndevant la porte !",
-    "translation": "Спеккио: Без жульничества! Я за вами слежу!{WAIT_KEY}А ну сначала! От двери, по часовой стрелке вдоль\nстен, ровно три круга!"
+    "translation": "Спеккио: Без жульничества! Я за вами слежу!{WAIT_KEY}\nА ну сначала! От двери, по часовой стрелке вдоль\nстен, ровно три круга!"
   },
   {
     "id": 146,
@@ -939,13 +939,13 @@
     "id": 156,
     "original_en": "Spekkio: Oh me, oh my...{WAIT_KEY}\nThat was embarrassing.",
     "original_fr": "Specchio : Hum...?{WAIT_KEY}\nComment ai-je pu perdre...?!",
-    "translation": "Спеккио: Ой-ой-ой...{WAIT_KEY}Как неловко-то вышло."
+    "translation": "Спеккио: Ой-ой-ой...{WAIT_KEY}\nКак неловко-то вышло."
   },
   {
     "id": 157,
     "original_en": "Spekkio: There must have been some mistake!\nI'm the Master of War!{WAIT_KEY}\nOh yeah, it's 'cause I taught you magic!\nYeah, that's why you won!",
     "original_fr": "Specchio : Il doit y avoir une erreur quelque part !\nJe suis le dieu de la guerre ! Ah, je sais ! C'est parce\nque JE vous ai enseigné la magie que vous avez gagné !",
-    "translation": "Спеккио: Тут какая-то ошибка! Я же Мастер Войны!{WAIT_KEY}А, ну конечно — это ведь я обучил вас магии! Вот\nпочему вы победили!"
+    "translation": "Спеккио: Тут какая-то ошибка! Я же Мастер Войны!{WAIT_KEY}\nА, ну конечно — это ведь я обучил вас магии! Вот\nпочему вы победили!"
   },
   {
     "id": 158,
@@ -993,7 +993,7 @@
     "id": 165,
     "original_en": "Spekkio: Hey there, sweetheart!{WAIT_KEY}\nUnfortunately, you were born before magic existed,\nso casting spells is right out. But if it's any\nconsolation, you seem to have plenty of other assets.\nAhem.",
     "original_fr": "Specchio : Quelle jolie créature que voil{TAG:3C} !{WAIT_KEY}\nMalheureusement, ma chérie, tu es née avant l'ère des\nmagiciens. Tu es canon, mais tu ne peux pas utiliser la\nmagie.",
-    "translation": "Спеккио: Приветик, дорогуша!{WAIT_KEY}Увы, ты родилась задолго до появления магии, так\nчто заклинания тебе не светят. Но не грусти: у тебя\nи без магии масса достоинств. Кхм."
+    "translation": "Спеккио: Приветик, дорогуша!{WAIT_KEY}\nУвы, ты родилась задолго до появления магии, так\nчто заклинания тебе не светят. Но не грусти: у тебя\nи без магии масса достоинств. Кхм."
   },
   {
     "id": 166,
@@ -1005,7 +1005,7 @@
     "id": 167,
     "original_en": "Spekkio: Wowza!{WAIT_KEY}\nYou hauled in a marlin here, kids!{WAIT_KEY}\nHe can use shadow magic.\nHe could probably teach me a thing or two,\nbut there's nothin' I can teach him.",
     "original_fr": "Specchio : ...!!{WAIT_KEY}\nVotre nouveau compagnon est vraiment fantastique !{WAIT_KEY}\nIl peut utiliser le pouvoir exceptionnel des ténèbres...!\nIl n'y a rien que je puisse lui apprendre.",
-    "translation": "Спеккио: Вот это да!{WAIT_KEY}Ну и крупную же рыбину вы приволокли, детишки!{WAIT_KEY}Он повелевает магией тьмы. Он сам мог бы многому\nменя научить, а вот мне удивить его нечем."
+    "translation": "Спеккио: Вот это да!{WAIT_KEY}\nНу и крупную же рыбину вы приволокли, детишки!{WAIT_KEY}\nОн повелевает магией тьмы. Он сам мог бы многому\nменя научить, а вот мне удивить его нечем."
   },
   {
     "id": 168,
@@ -1059,7 +1059,7 @@
     "id": 176,
     "original_en": "Spekkio: What're you laughin' at?{WAIT_KEY}\nDon't judge a book by its cover.\nStrength's got nothin' to do with looks!",
     "original_fr": "Specchio : Pourquoi vous riez comme ça...?{WAIT_KEY}\nL'habit ne fait pas le moine.",
-    "translation": "Спеккио: Вы чего ржёте?{WAIT_KEY}Не судите по обложке. Сила вовсе не в росте и не в\nморде!"
+    "translation": "Спеккио: Вы чего ржёте?{WAIT_KEY}\nНе судите по обложке. Сила вовсе не в росте и не в\nморде!"
   },
   {
     "id": 177,

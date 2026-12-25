@@ -351,7 +351,7 @@
     "id": 58,
     "original_en": "Operator: Porre...Choras...Medina!{WAIT_KEY}\nThey've all been destroyed!",
     "original_fr": "Opérateur : Palpori...! Choras...! Médina...!{WAIT_KEY}\nElles ont toutes été détruites !",
-    "translation": "Оператор: Порре... Чорас... Медина!{WAIT_KEY}Все они стёрты с лица земли!"
+    "translation": "Оператор: Порре... Чорас... Медина!{WAIT_KEY}\nВсе они стёрты с лица земли!"
   },
   {
     "id": 59,
@@ -393,7 +393,7 @@
     "id": 65,
     "original_en": "Director: ...{WAIT_KEY}\nLavos...",
     "original_fr": "Directeur : ...{WAIT_KEY}\nLavos...",
-    "translation": "Директор: ...{WAIT_KEY}Лавос..."
+    "translation": "Директор: ...{WAIT_KEY}\nЛавос..."
   },
   {
     "id": 66,
@@ -573,7 +573,7 @@
     "id": 95,
     "original_en": "{FROG}: We stand no chance if we face him head on.{WAIT_KEY}\nWe must use the {EPOCH} to breach his armor!",
     "original_fr": "{FROG} : L'affronter tel quel serait une perte de\ntemps !{WAIT_KEY}\nPourquoi ne pas pénétrer de force {TAG:3C} l'intérieur avec le\n{EPOCH} ?",
-    "translation": "{FROG}: В лобовой схватке у нас нет шансов.{WAIT_KEY}Мы должны протаранить его броню на корабле\n«{EPOCH}»!"
+    "translation": "{FROG}: В лобовой схватке у нас нет шансов.{WAIT_KEY}\nМы должны протаранить его броню на корабле\n«{EPOCH}»!"
   },
   {
     "id": 96,
@@ -585,7 +585,7 @@
     "id": 97,
     "original_en": "{ROBO}: We will be unable to damage it from here.{WAIT_KEY}\nWhy do we not penetrate his shell with the {EPOCH}\nand attack from within?",
     "original_fr": "{ROBO} : Attaquer la carapace de Lavos n'aurait\nque peu d'effet.{WAIT_KEY}\nQue diriez-vous de pénétrer {TAG:3C} l'intérieur avec le\n{EPOCH} pour mieux le combattre ?",
-    "translation": "{ROBO}: Снаружи мы не сможем нанести ему вреда.{WAIT_KEY}Почему бы не пробить его панцирь корпусом корабля\n«{EPOCH}» и не атаковать изнутри?"
+    "translation": "{ROBO}: Снаружи мы не сможем нанести ему вреда.{WAIT_KEY}\nПочему бы не пробить его панцирь корпусом корабля\n«{EPOCH}» и не атаковать изнутри?"
   },
   {
     "id": 98,
@@ -651,7 +651,7 @@
     "id": 108,
     "original_en": "{ROBO}: The odds of success are abysmally low.{WAIT_KEY}\nBut perhaps by combining the energy of the\n{EPOCH} with our own...",
     "original_fr": "{ROBO} : Nos chances de succès sont très faibles...{WAIT_KEY}\nSi nous unissions notre énergie spirituelle {TAG:3C} celle du\n{EPOCH}, alors peut-être...",
-    "translation": "{ROBO}: Вероятность успеха ничтожно мала.{WAIT_KEY}Однако если объединить энергию корабля\n«{EPOCH}» с нашей собственной..."
+    "translation": "{ROBO}: Вероятность успеха ничтожно мала.{WAIT_KEY}\nОднако если объединить энергию корабля\n«{EPOCH}» с нашей собственной..."
   },
   {
     "id": 109,
@@ -873,7 +873,7 @@
     "id": 145,
     "original_en": "{AYLA}: !{WAIT_KEY}\nLavos smell get strong!",
     "original_fr": "{AYLA} : !!{WAIT_KEY}\nOdeur de Lavos devenir plus forte !",
-    "translation": "{AYLA}: !{WAIT_KEY}Запах Лавос становиться сильный!"
+    "translation": "{AYLA}: !{WAIT_KEY}\nЗапах Лавос становиться сильный!"
   },
   {
     "id": 146,
@@ -915,43 +915,43 @@
     "id": 152,
     "original_en": "{MARLE}: It's...humanoid.{WAIT_KEY}\nCould...could it have acquired the powers\nof every creature on this planet?",
     "original_fr": "{MARLE} : Il est de forme humano¿de...{WAIT_KEY}\nIl... Serait-il possible qu'il possède la force de tous les\nêtres vivants de la planète...?",
-    "translation": "{MARLE}: Он... человекоподобный.{WAIT_KEY}Неужели... неужели он вобрал в себя мощь всех\nживых созданий этой планеты?"
+    "translation": "{MARLE}: Он... человекоподобный.{WAIT_KEY}\nНеужели... неужели он вобрал в себя мощь всех\nживых созданий этой планеты?"
   },
   {
     "id": 153,
     "original_en": "{LUCCA}: Now I understand.{WAIT_KEY}\nIt lives on a planet for as long as possible,\nselecting the most desirable life forms, allowing\nthem to advance and then harvesting their DNA.{WAIT_KEY}\nThe young it gave birth to on Death Peak must\nhave all of that DNA. Eventually they'll migrate\nto other planets, and repeat the cycle.",
     "original_fr": "{LUCCA} : J'ai compris quel est son objectif...{WAIT_KEY}\nC'est un parasite. Pendant des millions d'années, il\nchoisit avec soin et accumule les meilleurs éléments\ndes êtres vivants d'une planète...{WAIT_KEY}\nIl engendre ensuite des larves portant ces gènes sur le\nmont des défunts, puis se rend vers une autre planète...",
-    "translation": "{LUCCA}: Теперь я всё поняла.{WAIT_KEY}Он паразитирует на планете, отбирая самые\nжизнеспособные организмы, давая им развиваться,\nа затем пожинает их ДНК.{WAIT_KEY}Потомство на Пике Смерти несёт в себе весь этот\nматериал. Рано или поздно они улетят на другие\nпланеты и повторят цикл."
+    "translation": "{LUCCA}: Теперь я всё поняла.{WAIT_KEY}\nОн паразитирует на планете, отбирая самые\nжизнеспособные организмы, давая им развиваться,\nа затем пожинает их ДНК.{WAIT_KEY}\nПотомство на Пике Смерти несёт в себе весь этот\nматериал. Рано или поздно они улетят на другие\nпланеты и повторят цикл."
   },
   {
     "id": 154,
     "original_en": "{ROBO}: That was Lavos's goal!{WAIT_KEY}\nStoring and analyzing the genetic code of every\ncreature on the planet...{WAIT_KEY}\nHe aimed to use it all to induce self-evolution into\nthe ultimate form of life!",
     "original_fr": "{ROBO} : C'était donc l'objectif de Lavos...!{WAIT_KEY}\nIl voulait obtenir une copie des gènes de tous les êtres\nvivants de la planète...{WAIT_KEY}\nEt ce, pour pouvoir évoluer lui-même !",
-    "translation": "{ROBO}: Так вот какова была цель Лавоса!{WAIT_KEY}Накапливать и расшифровывать генетический код\nкаждого существа на планете...{WAIT_KEY}Он стремился использовать всё это, чтобы\nвызвать самоэволюцию в совершенную форму\nжизни!"
+    "translation": "{ROBO}: Так вот какова была цель Лавоса!{WAIT_KEY}\nНакапливать и расшифровывать генетический код\nкаждого существа на планете...{WAIT_KEY}\nОн стремился использовать всё это, чтобы\nвызвать самоэволюцию в совершенную форму\nжизни!"
   },
   {
     "id": 155,
     "original_en": "{FROG}: What manner of evil is this?{WAIT_KEY}\nIt looks to possess the strength of every bird\nand beast ever to have lived upon this earth.\nThat must be the reason it is here!{WAIT_KEY}\nYes! And in its sleep, it hoarded what it\ngleaned from all our progress!",
     "original_fr": "{FROG} : Qu'est-ce qui se passe...?!{WAIT_KEY}\nUn instant, ne me dites pas qu'il a les pouvoirs de tous\nles êtres vivants...?{WAIT_KEY}\nJe vois ! Il a donc accumulé pendant son sommeil les\ngènes de tous les habitants de la planète...!",
-    "translation": "{FROG}: Что за немыслимое злодейство?{WAIT_KEY}Похоже, в нём заключена сила всякой птицы и\nзверя, когда-либо ходивших по этой земле. Вот\nради чего он здесь пребывал!{WAIT_KEY}Да! И всё это время, пока он спал, он жадно крал\nплоды нашего общего развития!"
+    "translation": "{FROG}: Что за немыслимое злодейство?{WAIT_KEY}\nПохоже, в нём заключена сила всякой птицы и\nзверя, когда-либо ходивших по этой земле. Вот\nради чего он здесь пребывал!{WAIT_KEY}\nДа! И всё это время, пока он спал, он жадно крал\nплоды нашего общего развития!"
   },
   {
     "id": 156,
     "original_en": "{MAGUS}: ...{WAIT_KEY}\nSo... Since the dawn of time, it has slept\nunderground, guiding the evolution of this\nplanet's life toward its own foul purpose.",
     "original_fr": "{MAGUS} : ...{WAIT_KEY}\nIl a dormi sous le sol, faisant sienne l'évolution de tous\nles êtres vivants de cette planète depuis l'aube des\ntemps...",
-    "translation": "{MAGUS}: ...{WAIT_KEY}Значит... С незапамятных времён он спал под\nземлёй, направляя эволюцию всей жизни планеты к\nсвоей собственной гнусной цели."
+    "translation": "{MAGUS}: ...{WAIT_KEY}\nЗначит... С незапамятных времён он спал под\nземлёй, направляя эволюцию всей жизни планеты к\nсвоей собственной гнусной цели."
   },
   {
     "id": 157,
     "original_en": "{AYLA}: Smell like reptite, dactyl,\nNizbel...{WAIT_KEY}\nSmell like {AYLA}, {GLYPH:386}!\nSmell like everyone!{WAIT_KEY}\nSmell like all thing!\nPerson, beast, all!",
     "original_fr": "{AYLA} : Lavos être nous ! ätre sauriens,\nptéranodons, Nizbel...!{WAIT_KEY}\nLavos sentir comme {AYLA}, {GLYPH:386}, tous,\ntous...!{WAIT_KEY}\nLavos sentir comme tous êtres vivants de planète !",
-    "translation": "{AYLA}: Пахнет рептит, дактиль, Низбель...{WAIT_KEY}Пахнет {AYLA}, {GLYPH:386}! Пахнет всеми!{WAIT_KEY}Пахнет всё живое! Человек, зверь, всё!"
+    "translation": "{AYLA}: Пахнет рептит, дактиль, Низбель...{WAIT_KEY}\nПахнет {AYLA}, {GLYPH:386}! Пахнет всеми!{WAIT_KEY}\nПахнет всё живое! Человек, зверь, всё!"
   },
   {
     "id": 158,
     "original_en": "{ROBO}: His offensive capabilities are...{WAIT_KEY}\nIncalculable!\nMy sensors are overheating!",
     "original_fr": "{ROBO} : Sa puissance d'attaque est...{WAIT_KEY}\nAh, impossible {TAG:3C} mesurer ! Mes capteurs s'affolent !",
-    "translation": "{ROBO}: Его наступательный потенциал...{WAIT_KEY}Не поддаётся расчётам! Мои датчики перегрева-\nются!"
+    "translation": "{ROBO}: Его наступательный потенциал...{WAIT_KEY}\nНе поддаётся расчётам! Мои датчики перегрева-\nются!"
   },
   {
     "id": 159,
@@ -963,7 +963,7 @@
     "id": 160,
     "original_en": "{MAGUS}: We were but sown for him to reap.\nAll of humanity...{WAIT_KEY}\nOr, rather, all life on this planet.",
     "original_fr": "{MAGUS} : Nous ne sommes, en quelque sorte, qu'une\nmoisson abondante que Lavos a récoltée...{WAIT_KEY}\nTous les êtres humains, non...{WAIT_KEY}\nTous les êtres vivants de cette planète...",
-    "translation": "{MAGUS}: Мы были лишь семенем, взращённым ему на\nжатву. Всё человечество...{WAIT_KEY}Вернее, вся жизнь на этой планете."
+    "translation": "{MAGUS}: Мы были лишь семенем, взращённым ему на\nжатву. Всё человечество...{WAIT_KEY}\nВернее, вся жизнь на этой планете."
   },
   {
     "id": 161,
@@ -1017,7 +1017,7 @@
     "id": 169,
     "original_en": "{ROBO}: I was given life by human hands.{WAIT_KEY}\nBut life is life!\nI am no different from {LUCCA} and the others.",
     "original_fr": "{ROBO} : C'est l'Homme qui m'a créé...{WAIT_KEY}\nNéanmoins, je suis vivant malgré tout !\nComme {LUCCA} et les autres...",
-    "translation": "{ROBO}: Человеческие руки вдохнули в меня жизнь.{WAIT_KEY}Но жизнь есть жизнь! И я такой же живой, как {LUCCA}\nи остальные."
+    "translation": "{ROBO}: Человеческие руки вдохнули в меня жизнь.{WAIT_KEY}\nНо жизнь есть жизнь! И я такой же живой, как {LUCCA}\nи остальные."
   },
   {
     "id": 170,
@@ -1053,7 +1053,7 @@
     "id": 175,
     "original_en": "{MAGUS}: ...{WAIT_KEY}\nAt last, our final meeting...",
     "original_fr": "{MAGUS} : ...{WAIT_KEY}\nCette fois, je te vaincrai pour de bon...",
-    "translation": "{MAGUS}: ...{WAIT_KEY}Наконец-то настал час нашей последней встречи..."
+    "translation": "{MAGUS}: ...{WAIT_KEY}\nНаконец-то настал час нашей последней встречи..."
   },
   {
     "id": 176,

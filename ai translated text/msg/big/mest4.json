@@ -15,7 +15,7 @@
     "id": 2,
     "original_en": "Soldier: I've not seen your face before.\nAnd those outlandish clothes! Wouldn't be\none of the Fiendlord's agents, would we?{WAIT_KEY}\nSoldier: Ha! Fat chance. Look at him!\nThat boy's not built to lift a sword,\nlet alone serve in the Fiendlord's army.{WAIT_KEY}\nSoldier: Heh. Suppose you're right.\nNow run along, boy, before we're forced\nto lock you up in the towers!{WAIT_KEY}\nWoman's Voice: Stop that at once!",
     "original_fr": "Soldat : D'où tu viens, toi ? Ta tête me revient pas !\nQuel accoutrement ridicule ! On te prendrait presque\npour un soldat de l'armée du Magistère...{WAIT_KEY}\nSoldat : ... S'il était pas aussi chétif !{WAIT_KEY}\nSoldat : Allez, déguerpis ! Si on te voit tra¡ner dans le\ncoin, on te jette au cachot !{WAIT_KEY}\nAssez !",
-    "translation": "Стражник: Я раньше не видел твоего лица. Да и эти\nнелепые лохмотья! Уж не лазутчик ли ты\nПовелителя демонов?{WAIT_KEY}Стражник: Ха! Да брось. Ты только погляди на него!\nЭтот сопляк и меч-то едва поднимет, куда ему\nслужить в войске Повелителя демонов!{WAIT_KEY}Стражник: Хех. Пожалуй, ты прав. А ну проваливай\nотсюда, малец, пока мы не заперли тебя в темнице\nзамка!{WAIT_KEY}Женский голос: Немедленно прекратите!"
+    "translation": "Стражник: Я раньше не видел твоего лица. Да и эти\nнелепые лохмотья! Уж не лазутчик ли ты\nПовелителя демонов?{WAIT_KEY}\nСтражник: Ха! Да брось. Ты только погляди на него!\nЭтот сопляк и меч-то едва поднимет, куда ему\nслужить в войске Повелителя демонов!{WAIT_KEY}\nСтражник: Хех. Пожалуй, ты прав. А ну проваливай\nотсюда, малец, пока мы не заперли тебя в темнице\nзамка!{WAIT_KEY}\nЖенский голос: Немедленно прекратите!"
   },
   {
     "id": 3,
@@ -81,7 +81,7 @@
     "id": 13,
     "original_en": "King: I am to understand that you played some\nrole in helping to rescue my lady wife.\nI owe you a debt of gratitude.{WAIT_KEY}\nMight you know what befell Leene?\nShe has been acting rather oddly since her return.{WAIT_KEY}\nAnd she seems to have lost the coral hairpin she\nalways wore. She always treasured that thing so.{WAIT_KEY}\nForgive me, you must be tired. Please, rest in the\nknights' quarters down the stairs to the left.\nI'll speak to the Commander.",
     "original_fr": "Roi : Oh, vous êtes celui qui a aidé Lynne lors de sa\nmésaventure ? Je vous remercie du fond du c{TAG:61}ur.{WAIT_KEY}\nMais que lui est-il arrivé ? Elle a l'air différente.{WAIT_KEY}\nIl semble même qu'elle a perdu la barrette en corail\nqu'elle porte toujours dans ses cheveux. Elle qui y\ntenait tellement...{WAIT_KEY}\nAh, pardonnez-moi, vous devez être fatigué. Allez donc\nvous reposer dans la salle des chevaliers au sous-sol,\n{TAG:3C} gauche. Je parlerai de vous au capitaine.",
-    "translation": "Король: Насколько мне известно, ты сыграл не\nпоследнюю роль в спасении моей дражайшей\nсупруги. Я искренне благодарен тебе.{WAIT_KEY}Быть может, тебе ведомо, что приключилось с\nЛиной? С момента своего возвращения она ведёт\nсебя весьма странно.{WAIT_KEY}К тому же куда-то пропала её коралловая заколка,\nкоторую она всегда носила и которой так\nдорожила.{WAIT_KEY}Впрочем, прости мою болтовню, ты наверняка\nустал. Отдохни в покоях рыцарей вниз по лестнице\nналево. А я пока потолкую с Командующим."
+    "translation": "Король: Насколько мне известно, ты сыграл не\nпоследнюю роль в спасении моей дражайшей\nсупруги. Я искренне благодарен тебе.{WAIT_KEY}\nБыть может, тебе ведомо, что приключилось с\nЛиной? С момента своего возвращения она ведёт\nсебя весьма странно.{WAIT_KEY}\nК тому же куда-то пропала её коралловая заколка,\nкоторую она всегда носила и которой так\nдорожила.{WAIT_KEY}\nВпрочем, прости мою болтовню, ты наверняка\nустал. Отдохни в покоях рыцарей вниз по лестнице\nналево. А я пока потолкую с Командующим."
   },
   {
     "id": 14,
@@ -129,7 +129,7 @@
     "id": 21,
     "original_en": "It's been over ten years since Her Majesty first\ncame to this castle, but she's scarce aged a day.{WAIT_KEY}\nIn fact, she looks even younger now than she did\nbefore her disappearance!",
     "original_fr": "La reine a épousé le roi il y a une dizaine d'années...\nElle para¡t aussi jeune maintenant qu'{TAG:3C} l'époque.{WAIT_KEY}\nD'ailleurs, depuis son retour, on dirait qu'elle a même\nrajeuni...",
-    "translation": "Прошло уже более десяти лет с тех пор, как Её\nВеличество впервые переступила порог этого\nзамка, но годы словно не властны над ней.{WAIT_KEY}Сказать по правде, сейчас она выглядит даже\nмоложе, чем до своего таинственного исчезновения!"
+    "translation": "Прошло уже более десяти лет с тех пор, как Её\nВеличество впервые переступила порог этого\nзамка, но годы словно не властны над ней.{WAIT_KEY}\nСказать по правде, сейчас она выглядит даже\nмоложе, чем до своего таинственного исчезновения!"
   },
   {
     "id": 22,
@@ -201,7 +201,7 @@
     "id": 33,
     "original_en": "{MARLE}: !{WAIT_KEY}\nI feel...I feel like I'm being torn apart!",
     "original_fr": "{MARLE} : !!{WAIT_KEY}\nQu'est-ce qui m'arrive ?! J'ai l'impression que mon c{TAG:61}ur\nse déchire !",
-    "translation": "{MARLE}: !{WAIT_KEY}Меня... меня словно разрывает на части!"
+    "translation": "{MARLE}: !{WAIT_KEY}\nМеня... меня словно разрывает на части!"
   },
   {
     "id": 34,
@@ -213,7 +213,7 @@
     "id": 35,
     "original_en": "...{WAIT_KEY}\nA great number of things change as the years go by,\nbut if there is one thing that will ever be the same,\nit's women and their insufferable love of gossip!",
     "original_fr": "...{WAIT_KEY}\nLes femmes ne changeront jamais. Ce sont toutes des\ncommères...",
-    "translation": "...{WAIT_KEY}Многое в этом мире меняется с течением лет, но\nодна вещь останется незыблемой вовеки —\nженская неудержимая страсть к сплетням!"
+    "translation": "...{WAIT_KEY}\nМногое в этом мире меняется с течением лет, но\nодна вещь останется незыблемой вовеки —\nженская неудержимая страсть к сплетням!"
   },
   {
     "id": 36,
@@ -225,7 +225,7 @@
     "id": 37,
     "original_en": "Just as I thought.\nShe claims she's not Leene, and there's\nsomething...something different about her.{WAIT_KEY}\nAh, but don't let word of this escape!",
     "original_fr": "Ah, vous aussi ! Elle n'arrête pas de dire que son nom\nn'est pas Lynne, et je la trouve différente depuis\nqu'elle est revenue.{WAIT_KEY}\nEuh, surtout ne le répétez pas !",
-    "translation": "Вот и мне так кажется. Она твердит, будто её\nзовут не Лина, да и вообще в ней появилось...\nчто-то совсем иное.{WAIT_KEY}Но только тс-с! Никому ни слова об этом!"
+    "translation": "Вот и мне так кажется. Она твердит, будто её\nзовут не Лина, да и вообще в ней появилось...\nчто-то совсем иное.{WAIT_KEY}\nНо только тс-с! Никому ни слова об этом!"
   },
   {
     "id": 38,
@@ -303,7 +303,7 @@
     "id": 50,
     "original_en": "I...I'm dying.{WAIT_KEY}\nI'm dying...of hunger.",
     "original_fr": "Je...{WAIT_KEY}\nJe meurs... de faim...",
-    "translation": "Я... я умираю.{WAIT_KEY}Умираю... от голода."
+    "translation": "Я... я умираю.{WAIT_KEY}\nУмираю... от голода."
   },
   {
     "id": 51,
@@ -465,13 +465,13 @@
     "id": 77,
     "original_en": "Sir Cyrus was Commander of the knighthood, sworn\nto protect the King and Queen with his own blade.{WAIT_KEY}\nTen years ago, he and a lone friend departed on a\nquest, and no one has heard from them since.",
     "original_fr": "Sire Cyrus était le capitaine des chevaliers.\nIl protégeait toujours lui-même le roi et la reine...{WAIT_KEY}\nCependant, il y a près de dix ans, il a quitté le ch{TAG:4A}teau\navec un ami et personne ne l'a revu depuis.",
-    "translation": "Сэр Сайрус был Командующим рыцарей,\nпоклявшимся защищать Короля и Королеву ценой\nжизни.{WAIT_KEY}Десять лет назад он вместе с верным другом\nотправился в поход, и с тех пор о них никто ничего\nне слышал."
+    "translation": "Сэр Сайрус был Командующим рыцарей,\nпоклявшимся защищать Короля и Королеву ценой\nжизни.{WAIT_KEY}\nДесять лет назад он вместе с верным другом\nотправился в поход, и с тех пор о них никто ничего\nне слышал."
   },
   {
     "id": 78,
     "original_en": "Long ago, a vile beast named Yakra lurked in the\nwestern forest. People were loath to wander near.{WAIT_KEY}\nBut since the cathedral was built there, no monsters\nhave been seen. It seems the place is truly blessed.",
     "original_fr": "Autrefois, un monstre appelé Yakra rôdait aux environs\nde la forêt de l'ouest et personne ne pouvait s'en\napprocher.{WAIT_KEY}\nCependant, depuis qu'une abbaye y a été construite\nil y a quelque temps, on n'a plus revu le monstre.\nC'est gr{TAG:4A}ce {TAG:3C} la protection des dieux.",
-    "translation": "В незапамятные времена в западном лесу рыскало\nчудовище по имени Якра. Люди боялись ступить\nтуда.{WAIT_KEY}Но с тех пор как там возвели собор, твари исчезли.\nПохоже, то место воистину благословенно."
+    "translation": "В незапамятные времена в западном лесу рыскало\nчудовище по имени Якра. Люди боялись ступить\nтуда.{WAIT_KEY}\nНо с тех пор как там возвели собор, твари исчезли.\nПохоже, то место воистину благословенно."
   },
   {
     "id": 79,
@@ -501,13 +501,13 @@
     "id": 83,
     "original_en": "The only thing I've noticed out of the ordinary\nas of late is that the Queen's personal guard,\nthat froggish creature, has not been around.{WAIT_KEY}\nThey say a curse turned him into a frog, but I\nquestion the truth of that. No doubt he's been\none of the Fiendlord's spies all along!",
     "original_fr": "En parlant de choses bizarres, il y a longtemps qu'on\nn'a pas vu le garde du corps de la reine, cet homme\n{TAG:3C} l'apparence d'une grenouille.{WAIT_KEY}\nOn dit que c'est un mauvais sort qui l'a changé en\nbatracien il y a des années, mais j'ai du mal {TAG:3C} croire\nune histoire pareille. Il était peut-être un espion du\nMagistère...",
-    "translation": "Единственная странность за последнее время —\nисчезновение личного телохранителя Королевы,\nтого лягушкоподобного создания.{WAIT_KEY}Болтают, будто злое проклятие обратило его в\nжабу, но я в эти сказки не верю. Наверняка он всё\nэто время был шпионом Повелителя демонов!"
+    "translation": "Единственная странность за последнее время —\nисчезновение личного телохранителя Королевы,\nтого лягушкоподобного создания.{WAIT_KEY}\nБолтают, будто злое проклятие обратило его в\nжабу, но я в эти сказки не верю. Наверняка он всё\nэто время был шпионом Повелителя демонов!"
   },
   {
     "id": 84,
     "original_en": "People think the Chancellor's behavior strange, \nbut I don't find it troubling at all.{WAIT_KEY}\nThe Chancellor is a man of strong faith.\nWhy, he goes to Manolia Cathedral every day to pray!",
     "original_fr": "Certains disent que le chancelier a perdu la tête,\nmais je ne suis pas de cet avis.{WAIT_KEY}\nIl est devenu très pieux et va prier chaque jour {TAG:3C}\nl'abbaye de Manolia {TAG:3C} l'ouest d'ici.",
-    "translation": "Многие находят поведение Канцлера странным, но\nя не вижу в этом ничего дурного.{WAIT_KEY}Канцлер — муж истовой веры. Он каждый день\nходит молиться в собор Манолии!"
+    "translation": "Многие находят поведение Канцлера странным, но\nя не вижу в этом ничего дурного.{WAIT_KEY}\nКанцлер — муж истовой веры. Он каждый день\nходит молиться в собор Манолии!"
   },
   {
     "id": 85,
@@ -591,7 +591,7 @@
     "id": 98,
     "original_en": "Leene: I am forever in your debt.\nWho knows what would have happened to me\nhad you come even a little later than you did?{WAIT_KEY}\nBy the way, what became of the girl who was\nmistaken for me?",
     "original_fr": "Lynne : Je vous remercie de m'avoir porté secours.{WAIT_KEY}\nQui sait ce qu'il serait advenu si vous étiez arrivés\nquelques minutes plus tard...?{WAIT_KEY}\nAu fait, où est la jeune fille que l'on a prise pour moi ?",
-    "translation": "Лина: Я в неоплатном долгу перед тобой. Кто знает,\nкакая участь постигла бы меня, опоздай ты хоть\nна мгновение?{WAIT_KEY}Кстати говоря, что сталось с той девушкой,\nкоторую приняли за меня?"
+    "translation": "Лина: Я в неоплатном долгу перед тобой. Кто знает,\nкакая участь постигла бы меня, опоздай ты хоть\nна мгновение?{WAIT_KEY}\nКстати говоря, что сталось с той девушкой,\nкоторую приняли за меня?"
   },
   {
     "id": 99,
@@ -627,7 +627,7 @@
     "id": 104,
     "original_en": "{MARLE}: It was awful.\nI was so afraid.{WAIT_KEY}\nI couldn't see or feel anything,\nbut I knew I was someplace cold.{WAIT_KEY}\nI wonder if that's what it's like to die.",
     "original_fr": "{MARLE} : J'ai eu si peur...{WAIT_KEY}\nJe n'étais pas consciente, mais je me sentais néanmoins\nprisonnière d'un endroit glacial.{WAIT_KEY}\nJe me demande si c'est ce qu'on ressent lorsqu'on\nmeurt...",
-    "translation": "{MARLE}: Это было ужасно. Мне было так страшно.{WAIT_KEY}Я ничего не видела и не чувствовала, но знала, что\nнахожусь в каком-то ледяном месте.{WAIT_KEY}Неужели именно так ощущается смерть?.."
+    "translation": "{MARLE}: Это было ужасно. Мне было так страшно.{WAIT_KEY}\nЯ ничего не видела и не чувствовала, но знала, что\nнахожусь в каком-то ледяном месте.{WAIT_KEY}\nНеужели именно так ощущается смерть?.."
   },
   {
     "id": 105,
@@ -639,7 +639,7 @@
     "id": 106,
     "original_en": "{MARLE}: You came to help me, too!\nWait...\nYour...Highness?{WAIT_KEY}\nUh-oh...",
     "original_fr": "{MARLE} : Tu es venue, toi aussi ?\n{TAG:64} Votre Altesse {TAG:65}...?{WAIT_KEY}\nEuh ?!",
-    "translation": "{MARLE}: Ты тоже пришла мне на помощь! Постой...\n«Ваше... Высочество»?{WAIT_KEY}Ой-ой..."
+    "translation": "{MARLE}: Ты тоже пришла мне на помощь! Постой...\n«Ваше... Высочество»?{WAIT_KEY}\nОй-ой..."
   },
   {
     "id": 107,
@@ -657,7 +657,7 @@
     "id": 109,
     "original_en": "{MARLE}: My name is really Nadia.\nMy father's King Guardia XXXIII.{WAIT_KEY}\nI just wanted to go to the fair and have fun\nlike everyone else! But if you'd known who I\nreally was...",
     "original_fr": "{MARLE} : Je m'appelle Marledia. Mon père est le roi\nGardia XXXIII...{WAIT_KEY}\nJ'enviais les autres filles de pouvoir aller s'amuser {TAG:3C} la\nfoire en compagnie de garçons.",
-    "translation": "{MARLE}: Моё настоящее имя — Надя. Мой отец —\nкороль Гардия XXXIII.{WAIT_KEY}Мне просто хотелось пойти на ярмарку и\nповеселиться, как обычной девчонке! Но если бы ты\nзнал, кто я..."
+    "translation": "{MARLE}: Моё настоящее имя — Надя. Мой отец —\nкороль Гардия XXXIII.{WAIT_KEY}\nМне просто хотелось пойти на ярмарку и\nповеселиться, как обычной девчонке! Но если бы ты\nзнал, кто я..."
   },
   {
     "id": 110,
@@ -687,7 +687,7 @@
     "id": 114,
     "original_en": "Chancellor: Yakra... That vile beast!\nImpersonating me and kidnapping the Queen!{WAIT_KEY}\nWe must institute a stricter criminal justice system\nin this kingdom to ensure such fiends never threaten\nthe royal family's safety again.",
     "original_fr": "Chancelier : Ce Yakra de malheur ! Comment a-t-il pu me\nremplacer et enlever Sa Majesté...?{WAIT_KEY}\nNotre royaume doit {TAG:3C} tout prix construire un tribunal et\nune prison afin de juger ce genre de criminels !",
-    "translation": "Канцлер: Якра... Мерзкое отродье! Прикинуться мной\nи похитить Королеву!{WAIT_KEY}Мы обязаны ужесточить уголовное правосудие в\nкоролевстве, дабы подобные твари впредь\nникогда не угрожали венценосной семье."
+    "translation": "Канцлер: Якра... Мерзкое отродье! Прикинуться мной\nи похитить Королеву!{WAIT_KEY}\nМы обязаны ужесточить уголовное правосудие в\nкоролевстве, дабы подобные твари впредь\nникогда не угрожали венценосной семье."
   },
   {
     "id": 115,
@@ -705,7 +705,7 @@
     "id": 117,
     "original_en": "King: Ah, good! You are safe.\nEven to look again now, you are the ghostly image\nof Leene. Your manner, on the other hand...{WAIT_KEY}\nWell, never us mind that.\nYou've done me a great service.\nIf there is aught I might do for you,\nsimply speak it and it will be done.",
     "original_fr": "Je suis heureux de vous voir saine et sauve.\nVous ressemblez {TAG:3C} Lynne, certes, mais votre\npersonnalité est complètement différente...{WAIT_KEY}\nQuoi qu'il en soit, je vous suis tous redevable. Si un jour\nvous en avez besoin, je vous offrirai mon aide.",
-    "translation": "Король: Ах, как славно! Ты невредима. Даже сейчас,\nглядя на тебя, я вижу точнейший образ Лины. Хотя\nтвои манеры, с другой стороны...{WAIT_KEY}Впрочем, не будем об этом. Вы оказали мне\nвеличайшую услугу. Если я могу сделать что-то для\nвас — лишь скажите, и всё будет исполнено."
+    "translation": "Король: Ах, как славно! Ты невредима. Даже сейчас,\nглядя на тебя, я вижу точнейший образ Лины. Хотя\nтвои манеры, с другой стороны...{WAIT_KEY}\nВпрочем, не будем об этом. Вы оказали мне\nвеличайшую услугу. Если я могу сделать что-то для\nвас — лишь скажите, и всё будет исполнено."
   },
   {
     "id": 118,
@@ -723,7 +723,7 @@
     "id": 120,
     "original_en": "{MARLE}: You get along well with the King, now, you\nhear? Or I'll get angry.{WAIT_KEY}\nActually, I wouldn't even be able to do that, would I?",
     "original_fr": "{MARLE} : J'espère que vous allez bien vous\nentendre tous les deux, sinon je vais me\nf{TAG:4A}cher !{WAIT_KEY}\nHum, je n'en serai peut-être pas capable...",
-    "translation": "{MARLE}: Вы уж живите дружно с Королём, ладно?\nИначе я очень рассержусь.{WAIT_KEY}Хотя постой... если вы не поладите, я ведь даже\nрассердиться не смогу, меня просто не будет!"
+    "translation": "{MARLE}: Вы уж живите дружно с Королём, ладно?\nИначе я очень рассержусь.{WAIT_KEY}\nХотя постой... если вы не поладите, я ведь даже\nрассердиться не смогу, меня просто не будет!"
   },
   {
     "id": 121,
@@ -747,7 +747,7 @@
     "id": 124,
     "original_en": "{FROG}: It was my presence here that endangered\nthe Queen.{WAIT_KEY}\nI can remain at this castle no more.",
     "original_fr": "{FROG} : Ma présence a mis la reine en danger...{WAIT_KEY}\nJe vais quitter le ch{TAG:4A}teau.",
-    "translation": "{FROG}: Лишь моё присутствие подвергло Королеву\nсмертельной опасности.{WAIT_KEY}Отныне я более не могу оставаться в этом замке."
+    "translation": "{FROG}: Лишь моё присутствие подвергло Королеву\nсмертельной опасности.{WAIT_KEY}\nОтныне я более не могу оставаться в этом замке."
   },
   {
     "id": 125,
@@ -771,7 +771,7 @@
     "id": 128,
     "original_en": "{LUCCA}: ...{WAIT_KEY}\nMaybe frogs aren't so bad after all.",
     "original_fr": "{LUCCA} : ...{WAIT_KEY}\nTu n'étais pas mal non plus, {FROG}.",
-    "translation": "{LUCCA}: ...{WAIT_KEY}А жабы, пожалуй, вовсе не такие уж противные."
+    "translation": "{LUCCA}: ...{WAIT_KEY}\nА жабы, пожалуй, вовсе не такие уж противные."
   },
   {
     "id": 129,
@@ -903,7 +903,7 @@
     "id": 150,
     "original_en": "Chancellor: Lord {CRONO}! The great Hero has\nappeared, from the very pages of legend!{WAIT_KEY}\nHe arrived not long ago, then left to meet the King.",
     "original_fr": "Oh, sire {CRONO} ! Le héros légendaire est enfin\napparu !{WAIT_KEY}\nIl vient tout juste de passer par ici pour aller voir le roi.",
-    "translation": "Канцлер: Лорд {CRONO}! Великий Герой из древних\nсказаний явился наяву!{WAIT_KEY}Он прибыл совсем недавно и пошёл на приём к\nКоролю."
+    "translation": "Канцлер: Лорд {CRONO}! Великий Герой из древних\nсказаний явился наяву!{WAIT_KEY}\nОн прибыл совсем недавно и пошёл на приём к\nКоролю."
   },
   {
     "id": 151,
@@ -927,7 +927,7 @@
     "id": 154,
     "original_en": "I'm so ashamed.{WAIT_KEY}\nI gave that boy the boot, thinking him no more than\nsome peasant brat. How was I to know he was the\nlegendary Hero?{WAIT_KEY}\nEven still, he forgave me.\nCompassion to rival courage—a Hero, indeed!",
     "original_fr": "Comme j'ai honte...{WAIT_KEY}\nAu début, je croyais qu'il n'était qu'un gamin malpropre,\nalors je lui ai refusé d'entrer. Je ne m'étais pas rendu\ncompte qu'il était le héros...{WAIT_KEY}\nCependant, il m'a pardonné. Sa générosité est digne du\nhéros !",
-    "translation": "Как же мне стыдно...{WAIT_KEY}Я выставил того мальчика взашей, приняв за\nобычного деревенского оборванца. Откуда мне\nбыло знать, что он и есть легендарный Герой?!{WAIT_KEY}И всё же он простил меня. Милосердие под стать\nотваге — истинный Герой!"
+    "translation": "Как же мне стыдно...{WAIT_KEY}\nЯ выставил того мальчика взашей, приняв за\nобычного деревенского оборванца. Откуда мне\nбыло знать, что он и есть легендарный Герой?!{WAIT_KEY}\nИ всё же он простил меня. Милосердие под стать\nотваге — истинный Герой!"
   },
   {
     "id": 155,
@@ -939,7 +939,7 @@
     "id": 156,
     "original_en": "King: Oh, {CRONO}...\nHave I grown too old for all this?{WAIT_KEY}\nWith Sir Cyrus nowhere to be found, all our hope\nrests on the shoulder of that boy who bears the\nHero's Badge.{WAIT_KEY}\nHe has gone to the southern continent now, to search\nfor the sword that can slay {MAGUS}.",
     "original_fr": "Oh, {CRONO}... Je crois que je me fais vieux...{WAIT_KEY}\nNous n'avons aucune nouvelle de Cyrus, alors ce jeune\nhomme qui porte la médaille est notre seul espoir...{WAIT_KEY}\nIl est parti sur le continent sud {TAG:3C} la recherche de l'épée\nlégendaire qui pourra vaincre {MAGUS}, le Magistère.",
-    "translation": "Король: Ох, {CRONO}... Неужто я стал слишком стар\nдля ратных дел?{WAIT_KEY}Когда сэр Сайрус сгинул без вести, вся наша\nнадежда легла на плечи того отрока со Знаком\nгероя.{WAIT_KEY}Теперь он отправился на южный континент искать\nклинок, от которого падёт {MAGUS}."
+    "translation": "Король: Ох, {CRONO}... Неужто я стал слишком стар\nдля ратных дел?{WAIT_KEY}\nКогда сэр Сайрус сгинул без вести, вся наша\nнадежда легла на плечи того отрока со Знаком\nгероя.{WAIT_KEY}\nТеперь он отправился на южный континент искать\nклинок, от которого падёт {MAGUS}."
   },
   {
     "id": 157,
@@ -1029,7 +1029,7 @@
     "id": 171,
     "original_en": "Master of Kitchens: What?\nMy brother's larders are nearly empty?{WAIT_KEY}\n...",
     "original_fr": "Cuisinier : Quoi ? Mon frère ?!{WAIT_KEY}\n...",
-    "translation": "Шеф-повар: Что?! У моего братца амбары почти\nпусты?!{WAIT_KEY}..."
+    "translation": "Шеф-повар: Что?! У моего братца амбары почти\nпусты?!{WAIT_KEY}\n..."
   },
   {
     "id": 172,
@@ -1053,7 +1053,7 @@
     "id": 175,
     "original_en": "Master of Kitchens: ...{WAIT_KEY}\nMind your own business!\nWhat do you know of it, anyway?\n*grumble* *grumble*",
     "original_fr": "Cuisinier : ...{WAIT_KEY}\nLa ferme ! Tu ne sais pas de quoi tu parles !",
-    "translation": "Шеф-повар: ...{WAIT_KEY}Не суй нос не в своё дело! Что ты вообще\nпонимаешь?.. *бубнит себе под нос*"
+    "translation": "Шеф-повар: ...{WAIT_KEY}\nНе суй нос не в своё дело! Что ты вообще\nпонимаешь?.. *бубнит себе под нос*"
   },
   {
     "id": 176,
@@ -1077,13 +1077,13 @@
     "id": 179,
     "original_en": "Master of Kitchens: *pant* *wheeze*...{WAIT_KEY}\nTake this for the troops!",
     "original_fr": "Cuisinier : Ouf, ouf...{WAIT_KEY}\nApportez ceci !",
-    "translation": "Шеф-повар: *хрипит* *пыхтит*...{WAIT_KEY}Отнесите это войску на передовую!"
+    "translation": "Шеф-повар: *хрипит* *пыхтит*...{WAIT_KEY}\nОтнесите это войску на передовую!"
   },
   {
     "id": 180,
     "original_en": "Master of Kitchens: When you see that fool brother\nof mine...{WAIT_KEY}\nTell him he had better come back alive!",
     "original_fr": "Cuisinier : Et dites {TAG:3C} cet imbécile...{WAIT_KEY}\n... que je ne lui pardonnerai pas s'il ne revient pas\nvivant !",
-    "translation": "Шеф-повар: Когда увидите моего придурковатого\nбратца...{WAIT_KEY}Передайте ему, чтоб попробовал только не\nвернуться живым!"
+    "translation": "Шеф-повар: Когда увидите моего придурковатого\nбратца...{WAIT_KEY}\nПередайте ему, чтоб попробовал только не\nвернуться живым!"
   },
   {
     "id": 181,
@@ -1155,7 +1155,7 @@
     "id": 192,
     "original_en": "You mean to tell me that was not Queen Leene?{WAIT_KEY}\nAnd to think I wasted all this time whipping up a\nbatch of that \"eyes cream\" she wanted so badly!{WAIT_KEY}\nI suppose it's for the best. I cannot imagine such\na dish would have been appetizing.",
     "original_fr": "Cette jeune fille n'était pas la reine Lynne ?{WAIT_KEY}\nEt moi qui m'étais donné tant de mal pour lui préparer\nces {TAG:64} crêpes {TAG:65} qu'elle me réclamait...{WAIT_KEY}\nQu'est-ce que je vais faire de toute cette poudre de\ncraie, maintenant ?",
-    "translation": "Хотите сказать, та девица вовсе не была\nКоролевой Линой?{WAIT_KEY}И подумать только: я потратил столько времени,\nпытаясь приготовить то «мороженое», о котором\nона бредила!{WAIT_KEY}Впрочем, оно и к лучшему. Вряд ли такое кушанье\nвообще съедобно."
+    "translation": "Хотите сказать, та девица вовсе не была\nКоролевой Линой?{WAIT_KEY}\nИ подумать только: я потратил столько времени,\nпытаясь приготовить то «мороженое», о котором\nона бредила!{WAIT_KEY}\nВпрочем, оно и к лучшему. Вряд ли такое кушанье\nвообще съедобно."
   },
   {
     "id": 193,
@@ -1179,7 +1179,7 @@
     "id": 196,
     "original_en": "So, that cathedral was at the heart of it all.\nIt seems that {FROG} fellow served valiantly, too.{WAIT_KEY}\nBut now that our enemy's plan to kidnap the Queen\nhas been foiled, they will no doubt be quick to launch\ntheir full assault. Oh, if only Sir Cyrus were here!",
     "original_fr": "Ah bon, {TAG:3C} l'abbaye...? Ce {FROG} s'est bien acquitté\nde ses fonctions.{WAIT_KEY}\nCependant, puisque les forces du Magistère n'ont pas\nréussi {TAG:3C} enlever la reine, elles passeront aux choses\nsérieuses. Si seulement sire Cyrus était avec nous\ndans un moment pareil...!",
-    "translation": "Значит, гнездо скверны таилось в соборе... Говорят,\nтот {FROG} тоже сражался отважно.{WAIT_KEY}Но теперь, когда план похитить Королеву сорван,\nвраг наверняка бросит в бой все силы. Ах, если бы\nсэр Сайрус был с нами!"
+    "translation": "Значит, гнездо скверны таилось в соборе... Говорят,\nтот {FROG} тоже сражался отважно.{WAIT_KEY}\nНо теперь, когда план похитить Королеву сорван,\nвраг наверняка бросит в бой все силы. Ах, если бы\nсэр Сайрус был с нами!"
   },
   {
     "id": 197,
@@ -1299,19 +1299,19 @@
     "id": 216,
     "original_en": "What? You want some of my spiced jerky?{WAIT_KEY}\nI'm out of the ingredients right now, unfortunately.\nMine's a tad spicy for most people anyhow.",
     "original_fr": "Oh !{WAIT_KEY}\nQuoi ? Du jambon épicé ?{WAIT_KEY}\nMalheureusement, je n'ai pas les ingrédients...\nDe toute façon, ma recette est un peu trop\népicée pour le commun des mortels.",
-    "translation": "Что? Хочешь отведать моего вяленого мяса?{WAIT_KEY}Увы, у меня как раз закончились приправы. Да и\nостровато оно для большинства желудков."
+    "translation": "Что? Хочешь отведать моего вяленого мяса?{WAIT_KEY}\nУвы, у меня как раз закончились приправы. Да и\nостровато оно для большинства желудков."
   },
   {
     "id": 217,
     "original_en": "King: You're alive!{WAIT_KEY}\nWe sustained heavy casualties, but thanks to you,\nour battle is won. Now we must all work together\nto rebuild.{WAIT_KEY}\nIf there is ever any way this kingdom might repay\nits debt to you, I shall see it done.",
     "original_fr": "Oh, vous êtes en vie !{WAIT_KEY}\nBeaucoup ont péri, mais sans votre aide, nous aurions\nété perdus...{WAIT_KEY}\nÂ partir de maintenant, le capitaine des chevaliers et le\ncuisinier devront travailler ensemble pour protéger le\nch{TAG:4A}teau, non, le royaume !{WAIT_KEY}\nSi un jour vous avez besoin de notre aide, nous vous\nprêterons main-forte.",
-    "translation": "Король: Вы живы!{WAIT_KEY}Мы понесли тяжёлые потери, но благодаря вам\nпобеда за нами. Теперь нам всем предстоит\nотстроить край заново.{WAIT_KEY}Коли наше королевство сможет хоть чем-то\nотплатить вам за великий подвиг — лишь скажите,\nи я исполню всё."
+    "translation": "Король: Вы живы!{WAIT_KEY}\nМы понесли тяжёлые потери, но благодаря вам\nпобеда за нами. Теперь нам всем предстоит\nотстроить край заново.{WAIT_KEY}\nКоли наше королевство сможет хоть чем-то\nотплатить вам за великий подвиг — лишь скажите,\nи я исполню всё."
   },
   {
     "id": 218,
     "original_en": "Leene: {FROG}!{WAIT_KEY}\nSo, you aided {CRONO} and the others.{WAIT_KEY}\nYou've done a fine service for this kingdom.\nPlease, remain here for as long as you wish.\nWe would be honored by your presence.",
     "original_fr": "{FROG} !{WAIT_KEY}\nTu t'es donc joint {TAG:3C} {CRONO} et les autres ?{WAIT_KEY}\nTu as accompli ta mission admirablement. Tu seras\ntoujours le bienvenu au ch{TAG:4A}teau.",
-    "translation": "Лина: {FROG}!{WAIT_KEY}Значит, ты сражался бок о бок с {CRONO} и\nостальными.{WAIT_KEY}Ты сослужил великую службу королевству. Прошу,\nоставайся в замке столько, сколько пожелаешь.\nТвоё присутствие почтит нас."
+    "translation": "Лина: {FROG}!{WAIT_KEY}\nЗначит, ты сражался бок о бок с {CRONO} и\nостальными.{WAIT_KEY}\nТы сослужил великую службу королевству. Прошу,\nоставайся в замке столько, сколько пожелаешь.\nТвоё присутствие почтит нас."
   },
   {
     "id": 219,
@@ -1323,7 +1323,7 @@
     "id": 220,
     "original_en": "Master of Kitchens: You served us victory.\nI but cooked the meal.{WAIT_KEY}\nAnd speaking of cooking, I've a mind to prepare\na victory feast—something truly spectacular to\ncelebrate the Fiendlord's defeat!",
     "original_fr": "Allons, allons ! C'est vous qui avez tout fait. Je me suis\ncontenté de cuisiner.{WAIT_KEY}\nJ'ai eu l'idée d'un nouveau plat pour célébrer notre\nvictoire sur l'armée du Magistère. Il sera sensationnel !",
-    "translation": "Шеф-повар: Вы преподнесли нам победу на блюде. А\nя лишь сварил похлёбку.{WAIT_KEY}Кстати о готовке: я намерен закатить победный\nпир — нечто поистине грандиозное в честь\nразгрома Повелителя демонов!"
+    "translation": "Шеф-повар: Вы преподнесли нам победу на блюде. А\nя лишь сварил похлёбку.{WAIT_KEY}\nКстати о готовке: я намерен закатить победный\nпир — нечто поистине грандиозное в честь\nразгрома Повелителя демонов!"
   },
   {
     "id": 221,
@@ -1335,7 +1335,7 @@
     "id": 222,
     "original_en": "Commander: {FROG}, I've been considering—no,\nthere is no need for consideration.{WAIT_KEY}\nI would have you take my place as Commander,\nshould you be willing to accept the honor.",
     "original_fr": "{FROG}, se pourrait-il que...{WAIT_KEY}\nOui, j'en suis maintenant certain. Je voudrais que tu me\nsuccèdes en tant que capitaine des chevaliers.",
-    "translation": "Командующий: {FROG}, я тут размышлял... нет,\nкакие тут могут быть размышления!{WAIT_KEY}Я желаю, чтобы ты занял моё место Командующего,\nесли ты сочтёшь за честь принять этот пост."
+    "translation": "Командующий: {FROG}, я тут размышлял... нет,\nкакие тут могут быть размышления!{WAIT_KEY}\nЯ желаю, чтобы ты занял моё место Командующего,\nесли ты сочтёшь за честь принять этот пост."
   },
   {
     "id": 223,
@@ -1347,13 +1347,13 @@
     "id": 224,
     "original_en": "{FROG}: ...{WAIT_KEY}\nYour kind words are reward enough, Your Majesty.\nMy heart is glad to hear them.",
     "original_fr": "{FROG} : ...{WAIT_KEY}\nVos paroles me suffisent...",
-    "translation": "{FROG}: ...{WAIT_KEY}Ваши добрые слова — высшая награда для меня,\nВаше Величество. Моё сердце ликует, слыша их."
+    "translation": "{FROG}: ...{WAIT_KEY}\nВаши добрые слова — высшая награда для меня,\nВаше Величество. Моё сердце ликует, слыша их."
   },
   {
     "id": 225,
     "original_en": "Leene: I don't know what words of gratitude could\npossibly suffice for all you've done.{WAIT_KEY}\n{FROG}!\nWhere is {FROG}?",
     "original_fr": "Comment pourrais-je vous remercier...?{WAIT_KEY}\n{FROG} !\nOù est {FROG} ?",
-    "translation": "Лина: Не знаю, какие слова благодарности могли\nбы выразить всё то, что мы чувствуем...{WAIT_KEY}{FROG}! Куда же подевался {FROG}?"
+    "translation": "Лина: Не знаю, какие слова благодарности могли\nбы выразить всё то, что мы чувствуем...{WAIT_KEY}\n{FROG}! Куда же подевался {FROG}?"
   },
   {
     "id": 226,
@@ -1395,7 +1395,7 @@
     "id": 232,
     "original_en": "Please...{WAIT_KEY}\nBe gentle...",
     "original_fr": "Snif...{WAIT_KEY}\nJe n'ai jamais vu une infirmière aussi sévère...",
-    "translation": "Пожалуйста...{WAIT_KEY}Полегче..."
+    "translation": "Пожалуйста...{WAIT_KEY}\nПолегче..."
   },
   {
     "id": 233,
