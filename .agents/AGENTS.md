@@ -47,6 +47,8 @@ The repository maintains three strictly isolated text directory trees with disti
    - Read-only reference for string IDs, tag counts, original line breaks, and parity verification. Never edit directly.
 
 ### 2.2. Standard Translation & Build Commands
+> **Python Virtual Environment (`.venv`) Rule**: Always invoke project Python commands, CLI (`src/cli.py`), scripts (`scripts/*.py`), and `pytest` using the project virtual environment (`.\.venv\Scripts\python.exe` / `.\.venv\Scripts\pytest.exe`, or an activated `.venv`). Never run bare system `python`, which causes `ModuleNotFoundError` for `PIL`, `ndspy`, or local packages (`scripts`).
+
 When working with AI-assisted translations, always pass `--json-dir "ai translated text"`:
 
 ```powershell

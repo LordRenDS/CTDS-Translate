@@ -192,3 +192,17 @@ def test_load_overlay_table_from_file(tmp_path):
     d = entries[0].to_dict()
     assert d["id"] == 42
     assert d["ram_address"] == "0x02200000"
+
+
+def test_overlay_manager_uses_valid_ndspy_compression_import():
+    """Ensure nds_overlay_manager uses ndspy.codeCompression (not broken ndspy.code.codeCompression)."""
+    from pathlib import Path
+    import ndspy.codeCompression
+
+    source = Path("tools/ghidra/nds_overlay_manager.py").read_text(encoding="utf-8")
+    assert "ndspy.code.codeCompression" not in source
+    assert "ndspy.codeCompression" in source
+
+    sample = b"CHRONO_TRIGGER_DS_BLZ_TEST" * 16
+    compressed = ndspy.codeCompression.compress(sample, isArm9=False)
+    assert ndspy.codeCompression.decompress(compressed) == sample

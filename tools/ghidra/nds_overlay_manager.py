@@ -248,8 +248,8 @@ def create_ghidra_overlay_blocks(program, overlay_entries, overlays_dir=None):
                         # If marked as compressed, decompress using ndspy if available
                         if entry.is_compressed:
                             try:
-                                import ndspy.code.codeCompression
-                                file_bytes = ndspy.code.codeCompression.decompress(raw)
+                                import ndspy.codeCompression
+                                file_bytes = ndspy.codeCompression.decompress(raw)
                                 print("  [+] Decompressed %s (%d -> %d bytes)" % (cand, len(raw), len(file_bytes)))
                             except Exception:
                                 file_bytes = raw
