@@ -3,6 +3,7 @@
 import os
 import json
 import shutil
+import struct
 import tempfile
 import unittest
 import ndspy.rom
@@ -193,6 +194,113 @@ class TestTextEngine(unittest.TestCase):
         invalid_bytes = b"\x00\x00\x00\x00INVALID_DATA"
         with self.assertRaises(ValueError):
             dump_msg(invalid_bytes)
+
+    def test_build_msg_strips_unused_french_when_translated(self):
+        """Verify translated .msg strips unused French slot while keeping strictly monotonic pointers."""
+        orig_bytes = self._get_rom_file("msg/big/cmes0.msg")
+        entries = dump_msg(orig_bytes, font_type="big")
+        entries[0]["translation"] = "Привет, {CRONO}!"
+
+        rebuilt_bytes = build_msg(entries, original_msg_bytes=orig_bytes, font_type="big")
+        rebuilt_with_fr = build_msg(
+            entries,
+            original_msg_bytes=orig_bytes,
+            font_type="big",
+            strip_unused_langs=False,
+        )
+
+        self.assertLess(len(rebuilt_bytes), len(orig_bytes))
+        self.assertLess(len(rebuilt_bytes), len(rebuilt_with_fr))
+
+        re_dumped = dump_msg(rebuilt_bytes, font_type="big")
+        self.assertEqual(re_dumped[0]["original_en"], "Привет, {CRONO}!")
+        self.assertTrue(all(e["original_fr"] == "" for e in re_dumped))
+
+        lang_count, entry_count, _unk, total_size = struct.unpack_from("<BHBI", rebuilt_bytes, 8)
+        self.assertEqual(total_size, len(rebuilt_bytes))
+        ptrs = [
+            struct.unpack_from("<I", rebuilt_bytes, 16 + j * 4)[0]
+            for j in range(entry_count * lang_count)
+        ]
+        for i in range(len(ptrs) - 1):
+            self.assertLess(ptrs[i], ptrs[i + 1], f"Pointer {i} not strictly monotonic")
+        self.assertLess(ptrs[-1], total_size)
+
+    def test_build_msg_keep_french_when_strip_disabled(self):
+        """Verify strip_unused_langs=False preserves the original French language track."""
+        orig_bytes = self._get_rom_file("msg/big/cmes0.msg")
+        entries = dump_msg(orig_bytes, font_type="big")
+        orig_fr_0 = entries[0]["original_fr"]
+        entries[0]["translation"] = "Привет, {CRONO}!"
+
+        rebuilt_bytes = build_msg(
+            entries,
+            original_msg_bytes=orig_bytes,
+            font_type="big",
+            strip_unused_langs=False,
+        )
+        re_dumped = dump_msg(rebuilt_bytes, font_type="big")
+        self.assertEqual(re_dumped[0]["original_en"], "Привет, {CRONO}!")
+        self.assertEqual(re_dumped[0]["original_fr"], orig_fr_0)
+
+    def test_classic_battle_subheap_budget_all_maps(self):
+        """Verify Classic Mode battle .msg + .fnt + any map .msg stays within 195 KB budget."""
+        ai_dir = "ai translated text"
+        if not os.path.isdir(ai_dir) or not os.path.isfile(ORIGINAL_ROM):
+            self.skipTest("Requires retail ROM and 'ai translated text/' directory")
+
+        rom = ndspy.rom.NintendoDSRom.fromFile(ORIGINAL_ROM)
+        battle_msgs = [
+            "msg/big/battle.msg",
+            "msg/big/tech.msg",
+            "msg/big/tec_mes.msg",
+            "msg/big/mon_tec.msg",
+            "msg/big/item_mes.msg",
+            "msg/big/menu.msg",
+            "msg/big/monster.msg",
+            "msg/big/item.msg",
+            "msg/small/small.msg",
+            "msg/small/sfc_btl.msg",
+            "msg/small/sfc_item.msg",
+            "msg/small/sfc_mon.msg",
+            "msg/small/sfc_tec.msg",
+        ]
+
+        def _compile_rel(rel_msg: str) -> int:
+            json_path = os.path.join(ai_dir, rel_msg[:-4] + ".json")
+            with open(json_path, "r", encoding="utf-8") as f:
+                entries = json.load(f)
+            orig_bytes = rom.getFileByName(rel_msg)
+            font_type = "small" if "small" in rel_msg.lower() else "big"
+            return len(build_msg(entries, original_msg_bytes=orig_bytes, font_type=font_type))
+
+        battle_total = sum(_compile_rel(rel) for rel in battle_msgs)
+        font_total = 0
+        for rel_fnt in ("msg/big/msgcmn.fnt", "msg/small/msgcmn.fnt"):
+            ext_fnt = os.path.join("extracted rom", "data", rel_fnt)
+            if os.path.isfile(ext_fnt):
+                font_total += os.path.getsize(ext_fnt)
+            else:
+                font_total += len(rom.getFileByName(rel_fnt)) + 1800
+
+        map_msg_names = [
+            *(f"cmes{i}.msg" for i in range(6)),
+            *(f"kmes{i}.msg" for i in range(3)),
+            "mesi0.msg",
+            *(f"mesk{i}.msg" for i in range(5)),
+            "mess0.msg",
+            *(f"mest{i}.msg" for i in range(6)),
+            *(f"msg0{i}.msg" for i in range(1, 5)),
+            *(f"exms{i}.msg" for i in range(4)),
+        ]
+        for fname in map_msg_names:
+            rel = f"msg/big/{fname}"
+            combined = battle_total + font_total + _compile_rel(rel)
+            self.assertLessEqual(
+                combined,
+                195_000,
+                f"Classic battle sub-heap budget exceeded for {rel}: {combined:,} > 195,000 B",
+            )
 
 
 if __name__ == "__main__":

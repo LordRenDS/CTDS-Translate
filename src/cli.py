@@ -85,7 +85,11 @@ def cmd_insert_text(args: argparse.Namespace) -> int:
         return 1
 
     print(f"Inserting text from '{args.json_dir}' -> '{args.rom_data}'...")
-    count = insert_all_msg(args.json_dir, args.rom_data)
+    count = insert_all_msg(
+        args.json_dir,
+        args.rom_data,
+        strip_unused_langs=not getattr(args, "keep_french", False),
+    )
     print(f"Successfully compiled and inserted {count} .msg files.")
     return 0
 
@@ -720,6 +724,12 @@ def create_parser() -> argparse.ArgumentParser:
         "--rom-data",
         default="extracted rom/data",
         help="Path to extracted NitroFS data directory (default: 'extracted rom/data')",
+    )
+    p_insert_text.add_argument(
+        "--keep-french",
+        action="store_true",
+        default=False,
+        help="Preserve original French text in slot 3 (increases .msg RAM usage; may overflow Classic battle 256KB sub-heap)",
     )
 
     # dump-font

@@ -100,6 +100,7 @@ def build_msg(
     entries: List[Dict[str, Any]],
     original_msg_bytes: Optional[bytes] = None,
     font_type: str = "big",
+    strip_unused_langs: bool = True,
 ) -> bytes:
     """Rebuilds binary .msg from entry dictionaries with updated pointer table.
 
@@ -107,12 +108,16 @@ def build_msg(
         entries: List of entry dicts containing 'original_en', 'original_fr', and optional 'translation'.
         original_msg_bytes: Optional original .msg binary for 100% bit-exact untouched preservation.
         font_type: 'big' for dialogue files, 'small' for system/menu files.
+        strip_unused_langs: When True and any entry has a translation, emit an empty payload
+            for the unused French slot (keeping strictly monotonic 1-byte delimiter slots)
+            so runtime RAM usage fits within the 256 KB Classic Mode battle sub-heap.
 
     Returns:
         Compiled binary bytes of the .msg file.
     """
+    has_translation = any(bool(e.get("translation")) for e in entries)
+
     if original_msg_bytes is not None:
-        has_translation = any(bool(e.get("translation")) for e in entries)
         if not has_translation:
             try:
                 orig_entries = dump_msg(original_msg_bytes, font_type=font_type)
@@ -135,7 +140,7 @@ def build_msg(
 
     for entry in entries:
         en_text = entry.get("translation") or entry.get("original_en", "")
-        fr_text = entry.get("original_fr", "")
+        fr_text = "" if (strip_unused_langs and has_translation) else entry.get("original_fr", "")
 
         raw_en = detokenize_string(en_text, font_type=font_type)
         raw_fr = detokenize_string(fr_text, font_type=font_type)
@@ -197,12 +202,17 @@ def dump_all_msg(nitrofs_dir: str, output_json_dir: str) -> int:
     return dumped_count
 
 
-def insert_all_msg(json_dir: str, target_nitrofs_dir: str) -> int:
+def insert_all_msg(
+    json_dir: str,
+    target_nitrofs_dir: str,
+    strip_unused_langs: bool = True,
+) -> int:
     """Recursively compiles and inserts all JSON translation files into target NitroFS directory.
 
     Args:
         json_dir: Directory containing dumped/translated JSON files.
         target_nitrofs_dir: Destination directory where .msg files are located.
+        strip_unused_langs: When True, empties the unused French slot in translated .msg files.
 
     Returns:
         Total count of updated .msg files.
@@ -226,7 +236,12 @@ def insert_all_msg(json_dir: str, target_nitrofs_dir: str) -> int:
                         orig_bytes = f.read()
 
                 font_type = "small" if "small" in rel_path.lower() else "big"
-                compiled_msg = build_msg(entries, original_msg_bytes=orig_bytes, font_type=font_type)
+                compiled_msg = build_msg(
+                    entries,
+                    original_msg_bytes=orig_bytes,
+                    font_type=font_type,
+                    strip_unused_langs=strip_unused_langs,
+                )
 
                 os.makedirs(os.path.dirname(target_msg_path), exist_ok=True)
                 with open(target_msg_path, "wb") as f:
