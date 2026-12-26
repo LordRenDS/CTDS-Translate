@@ -385,6 +385,44 @@ class TestFontEngine(unittest.TestCase):
         self.assertEqual(glyph_count, 516)
         self.assertEqual(repaired, expected)
 
+    def test_sample_pixel_2bpp_reordered_indexed_palette(self):
+        """Verify indexed 'P' images resolve 2bpp values from palette RGB rather than raw index."""
+        from PIL import Image
+        from src.font.formats import sample_pixel_2bpp
+
+        img = Image.new("P", (5, 1), 0)
+        # Reordered palette omitting (180, 180, 180): blue cell guide sits at index 2, red width guide at index 4
+        palette = [
+            0, 0, 0,        # 0: background
+            255, 255, 255,  # 1: white glyph body
+            50, 80, 140,    # 2: slate blue cell guide (must map to 0, NOT 2)
+            90, 90, 90,     # 3: dark gray outline/shadow
+            180, 70, 50,    # 4: coral red width guide (must map to 0)
+        ] + [0] * (256 * 3 - 15)
+        img.putpalette(palette)
+        for x in range(5):
+            img.putpixel((x, 0), x)
+
+        self.assertEqual(sample_pixel_2bpp(img, 0, 0), 0)
+        self.assertEqual(sample_pixel_2bpp(img, 1, 0), 1)
+        self.assertEqual(sample_pixel_2bpp(img, 2, 0), 0)
+        self.assertEqual(sample_pixel_2bpp(img, 3, 0), 3)
+        self.assertEqual(sample_pixel_2bpp(img, 4, 0), 0)
+
+        # Also verify the real assets/fonts/cyrillic_small.png produces no bogus 2bpp==2 pixels
+        small_glyphs = load_cyrillic_glyphs_from_assets(cell_h=8)
+        self.assertIsNotNone(small_glyphs)
+        bogus = []
+        for ch, (w, bpr, bm) in small_glyphs.items():
+            for r in range(8):
+                for byte_idx in range(bpr):
+                    b = bm[r * bpr + byte_idx]
+                    for k in range(4):
+                        x = byte_idx * 4 + k
+                        if x < w and ((b >> (k * 2)) & 3) == 2:
+                            bogus.append((ch, x, r))
+        self.assertEqual(bogus, [])
+
 
 if __name__ == "__main__":
     unittest.main()

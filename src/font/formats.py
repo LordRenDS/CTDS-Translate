@@ -143,10 +143,25 @@ def parse_fnt_header(fnt_bytes: bytes) -> FntHeader:
     )
 
 
+def _rgb_to_2bpp(r: int, g: int, b: int) -> int:
+    """Maps an RGB pixel color to a 2bpp font value (0..3), ignoring colored guide lines."""
+    if max(r, g, b) - min(r, g, b) > 20:
+        # Colored grid guide line (slate blue or coral red)
+        return 0
+    lum = int(0.299 * r + 0.587 * g + 0.114 * b)
+    if lum < 32:
+        return 0
+    if lum > 200:
+        return 1
+    if lum >= 130:
+        return 2
+    return 3
+
+
 def sample_pixel_2bpp(img: Image.Image, x: int, y: int) -> int:
     """Samples a single 2bpp pixel (0..3) from an image regardless of color mode.
 
-    Grid guide lines (palette index >= 4 or colored RGB guide pixels) are automatically
+    Grid guide lines (colored guide pixels in palette or RGB) are automatically
     treated as background (0).
     """
     if x >= img.width or y >= img.height or x < 0 or y < 0:
@@ -155,6 +170,23 @@ def sample_pixel_2bpp(img: Image.Image, x: int, y: int) -> int:
     mode = img.mode
     if mode == "P":
         val = img.getpixel((x, y))
+        tr = img.info.get("transparency")
+        if isinstance(tr, int) and val == tr:
+            return 0
+        if isinstance(tr, (bytes, bytearray)) and val < len(tr) and tr[val] < 32:
+            return 0
+        if img.palette is not None:
+            pal_bytes = img.palette.palette
+            if img.palette.mode == "RGB" and val * 3 + 2 < len(pal_bytes):
+                return _rgb_to_2bpp(pal_bytes[val * 3], pal_bytes[val * 3 + 1], pal_bytes[val * 3 + 2])
+            if img.palette.mode == "RGBA" and val * 4 + 3 < len(pal_bytes):
+                r, g, b, a = pal_bytes[val * 4 : val * 4 + 4]
+                if a < 32:
+                    return 0
+                return _rgb_to_2bpp(r, g, b)
+            pal = img.getpalette()
+            if pal and val * 3 + 2 < len(pal):
+                return _rgb_to_2bpp(pal[val * 3], pal[val * 3 + 1], pal[val * 3 + 2])
         if val >= 4:
             return 0
         return val % 4
@@ -164,17 +196,11 @@ def sample_pixel_2bpp(img: Image.Image, x: int, y: int) -> int:
             r, g, b, a = px
             if a < 32:
                 return 0
-            if max(r, g, b) - min(r, g, b) > 20:
-                # Colored grid guide line (slate blue or coral red)
-                return 0
-            lum = int(0.299 * r + 0.587 * g + 0.114 * b)
-        elif mode == "RGB":
+            return _rgb_to_2bpp(r, g, b)
+        if mode == "RGB":
             r, g, b = px
-            if max(r, g, b) - min(r, g, b) > 20:
-                # Colored grid guide line
-                return 0
-            lum = int(0.299 * r + 0.587 * g + 0.114 * b)
-        elif mode == "LA":
+            return _rgb_to_2bpp(r, g, b)
+        if mode == "LA":
             l, a = px
             if a < 32:
                 return 0
