@@ -34,8 +34,10 @@ from src.graphics import (
     rebuild_ncer_from_metadata,
 )
 from src.rom import (
+    build_banner,
     build_rom,
     create_xdelta_patch,
+    dump_banner,
     patch_name_entry_binaries,
     unpack_rom,
     verify_rom_integrity,
@@ -101,6 +103,41 @@ def cmd_patch_name_entry(args: argparse.Namespace) -> int:
     print(
         "Successfully patched overlay9_0012.bin and arm9.bin "
         f"(compressed arm9 size: {info['arm9_compressed_size']} bytes)."
+    )
+    return 0
+
+
+def cmd_dump_banner(args: argparse.Namespace) -> int:
+    """Handles the 'dump-banner' subcommand."""
+    if not os.path.isfile(args.banner):
+        print(f"Error: Banner file not found: {args.banner}")
+        return 1
+
+    print(f"Dumping banner from '{args.banner}' -> '{args.out}'...")
+    info = dump_banner(args.banner, args.out)
+    print(
+        f"Successfully dumped banner (v{info['version']}) to '{args.out}' "
+        f"(languages: {', '.join(info['languages'])})."
+    )
+    return 0
+
+
+def cmd_build_banner(args: argparse.Namespace) -> int:
+    """Handles the 'build-banner' / 'insert-banner' subcommand."""
+    print(f"Building banner -> '{args.out}'...")
+    info = build_banner(
+        banner_dir=args.banner_dir,
+        out_banner_path=args.out,
+        base_banner_path=args.base_banner,
+        title=args.title,
+        subtitle=args.subtitle,
+        publisher=args.publisher,
+        icon_path=args.icon,
+        langs=args.lang,
+    )
+    print(
+        f"Successfully built banner: {info['out_path']} "
+        f"({info['size']} bytes, CRC-16: 0x{info['crc16']:04X})."
     )
     return 0
 
@@ -1109,6 +1146,76 @@ def create_parser() -> argparse.ArgumentParser:
             help="Rebuild corresponding .NCER cell bank binaries when rebuilding cell sheet sprites",
         )
 
+    # dump-banner
+    p_dump_banner = subparsers.add_parser(
+        "dump-banner",
+        help="Dump NDS banner.bin into editable banner.json and 32x32 icon.png",
+    )
+    p_dump_banner.add_argument(
+        "--banner",
+        default="extracted rom/banner.bin",
+        help="Path to source banner.bin (default: 'extracted rom/banner.bin')",
+    )
+    p_dump_banner.add_argument(
+        "--out",
+        default="assets/banner",
+        help="Output directory for banner.json and icon.png (default: 'assets/banner')",
+    )
+
+    # build-banner & insert-banner
+    for subcmd_banner, help_banner in [
+        (
+            "build-banner",
+            "Build NDS banner.bin from banner.json, 32x32 icon.png, and optional CLI overrides",
+        ),
+        (
+            "insert-banner",
+            "Alias for build-banner",
+        ),
+    ]:
+        p_build_banner = subparsers.add_parser(subcmd_banner, help=help_banner)
+        p_build_banner.add_argument(
+            "--banner-dir",
+            default="assets/banner",
+            help="Directory containing banner.json and icon.png (default: 'assets/banner')",
+        )
+        p_build_banner.add_argument(
+            "--out",
+            default="extracted rom/banner.bin",
+            help="Destination path for rebuilt banner.bin (default: 'extracted rom/banner.bin')",
+        )
+        p_build_banner.add_argument(
+            "--base-banner",
+            default=None,
+            help="Optional base banner.bin to preserve version and fallback titles/icon",
+        )
+        p_build_banner.add_argument(
+            "--title",
+            default=None,
+            help="Override game title (line 1) for target languages",
+        )
+        p_build_banner.add_argument(
+            "--subtitle",
+            default=None,
+            help="Override optional subtitle (line 2); pass empty string '' to remove",
+        )
+        p_build_banner.add_argument(
+            "--publisher",
+            default=None,
+            help="Override publisher (last line) for target languages",
+        )
+        p_build_banner.add_argument(
+            "--icon",
+            default=None,
+            help="Optional path to a 32x32 PNG icon (Indexed P or RGBA) overriding icon.png",
+        )
+        p_build_banner.add_argument(
+            "--lang",
+            nargs="+",
+            default=None,
+            help="Target language code(s) for CLI overrides (e.g. en fr, or 'all'; default: all present)",
+        )
+
     # patch-name-entry
     p_patch_name = subparsers.add_parser(
         "patch-name-entry",
@@ -1168,6 +1275,9 @@ def main(argv: list[str] | None = None) -> int:
         "build-graphics": cmd_build_graphics,
         "insert-graphics": cmd_build_graphics,
         "patch-name-entry": cmd_patch_name_entry,
+        "dump-banner": cmd_dump_banner,
+        "build-banner": cmd_build_banner,
+        "insert-banner": cmd_build_banner,
     }
 
     handler = command_handlers.get(args.command)

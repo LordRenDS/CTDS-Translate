@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "icon": "icon.png",
+  "titles": {
+    "ja": {
+      "title": "CHRONO TRIGGER",
+      "subtitle": "",
+      "publisher": "SQUARE ENIX"
+    },
+    "en": {
+      "title": "CHRONO TRIGGER",
+      "subtitle": "Translated by Ren",
+      "publisher": "SQUARE ENIX"
+    },
+    "fr": {
+      "title": "CHRONO TRIGGER",
+      "subtitle": "",
+      "publisher": "SQUARE ENIX"
+    },
+    "de": {
+      "title": "CHRONO TRIGGER",
+      "subtitle": "",
+      "publisher": "SQUARE ENIX"
+    },
+    "it": {
+      "title": "CHRONO TRIGGER",
+      "subtitle": "",
+      "publisher": "SQUARE ENIX"
+    },
+    "es": {
+      "title": "CHRONO TRIGGER",
+      "subtitle": "",
+      "publisher": "SQUARE ENIX"
+    }
+  }
+}
