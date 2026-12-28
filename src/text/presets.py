@@ -538,10 +538,72 @@ def get_constraints_for_entry(
         return WINDOW_PRESETS["bgm_name"]
 
     if base_name == "extra.json":
-        if 0 <= entry_id <= 15:
+        if 0 <= entry_id <= 16:
             return WINDOW_PRESETS["extra_button"]
-        if 16 <= entry_id <= 31:
-            return WINDOW_PRESETS["extra_desc"]
+        if entry_id in (17, 18, 19, 20, 24, 25):
+            return TextWindowPreset(
+                name="extra_music_label",
+                max_width_px=50,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if 21 <= entry_id <= 23:
+            return TextWindowPreset(
+                name="extra_ending_tab",
+                max_width_px=48,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if 26 <= entry_id <= 28:
+            return TextWindowPreset(
+                name="extra_dojo_tab",
+                max_width_px=54,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if 29 <= entry_id <= 34:
+            return TextWindowPreset(
+                name="extra_item_tab",
+                max_width_px=54,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if 35 <= entry_id <= 41:
+            return TextWindowPreset(
+                name="extra_item_label",
+                max_width_px=80,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if 42 <= entry_id <= 49:
+            return TextWindowPreset(
+                name="extra_era_button",
+                max_width_px=95,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        if 51 <= entry_id <= 66:
+            return TextWindowPreset(
+                name="extra_bottom_hint",
+                max_width_px=205,
+                max_lines=1,
+                reflow=False,
+                font_type="big",
+                patterns=(),
+            )
+        return WINDOW_PRESETS["extra_button"]
 
     if base_name == "zukan.json":
         if 10 <= entry_id <= 13:

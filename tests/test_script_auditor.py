@@ -1383,6 +1383,26 @@ def test_detects_mastery_possessed_calque() -> None:
     )
     assert v_good == [], f"Unexpected violation for natural phrasing: {v_good}"
 
+
+def test_detects_courtroom_female_witness_masculine_verb() -> None:
+    """Flags masculine 1st-person verb in courtroom female witness line (mesk0.json #171)."""
+    assert ("mesk0.json", 171) in audit_script_translations.KNOWN_FEMALE_BLOCKS
+
+    v_bad = audit_script_entry(
+        {"id": 171, "translation": "Я видел всё своими глазами!"},
+        file_path="ai translated text/msg/big/mesk0.json",
+    )
+    assert any("gender mismatch" in v.lower() for v in v_bad), (
+        f"Expected gender mismatch for mesk0.json #171, got: {v_bad}"
+    )
+
+    v_good = audit_script_entry(
+        {"id": 171, "translation": "Я видела всё своими глазами!"},
+        file_path="ai translated text/msg/big/mesk0.json",
+    )
+    assert v_good == [], f"Unexpected violation for feminine verb: {v_good}"
+
+
     v_weapon = audit_script_entry(
         {"id": 101, "translation": "Ты владеешь мечом лучше меня, и всегда владел."}
     )

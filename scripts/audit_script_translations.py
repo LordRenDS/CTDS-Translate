@@ -373,6 +373,20 @@ KNOWN_MALE_BLOCKS: set[tuple[str, int]] = {
 KNOWN_FEMALE_BLOCKS: set[tuple[str, int]] = {
     ("mest5.json", 114),
     ("mest5", 114),
+    ("mesk0.json", 171),
+    ("mesk0", 171),
+    ("mesk0.json", 172),
+    ("mesk0", 172),
+    ("mesk0.json", 173),
+    ("mesk0", 173),
+    ("mesk0.json", 174),
+    ("mesk0", 174),
+    ("mesk0.json", 175),
+    ("mesk0", 175),
+    ("mesk0.json", 177),
+    ("mesk0", 177),
+    ("mesk0.json", 178),
+    ("mesk0", 178),
 }
 
 KNOWN_MALE_SPEAKERS: frozenset[str] = frozenset({

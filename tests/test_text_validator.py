@@ -2187,23 +2187,34 @@ def test_choice_internal_line_tag_collapsed_to_space():
 
 
 def test_extra_json_button_constraints():
-    """Verify extra.json buttons (entries 0..15) resolve to extra_button preset."""
-    c = get_constraints_for_entry("msg/big/extra.json", entry_id=11)
-    assert c.name == "extra_button"
-    assert c.max_width_px == 95
-    assert c.max_lines == 1
-    assert c.reflow is False
-    assert c.font_type == "big"
+    """Verify extra.json buttons (entries 0..16) resolve to extra_button preset."""
+    for entry_id in (11, 16):
+        c = get_constraints_for_entry("msg/big/extra.json", entry_id=entry_id)
+        assert c.name == "extra_button"
+        assert c.max_width_px == 95
+        assert c.max_lines == 1
+        assert c.reflow is False
+        assert c.font_type == "big"
 
 
-def test_extra_json_desc_constraints():
-    """Verify extra.json descriptions (entries 16..31) resolve to extra_desc preset."""
-    c = get_constraints_for_entry("msg/big/extra.json", entry_id=20)
-    assert c.name == "extra_desc"
-    assert c.max_width_px == 224
-    assert c.max_lines == 2
-    assert c.reflow is True
-    assert c.font_type == "big"
+def test_extra_json_granular_constraints():
+    """Verify extra.json tabs, labels, buttons, and bottom hints resolve to calibrated sub-presets."""
+    expected = [
+        (21, "extra_ending_tab", 48, 1, False),
+        (23, "extra_ending_tab", 48, 1, False),
+        (26, "extra_dojo_tab", 54, 1, False),
+        (34, "extra_item_tab", 54, 1, False),
+        (38, "extra_item_label", 80, 1, False),
+        (42, "extra_era_button", 95, 1, False),
+        (58, "extra_bottom_hint", 205, 1, False),
+    ]
+    for entry_id, name, width, lines, reflow in expected:
+        c = get_constraints_for_entry("msg/big/extra.json", entry_id=entry_id)
+        assert c.name == name, f"entry {entry_id}: expected {name}, got {c.name}"
+        assert c.max_width_px == width, f"entry {entry_id}: expected {width}px, got {c.max_width_px}px"
+        assert c.max_lines == lines, f"entry {entry_id}: expected {lines}L, got {c.max_lines}L"
+        assert c.reflow is reflow, f"entry {entry_id}: expected reflow={reflow}, got {c.reflow}"
+        assert c.font_type == "big"
 
 
 def test_zukan_json_stat_labels_constraints():

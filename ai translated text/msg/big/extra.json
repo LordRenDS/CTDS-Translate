@@ -129,7 +129,7 @@
     "id": 21,
     "original_en": "Timing",
     "original_fr": "Prérequis",
-    "translation": "Длительность"
+    "translation": "Условия"
   },
   {
     "id": 22,
@@ -141,7 +141,7 @@
     "id": 23,
     "original_en": "Image",
     "original_fr": "Voir l'image",
-    "translation": "Изображение"
+    "translation": "Картинка"
   },
   {
     "id": 24,
@@ -159,19 +159,19 @@
     "id": 26,
     "original_en": "Single Techs",
     "original_fr": "Solos",
-    "translation": "Одиночные техники"
+    "translation": "Одиночные"
   },
   {
     "id": 27,
     "original_en": "Dual Techs",
     "original_fr": "Duos",
-    "translation": "Парные техники"
+    "translation": "Парные"
   },
   {
     "id": 28,
     "original_en": "Triple Techs",
     "original_fr": "Trios",
-    "translation": "Тройные техники"
+    "translation": "Тройные"
   },
   {
     "id": 29,
@@ -207,7 +207,7 @@
     "id": 34,
     "original_en": "Key Items",
     "original_fr": "Objets-clefs",
-    "translation": "Ключевые предметы"
+    "translation": "Ключевые"
   },
   {
     "id": 35,
@@ -327,7 +327,7 @@
     "id": 54,
     "original_en": "View character tech skill information.",
     "original_fr": "Consulter la liste des compétences des alliés.",
-    "translation": "Просмотр информации о техниках персонажей."
+    "translation": "Просмотр сведений о техниках персонажей."
   },
   {
     "id": 55,
@@ -351,7 +351,7 @@
     "id": 58,
     "original_en": "View treasure locations.",
     "original_fr": "Vérifier l'emplacement des trésors.",
-    "translation": "Просмотр местоположения сундуков с сокровищами."
+    "translation": "Просмотр расположения сокровищ."
   },
   {
     "id": 59,
