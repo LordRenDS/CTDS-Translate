@@ -99,7 +99,7 @@
     "id": 16,
     "original_en": "{ROBO}: Her...expressive abilities also appear\nfar greater than an ordinary human's.",
     "original_fr": "{ROBO} : Et sa rapidité dépasse de loin celle d'un\nhumain, elle aussi.",
-    "translation": "{ROBO}: Её физическая экспрессия также далеко\nпревосходит человеческую."
+    "translation": "{ROBO}: Её... выразительность также намного\nпревосходит человеческую."
   },
   {
     "id": 17,
@@ -1335,7 +1335,7 @@
     "id": 222,
     "original_en": "Go lava field east, hear strange beast sound.\nNever hear before.",
     "original_fr": "Entendre cri sinistre dans champ de lave {TAG:3C} l'est.\nJamais entendre avant.",
-    "translation": "Ходил на лавовое поле, слышал рёв чудища.\nНикогда раньше такого не слыхал."
+    "translation": "Ходил на лавовое поле на востоке, слышал рёв\nчудища. Никогда раньше такого не слыхал."
   },
   {
     "id": 223,
@@ -1467,7 +1467,7 @@
     "id": 244,
     "original_en": "{AYLA} quit chief.\nNow Kino chief.",
     "original_fr": "{AYLA} plus être chef. Maintenant, Kino être chef.",
-    "translation": "{AYLA} уйти с вождя. Теперь Кино вождь."
+    "translation": "{AYLA} больше не вождь. Теперь Кино вождь."
   },
   {
     "id": 245,

@@ -183,7 +183,7 @@
     "id": 30,
     "original_en": "Nobuo Uematsu: siht daer naht od ot retteb\ngnihton evah I\nNow run along and play, boys and girls!",
     "original_fr": "Nobuo Uematsu : Etxet ec sap zesil en.\nEt maintenant, essayez de lire {TAG:3C} l'envers !",
-    "translation": "Нобуо Уэмацу: отэ ьтатич как еморк, яьтяназ\nешьлоб мечен емН! А теперь бегите играть, мальчики\nи девочки!"
+    "translation": "Нобуо Уэмацу: отэ ьтатич как еморк ,ясьтяназ\nешьлоб мечен енМ\nА теперь бегите играть, мальчики и девочки!"
   },
   {
     "id": 31,
@@ -387,7 +387,7 @@
     "id": 64,
     "original_en": "{ROBO}: It is not a certainty, but I have\ncome to believe it possible that some entity\nwished for us to witness these events.{WAIT_KEY}\nPerhaps it wanted us to see all of these\nvarious ages. Alternately, it may have wished\nto see them for itself.{WAIT_KEY}\nIt seems almost as though it was reflecting\non the days of its past.",
     "original_fr": "{ROBO} : Je ne peux pas en être certain, mais\nquelqu'un ne voulait-il pas nous montrer quelque\nchose, en nous faisant voyager {TAG:3C} travers les\n{TAG:4A}ges par ces portails...?{WAIT_KEY}\nOu encore, cette personne voulait peut-être le voir de\nses propres yeux, pour se souvenir de ce qu'elle avait\nvécu...",
-    "translation": "{ROBO}: Я не могу утверждать наверняка, но пришёл\nк мысли, что некая сущность желала, чтобы мы\nстали свидетелями сих событий.{WAIT_KEY}\nБыть может, она хотела показать нам эти эпохи.\nИли же стремилась взглянуть на них сама.{WAIT_KEY}\nБудто бы она вспоминала дни своего былого."
+    "translation": "{ROBO}: Я не могу утверждать наверняка, но пришёл\nк мысли, что некая сущность желала, чтобы мы\nстали свидетелями сих событий.{WAIT_KEY}\nБыть может, она хотела показать нам эти эпохи.\nИли же стремилась взглянуть на них сама.{WAIT_KEY}\nБудто бы она вспоминала своё прошлое."
   },
   {
     "id": 65,
@@ -429,7 +429,7 @@
     "id": 71,
     "original_en": "{FROG}: But even if Lavos did not open the\nGates, his fate is clearly bound to that of the\none who did.{WAIT_KEY}\nLavos has played a role in every age we've seen.",
     "original_fr": "{FROG} : La personne {TAG:3C} qui appartiennent ces\nsouvenirs doit avoir toute une connexion avec\nLavos.{WAIT_KEY}\nIls sont tous liés {TAG:3C} ce dernier, quelle que soit l'époque.",
-    "translation": "{FROG}: Но даже если не Лавос открыл Врата, его\nсудьба сплетена с тем, кто сотворил их.{WAIT_KEY}\nЛавос оставил след во всех виденных эпохах."
+    "translation": "{FROG}: Но даже если не Лавос открыл Врата, его\nсудьба сплетена с тем, кто сотворил их.{WAIT_KEY}\nЛавос оставил след во всех эпохах, где мы\nпобывали."
   },
   {
     "id": 72,

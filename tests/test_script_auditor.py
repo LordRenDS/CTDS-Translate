@@ -1654,9 +1654,39 @@ def test_detects_archaic_dative_dolzhno() -> None:
     for good_text in (
         "{FROG}: То, что мы\nдолжны сразить, сокрыто внутри.",
         "{FROG}: Мне нужно как-то совладать с сим устройством?",
-        "{FROG}: Никому не должно погибать в столь юные лета.",
+        "{LUCCA}: Так, должно сработать!",
     ):
         assert audit_script_entry({"id": 1, "translation": good_text}) == []
+
+
+def test_detects_stilted_constructions_and_agreement_defects() -> None:
+    """Flags awkward dative+'бы'+infinitive, impersonal 'никому не должно'/'обычаи должно', 'сколько ... потребны', 'я мнил', and 'дактила'."""
+    bad_samples = [
+        ("{FROG}: Мне никогда бы не обрести то, чем я владею ныне!", "никогда бы не"),
+        ("{FROG}: Никому не должно погибать в столь юные лета.", "не должно"),
+        ("Но обычаи должно блюсти.", "обычаи должно"),
+        ("Но сколько же долгих лет на сие потребны?", "потребн"),
+        ("{FROG}: Неужто вы владеете магией? Я мнил, ныне лишь демонам ведомо сие искусство.", "мнил"),
+        ("Но сейчас нужен дактил. Дать дактила!", "дактил"),
+        ("Старейшина: Дактила?", "дактил"),
+    ]
+    for idx, (text, expected_substr) in enumerate(bad_samples, start=1):
+        violations = audit_script_entry({"id": idx, "translation": text})
+        assert any(expected_substr.lower() in v.lower() for v in violations), (
+            f"Expected violation containing '{expected_substr}' for {text!r}, got: {violations}"
+        )
+
+    clean_samples = [
+        "{FROG}: Я бы никогда не обрёл то, чем владею ныне!",
+        "{FROG}: Не должен человек погибать в столь юные годы.",
+        "Но обычаи нужно соблюдать.",
+        "Но сколько же долгих лет на то уйдёт?",
+        "{FROG}: Неужто вы владеете магией? Я полагал, ныне она подвластна лишь демонам.",
+        "Но сейчас нужен дактиль. Дать дактиля!",
+        "Старейшина: Дактиля?",
+    ]
+    for idx, text in enumerate(clean_samples, start=100):
+        assert audit_script_entry({"id": idx, "translation": text}) == []
 
 
 def test_audit_tech_consistency_checks_tec_mes_parity_and_ally_number(tmp_path: Path) -> None:

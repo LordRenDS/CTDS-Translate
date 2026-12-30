@@ -285,7 +285,7 @@
     "id": 47,
     "original_en": "{MARLE}: We're in the sky!\nThis must be...",
     "original_fr": "{MARLE} : Le ciel ! Alors, nous sommes sur...",
-    "translation": "{MARLE}: Мы в небесах! Это, должно быть..."
+    "translation": "{MARLE}: Мы в небесах! Значит, мы на борту..."
   },
   {
     "id": 48,
@@ -297,7 +297,7 @@
     "id": 49,
     "original_en": "{ROBO}: So we must be on...",
     "original_fr": "{ROBO} : Nous sommes donc sur...",
-    "translation": "{ROBO}: Выходит, мы находимся на..."
+    "translation": "{ROBO}: Выходит, мы находимся на борту..."
   },
   {
     "id": 50,
@@ -375,13 +375,13 @@
     "id": 62,
     "original_en": "{MARLE}: What should we do, {GLYPH:386}?\n{TAG:38}{TAG:38}{GLYPH:394}Act sick.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Think of a plan.{GLYPH:397}",
     "original_fr": "{MARLE} : As-tu une idée, {GLYPH:386} ?\n       {GLYPH:394}Faire semblant d'être malade !{GLYPH:395}\n       {GLYPH:396}Continuer de réfléchir...{GLYPH:397}",
-    "translation": "{MARLE}: Что будем делать, {GLYPH:386}?\n{TAG:38}{TAG:38}{GLYPH:394}Притвориться больным.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Придумать план.{GLYPH:397}"
+    "translation": "{MARLE}: Что будем делать, {GLYPH:386}?\n{TAG:38}{TAG:38}{GLYPH:394}Изобразить болезнь.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Придумать план.{GLYPH:397}"
   },
   {
     "id": 63,
     "original_en": "{LUCCA}: What now, {GLYPH:386}?\n{TAG:38}{TAG:38}{GLYPH:394}Pretend to be sick.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Think of another plan.{GLYPH:397}",
     "original_fr": "{LUCCA} : As-tu une idée, {GLYPH:386} ?\n       {GLYPH:394}Faire semblant d'être malade !{GLYPH:395}\n       {GLYPH:396}Continuer de réfléchir...{GLYPH:397}",
-    "translation": "{LUCCA}: Что предпримем, {GLYPH:386}?\n{TAG:38}{TAG:38}{GLYPH:394}Притвориться больным.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Придумать иной план.{GLYPH:397}"
+    "translation": "{LUCCA}: Что предпримем, {GLYPH:386}?\n{TAG:38}{TAG:38}{GLYPH:394}Изобразить болезнь.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Придумать иной план.{GLYPH:397}"
   },
   {
     "id": 64,

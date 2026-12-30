@@ -123,7 +123,7 @@
     "id": 20,
     "original_en": "{AYLA}: Kino man...\n{AYLA} die, {AYLA} have baby, then Kino chief.",
     "original_fr": "{AYLA} : Kino être homme... Si {AYLA} mourir,\nKino devenir chef.",
-    "translation": "{AYLA}: Кино быть мужчина... Если {AYLA} умереть,\nесли {AYLA} родить дитя — тогда Кино вождь."
+    "translation": "{AYLA}: Кино быть мужчина... Если {AYLA} умереть\nили {AYLA} родить дитя — тогда Кино вождь."
   },
   {
     "id": 21,
@@ -213,13 +213,13 @@
     "id": 35,
     "original_en": "{AYLA}: No! Strong!\nFight, get more strong!{WAIT_KEY}\n{AYLA} help. But now, need dactyl.\nGive dactyl!",
     "original_fr": "{AYLA} : Non ! {AYLA} pas combattre parce que\nêtre forte, {AYLA} devenir forte parce que\ncombattre !{WAIT_KEY}\nTribu d'Ioka aider tribu de Laruba, mais besoin de\nptéranodons ! Prêter ptéranodons {TAG:3C} {AYLA} !",
-    "translation": "{AYLA}: Нет! Сильные!{WAIT_KEY}\nДраться — стать сильней! {AYLA} помочь. Но сейчас\nнужен дактил. Дать дактила!"
+    "translation": "{AYLA}: Нет! Сильные!{WAIT_KEY}\nДраться — стать сильней! {AYLA} помочь. Но сейчас\nнужен дактиль. Дать дактиля!"
   },
   {
     "id": 36,
     "original_en": "Elder: Dactyl?",
     "original_fr": "Ancien : Ptéranodons...?",
-    "translation": "Старейшина: Дактила?"
+    "translation": "Старейшина: Дактиля?"
   },
   {
     "id": 37,
@@ -231,13 +231,13 @@
     "id": 38,
     "original_en": "{AYLA}: No, want live, so go!\n{AYLA} be okay. Give dactyl!",
     "original_fr": "{AYLA} : Non ! {AYLA} vouloir vivre, alors aller\nau fort Tyrannos. {AYLA} pas mourir.\nPrêter ptéranodons ?",
-    "translation": "{AYLA}: Нет, жить хотеть, потому идти! {AYLA}\nсправиться. Дай дактила!"
+    "translation": "{AYLA}: Нет, жить хотеть, потому идти! {AYLA}\nсправиться. Дай дактиля!"
   },
   {
     "id": 39,
     "original_en": "Elder: Yes...give dactyl.\nElder tell keeper, so go dactyl nest.\n{AYLA} be careful!",
     "original_fr": "Ancien : ...\nD'accord. Ancien avertir gardien des ptéranodons.{WAIT_KEY}\n{AYLA} aller au nid des ptéranodons.\n{AYLA} être prudente !",
-    "translation": "Старейшина: Ладно... бери дактила. Я скажу\nсмотрителю, идите к их гнезду. {AYLA}, будь\nосторожна!"
+    "translation": "Старейшина: Ладно... бери дактиля. Я скажу\nсмотрителю, идите к их гнезду. {AYLA}, будь\nосторожна!"
   },
   {
     "id": 40,
@@ -303,7 +303,7 @@
     "id": 50,
     "original_en": "Nu... What? What the matter?\nI was sound asleep, nu!\nCan a Nu not get some rest?{WAIT_KEY}\nI change {GLYPH:386}'s name, so please let me go back\nto my dreams, nu.",
     "original_fr": "Quoi ? Que se passe-t-il ? Moi qui dormais si\npaisiblement... Gnu...{WAIT_KEY}\nJe vais permettre {TAG:3C} {GLYPH:386} de changer son nom,\nalors laissez-moi dormir, d'accord ?",
-    "translation": "Ню... Что? В чём дело? Я же так крепко спал, ню!\nДайте поспать бедному Ню!{WAIT_KEY}\nЯ сменю имя герою по имени {GLYPH:386}, только\nверните меня в мир снов, ню."
+    "translation": "Ню... Что? В чём дело? Я же так крепко спал, ню!\nДайте поспать бедному Ню!{WAIT_KEY}\nЯ сменю имя — пусть {GLYPH:386} зовётся иначе,\nтолько верните меня в мир снов, ню."
   },
   {
     "id": 51,
@@ -375,13 +375,13 @@
     "id": 62,
     "original_en": "The Queen has installed the Mammon Machine in\nthe Ocean Palace in an attempt to absorb Lavos's\nenergy, but is there not peril in such a thing?{WAIT_KEY}\nThe Guru of Life said as much, but it only led\nher to imprison him upon the Mountain of Woe.\nI fear there's little we can do.",
     "original_fr": "La reine a installé le réceptacle sacré dans le\nsanctuaire sous-marin pour extraire encore plus\nd'énergie de Lavos... Est-ce vraiment une bonne\nidée ?{WAIT_KEY}\nLe sage de la vie qui a dit que ce serait dangereux\na été emprisonné sur le mont du tourment. Nous ne\npouvons plus rien faire...",
-    "translation": "Королева ставит Машину Маммона в Океанский\nдворец, чтоб черпать мощь Лавоса... Но разве это\nне смертельно опасно?{WAIT_KEY}\nМудрец Жизни предостерегал её, но она заточила\nего на Горе Скорби. Боюсь, мы бессильны помочь."
+    "translation": "Королева установила Машину Маммона в Океанском\nдворце, чтоб черпать мощь Лавоса... Но разве это\nне смертельно опасно?{WAIT_KEY}\nМудрец Жизни предостерегал её, но она заточила\nего на Горе Скорби. Боюсь, мы бессильны помочь."
   },
   {
     "id": 63,
     "original_en": "Elder: The Guru of Life said that young Lord Janus\npossessed power within him exceeding even that of\nLady Schala.{WAIT_KEY}\nBut then the Queen lost her mind, and the young\nlord grew to hate that power and all the suffering\nit causes Lady Schala. Now he hides it, denies it,\nand shuts it from his thoughts.",
     "original_fr": "Ancien : Selon les sages, Janus recèlerait en lui un\npouvoir magique extraordinaire encore plus grand que\ncelui de mademoiselle Sarah.{WAIT_KEY}\nCependant, il déteste ce pouvoir qui rend la reine folle\net fait souffrir mademoiselle Sarah. C'est pourquoi il le\nrefoule et a fermé son c{TAG:61}ur aux autres.",
-    "translation": "Старейшина: Мудрец Жизни говорил, что лорд Янус\nнаделён силой даже большей, чем Шала.{WAIT_KEY}\nНо Королева сошла с ума, и юный лорд возненави-\nдел свой дар. Теперь он скрывает силу и закрыл\nсвоё сердце."
+    "translation": "Старейшина: Мудрец Жизни говорил, что лорд Янус\nнаделён силой даже большей, чем у Шалы.{WAIT_KEY}\nНо Королева сошла с ума, и юный лорд возненави-\nдел свой дар. Теперь он скрывает силу и закрыл\nсвоё сердце."
   },
   {
     "id": 64,
@@ -909,7 +909,7 @@
     "id": 151,
     "original_en": "Ozzie: The nerve! You think you can talk to\nme after you desert your fellow fiends to\nlick the boots of these filthy humans!\nYou're not our lord! You're a traitor!",
     "original_fr": "Vinnie : En quoi cela te regarde-t-il ? Tu as abandonné\nnotre rêve de domination du monde pour aller lécher\nles bottes des humains ! Tu n'es plus le Magistère !",
-    "translation": "Оззи: Какая наглость! Ты смеешь говорить со мной\nпосле того, как предал собратьев и лижешь сапоги\nэтим людишкам?! Ты не наш владыка! Предатель!"
+    "translation": "Оззи: Какая наглость! Предал собратьев, лижешь\nсапоги этим людишкам — и ещё смеешь со мной\nговорить?! Ты не наш владыка! Предатель!"
   },
   {
     "id": 152,
@@ -1131,7 +1131,7 @@
     "id": 188,
     "original_en": "Ozzie: {MAGUS}... You really have it out for\nme, don't you? We fought side by side!\nYou said you wanted to create a world for fiends!\nIt was all a lie, wasn't it? You used me!{WAIT_KEY}\n{MAGUS}: I sought power, nothing more.\nSurely the howling of those bitter winds\ndoes not escape your ear?\nThe end draws nigh.",
     "original_fr": "Vinnie : {MAGUS}... Tiens-tu tant {TAG:3C} me vaincre ?\nTu nous as donc menti quand tu disais vouloir\ncréer un monde meilleur pour les mystiques ?!{WAIT_KEY}\n{MAGUS} : Tsst ! Je voulais plus de pouvoir, voil{TAG:3C}\ntout. Tu peux les entendre, toi aussi, n'est-ce pas ?\nLes hurlements du vent sombre...",
-    "translation": "Оззи: {MAGUS}... Ты ополчился на меня? А ведь мы\nдрались плечом к плечу! Ты обещал мир! Всё было\nложью? Ты использовал меня!{WAIT_KEY}\n{MAGUS}: Я искал лишь силу, ничего более. Неужто ты\nне слышишь вой зловещих ветров? Конец уже близок."
+    "translation": "Оззи: {MAGUS}... Ты ополчился на меня? Мы дрались\nплечом к плечу! Ты обещал мир для мистиков! Всё\nложь? Ты использовал меня!{WAIT_KEY}\n{MAGUS}: Я искал лишь силу, ничего более. Неужто ты\nне слышишь вой зловещих ветров? Конец уже близок."
   },
   {
     "id": 189,
@@ -1179,7 +1179,7 @@
     "id": 196,
     "original_en": "{FROG}: Of all the half-witted fools...",
     "original_fr": "{FROG} : Quel idiot...",
-    "translation": "{FROG}: Из всех безмозглых глупцов..."
+    "translation": "{FROG}: Ну и безмозглый же глупец..."
   },
   {
     "id": 197,

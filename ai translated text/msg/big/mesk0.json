@@ -177,7 +177,7 @@
     "id": 29,
     "original_en": "By the way...{WAIT_KEY}\nIs there any chance you could talk that young lady\ninto selling her pendant to me?\n{TAG:38}{TAG:38}{GLYPH:394}I'll try.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Sorry.{GLYPH:397}",
     "original_fr": "Au fait...{WAIT_KEY}\nPourriez-vous convaincre la jeune fille qui vous\naccompagne de me vendre son pendentif ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Кстати говоря...{WAIT_KEY}\nНе мог бы ты уговорить барышню продать мне этот\nкулон?\n{TAG:38}{TAG:38}{GLYPH:394}Я попробую.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Простите.{GLYPH:397}"
+    "translation": "Кстати говоря...{WAIT_KEY}\nНе могли бы вы уговорить барышню продать мне\nэтот кулон?\n{TAG:38}{TAG:38}{GLYPH:394}Я попробую.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Простите.{GLYPH:397}"
   },
   {
     "id": 30,
@@ -297,7 +297,7 @@
     "id": 49,
     "original_en": "Today is the one thousandth anniversary of our\nkingdom's foundation. Enjoy the festivities!\nI surely would if I were your age!",
     "original_fr": "Bienvenue {TAG:3C} la foire du millénaire du royaume !\nAmusez-vous {TAG:3C} c{TAG:61}ur joie !",
-    "translation": "Сегодня тысячелетие со дня основания нашего\nкоролевства! Веселитесь на славу! Был бы я в\nтвоём возрасте — ни за что б не упустил!"
+    "translation": "Сегодня тысячелетие со дня основания нашего\nкоролевства! Веселитесь на славу! Будь я в ваши\nгоды — уж точно не упустил бы такого!"
   },
   {
     "id": 50,
@@ -507,7 +507,7 @@
     "id": 84,
     "original_en": "Taban: It...it worked!\nUnbelievable! They never—{WAIT_KEY}\nAh, ahem! As I was saying, {LUCCA} has done it\nagain, ladies and gentlemen. A thrilling display of\nscience at its best!",
     "original_fr": "Taban : Tout s'est vraiment bien passé ?! Quel mir...\nEuh, je veux dire, bien entendu ! C'est une invention\nde {LUCCA}, après tout ! Formidable !",
-    "translation": "Табан: С... сработало! Невероятно! Они никогда\nпрежде не...{WAIT_KEY}\nКхм-кхм! Как я и говорил, дамы и господа, {LUCCA}\nснова совершила триумф науки!"
+    "translation": "Табан: С... сработало! Невероятно! Они никогда\nпрежде не...{WAIT_KEY}\nКхм-кхм! Как я и говорил, дамы и господа, {LUCCA}\nвновь явила миру триумф науки!"
   },
   {
     "id": 85,
@@ -861,7 +861,7 @@
     "id": 143,
     "original_en": "Chancellor: Are you so certain?\nOur witnesses say that you were the\none who bumped into the Princess.",
     "original_fr": "Chancelier : Peux-tu vraiment l'affirmer ? Des témoins\nprétendent pourtant que c'est toi qui as heurté la\nprincesse.",
-    "translation": "Канцлер: Ты так уверен? Наши свидетели\nутверждают, что именно ты налётом сбил\nПринцессу с ног!"
+    "translation": "Канцлер: Ты так уверен? Наши свидетели\nутверждают, что именно ты налетел на Принцессу\nи сбил её с ног!"
   },
   {
     "id": 144,
@@ -1203,7 +1203,7 @@
     "id": 200,
     "original_en": "{FROG}: Could it be that you wield magic?\nI thought only fiends could employ it now.",
     "original_fr": "{FROG} : Est-ce de la magie que vous utilisez ?\nJ'avais entendu dire que seuls les mystiques en\nconnaissaient encore les secrets...",
-    "translation": "{FROG}: Неужто вы владеете магией? Я мнил, ныне\nлишь демонам ведомо сие искусство."
+    "translation": "{FROG}: Неужто вы владеете магией? Я полагал,\nныне она подвластна лишь демонам."
   },
   {
     "id": 201,

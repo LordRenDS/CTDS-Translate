@@ -111,7 +111,7 @@
     "id": 18,
     "original_en": "Old Man: Say!{WAIT_KEY}\nHave you seen my masterpieces?\nThe Ocean Palace and the Blackbird?\nI designed and built them both, you know.\nFine works, wouldn't you say?",
     "original_fr": "Vieil homme : Mais d'abord et avant tout !{WAIT_KEY}\nAvez-vous déj{TAG:3C} vu mes créations ? Le sanctuaire\nsous-marin et le Cygne noir ? Ce sont de véritables\nchefs-d'{TAG:61}uvre ! Ha, ha.",
-    "translation": "Старик: Послушайте!{WAIT_KEY}\nВидали мои шедевры? Океанский дворец и\n«Чёрного дрозда»? Я построил их обоих, знаете\nли. Великолепные творения, скажите же?"
+    "translation": "Старик: Послушайте!{WAIT_KEY}\nВидали мои шедевры? Океанский дворец и\n«Чёрного дрозда»? Я сам спроектировал и\nпостроил оба. Чудные творения, правда?"
   },
   {
     "id": 19,
@@ -147,7 +147,7 @@
     "id": 24,
     "original_en": "Ever did I long to return home, and toil endlessly\nin search of a way. But as I neared the completion\nof my research, so did I near the end of my days.{WAIT_KEY}\nI have grown old, and frail. And so I leave it in\nyour hands—you, who have opened the way.{WAIT_KEY}\nTake hold the reins of time, and let all the people\nof this planet's past and future join as one!\nThen—only then—you just may be able\nto stop Lavos.",
     "original_fr": "J'ai poursuivi mes recherches pendant des années dans\nl'espoir de retourner {TAG:3C} mon époque, mais mes forces\nm'ont abandonné alors que j'atteignais enfin mon but.{WAIT_KEY}\nC'est pourquoi je vous confie ma création, {TAG:3C} vous qui\navez ouvert cette porte.{WAIT_KEY}\nS'il était possible de parcourir la rivière du temps...\nSi des humains de toutes les époques s'unissaient\npour le bien de cette planète...{WAIT_KEY}\nAlors, Lavos pourrait peut-être être vaincu...",
-    "translation": "Всю жизнь я мечтал вернуться домой и искал путь.\nНо чем ближе был финал, тем ближе был мой конец.{WAIT_KEY}\nЯ состарился и ослаб. И потому вверяю его вам —\nтем, кто открыл эту дверь.{WAIT_KEY}\nОбуздайте время! Пусть люди прошлого и будущего\nсплотятся воедино — лишь тогда вы сможете\nостановить Лавоса."
+    "translation": "Всю жизнь я мечтал вернуться домой и искал путь.\nНо чем ближе был итог трудов, тем ближе мой час.{WAIT_KEY}\nЯ состарился и ослаб. И потому вверяю творение\nвам — тем, кто открыл эту дверь.{WAIT_KEY}\nОбуздайте время! Пусть люди прошлого и будущего\nсплотятся воедино — лишь тогда вы сможете\nостановить Лавоса."
   },
   {
     "id": 25,
@@ -201,7 +201,7 @@
     "id": 33,
     "original_en": "Strange Construct: The final instruction\nsequence the Wise One programmed into me\nwas for his burial.{WAIT_KEY}\nNow I can join him in his eternal rest.{WAIT_KEY}\nBut first...{WAIT_KEY}\nHmm... I am certain there was one more\ntask I was ordered to complete.{WAIT_KEY}\nSomething about the seats...{WAIT_KEY}\n...{WAIT_KEY}\n...{WAIT_KEY}\n...{WAIT_KEY}\nMemory error. I forget.",
     "original_fr": "Créature étrange : Le dernier programme qui m'a été\nintégré fut celui des funérailles du professeur.{WAIT_KEY}\nJe peux ainsi passer l'éternité en sa compagnie.{WAIT_KEY}\nIl me semble que j'avais encore une chose {TAG:3C} faire...{WAIT_KEY}\nQuelque chose au sujet de sièges...{WAIT_KEY}\n...{WAIT_KEY}\nJ'ai oublié...",
-    "translation": "Странное создание: Последняя программа,\nзаложенная в меня Мудрецом, была его погребе-\nнием.{WAIT_KEY}\nТеперь я могу разделить с ним вечный покой.{WAIT_KEY}\nНо сперва...{WAIT_KEY}\nХм... я уверен, было ещё одно поручение.{WAIT_KEY}\nЧто-то про сиденья...{WAIT_KEY}\n...{WAIT_KEY}\n...{WAIT_KEY}\n...{WAIT_KEY}\nОшибка памяти. Забыл."
+    "translation": "Странное создание: Последняя программа\nМудреца предписывала провести его погребение.{WAIT_KEY}\nТеперь я могу разделить с ним вечный покой.{WAIT_KEY}\nНо сперва...{WAIT_KEY}\nХм... я уверен, было ещё одно поручение.{WAIT_KEY}\nЧто-то про сиденья...{WAIT_KEY}\n...{WAIT_KEY}\n...{WAIT_KEY}\n...{WAIT_KEY}\nОшибка памяти. Забыл."
   },
   {
     "id": 34,
@@ -387,13 +387,13 @@
     "id": 64,
     "original_en": "Azala: Hear that lovely voice?{WAIT_KEY}\nYou'll soon be hearing more of it than you'd ever wish!",
     "original_fr": "Azara : Avez-vous entendu ce rugissement ?{WAIT_KEY}\nHo, ho, vous pourrez l'entendre autant que vous le\nvoudrez !",
-    "translation": "Азала: Слышите этот дивный глас?{WAIT_KEY}\nСкоро вы услышите его в преисподней!"
+    "translation": "Азала: Слышите этот дивный глас?{WAIT_KEY}\nСкоро вы наслушаетесь его сполна!"
   },
   {
     "id": 65,
     "original_en": "Azala: Damnable red star...{WAIT_KEY}\nFall, why don't you?{WAIT_KEY}\nStain the earth red!",
     "original_fr": "Azara : îtoile rouge de malheur... îcrase-toi et\nenveloppe ces terres de ton éclat écarlate !",
-    "translation": "Азала: Проклятая красная звезда...{WAIT_KEY}\nПадай же!{WAIT_KEY}\nСожги дотла всю скорбь и боль этого мира!"
+    "translation": "Азала: Проклятая красная звезда...{WAIT_KEY}\nПадай же!{WAIT_KEY}\nОкрась эту землю в алый цвет!"
   },
   {
     "id": 66,
@@ -711,7 +711,7 @@
     "id": 118,
     "original_en": "Time no longer appears to flow for this construct.",
     "original_fr": "Il semble que le temps ne s'écoule plus pour cette\ncréature.",
-    "translation": "Кажется, время больше не властно над этим\nсозданием."
+    "translation": "Похоже, для этого создания время остановилось."
   },
   {
     "id": 119,
@@ -741,7 +741,7 @@
     "id": 123,
     "original_en": "What will you do?\n{TAG:38}{TAG:38}{GLYPH:394}Shop.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Just chat.{GLYPH:397}",
     "original_fr": "Qu'allez-vous faire ?\n       {GLYPH:394}Faire des achats{GLYPH:395}\n       {GLYPH:396}Juste dire bonjour{GLYPH:397}",
-    "translation": "Что вы сделаете?\n{TAG:38}{TAG:38}{GLYPH:394}Купить.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Уйти.{GLYPH:397}"
+    "translation": "Что вы сделаете?\n{TAG:38}{TAG:38}{GLYPH:394}Купить.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Поболтать.{GLYPH:397}"
   },
   {
     "id": 124,

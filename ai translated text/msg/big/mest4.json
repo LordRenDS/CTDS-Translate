@@ -327,7 +327,7 @@
     "id": 54,
     "original_en": "Hungry, my lord?\nTake a seat at the upper left corner of the left table.",
     "original_fr": "Si vous avez faim, asseyez-vous en haut {TAG:3C} gauche.",
-    "translation": "Проголодались, сударь? Присаживайтесь во главе\nлевого стола."
+    "translation": "Проголодались, сударь? Присаживайтесь\nв верхнем левом углу левого стола."
   },
   {
     "id": 55,
@@ -345,7 +345,7 @@
     "id": 57,
     "original_en": "Oh... What in the name of all that's good is this\n\"eyes cream\" that Her Majesty so wishes I prepare?",
     "original_fr": "Mais que peuvent bien être ces {TAG:64} crêpes {TAG:65} que la reine\nveut manger ?",
-    "translation": "Ох... Что за «мороженое» такое во имя святых,\nкоторое Её Величество требовала приготовить?"
+    "translation": "Ох... Во имя всех святых, что это за «мороженое»,\nкоторое Её Величество просит приготовить?"
   },
   {
     "id": 58,
@@ -465,7 +465,7 @@
     "id": 77,
     "original_en": "Sir Cyrus was Commander of the knighthood, sworn\nto protect the King and Queen with his own blade.{WAIT_KEY}\nTen years ago, he and a lone friend departed on a\nquest, and no one has heard from them since.",
     "original_fr": "Sire Cyrus était le capitaine des chevaliers.\nIl protégeait toujours lui-même le roi et la reine...{WAIT_KEY}\nCependant, il y a près de dix ans, il a quitté le ch{TAG:4A}teau\navec un ami et personne ne l'a revu depuis.",
-    "translation": "Сэр Сайрус был Командующим рыцарей,\nпоклявшимся защищать Короля и Королеву ценой\nжизни.{WAIT_KEY}\nДесять лет назад он вместе с верным другом\nотправился в поход, и с тех пор о них никто ничего\nне слышал."
+    "translation": "Сэр Сайрус был Командующим рыцарями,\nпоклявшимся защищать Короля и Королеву ценой\nжизни.{WAIT_KEY}\nДесять лет назад он вместе с верным другом\nотправился в поход, и с тех пор о них никто ничего\nне слышал."
   },
   {
     "id": 78,

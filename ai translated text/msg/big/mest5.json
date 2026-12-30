@@ -543,7 +543,7 @@
     "id": 90,
     "original_en": "I'm Pierre, royal legal counsel.{WAIT_KEY}\nThe King has been terribly distraught since the\nPrincess ran off. It took some time, but I was able\nto convince him that no kidnapping took place.{WAIT_KEY}\nThe Chancellor, on the other hand...\nHe has been acting quite strangely.\nWe were just discussing that now.",
     "original_fr": "Je suis Pierre, l'avocat. Depuis que la princesse\nMarledia a quitté le ch{TAG:4A}teau, le roi a complètement\nsombré dans la mélancolie...{WAIT_KEY}\nIl a daigné m'écouter et il a compris que la princesse\nn'avait pas été enlevée.{WAIT_KEY}\nCela m'aura pris du temps, mais j'aurai enfin accompli ma\nmission.{WAIT_KEY}\nNéanmoins, le chancelier agit toujours de façon bizarre.\nNous discutons de cette affaire.",
-    "translation": "Я Пьер, королевский законник.{WAIT_KEY}\nКороль места себе не находил от горя, пока мне не\nудалось убедить его, что похищения не было.{WAIT_KEY}\nА вот Канцлер, напротив... Он ведёт себя крайне\nподозрительно. Мы как раз обсуждали это."
+    "translation": "Я Пьер, королевский законник.{WAIT_KEY}\nС побега Принцессы Король места себе не находит\nот горя. Я с трудом убедил его: похищения не было.{WAIT_KEY}\nА вот Канцлер, напротив... Он ведёт себя крайне\nподозрительно. Мы как раз обсуждали это."
   },
   {
     "id": 91,
@@ -681,7 +681,7 @@
     "id": 113,
     "original_en": "Chancellor: Why not give His Grace a gift to soothe\nhis mood?{WAIT_KEY}\nHe seems to have a taste for spiced jerky lately.",
     "original_fr": "Ah, pourquoi ne pas offrir un cadeau au roi ? Son plat\npréféré, par exemple...{WAIT_KEY}\nRécemment, Sa Majesté a un faible pour le jambon épicé.",
-    "translation": "Канцлер: Почему бы не поднести Его Величеству\nугощение, дабы смягчить его гнев?{WAIT_KEY}\nВ последнее время он питал слабость к вяленому\nмясу."
+    "translation": "Канцлер: Почему бы не поднести Его Величеству\nугощение, дабы смягчить его гнев?{WAIT_KEY}\nВ последнее время он питает слабость к вяленому\nмясу."
   },
   {
     "id": 114,
@@ -777,7 +777,7 @@
     "id": 129,
     "original_en": "Chancellor: Oh, thank goodness!\nThat beast locked me up in there,\nand I've been trapped ever since!",
     "original_fr": "Chancelier : Ouf ! Je l'ai échappé belle ! Comment ce\nmonstre a-t-il pu oser me laisser enfermé dans un\nendroit pareil...?!",
-    "translation": "Канцлер: О, слава небесам! То чудовище заперло\nменя внутри, и с тех самых пор я сижу взаперти!"
+    "translation": "Канцлер: О, слава небесам! То чудовище заперло\nменя внутри, и с тех пор я там и просидел!"
   },
   {
     "id": 130,

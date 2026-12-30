@@ -225,7 +225,7 @@
     "id": 37,
     "original_en": "{GLYPH:384}\nDiscovered the Nu's scratching spot!",
     "original_fr": "{GLYPH:384}\nVous avez découvert le point sensible du gnu !",
-    "translation": "{GLYPH:384} Найдено самое чесоточное место Ню!"
+    "translation": "{GLYPH:384} Найдено любимое место Ню для чесания!"
   },
   {
     "id": 38,
@@ -243,13 +243,13 @@
     "id": 40,
     "original_en": "Beyond lies the Mammon Machine chamber.\nYou can feel the glorious energy of Lavos\nsurging from it.",
     "original_fr": "La salle du réceptacle sacré est un peu plus loin.\nOh, une aura formidable s'en dégage... Celle de\nl'énergie de Lavos !",
-    "translation": "Там, впереди — покой Машины Маммона. Прямо\nотсюда чувствуется, как из неё бурлит великая\nэнергия Лавоса."
+    "translation": "Там, впереди — зал Машины Маммона. Прямо\nотсюда чувствуется, как из неё струится великая\nэнергия Лавоса."
   },
   {
     "id": 41,
     "original_en": "Beyond lies the Mammon Machine chamber.\nBut the machine's awesome power can be felt\nno longer, I'm afraid.",
     "original_fr": "La salle du réceptacle sacré est un peu plus loin,\nmais je ne sens plus cette incroyable aura...",
-    "translation": "Там, впереди — покой Машины Маммона. Но увы, её\nгрозная мощь больше не ощущается."
+    "translation": "Там, впереди — зал Машины Маммона. Но увы, её\nгрозная мощь больше не ощущается."
   },
   {
     "id": 42,
@@ -279,7 +279,7 @@
     "id": 46,
     "original_en": "Oh...I see.\nI cannot feel the rapture of its energy\nanymore either, now that it's gone.",
     "original_fr": "Ah... Je ne ressens plus cette énergie si émouvante...",
-    "translation": "О... вот как. Теперь, когда её унесли, я тоже больше\nне чувствую упоительного восторга её силы."
+    "translation": "О... вот как. Теперь, когда её унесли, я тоже больше\nне чувствую упоительного восторга от её силы."
   },
   {
     "id": 47,
@@ -309,7 +309,7 @@
     "id": 51,
     "original_en": "This is the font of Zeal's power—the Mammon Machine.\nIt draws and magnifies the limitless power of Lavos.",
     "original_fr": "Voici la véritable source du pouvoir de Zhyle :\nle réceptacle sacré qui extrait et amplifie\nl'énergie infinie de Lavos.",
-    "translation": "Это исток могущества Зила — Машина Маммона.\nОна черпает мощь самого великого Лавоса,\nпокоящегося в глубоких недрах земли."
+    "translation": "Это исток могущества Зила — Машина Маммона.\nОна черпает и приумножает безграничную мощь\nЛавоса."
   },
   {
     "id": 52,
@@ -705,7 +705,7 @@
     "id": 117,
     "original_en": "Dalton: Hmph. Why is that prophet allowed inside\nwhile I'm stuck guarding a place like this?",
     "original_fr": "Dalton : Pfft, pourquoi quelqu'un comme moi doit-il servir\nde sentinelle alors que ce prophète de malheur est {TAG:3C}\nl'intérieur ?",
-    "translation": "Дальтон: Хмф. Почему этому пророку позволено\nбыть внутри, пока я торчу здесь на страже, как\nпоследний стражник?"
+    "translation": "Дальтон: Хмф. Почему этому пророку позволено\nбыть внутри, пока я торчу здесь в карауле, как\nпростой солдат?"
   },
   {
     "id": 118,
@@ -729,13 +729,13 @@
     "id": 121,
     "original_en": "Dalton: Nooooo!\nI can't be beaten now!\nNot with eternal life just within my grasp!",
     "original_fr": "Dalton : Non...! Je vais obtenir le pouvoir de l'éternité !\nJe ne peux pas me faire battre si près du but !",
-    "translation": "Дальтон: Не-е-ет! Я не могу проиграть сейчас! Не\nтогда, когда вечная жизнь была у меня в руках!"
+    "translation": "Дальтон: Не-е-ет! Я не могу проиграть сейчас! Не\nтогда, когда вечная жизнь почти у меня в руках!"
   },
   {
     "id": 122,
     "original_en": "Mune: I feel dark energy filling this place.\nSomething frightening stirs.",
     "original_fr": "Léon : L'aura sombre grandit... Une créature terrifiante\ns'éveille.",
-    "translation": "Мун: Я чувствую, как тьма заполняет всё вокруг.\nПробуждается нечто чудовищное."
+    "translation": "Мунэ: Я чувствую, как тьма заполняет всё вокруг.\nПробуждается нечто чудовищное."
   },
   {
     "id": 123,
@@ -921,13 +921,13 @@
     "id": 153,
     "original_en": "Masa: Here we go, Mune!",
     "original_fr": "Gran : Allons-y, Léon !",
-    "translation": "Маса: Пора, Мун!"
+    "translation": "Маса: Пора, Мунэ!"
   },
   {
     "id": 154,
     "original_en": "Mune: Ready when you are, Masa!",
     "original_fr": "Léon : D'accord, Gran !",
-    "translation": "Мун: Я готов, Маса!"
+    "translation": "Мунэ: Я готов, Маса!"
   },
   {
     "id": 155,
@@ -1041,7 +1041,7 @@
     "id": 173,
     "original_en": "Queen: Come, Prophet of Lies!\nFeel the power of Lavos!",
     "original_fr": "Reine : Viens, prophète ! Découvre le pouvoir du grand\nLavos !",
-    "translation": "Королева: Ну же, лживый пророк! Испий мощи Лавоса!"
+    "translation": "Королева: Ну же, лживый пророк! Познай мощь\nЛавоса!"
   },
   {
     "id": 174,
@@ -1167,7 +1167,7 @@
     "id": 194,
     "original_en": "Queen: You've still not given up?\nWhat do you hope to do?{WAIT_KEY}\nYou would challenge Lavos alone,\nwith that battered body of yours?",
     "original_fr": "Reine : Oh, tu veux te battre ? Qu'espères-tu\naccomplir ?{WAIT_KEY}\nTu comptes défier le grand Lavos seul et blessé ?",
-    "translation": "Королева: Ты всё ещё не сдался? На что ты\nнадеешься?{WAIT_KEY}\nБросить вызов Лавосу в одиночку, своим\nизраненным телом?"
+    "translation": "Королева: Ты всё ещё не сдался? На что ты\nнадеешься?{WAIT_KEY}\nБросить вызов Лавосу в одиночку — в таком-то\nизраненном виде?"
   },
   {
     "id": 195,
@@ -1365,7 +1365,7 @@
     "id": 227,
     "original_en": "{MAGUS}: Save the tearful reunions for later!\nIf we've done all we must, let us be on our way.",
     "original_fr": "{MAGUS} : Gardez vos retrouvailles touchantes pour\nplus tard ! Si nous avons terminé, rentrons.",
-    "translation": "{MAGUS}: Слёзные объятия оставите на потом! Если\nзакончили, уходим."
+    "translation": "{MAGUS}: Слёзные объятия оставьте на потом! Если\nзакончили, уходим."
   },
   {
     "id": 228,
@@ -1473,7 +1473,7 @@
     "id": 245,
     "original_en": "Janus: Schala—!",
     "original_fr": "Janus : Sa... Sarah !",
-    "translation": "Янус: Шала!.. Все пропали!"
+    "translation": "Янус: Шала!.."
   },
   {
     "id": 246,

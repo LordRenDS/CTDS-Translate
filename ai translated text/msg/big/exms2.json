@@ -447,7 +447,7 @@
     "id": 74,
     "original_en": "You want to enter the sanctuary?\nWell, you are our heroes...\nBut there are customs to be obeyed.{WAIT_KEY}\nEntrance is forbidden without the blessed Reptmark.\nWould you be kind enough to fetch it from the northern\nwood first?{WAIT_KEY}\nIf you retrieve the crest, I will allow you inside.",
     "original_fr": "Vous voulez pénétrer dans la salle de l'autel ? C'est bien\nparce que c'est vous qui le demandez...{WAIT_KEY}\nSelon la coutume du village, il vous faudra l'emblème\nsaurien pour y accéder. Vous devriez pouvoir le trouver\ndans la forêt du nord. Si vous me le rapportez, je vous\nlaisserai passer.",
-    "translation": "Хотите войти в святилище? Что ж, вы наши герои...\nНо обычаи должно блюсти.{WAIT_KEY}\nВход заказан без священной Метки рептитов. Не\nбудете ли вы добры принести её из северного\nлеса?{WAIT_KEY}\nКоль добудете метку, я пропущу вас внутрь."
+    "translation": "Хотите войти в святилище? Что ж, вы наши герои...\nНо обычаи нужно соблюдать.{WAIT_KEY}\nБез священной Метки рептитов вход запрещён.\nНе могли бы вы сперва принести её\nиз северного леса?{WAIT_KEY}\nДобудете метку — пропущу вас внутрь."
   },
   {
     "id": 75,
@@ -747,7 +747,7 @@
     "id": 124,
     "original_en": "Oh, I ought to be able to use that steel ingot for the\nmetal I need!",
     "original_fr": "Oh, ce morceau d'acier me sera utile !",
-    "translation": "О, этот стальной слиток как раз даст мне нужный\nметалл!"
+    "translation": "О, этот стальной слиток как раз заменит\nнужный мне металл!"
   },
   {
     "id": 125,
@@ -1221,7 +1221,7 @@
     "id": 203,
     "original_en": "{AYLA}: Con...track?",
     "original_fr": "{AYLA} : Pacte ?",
-    "translation": "{AYLA}: У... говор?"
+    "translation": "{AYLA}: На... нять?"
   },
   {
     "id": 204,
@@ -1443,7 +1443,7 @@
     "id": 240,
     "original_en": "We're counting on you to clear the wood of monsters.",
     "original_fr": "S'il vous pla¡t, éliminez les monstres de la forêt !",
-    "translation": "Мы уповаем на вас в зачистке леса от чудовищ."
+    "translation": "Мы рассчитываем на вас: очистите лес от\nчудовищ."
   },
   {
     "id": 241,

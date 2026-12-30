@@ -393,7 +393,7 @@
     "id": 65,
     "original_en": "Melchior: I don't suspect there will be much need\nfor weapons anymore. My days as a smith may be\nat an end.{WAIT_KEY}\nBut looking up at that beautiful sky, it's hard to\nbe worried about something like that.",
     "original_fr": "Bosch : Nous n'aurons peut-être plus besoin d'armes\ndans cette nouvelle ère.{WAIT_KEY}\nJe ne pourrai plus être Bosch, le forgeron, mais quand\nje regarde le ciel étoilé, cela n'a plus d'importance.",
-    "translation": "Мельхиор: Вряд ли людям ещё понадобится оружие.\nМоим дням в роли кузнеца настал конец.{WAIT_KEY}\nНо глядя на это звёздное небо, сложно печалиться\nо таких вещах."
+    "translation": "Мельхиор: Вряд ли людям ещё понадобится оружие.\nПохоже, мой век кузнеца подошёл к концу.{WAIT_KEY}\nНо глядя на это звёздное небо, сложно печалиться\nо таких вещах."
   },
   {
     "id": 66,
@@ -513,7 +513,7 @@
     "id": 85,
     "original_en": "{LUCCA}: ...{WAIT_KEY}\n{ROBO} was born in a bleak future.\nWhen we defeated Lavos, we changed history.\nThe world will never be ruined now.{WAIT_KEY}\n{ROBO}...may not exist in the new future.",
     "original_fr": "{LUCCA} : ...{WAIT_KEY}\n{ROBO} a été fabriqué dans le Futur en ruine...\nCependant, puisque nous avons vaincu Lavos,\nnous avons changé l'histoire.{WAIT_KEY}\nBref, dans le nouveau Futur, il est possible que\n{ROBO}...",
-    "translation": "{LUCCA}: ...{WAIT_KEY}\n{ROBO} был рождён в мрачном будущем. Победив\nЛавоса, мы изменили историю. Теперь тот кошмар\nникогда не настанет.{WAIT_KEY}\nИ {ROBO}... может не оказаться в новом будущем."
+    "translation": "{LUCCA}: ...{WAIT_KEY}\n{ROBO} был рождён в мрачном будущем. Победив\nЛавоса, мы изменили историю. Теперь тот кошмар\nникогда не настанет.{WAIT_KEY}\nИ {ROBO}... может не появиться в новом будущем."
   },
   {
     "id": 86,

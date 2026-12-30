@@ -297,7 +297,7 @@
     "id": 49,
     "original_en": "Listen well, flawed and fragile fleshspawn.\nLavos's children will one day return to the\nstars to seek out new planets, new sources\nof sustenance.{WAIT_KEY}\nWhen that day comes, this planet will have its\nchance to heal—so long as there are no humans\nto interfere.{WAIT_KEY}\nWe robots will establish a new world order.\nA unified nation of steel, and pure logic.\nA utopia, free of sadness and suffering.{WAIT_KEY}\nEvolution has chosen us. We are the seeds of\nthe next generation.{WAIT_KEY}\nYour species is obsolete. Cease your foolish\nstruggle, and surrender yourself to the fate\nof all failed creations.",
     "original_fr": "îcoutez bien, stupides créatures fragiles et\ndéfectueuses que vous êtes...{WAIT_KEY}\nLa progéniture de Lavos retournera un jour ou l'autre\ndans l'espace, en quête d'un nouveau monde {TAG:3C}\nparasiter...{WAIT_KEY}\nLa planète se remettra, {TAG:3C} condition qu'il n'y ait plus\nd'humains...{WAIT_KEY}\nEt ainsi débutera une ère nouvelle, l'ère des robots !\nNous établirons un monde de métal, un monde idéal\noù la haine et la tristesse n'existent pas.{WAIT_KEY}\nNous serons la nouvelle race qui remplacera les humains.{WAIT_KEY}\nCessez de vous battre en vain. Abandonnez et dormez\npour l'éternité...",
-    "translation": "Слушайте, бренные порождения плоти. Дети Лавоса\nоднажды покинут этот мир, ища новые планеты и\nпропитание.{WAIT_KEY}\nТогда планета сможет исцелиться — если люди не\nстанут ей помехой.{WAIT_KEY}\nМы, роботы, создадим новый порядок. Единую\nнацию стали и чистой логики — утопию без печалей\nи страданий.{WAIT_KEY}\nЭволюция избрала нас. Мы — семя грядущей эпохи.{WAIT_KEY}\nВаш род изжил себя. Прекратите борьбу и\nпокоритесь участи всех падших творений!"
+    "translation": "Слушайте, бренные порождения плоти. Дети Лавоса\nоднажды покинут этот мир, ища новые планеты и\nпропитание.{WAIT_KEY}\nТогда планета сможет исцелиться — если люди не\nстанут ей помехой.{WAIT_KEY}\nМы, роботы, создадим новый порядок. Единую\nнацию стали и чистой логики — утопию без печалей\nи страданий.{WAIT_KEY}\nЭволюция избрала нас. Мы — семя грядущей эпохи.{WAIT_KEY}\nВаш род изжил себя. Прекратите борьбу и\nпокоритесь участи всех неудачных творений!"
   },
   {
     "id": 50,
@@ -741,7 +741,7 @@
     "id": 123,
     "original_en": "Atropos: I want you...to have this.\nYou can...plug it...into your circuits.\nPlease...take care...of it.\nGood...bye... Pro...metheus...",
     "original_fr": "Atropos : Tiens... Tu pourras... l'intégrer {TAG:3C} tes circuits...\nPrends-en... soin...{WAIT_KEY}\nAdieu... Pro... méthée...",
-    "translation": "Атропос: Возьми... это. Ты сможешь подключить её...\nк своим цепям. Береги её, пожалуйста... Прощай...\nПро...метей..."
+    "translation": "Атропос: Возьми... это. Ты сможешь подключить\nего... к своим цепям. Береги его, пожалуйста...\nПрощай... Про...метей..."
   },
   {
     "id": 124,

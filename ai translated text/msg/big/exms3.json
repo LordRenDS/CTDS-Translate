@@ -225,7 +225,7 @@
     "id": 37,
     "original_en": "{FROG}: You've come to help us!\nMy pardons.{WAIT_KEY}\nTo your east is a room from which this door can be\nopened. Might you do us the favor of searching it out?",
     "original_fr": "{FROG} : Ah, vous allez nous aider ? Je vous en suis\nreconnaissant...{WAIT_KEY}\nIl devrait y avoir une salle où vous pourrez ouvrir cette\nporte {TAG:3C} l'est d'ici. Pourriez-vous vous en charger ?",
-    "translation": "{FROG}: Вы пришли нам на выручку! Прошу прощения\nза оплошность.{WAIT_KEY}\nК востоку от вас есть зал, откуда открывается\nдверь. Не окажете ли услугу отыскать его?"
+    "translation": "{FROG}: Вы пришли нам на выручку! Прошу прощения\nза оплошность.{WAIT_KEY}\nК востоку от вас есть зал, откуда открывается\nдверь. Не будете ли вы добры отыскать его?"
   },
   {
     "id": 38,
@@ -555,7 +555,7 @@
     "id": 92,
     "original_en": "{ROBO}: It seems to have worked.\nThe others should be able to manage the rest.",
     "original_fr": "{ROBO} : On dirait que les portes ont été\ndéverrouillées. Laissons les autres se\ncharger du reste.",
-    "translation": "{ROBO}: Похоже, сработало. С остальным остальные\nдолжны справиться сами."
+    "translation": "{ROBO}: Похоже, сработало. Дальше остальные\nдолжны справиться сами."
   },
   {
     "id": 93,

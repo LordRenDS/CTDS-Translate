@@ -33,7 +33,7 @@
     "id": 5,
     "original_en": "{MAGUS}: He comes.",
     "original_fr": "{MAGUS} : Il approche...",
-    "translation": "{MAGUS}: Он грядет."
+    "translation": "{MAGUS}: Он грядёт."
   },
   {
     "id": 6,
@@ -423,7 +423,7 @@
     "id": 70,
     "original_en": "{AYLA}: {EPOCH} alive?",
     "original_fr": "{AYLA} : {EPOCH} être vivant ?",
-    "translation": "{AYLA}: {EPOCH} живой?"
+    "translation": "{AYLA}: {EPOCH} живая?"
   },
   {
     "id": 71,

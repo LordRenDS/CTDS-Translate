@@ -243,7 +243,7 @@
     "id": 40,
     "original_en": "{FROG}: His Majesty awaits most anxiously.\nWe should return to the castle.",
     "original_fr": "{FROG} : Le roi s'inquiète {TAG:3C} votre sujet.\nRetournons au ch{TAG:4A}teau.",
-    "translation": "{FROG}: Его Величество ждёт вас с великой\nтревогой. Поторопитесь же."
+    "translation": "{FROG}: Его Величество ждёт вас с великой\nтревогой. Нам пора вернуться в замок."
   },
   {
     "id": 41,
@@ -447,7 +447,7 @@
     "id": 74,
     "original_en": "Village Elder: With the Rainbow Shell, we could\nmake prismatic armor to guard against magic.{WAIT_KEY}\nYet I worry I may have misplaced my trust in that\nyoung man. He claims to be a great explorer, but\nwas I right to believe him?",
     "original_fr": "Maire : Si seulement nous avions le coquillage\narc-en-ciel, nous pourrions fabriquer d'incomparables\npièces d'équipement permettant de se protéger contre\nla magie.{WAIT_KEY}\nCependant, je me demande si j'ai bien fait de faire\nconfiance {TAG:3C} ce jeune blanc-bec... Il prétend être un\ngrand explorateur, mais...",
-    "translation": "Староста: С Радужной раковиной мы могли бы\nсоздать радужную броню для защиты от чар.{WAIT_KEY}\nНо боюсь, не зря ли я доверился этому юнцу. Он\nтвердит, что он великий исследователь, но стоило\nли ему верить?"
+    "translation": "Староста: С Радужной раковиной мы могли бы\nсоздать радужную броню для защиты от чар.{WAIT_KEY}\nНо боюсь, я зря доверился этому юнцу. Он\nтвердит, что великий исследователь, но стоило\nли ему верить?"
   },
   {
     "id": 75,
@@ -1137,7 +1137,7 @@
     "id": 189,
     "original_en": "Won't you do an old man a favor and trade it to me?\nI'll give you something good in exchange.\n{TAG:38}{TAG:38}{GLYPH:394}All right.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}I don't need your rubbish.{GLYPH:397}",
     "original_fr": "Je pourrais vous l'échanger contre quelque chose de\nbien... Qu'en dites-vous ?\n       {GLYPH:394}Faire l'échange{GLYPH:395}\n       {GLYPH:396}Refuser{GLYPH:397}",
-    "translation": "Сделай одолжение старику, выменяй его мне? Я дам\nтебе кое-что ценное взамен.\n{TAG:38}{TAG:38}{GLYPH:394}Ладно.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Мне не нужна рухлядь.{GLYPH:397}"
+    "translation": "Сделаешь старику одолжение — уступишь его?\nЯ дам тебе кое-что ценное взамен.\n{TAG:38}{TAG:38}{GLYPH:394}Ладно.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Мне не нужна рухлядь.{GLYPH:397}"
   },
   {
     "id": 190,

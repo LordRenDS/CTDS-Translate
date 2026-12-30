@@ -15,7 +15,7 @@
     "id": 2,
     "original_en": "Chancellor: This man is a seditionist who meant\nto overthrow our kingdom.",
     "original_fr": "Chancelier : Ce rebelle a essayé de renverser le trône.",
-    "translation": "Канцлер: Этот человек — мятежник, замысливший\nсвергнуть наше королевство."
+    "translation": "Канцлер: Этот человек — мятежник, замысливший\nсвергнуть наш престол."
   },
   {
     "id": 3,
@@ -267,7 +267,7 @@
     "id": 44,
     "original_en": "{TAG:38}{TAG:38}{TAG:38}{TAG:38}  Dragon Tank Design Specifications\n\n{TAG:38}{TAG:7F}Attention: Warden of the Guardia Castle Prisons{WAIT_KEY}\nThe head of the tank is equipped with the capacity\nto repair damage done to the body—an ingenious\nmarvel of engineering.{WAIT_KEY}\nThe head has also been enhanced with a shield to\nprevent damage by lightning and fire, leaving it\nvulnerable only to attacks with weapons such as\nswords and pistols.{WAIT_KEY}\nIn short, your tank should be effectively invincible,\nprovided no crazed lunatic gets the bright idea to\nrun up and try to hack away at its head with a sword.\n{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}   Guardia Royal Arms Commission",
     "original_fr": "Â l'attention du geôlier de la prison royale de Gardia :\n\nPlans du dragon d'assaut{WAIT_KEY}\nLa tête du dragon d'assaut est munie d'un dispositif qui\nrépare les dég{TAG:4A}ts infligés au reste du corps.{WAIT_KEY}\nTant qu'elle est en état de marche, le dragon peut donc\nêtre considéré comme invincible.{WAIT_KEY}\nUn bouclier spécial la protège du feu et des foudres du\nciel, mais elle reste néanmoins vulnérable aux attaques\nphysiques.\n   - Atelier royal du génie militaire de Gardia",
-    "translation": "{TAG:38}{TAG:38}{TAG:38}{TAG:38} Чертежи Дракона-танка\n\n{TAG:38}{TAG:7F}Начальнику тюрьмы замка Гардия{WAIT_KEY}\nГолова танка чинит повреждения корпуса — чудо\nинженерной мысли.{WAIT_KEY}\nОна защищена от молнии и огня, но уязвима к\nатакам холодным оружием.{WAIT_KEY}\nСловом, танк практически неуязвим, если только\nбезумец не вздумает рубить саблей башню.\n{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38} Королевский арсенал Гардии"
+    "translation": "{TAG:38}{TAG:38}{TAG:38}{TAG:38} Чертежи Дракона-танка\n\n{TAG:38}{TAG:7F}Начальнику тюрьмы замка Гардия{WAIT_KEY}\nГолова танка чинит повреждения корпуса — чудо\nинженерной мысли.{WAIT_KEY}\nОна защищена от молнии и огня, но уязвима\nк физическим атакам — мечам и пистолетам.{WAIT_KEY}\nСловом, танк практически неуязвим, если только\nбезумец не вздумает рубить голову мечом.\n{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38}{TAG:38} Королевский арсенал Гардии"
   },
   {
     "id": 45,
@@ -279,7 +279,7 @@
     "id": 46,
     "original_en": "Thank you. That was close!{WAIT_KEY}\nI'm Fritz. My father runs the market in Truce.\nStop by if you're ever in the area!",
     "original_fr": "Je vous remercie de m'avoir sauvé la vie !\nJe m'appelle Fritz.{WAIT_KEY}\nMon père tient le magasin de Truce. Venez me rendre\nvisite si vous en avez l'occasion !",
-    "translation": "Спасибо! Это было на волосок от гибели!{WAIT_KEY}\nЯ — Фриц. Мой отец держит лавку в Трусе.\nЗагляните к нам, если будете поблизости!"
+    "translation": "Спасибо! Я был на волосок от гибели!{WAIT_KEY}\nЯ — Фриц. Мой отец держит лавку в Трусе.\nЗагляните к нам, если будете поблизости!"
   },
   {
     "id": 47,
@@ -483,7 +483,7 @@
     "id": 80,
     "original_en": "We could not have regained the bridge without you.",
     "original_fr": "Nous avons repris le pont de Zénan gr{TAG:4A}ce {TAG:3C} votre aide.",
-    "translation": "Без вас нам было бы не удержать мост Зенан."
+    "translation": "Без вас мы бы не отбили мост Зенан."
   },
   {
     "id": 81,
@@ -747,7 +747,7 @@
     "id": 124,
     "original_en": "{LUCCA}: Can you reforge it?",
     "original_fr": "{LUCCA} : Serait-il possible de la réparer ?",
-    "translation": "{LUCCA}: Ты можешь перековать его?"
+    "translation": "{LUCCA}: Вы сможете перековать его?"
   },
   {
     "id": 125,
@@ -819,7 +819,7 @@
     "id": 136,
     "original_en": "{MARLE}: Wow!\nThat's the same sword we gave you?",
     "original_fr": "{MARLE} : Formidable ! C'est vraiment Grandléon ?",
-    "translation": "{MARLE}: Ого! Это тот самый меч, что мы тебе\nотдали?"
+    "translation": "{MARLE}: Ого! Это тот самый меч, что мы вам\nотдали?"
   },
   {
     "id": 137,
@@ -831,7 +831,7 @@
     "id": 138,
     "original_en": "Melchior: A sword can be used as a tool for\nending lives or as one for saving them. It\nall depends on the one who wields it. Be sure\nyou wield yours for the proper reason.{WAIT_KEY}\nWould you like to buy something?\n{TAG:38}{TAG:38}{GLYPH:394}Yes.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}No.{GLYPH:397}",
     "original_fr": "Bosch : Une épée peut ôter une vie ou la sauver, selon\nle c{TAG:61}ur de celui qui la manie. Ne l'utilisez pas {TAG:3C} mauvais\nescient.{WAIT_KEY}\nVoulez-vous acheter quelque chose ?\n       {GLYPH:394}Oui{GLYPH:395}\n       {GLYPH:396}Non{GLYPH:397}",
-    "translation": "Мельхиор: Мечом можно отнять жизнь, а можно и\nспасти. Всё зависит от того, в чьих он руках. Помни\nоб этом.{WAIT_KEY}\nЖелаете что-нибудь купить?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
+    "translation": "Мельхиор: Мечом можно отнять жизнь, а можно и\nспасти. Всё зависит от того, в чьих он руках.\nПомните об этом.{WAIT_KEY}\nЖелаете что-нибудь купить?\n{TAG:38}{TAG:38}{GLYPH:394}Да.{GLYPH:395}\n{TAG:38}{TAG:38}{GLYPH:396}Нет.{GLYPH:397}"
   },
   {
     "id": 139,
@@ -861,7 +861,7 @@
     "id": 143,
     "original_en": "{LUCCA}: How are you going to fix it?",
     "original_fr": "{LUCCA} : Je me demande comment il va la réparer.",
-    "translation": "{LUCCA}: И как ты собираешься его чинить?"
+    "translation": "{LUCCA}: И как вы собираетесь его чинить?"
   },
   {
     "id": 144,
@@ -891,7 +891,7 @@
     "id": 148,
     "original_en": "{LUCCA}: Okay!\nFear not, the great {LUCCA} knows her way\naround a workshop!",
     "original_fr": "{LUCCA} : D'accord ! Vous pouvez compter sur\n{LUCCA}, le génie !",
-    "translation": "{LUCCA}: Поняла! Не бойся, великая {LUCCA} знает толк\nв ремёслах!"
+    "translation": "{LUCCA}: Поняла! Не бойтесь, великая {LUCCA} знает\nтолк в ремёслах!"
   },
   {
     "id": 149,
@@ -1005,7 +1005,7 @@
     "id": 167,
     "original_en": "Who do you think you are, coming and going from\nsomeone else's wardrobe at all hours of night and\nday? Humans... I'll tell you!",
     "original_fr": "Qu'est-ce qui vous prend de sortir des armoires des\ngens comme ça ! Pfft... ces humains.",
-    "translation": "Кто вы такие, чтобы вламываться в чужие шкафы\nсреди бела дня и ночи?! Люди... чтоб вас!"
+    "translation": "Кто вы такие, чтобы вламываться в чужие шкафы\nв любое время дня и ночи?! Люди... чтоб вас!"
   },
   {
     "id": 168,
@@ -1179,7 +1179,7 @@
     "id": 196,
     "original_en": "Oh, great Ozzie, Ozzie the Great Ê\nEven those miserable sunny days abate Ê\nWhen we see that lovely balded pate Ê",
     "original_fr": "Ah, Vinnie, notre seigneur ! Ê\nPar tous temps, {TAG:3C} toute heure, Ê\nTu fais notre bonheur ! Ê\nLorsque tu es l{TAG:3C}, nous n'avons jamais peur ! Ê",
-    "translation": "О великий Оззи, ты кумир наш, гений! Ê Меркнет\nсолнце злое средь дневных мучений, Ê Коль твоя\nсияет лысина в свеченье! Ê"
+    "translation": "О великий Оззи, ты кумир наш, гений! Ê Меркнет\nсолнце злое средь дневных мучений, Ê Коль твоя\nсияет лысина в свеченьи! Ê"
   },
   {
     "id": 197,

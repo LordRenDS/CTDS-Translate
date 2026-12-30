@@ -189,7 +189,7 @@
     "id": 31,
     "original_en": "{FROG}: We've slain the monsters that lurked in\nthis place. I hope you'll not be missing them.",
     "original_fr": "{FROG} : Oh, ceux-l{TAG:3C} ? Nous les avons éliminés.\n... Nous n'aurions pas d{TAG:63} ?",
-    "translation": "{FROG}: Мы сразили чудовищ, что рыскали здесь.\n...Разве они доставляли вам хлопоты?"
+    "translation": "{FROG}: Мы сразили чудовищ, что рыскали здесь.\nНадеюсь, вы по ним не скучаете."
   },
   {
     "id": 32,
@@ -501,7 +501,7 @@
     "id": 83,
     "original_en": "Thank you ever so much!\nThe Golden Hammer is as glorious as the legends say.",
     "original_fr": "Ce maillet doré est en parfaite condition ! C'est gr{TAG:4A}ce {TAG:3C}\nvous que j'ai pu l'obtenir ! Merci encore !",
-    "translation": "Огромное вам спасибо! Золотой молот столь же\nвеликолепен, сколь и в легендах."
+    "translation": "Огромное вам спасибо! Золотой молот столь же\nвеликолепен, как и в легендах."
   },
   {
     "id": 84,
@@ -777,7 +777,7 @@
     "id": 129,
     "original_en": "{ROBO}: There is a high monster population here.\nIt is possible that humans have become extinct.",
     "original_fr": "{ROBO} : Il n'y a que des monstres ! Il est possible\nque les habitants du village abandonné aient tous\npéri.",
-    "translation": "{ROBO}: Здесь высокая концентрация монстров.\nВозможно, жители деревни подверглись нападению."
+    "translation": "{ROBO}: Здесь высокая концентрация монстров.\nВозможно, жители деревни погибли."
   },
   {
     "id": 130,
@@ -795,7 +795,7 @@
     "id": 132,
     "original_en": "{MARLE}: Well, we'd better take care of all the\nmonsters first! We don't want them attacking\nus while we search for the villagers.",
     "original_fr": "{MARLE} : Débarrassons-nous d'abord des monstres !\nSi ça continue, nous pourrions mourir avant même de\ntrouver quelqu'un.",
-    "translation": "{MARLE}: Нам нужно сперва расправиться с\nчудищами! Иначе жителям не сдобровать!"
+    "translation": "{MARLE}: Нам нужно сперва расправиться\nс чудищами! А то они нападут на нас,\nпока мы ищем жителей."
   },
   {
     "id": 133,
@@ -807,7 +807,7 @@
     "id": 134,
     "original_en": "{FROG}: Best slay the lot of these fiends,\nbefore we risk whatever fate befell the others.",
     "original_fr": "{FROG} : Les monstres sont notre priorité. Je ne\nvoudrais pas mourir dans un endroit pareil.",
-    "translation": "{FROG}: Сперва нужно истребить сих бестий, пока\nони не причинили вреда жителям."
+    "translation": "{FROG}: Сперва нужно истребить сих бестий, пока\nнас не постигла та же участь, что и остальных."
   },
   {
     "id": 135,
@@ -1557,7 +1557,7 @@
     "id": 259,
     "original_en": "You mean it!?\nOh, I can't wait!\nIf anyone can do it, it's you!",
     "original_fr": "Vraiment ?! Alors, j'attendrai votre retour avec espoir !",
-    "translation": "Правда?! Ой, не могу дождаться! Если кому это и\nпод силу, так только вам!"
+    "translation": "Правда?! Ой, мне уже не терпится!\nЕсли кому это и под силу, так только вам!"
   },
   {
     "id": 260,
@@ -1641,7 +1641,7 @@
     "id": 273,
     "original_en": "{FROG}: That looks savory enough.\nMust it not be the food of which the Nu spoke?",
     "original_fr": "{FROG} : Ça a l'air délicieux. N'est-ce pas ce dont le\ngnu nous parlait ?",
-    "translation": "{FROG}: Выглядит весьма сытно. Не та ли сие пища,\nо коей толковал Ню?"
+    "translation": "{FROG}: Выглядит весьма аппетитно. Не та ли это\nпища, о которой толковал Ню?"
   },
   {
     "id": 274,

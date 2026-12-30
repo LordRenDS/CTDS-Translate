@@ -329,6 +329,29 @@ BANNED_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
         re.compile(r"\b(?:нам|мне|тебе|вам|ему|ей|им)\s+должно\b", re.IGNORECASE),
         "archaic/ambiguous impersonal '<dat> должно' construction found (use 'мы должны' / 'я должен' / 'мне нужно')",
     ),
+    (
+        re.compile(
+            r"\b(?:мне|нам|тебе|вам|ему|ей|им)\s+(?:никогда|ни\s+за\s+что|уже|более)\s+бы\s+не\s+[а-яё]{4,}(?:ть|ти|чь|ться)\b",
+            re.IGNORECASE,
+        ),
+        "stilted dative + 'никогда бы не' + infinitive construction found (use finite subjunctive, e.g. 'я бы никогда не обрёл')",
+    ),
+    (
+        re.compile(r"\bникому\s+не\s+должно\b|\bобычаи\s+должно\b", re.IGNORECASE),
+        "archaic impersonal 'никому не должно' / 'обычаи должно' construction found (use 'никто не должен' / 'обычаи нужно соблюдать')",
+    ),
+    (
+        re.compile(r"\bсколько\b[^.!?]{0,40}\bпотребн[ы]\b", re.IGNORECASE),
+        "ungrammatical plural agreement 'сколько ... потребны' found (use 'потребуется' / 'уйдёт')",
+    ),
+    (
+        re.compile(r"\bя\s+мнил\b", re.IGNORECASE),
+        "over-stilted archaism 'я мнил' found (use 'я полагал' / 'я думал')",
+    ),
+    (
+        re.compile(r"\bдактил(?:а|у|ом|е)?\b", re.IGNORECASE),
+        "misspelled 'дактил' (missing soft sign; use 'дактиль' / 'дактиля')",
+    ),
 )
 
 CYRILLIC_CHAR_RE: re.Pattern[str] = re.compile(r"[А-Яа-яЁё]")

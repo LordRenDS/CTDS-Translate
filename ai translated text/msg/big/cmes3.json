@@ -339,7 +339,7 @@
     "id": 56,
     "original_en": "{AYLA}: What happen Schala?\nWhere she?",
     "original_fr": "{AYLA} : Et Sarah ? Quoi arriver {TAG:3C} Sarah ?",
-    "translation": "{AYLA}: Что с Шала? Где она?"
+    "translation": "{AYLA}: Что с Шалой? Где она?"
   },
   {
     "id": 57,
@@ -423,7 +423,7 @@
     "id": 70,
     "original_en": "{FROG}: You've lost a dear friend before\nyour very eyes. No words of comfort I could\noffer could possibly suffice.",
     "original_fr": "{FROG} : Un être cher a disparu devant toi...\nMes paroles ne sauraient te consoler...",
-    "translation": "{FROG}: Ты потеряла близкого друга на собствен-\nных глазах. Никакие слова не утешат тебя сейчас...\nНо мужайся."
+    "translation": "{FROG}: Ты потеряла близкого друга прямо\nу себя на глазах. Никакие слова не утешат\nтебя сейчас."
   },
   {
     "id": 71,
@@ -861,7 +861,7 @@
     "id": 143,
     "original_en": "{MARLE}: If it weren't for you,\n{CRONO}...he—!",
     "original_fr": "{MARLE} : Par ta faute, {CRONO}...\n{CRONO} est...",
-    "translation": "{MARLE}: Если бы не ты, {CRONO}... он бы...!"
+    "translation": "{MARLE}: Если бы не ты... {CRONO}... он...!"
   },
   {
     "id": 144,

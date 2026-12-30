@@ -249,7 +249,7 @@
     "id": 41,
     "original_en": "Time flows a little differently here.\nMight call it a different dimension altogether.{WAIT_KEY}\nIf you came from the End of Time, that old man can\nprobably keep things straight for you. But if you\ncame from anywhere else, everything that happened\nhere will be washed away the second you leave.{WAIT_KEY}\nIf you don't want that to happen, you'd best save\nyour progress over there before you go.",
     "original_fr": "L'arène est dans une dimension différente de la vôtre\net le flot du temps n'est pas exactement le même.{WAIT_KEY}\nSi vous avez atteint cet endroit en passant par la Fin\ndes temps, vous pourrez y retourner sans problème\ngr{TAG:4A}ce aux talents du vieil homme qui y réside.{WAIT_KEY}\nVous pouvez aussi sauvegarder votre partie ici.",
-    "translation": "Время здесь течёт совсем по-другому. Можно\nсказать, это вовсе иное измерение.{WAIT_KEY}\nЕсли вы пришли из Конца Времён, старик сохранит\nвсё. Но если из другого места, всё исчезнет,{WAIT_KEY}\nстоит вам только покинуть здешний покой. Так что\nобязательно сохранитесь перед уходом."
+    "translation": "Время здесь течёт совсем по-другому. Можно\nсказать, это вовсе иное измерение.{WAIT_KEY}\nЕсли вы пришли из Конца Времён, старик сохранит\nвсё. Но если из другого места, всё исчезнет,{WAIT_KEY}\nстоит вам лишь покинуть арену. Так что\nобязательно сохранитесь перед уходом."
   },
   {
     "id": 42,
@@ -327,7 +327,7 @@
     "id": 54,
     "original_en": "Do you know your monster's elemental affinity?\nYou have to pay attention to that when it's dueling,\nyou know.{WAIT_KEY}\nMonsters do more damage when they use techs that\nmatch their own affinities. But if they use a tech\nthat matches their opponent's affinity, it won't be\nvery effective.",
     "original_fr": "Quel est l'élément de votre monstre ?{WAIT_KEY}\nVous devez faire attention aux affinités élémentaires\nlors d'une bataille.{WAIT_KEY}\nVotre monstre infligera plus de dég{TAG:4A}ts s'il utilise une\ncompétence de son propre élément.{WAIT_KEY}\nPar contre, s'il utilise une compétence du même élément\nque celui de son adversaire, il infligera moins de dég{TAG:4A}ts.",
-    "translation": "Знаете ли вы стихию своего монстра? За этим\nнужно зорко следить в дуэлях.{WAIT_KEY}\nМонстры бьют больнее техниками своей стихии. Но\nтехника чужой стихии будет малоэффективна."
+    "translation": "Знаете ли вы стихию своего монстра? За этим\nнужно зорко следить в дуэлях.{WAIT_KEY}\nМонстры бьют больнее техниками своей стихии.\nНо техника стихии врага будет малоэффективна."
   },
   {
     "id": 55,

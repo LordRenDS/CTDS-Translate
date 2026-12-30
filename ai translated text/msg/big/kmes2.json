@@ -693,7 +693,7 @@
     "id": 115,
     "original_en": "The remains of the venerable {ROBO} are\nenshrined in the inner sanctum.",
     "original_fr": "Le corps immortel de {ROBO} est exposé au fond du\nsanctuaire.",
-    "translation": "В священных покоях покоятся останки многоуважа-\nемого героя по имени {ROBO}."
+    "translation": "Во внутреннем святилище покоятся останки\nпочитаемого героя по имени {ROBO}."
   },
   {
     "id": 116,
@@ -765,7 +765,7 @@
     "id": 127,
     "original_en": "{FROG}: So, that fell beast is what changed soil to\nsand!",
     "original_fr": "{FROG} : Ce monstre a transformé la forêt en\ndésert !",
-    "translation": "{FROG}: Значит, эта тварь обратила землю в пепел!"
+    "translation": "{FROG}: Значит, эта тварь обратила землю в песок!"
   },
   {
     "id": 128,
@@ -861,13 +861,13 @@
     "id": 143,
     "original_en": "We are made immortal!\nWe shall live forever with Lavos, who\nfeasts upon this planet from within.",
     "original_fr": "Je suis désormais immortelle ! Je vivrai pour l'éternité\naux côtés de Lavos, le dieu qui ronge lentement la\nplanète en son sein !",
-    "translation": "Мы обрели бессмертие! Мы будем вечно жить рядом\nс Лавосом, пирующим соками этой планеты."
+    "translation": "Мы обрели бессмертие! Мы будем вечно жить рядом\nс Лавосом, что пьёт соки этой планеты."
   },
   {
     "id": 144,
     "original_en": "Now he rests, and gathers strength. But in a mere\n14,000 years, he will emerge to rain destruction\nupon the earth and crown himself its King!",
     "original_fr": "Après avoir accumulé son énergie pendant encore\n140 siècles, il détruira la planète et régnera sur le\nmonde entier !",
-    "translation": "Сейчас он дремлет, копя силы. Но пройдёт всего 14\n000 лет, и он восстанет, обрушив гибель на мир, и\nвоцарится над ним владыкой!"
+    "translation": "Сейчас он дремлет, копя силы. Но всего через\n14 000 лет он восстанет, обрушив гибель на мир,\nи воцарится над ним владыкой!"
   },
   {
     "id": 145,

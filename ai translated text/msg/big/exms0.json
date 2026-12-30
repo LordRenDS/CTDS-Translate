@@ -645,7 +645,7 @@
     "id": 107,
     "original_en": "{FROG}: Would that Nu not serve?\nThey've strength and stamina to match.\nWe ought to ask.",
     "original_fr": "{FROG} : Le gnu pourrait le faire, non ? Il aurait\nla force et l'endurance nécessaires. Allons le lui\ndemander pour voir.",
-    "translation": "{FROG}: Не сгодился ли бы тот Ню? Мощи и терпения\nему с лихвой хватит. Нам стоит попросить его."
+    "translation": "{FROG}: Не сгодился ли бы тот Ню?\nСилы и выносливости ему с лихвой хватит.\nНам стоит попросить его."
   },
   {
     "id": 108,
@@ -681,7 +681,7 @@
     "id": 113,
     "original_en": "{FROG}: Do not be deceived by appearances.\nTen men could not match the might of this Nu.",
     "original_fr": "{FROG} : Ne le jugez pas sur son apparence.\nIl est plus fort que dix hommes !",
-    "translation": "{FROG}: Не обманывайтесь обличьем. И десяток\nмужей не сравнятся с мощью сего Ню."
+    "translation": "{FROG}: Не обманывайтесь обличьем. И десяток\nмужей не сравнится в силе с этим Ню."
   },
   {
     "id": 114,
@@ -795,7 +795,7 @@
     "id": 132,
     "original_en": "{FROG}: A villager made that for you.\nIt's to her you owe your thanks.",
     "original_fr": "{FROG} : Un villageois l'a préparé exprès pour toi.\nTu devrais être reconnaissant.",
-    "translation": "{FROG}: Обед приготовила жительница деревни. Ей\nты обязан своей благодарностью."
+    "translation": "{FROG}: Обед приготовила жительница деревни.\nЕё и благодари."
   },
   {
     "id": 133,

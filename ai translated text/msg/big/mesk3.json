@@ -87,13 +87,13 @@
     "id": 14,
     "original_en": "June 24, 990\nDad promised to go hiking with me, but he\nblew me off again because of his research.{WAIT_KEY}\nI don't get it. But whatever.\nWho cares about stupid science anyway?\nGirls don't need to know about that stuff!",
     "original_fr": "{TAG:64} 24 / 6 / 990\nPapa avait promis que nous irions faire une excursion\nensemble, mais il s'est défilé parce qu'il avait encore\ndes recherches {TAG:3C} faire. {TAG:65}{WAIT_KEY}\n{TAG:64} Je ne comprends rien {TAG:3C} son travail... Mais, peu\nimporte. Un jour, je me marierai et j'aurai beaucoup\nd'enfants, comme toutes les autres filles, alors je\nn'aurai pas besoin de comprendre la science ! {TAG:65}",
-    "translation": "24 июня 990 года Папа обещал пойти со мной в\nпоход, но опять отмахнулся из-за своих\nисследований.{WAIT_KEY}\nЯ его не понимаю. Да и какая разница? Кому вообще\nнужна эта дурацкая наука? Девочкам незачем в\nней разбираться!"
+    "translation": "24 июня 990 года\nПапа обещал пойти со мной в поход, но опять\nотмахнулся из-за своих исследований.{WAIT_KEY}\nЯ его не понимаю. Да и какая разница? Кому вообще\nнужна эта дурацкая наука? Девочкам незачем в\nней разбираться!"
   },
   {
     "id": 15,
     "original_en": "Lara: What is this thing, anyway?\nTaban said to keep away from it, but it's so dusty.\nSurely it wouldn't hurt just to tidy up a little.",
     "original_fr": "Lara : Hum, quelle sorte de machine est-ce donc...?\nTaban m'a dit de ne pas m'en approcher parce qu'elle\nest dangereuse, mais elle est toute sale.",
-    "translation": "Лара: Что это за штуковина? Табан велел не\nтрогать, но тут пыльно. Не будет худа, если я\nприберусь."
+    "translation": "Лара: Что это за штуковина? Табан велел не\nтрогать, но тут пыльно. Ничего страшного, если я\nчуть приберусь."
   },
   {
     "id": 16,
@@ -123,19 +123,19 @@
     "id": 20,
     "original_en": "July 1, 990\nI wish I hadn't heard what the doctor told Dad.{WAIT_KEY}\nMom's legs, they're...",
     "original_fr": "{TAG:64} 1 / 7 / 990\nJ'ai entendu papa parler avec le docteur... {TAG:65}{WAIT_KEY}\n{TAG:64} Mais j'aurais préféré n'avoir rien entendu...\nMaman... ses jambes... {TAG:65}",
-    "translation": "1 июля 990 года Лучше бы я не слышала, что\nдоктор сказал папе.{WAIT_KEY}\nМамины ноги, они..."
+    "translation": "1 июля 990 года\nЛучше бы я не слышала, что доктор сказал папе.{WAIT_KEY}\nМамины ноги, они..."
   },
   {
     "id": 21,
     "original_en": "July 15, 990\nIf only I'd known more about machines,\nthen Mom would still be okay.\nIt's all my fault.",
     "original_fr": "{TAG:64} 15 / 7 / 990\nSi seulement je connaissais mieux les machines, ça ne\nserait pas arrivé... C'est de ma faute... {TAG:65}",
-    "translation": "15 июля 990 года Если бы я только знала больше о\nмеханизмах, с мамой всё было бы хорошо. Это всё\nмоя вина."
+    "translation": "15 июля 990 года\nЕсли бы я только знала больше о механизмах,\nс мамой всё было бы хорошо. Это всё моя вина."
   },
   {
     "id": 22,
     "original_en": "July 2, 990\nThat was close. I think I'd better study a\nlittle more about machines in case anything\nlike that ever happens again.",
     "original_fr": "{TAG:64} 2 / 7 / 990\nNous l'avons échappé belle. Je crois que je vais en\napprendre un peu plus sur les machines pour savoir\nquoi faire si une telle situation se reproduisait. {TAG:65}",
-    "translation": "2 июля 990 года Едва обошлось. Думаю, мне стоит\nполучше изучить механизмы на случай, если\nподобное когда-нибудь повторится."
+    "translation": "2 июля 990 года\nНа этот раз обошлось. Пожалуй, стоит получше\nизучить механизмы — вдруг это повторится."
   },
   {
     "id": 23,

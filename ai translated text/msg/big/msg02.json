@@ -45,7 +45,7 @@
     "id": 7,
     "original_en": "You are most unusual visitors.\nAm I waking, or is this but a continuation of my dream?{WAIT_KEY}\nRegardless of that, I welcome you to Zeal.\nHer Majesty Queen Zeal rules this Magic Kingdom.\nShe is without peer in beauty or grace.",
     "original_fr": "Oh, quels étranges voyageurs que voil{TAG:3C} ! Serais-je\nencore en train de rêver ? Bienvenue {TAG:3C} Zhyle.{WAIT_KEY}\nLa reine Zhyle guide notre royaume magique.\nSa beauté et sa puissance sont sans pareilles !",
-    "translation": "Вы весьма необычные гости. Я уже наяву или это\nлишь продолжение сна?{WAIT_KEY}\nКак бы то ни было, приветствую вас в Зил.\nКоролева Зил правит этим краем магии. Красоте и\nвеличию её нет равных."
+    "translation": "Вы весьма необычные гости. Я уже наяву или это\nлишь продолжение сна?{WAIT_KEY}\nКак бы то ни было, приветствую вас в Зиле.\nКоролева Зил правит этим краем магии. Красоте и\nвеличию её нет равных."
   },
   {
     "id": 8,
@@ -303,7 +303,7 @@
     "id": 50,
     "original_en": "The structure you can see deep beneath the waves\nbelow is the Ocean Palace—a symbol of our Queen's\ngreatness.{WAIT_KEY}\nThe Palace is the beacon of light which will guide us to\na brighter future. All praise the great and wondrous\nQueen Zeal!",
     "original_fr": "Ce que vous pouvez apercevoir au fond de l'océan\ncentral est le témoignage de la puissance de la reine :\nle sanctuaire sous-marin.{WAIT_KEY}\nIl sera la source de l'éclat qui guidera tous les êtres\nvivants. Gloire {TAG:3C} la reine !",
-    "translation": "Строение на дне морском — Океанский дворец,\nсимвол величия нашей Королевы.{WAIT_KEY}\nДворец станет светочем к будущему. Слава\nвеликой Королеве Зил!"
+    "translation": "Строение на дне морском — Океанский дворец,\nсимвол величия нашей Королевы.{WAIT_KEY}\nДворец станет светочем на пути в будущее. Слава\nвеликой Королеве Зил!"
   },
   {
     "id": 51,
@@ -363,13 +363,13 @@
     "id": 60,
     "original_en": "The Gurus of Life, Time, and Reason dwell in Zeal.\nTheir knowledge and skill is without equal.",
     "original_fr": "Trois sages veillent sur le royaume de Zhyle : le sage de\nla vie, le sage du temps et le sage de la raison. Nul ne\nsaurait égaler leur savoir et leur talent.",
-    "translation": "Мудрецы Жизни, Времени и Разума живут в Зил.\nПознаниям их и мастерству нет равных."
+    "translation": "Мудрецы Жизни, Времени и Разума живут в Зиле.\nПознаниям их и мастерству нет равных."
   },
   {
     "id": 61,
     "original_en": "Zeal's progress stems from our new energy source.\nIts power far surpasses that of the sun's elemental\nenergy.",
     "original_fr": "Zhyle a prospéré en utilisant une nouvelle forme\nd'énergie beaucoup plus puissante que celle de\nl'énergie élémentaire du soleil.",
-    "translation": "Расцвет Зил зиждется на новом источнике энергии.\nЕго мощь далеко превосходит силу солнца."
+    "translation": "Расцвет Зила зиждется на новом\nисточнике энергии. Его мощь далеко\nпревосходит силу солнца."
   },
   {
     "id": 62,
@@ -381,7 +381,7 @@
     "id": 63,
     "original_en": "I've been working to fashion a capsule that will\nenhance one's magical skill.{WAIT_KEY}\nBut my precious products have been disappearing\nin recent days.{WAIT_KEY}\nIt must be that naughty Nu that took them.\nThey do so love pranks. He's no doubt hidden\nthem all about. How can I work like this?",
     "original_fr": "Nous travaillons sur des gélules qui augmentent les\npouvoirs magiques.{WAIT_KEY}\nCependant, nos précieuses gélules disparaissent\nsouvent depuis quelque temps...{WAIT_KEY}\nJe suis certain que c'est la faute de ce gnu de malheur !\nIl adore jouer des tours. Ce qu'il peut être pénible {TAG:3C} la\nfin !",
-    "translation": "Я создавал капсулу для усиления магии.{WAIT_KEY}\nНо мои драгоценные творения стали пропадать!{WAIT_KEY}\nНаверняка их стащил этот проказник Ню. Они так\nлюбят шалости — точно спрятал их вокруг! И как\nмне прикажете работать?"
+    "translation": "Я создавал капсулу для усиления магии.{WAIT_KEY}\nНо мои драгоценные творения стали пропадать!{WAIT_KEY}\nНаверняка их стащил этот проказник Ню. Они\nтак любят шалости — точно попрятал их повсюду!\nИ как мне прикажете работать?"
   },
   {
     "id": 64,
@@ -435,7 +435,7 @@
     "id": 72,
     "original_en": "Scratch, scratch...",
     "original_fr": "Gratte, gratte...",
-    "translation": "Чесь-чесь..."
+    "translation": "Шкряб-шкряб..."
   },
   {
     "id": 73,

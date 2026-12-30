@@ -105,7 +105,7 @@
     "id": 17,
     "original_en": "You can't use an attack like this if there are\nno enemies within range.",
     "original_fr": "Vous ne pouvez pas utiliser ce type d'attaque\nlorsque les ennemis sont trop loin, comme c'est\nle cas actuellement.",
-    "translation": "Такую атаку бесполезно применять, если\nпоблизости нет ни единого врага."
+    "translation": "Такую атаку нельзя применить, если поблизости\nнет ни единого врага."
   },
   {
     "id": 18,
@@ -141,7 +141,7 @@
     "id": 23,
     "original_en": "Queen: Argh! My powers don't seem to work here!{WAIT_KEY}\nAh, but I've a better idea! I can feed you to the\nMammon Machine!{WAIT_KEY}\nYou'll be made one with the Omen, Lavos—and me!",
     "original_fr": "Reine : Je ne peux pas faire appel {TAG:3C} mon pouvoir ici...{WAIT_KEY}\nAh, je viens d'avoir une bonne idée. Je vais vous jeter\ndans le réceptacle sacré ! Vous devriez être heureux...{WAIT_KEY}\nVous allez devenir une partie de ce vaisseau !\nUne partie de moi ! Une partie de Lavos !",
-    "translation": "Королева: Агрх! Мои силы здесь бессильны!{WAIT_KEY}\nВпрочем, есть мысль получше! Я скормлю вас\nМашине Маммона!{WAIT_KEY}\nВы станете едины со Знамением, Лавосом — и со\nмной!"
+    "translation": "Королева: Агрх! Мои силы здесь не действуют!{WAIT_KEY}\nВпрочем, есть мысль получше! Я скормлю вас\nМашине Маммона!{WAIT_KEY}\nВы станете едины со Знамением, Лавосом — и со\nмной!"
   },
   {
     "id": 24,
@@ -207,7 +207,7 @@
     "id": 34,
     "original_en": "Mayhap the sun could rekindle it, given time to do\nits work. But how many long years would that require?",
     "original_fr": "Nous pourrions peut-être lui redonner son éclat en la\nlaissant au soleil. Combien de temps lui faudrait-il pour\nabsorber l'énergie du soleil ?",
-    "translation": "Быть может, солнце и оживит его, дай ему срок. Но\nсколько же долгих лет на сие потребны?"
+    "translation": "Быть может, солнце и оживит его, дай лишь\nвремя. Но сколько же долгих лет на то уйдёт?"
   },
   {
     "id": 35,

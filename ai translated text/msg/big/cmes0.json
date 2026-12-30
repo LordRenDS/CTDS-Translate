@@ -111,7 +111,7 @@
     "id": 18,
     "original_en": "{MARLE}: He...he's great.{WAIT_KEY}\nB-better than great.",
     "original_fr": "{MARLE} : Euh... oui, il va bien.",
-    "translation": "{MARLE}: Он... он замечательный.{WAIT_KEY}\nЛ-лучше не бывает."
+    "translation": "{MARLE}: С ним... с ним всё отлично.{WAIT_KEY}\nЛ-лучше не бывает."
   },
   {
     "id": 19,
@@ -135,7 +135,7 @@
     "id": 22,
     "original_en": "{AYLA}: ...{WAIT_KEY}\n{GLYPH:392}...okay.",
     "original_fr": "{AYLA} : ...{WAIT_KEY}\n{GLYPH:392}... bien.",
-    "translation": "{AYLA}: ...{WAIT_KEY}\n{GLYPH:392}... ладно."
+    "translation": "{AYLA}: ...{WAIT_KEY}\n{GLYPH:392}... хорошо."
   },
   {
     "id": 23,
@@ -195,7 +195,7 @@
     "id": 32,
     "original_en": "{CRONO}'s Mother: Go right ahead, dear.",
     "original_fr": "Gina : D'accord.",
-    "translation": "Мама {CRONO}: Давай, дорогая."
+    "translation": "Мама {CRONO}: Конечно, берите."
   },
   {
     "id": 33,
@@ -291,7 +291,7 @@
     "id": 48,
     "original_en": "{FROG}: M-milady...{WAIT_KEY}\nI am no pet. I am an accomplished swordsman,\ngreen as I may appear.",
     "original_fr": "{FROG} : Mais, madame !{WAIT_KEY}\nJe ne suis pas un animal de compagnie ! Malgré mon\napparence, je suis un chevalier.",
-    "translation": "{FROG}: М-миледи...{WAIT_KEY}\nЯ не домашнее животное. Я опытный фехтовальщик,\nхотя и выгляжу совсем неопытным."
+    "translation": "{FROG}: М-миледи...{WAIT_KEY}\nЯ не домашнее животное. Я опытный фехтовальщик,\nпусть с виду и зелёный."
   },
   {
     "id": 49,
@@ -411,7 +411,7 @@
     "id": 68,
     "original_en": "It's hard to believe our kingdom has stood for a\nthousand years now. Our King is the thirty-third\ndescendant to the throne of Guardia.{WAIT_KEY}\nIt's a miracle he can manage to rule the kingdom when\nhe can't even keep his own daughter in hand.{WAIT_KEY}\nShe's probably throwing a fit at the castle this very\nmoment, demanding he let her go to the fair.",
     "original_fr": "Quand je pense que nous célébrons cette année\nle millénaire de la fondation de notre royaume...\nLe roi Gardia est le 33e du nom.{WAIT_KEY}\nIl para¡t que la princesse est un vrai garçon manqué et\nqu'elle lui cause beaucoup de soucis.{WAIT_KEY}\nSi ça se trouve, elle est en ce moment même en train de\nfaire un caprice pour aller {TAG:3C} la foire.",
-    "translation": "Трудно поверить, что наше королевство\nсуществует уже тысячу лет. Наш король —\nтридцать третий последователь престола Гардии.{WAIT_KEY}\nЭто чудо, что ему удаётся править королевством,\nкогда он даже не может удержать под контролем\nсобственную дочь.{WAIT_KEY}\nСкорее всего, прямо сейчас она устраивает\nистерику в замке, требуя, чтобы он разрешил ей\nпойти на ярмарку."
+    "translation": "Трудно поверить, что наше королевство\nсуществует уже тысячу лет. Наш король —\nтридцать третий наследник престола Гардии.{WAIT_KEY}\nЧудо, что ему удаётся править страной, если он\nне может совладать с собственной дочерью.{WAIT_KEY}\nСкорее всего, прямо сейчас она устраивает\nистерику в замке, требуя отпустить её на\nярмарку."
   },
   {
     "id": 69,
@@ -537,7 +537,7 @@
     "id": 89,
     "original_en": "Scattered throughout the world are points where time's\nmemory is deeply rooted. You can record the progress\nof your adventures at such places, fraught with danger\nas they may be.",
     "original_fr": "De par le monde, il existe des endroits où s'attarde\nla mémoire du temps : des points de sauvegarde.\nIls permettent de marquer des étapes lorsque vous\nvous aventurez dans des lieux hostiles et dangereux.",
-    "translation": "В мире есть места, где память времени глубока.\nТам можно сохранить ваш прогресс, какими бы\nопасными ни были эти точки."
+    "translation": "В мире есть места, где память времени глубока.\nТам можно сохранить прогресс, какими бы\nопасными ни были сами эти края."
   },
   {
     "id": 90,
@@ -555,7 +555,7 @@
     "id": 92,
     "original_en": "Weapons come in a variety of flavors—swords,\nbows, and guns, to name a few.{WAIT_KEY}\nHowever, that doesn't mean you can just pick and\nchoose. You must be proficient with a weapon to use\nit, and everyone's proficiencies are different.{WAIT_KEY}\nArmor is divided into three categories: helms, body\narmor, and accessories. You can only equip armor\nthat fits your own body properly.{WAIT_KEY}\nThe effects of accessories vary greatly, so you'll\nneed to weigh their benefits carefully when deciding\nwhich to equip.{WAIT_KEY}\nOh, and keep in mind that swords inflict greater\ndamage as your Strength increases. Missile weapons,\non the other hand, benefit from better Accuracy.{WAIT_KEY}\nThe higher your Accuracy, the more damage you\nwill deal when attacking with a bow or gun.",
     "original_fr": "Il existe plusieurs types d'armes, comme des sabres,\ndes arbalètes ou des pistolets. Cependant, chaque\npersonne a une spécialité et ne peut utiliser que le\ntype d'arme qui lui est propre.{WAIT_KEY}\nIl y a trois catégories de protections : celles qui se\nportent sur la tête, celles qui se portent sur le corps\net les accessoires.{WAIT_KEY}\nTout comme les armes, vous ne pouvez vous équiper\nque des protections qui vous conviennent.{WAIT_KEY}\nDe nombreux accessoires possèdent des\ncaractéristiques spéciales, alors essayez-en\nplusieurs.{WAIT_KEY}\nSachez aussi qu'augmenter sa force permet d'infliger\nplus de dég{TAG:4A}ts avec des armes de mêlée telles que le\nsabre.{WAIT_KEY}\nLa puissance des armes {TAG:3C} distance, comme l'arbalète et\nle pistolet, dépend quant {TAG:3C} elle de la précision.",
-    "translation": "Оружие бывает самых разных видов — мечи, луки и\nружья, и это лишь малая часть.{WAIT_KEY}\nОднако каждый владеет только своим типом: Кроно\n— мечами, Марле — луками, Лукка — ружьями. У\nкаждого своя специализация.{WAIT_KEY}\nБроня делится на три категории: шлемы, нагрудные\nдоспехи и аксессуары. Вы можете надевать только\nто, что подходит.{WAIT_KEY}\nЭффекты аксессуаров очень разнообразны, поэтому\nтщательно взвешивайте их преимущества, прежде\nчем надевать.{WAIT_KEY}\nКстати, мечи наносят больше урона по мере роста\nСилы. Дистанционное же оружие выигрывает от\nТочности.{WAIT_KEY}\nЧем выше Точность, тем больше урона наносится\nпри атаке из лука или ружья."
+    "translation": "Оружие бывает самых разных видов — мечи, луки и\nружья, и это лишь малая часть.{WAIT_KEY}\nОднако нельзя просто выбрать любое оружие.\nНужно уметь им владеть, а специализация у\nкаждого своя.{WAIT_KEY}\nБроня делится на три категории: шлемы, нагрудные\nдоспехи и аксессуары. Вы можете надевать только\nто, что подходит.{WAIT_KEY}\nЭффекты аксессуаров очень разнообразны, поэтому\nтщательно взвешивайте их преимущества, прежде\nчем надевать.{WAIT_KEY}\nКстати, мечи наносят больше урона по мере роста\nСилы. Дистанционное же оружие выигрывает от\nТочности.{WAIT_KEY}\nЧем выше Точность, тем больше урона наносится\nпри атаке из лука или ружья."
   },
   {
     "id": 93,
@@ -627,7 +627,7 @@
     "id": 104,
     "original_en": "Certain enemy attacks inflict detrimental status\nailments in addition to ordinary damage.",
     "original_fr": "Certains monstres peuvent infliger des altérations\nd'état quand ils vous attaquent.",
-    "translation": "Некоторые атаки противников накладывают\nне только обычный урон, но и вызывают\nпагубные статусные эффекты."
+    "translation": "Некоторые атаки противников не только\nнаносят обычный урон, но и вызывают\nпагубные статусные эффекты."
   },
   {
     "id": 105,
@@ -675,7 +675,7 @@
     "id": 112,
     "original_en": "These status ailments lower your Defense as well,\nmeaning you'll sustain more damage when they're in\neffect.{WAIT_KEY}\nUse a panacea to remove them during battle, or wait\nuntil the battle ends and you will recover automatically.",
     "original_fr": "Lorsque vous êtes atteint d'une altération d'état, votre\ndéfense diminue et vous subissez plus de dég{TAG:4A}ts. {WAIT_KEY}\nPour guérir une altération d'état, utilisez une panacée\nou attendez simplement que la bataille se termine.",
-    "translation": "Эти состояния также снижают вашу защиту:\nвы получаете больше урона.{WAIT_KEY}\nИспользуйте панацею в бою или дождитесь\nконца сражения — здоровье восстановится\nавтоматически."
+    "translation": "Эти состояния также снижают вашу защиту:\nвы получаете больше урона.{WAIT_KEY}\nИспользуйте панацею в бою или дождитесь\nконца боя — они пройдут автоматически."
   },
   {
     "id": 113,
@@ -711,7 +711,7 @@
     "id": 118,
     "original_en": "You're not shirking off, are you?",
     "original_fr": "Tu travailles dur ?",
-    "translation": "Ты же не уклоняешься, правда?"
+    "translation": "Ты же не отлыниваешь от работы, правда?"
   },
   {
     "id": 119,
@@ -903,7 +903,7 @@
     "id": 150,
     "original_en": "Toma: Very well. I'm no beggar.\nYou needn't buy me one if you don't wish.",
     "original_fr": "Toma : Ah bon ? Je ne suis pas un mendiant.\nJe ne vous forcerai pas.",
-    "translation": "Тома: Хорошо. Я же не нищий. Если не хочешь, не\nпокупай мне его."
+    "translation": "Тома: Хорошо. Я же не нищий. Если не хочешь,\nне нужно меня угощать."
   },
   {
     "id": 151,
@@ -1005,7 +1005,7 @@
     "id": 167,
     "original_en": "{LUCCA}: Well then, {MARLE}...\nObserve!",
     "original_fr": "{LUCCA} : Euh, alors, {MARLE}...\nOuvrez grand les yeux !",
-    "translation": "{LUCCA}: Что ж, тогда смотри, {MARLE}..."
+    "translation": "{LUCCA}: Что ж, тогда смотрите, {MARLE}..."
   },
   {
     "id": 168,
@@ -1281,7 +1281,7 @@
     "id": 213,
     "original_en": "{GLYPH:384}\nA mysterious force seals it shut.",
     "original_fr": "{GLYPH:384}\nUn sceau magique en empêche l'ouverture...",
-    "translation": "{GLYPH:384} Таинственная сила запечатывает его."
+    "translation": "{GLYPH:384} Таинственная сила не даёт его открыть."
   },
   {
     "id": 214,
@@ -1299,7 +1299,7 @@
     "id": 216,
     "original_en": "Soldier: Your stay of execution has been withdrawn.\nYou will accompany us to the castle now, where we\nwill carry out your sentence.{GLYPH:405}11{GLYPH:406}{GLYPH:408}",
     "original_fr": "Soldat : Plus de sursis. Le jour de ton exécution est\narrivé. Je vais t'accompagner jusqu'au ch{TAG:4A}teau.{GLYPH:405}11{GLYPH:406}{GLYPH:408}",
-    "translation": "Солдат: Отсрочка казни отменена. Сейчас вы\nпойдёте с нами в замок, где мы приведём приговор\nв исполнение.{GLYPH:405}11{GLYPH:406}{GLYPH:408}"
+    "translation": "Солдат: Отсрочка казни отменена. Сейчас ты\nпойдёшь с нами в замок, где мы приведём приговор\nв исполнение.{GLYPH:405}11{GLYPH:406}{GLYPH:408}"
   },
   {
     "id": 217,
@@ -1311,7 +1311,7 @@
     "id": 218,
     "original_en": "Did you know you could use the stylus to move around?{WAIT_KEY}\nHold the stylus to the Touch Screen, and you'll walk\nin the stylus's direction from the center of the screen.\nTouch the edge of the screen, and you'll run in that\ndirection.{WAIT_KEY}\nYou can also tap the Touch Screen quickly to talk to\nsomeone or examine an object.",
     "original_fr": "Dites, vous savez que vous pouvez vous déplacer en\nutilisant l'écran tactile ?{WAIT_KEY}\nIl suffit de maintenir le stylet appuyé dans la direction\ndésirée par rapport au centre de l'écran.{WAIT_KEY}\nVous pouvez aussi courir en touchant le bord de l'écran.{WAIT_KEY}\nOh, et en passant, vous pouvez parler aux gens et\nexaminer les environs en touchant brièvement l'écran\ntactile.",
-    "translation": "Знаете ли вы, что можно двигаться стилусом?{WAIT_KEY}\nДержите стилус у экрана — пойдёте в ту сторону.\nКоснитесь края экрана — побежите.{WAIT_KEY}\nБыстро коснитесь экрана, чтобы поговорить с\nкем-нибудь или осмотреть объект."
+    "translation": "Знаете ли вы, что можно двигаться стилусом?{WAIT_KEY}\nКоснитесь экрана — пойдёте от центра в сторону\nстилуса. Коснитесь края — побежите.{WAIT_KEY}\nБыстро коснитесь экрана, чтобы поговорить с\nкем-нибудь или осмотреть объект."
   },
   {
     "id": 219,

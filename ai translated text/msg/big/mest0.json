@@ -69,13 +69,13 @@
     "id": 11,
     "original_en": "It's strange. Looking at that thing makes me want to\nkeep on living.",
     "original_fr": "Quand je regarde cette chose, j'ai une étrange envie de\nsurvivre.",
-    "translation": "Странно... Глядя на эту штуку, мне почему-то снова\nхочется жить."
+    "translation": "Странно... Когда я смотрю на эту штуку, мне\nпочему-то хочется жить дальше."
   },
   {
     "id": 12,
     "original_en": "Truce? Never heard of a dome by that name.\nThis is Trann Dome.",
     "original_fr": "Truce ? Je n'ai jamais entendu parler de dôme de ce\nnom. Ici, c'est le dôme de Trann.",
-    "translation": "Трус? Впервые слышу купол с таким названием. Это\nкупол Транн."
+    "translation": "Трус? Впервые слышу о куполе с таким\nназванием. Это купол Транн."
   },
   {
     "id": 13,
@@ -729,7 +729,7 @@
     "id": 121,
     "original_en": "Old Man: You saw the pillars of light when you\narrived, yes? Each connects this place to a\ndifferent era.{WAIT_KEY}\nOnce you've been through a Gate, you can\nuse it to return here whenever you wish.\nStep back into the light and press the\n{GLYPH:409} Button, and you will return to the Gate.{WAIT_KEY}\nBut beware the Gate connected to that bucket.",
     "original_fr": "Vieil homme : Il y a des colonnes de lumière l{TAG:3C} où vous\nêtes arrivés, n'est-ce pas ? Elles relient les distorsions\ndimensionnelles {TAG:3C} la Fin des temps.{WAIT_KEY}\nVous devriez pouvoir venir ici {TAG:3C} partir de n'importe quel\nportail que vous avez déj{TAG:3C} utilisé. Pour retraverser le\nportail, placez-vous dans la colonne de lumière et\nappuyez sur le bouton {GLYPH:409}.{WAIT_KEY}\nCependant, gare au portail auquel vous pouvez accéder\npar ce seau, l{TAG:3C}-bas...",
-    "translation": "Старик: Вы ведь заметили столбы света, когда\nприбыли? Каждый из них ведёт в отдельную эпоху.{WAIT_KEY}\nПобывав во Вратах хоть раз, вы сможете\nвозвращаться сюда, когда заблагорассудится.\nШагните в луч и нажмите кнопку {GLYPH:409}, чтобы\nперенестись во Врата.{WAIT_KEY}\nНо остерегайтесь Врат, ведущих в то ведро."
+    "translation": "Старик: Вы ведь заметили столбы света, когда\nприбыли? Каждый из них ведёт в отдельную эпоху.{WAIT_KEY}\nПобывав во Вратах хоть раз, вы сможете\nвозвращаться сюда, когда заблагорассудится.\nШагните в луч и нажмите кнопку {GLYPH:409}, чтобы\nперенестись во Врата.{WAIT_KEY}\nНо остерегайтесь Врат, скрытых в том ведре."
   },
   {
     "id": 122,
@@ -1239,7 +1239,7 @@
     "id": 206,
     "original_en": "{FROG}: That fool...{WAIT_KEY}\nNo man so young should have to die.",
     "original_fr": "{FROG} : Cet idiot...{WAIT_KEY}\nLes plus jeunes ne devraient pas partir les premiers...",
-    "translation": "{FROG}: Глупец...{WAIT_KEY}\nНикому не должно погибать в столь юные лета."
+    "translation": "{FROG}: Глупец...{WAIT_KEY}\nНе должен человек погибать в столь юные годы."
   },
   {
     "id": 207,
@@ -1275,7 +1275,7 @@
     "id": 212,
     "original_en": "{FROG}: Hah! Look at you—ladies weeping over you\nleft and right!",
     "original_fr": "{FROG} : Ça doit être dur d'être aussi populaire,\nn'est-ce pas, {CRONO} ? Tu n'as même pas eu le\ndroit au repos éternel !",
-    "translation": "{FROG}: Ха! Поглядите на него — девицы так и льют\nслёзы вокруг тебя!"
+    "translation": "{FROG}: Ха! Погляди на себя — девицы вокруг\nтак и льют по тебе слёзы!"
   },
   {
     "id": 213,
@@ -1347,7 +1347,7 @@
     "id": 224,
     "original_en": "Old Man: The Black Omen is gone, and that\nwoman's tortured soul is finally at rest.\nShe has regained her humanity at last.{WAIT_KEY}\nNow is the time for you to enter the Gate\ncontained within that bucket!{WAIT_KEY}\nYou fight not only for yourselves, but for\nall that lives and breathes in this world.{WAIT_KEY}\nThis is a battle between Lavos and the very\nplanet itself!",
     "original_fr": "Vieil homme : Le Songe obscur a disparu et cette femme\npeut maintenant reposer en paix. Elle est redevenue\nhumaine...{WAIT_KEY}\nLe moment est venu de plonger dans le portail du seau,\nl{TAG:3C}-bas...!{WAIT_KEY}\nCe n'est pas que votre combat. C'est aussi celui de tous\nles êtres vivants de cette planète...{WAIT_KEY}\nOui, c'est le combat de la planète contre Lavos...!",
-    "translation": "Старик: Чёрное Знамение пало, и измученная душа\nтой женщины наконец обрела покой. Она вновь\nвернула свой человеческий облик.{WAIT_KEY}\nТеперь настал час шагнуть во Врата, скрытые в\nтом ведре!{WAIT_KEY}\nВы сражаетесь не только за себя, но и за всё, что\nживёт и дышит в этом мире.{WAIT_KEY}\nЭто битва между Лавосом и самой планетой!"
+    "translation": "Старик: Чёрное Знамение пало, и измученная душа\nтой женщины наконец обрела покой. Она вновь\nстала человеком.{WAIT_KEY}\nТеперь настал час шагнуть во Врата, скрытые в\nтом ведре!{WAIT_KEY}\nВы сражаетесь не только за себя, но и за всё, что\nживёт и дышит в этом мире.{WAIT_KEY}\nЭто битва между Лавосом и самой планетой!"
   },
   {
     "id": 225,
@@ -1377,7 +1377,7 @@
     "id": 229,
     "original_en": "Old Man: What luster!\nIs that the Masamune?{WAIT_KEY}\nIn the Middle Ages, there is one who is\nfated to slay {MAGUS} with that blade.\nCan none among you wield it?",
     "original_fr": "Vieil homme : Cet éclat... Gran... Grandléon ?{WAIT_KEY}\nIl devrait y avoir quelqu'un au Moyen-{TAG:5F}ge qui doit\nvaincre le Magistère {TAG:3C} l'aide de cette épée.\nPourriez-vous vous en charger ?",
-    "translation": "Старик: Какой блеск! Неужто это Масамунэ?{WAIT_KEY}\nВ Средних веках живёт тот, от чьего клинка по\nволе судьбы падёт {MAGUS}. Неужели никто из вас не\nспособен поднять его?"
+    "translation": "Старик: Какой блеск! Неужто это Масамунэ?{WAIT_KEY}\nВ Средних веках живёт тот, от чьего клинка по\nволе судьбы падёт {MAGUS}. Неужели никто из вас\nне способен поднять этот меч?"
   },
   {
     "id": 230,
@@ -1515,7 +1515,7 @@
     "id": 252,
     "original_en": "Old Man: As it were, the bucket here has seemed a\nbit...different as of late. It's still connected to the\nDay of Lavos, of course, but...there's more.{WAIT_KEY}\nA great power flows into it from some distant plane,\nfar beyond even the darkened borders of Time's\nEclipse.{WAIT_KEY}\nIt's a power similar to that of Lavos, but not entirely\nthe same—a fearsome presence, to be sure. And yet\nI sense longing and loneliness there as well.{WAIT_KEY}\nIt may well be another terrible foe awaits you in\nthat place. If you have a mind to face it, by all\nmeans go—but I cannot say I recommend it.",
     "original_fr": "Vieil homme : Â vrai dire, il y a quelque chose d'étrange {TAG:3C}\npropos du seau ces derniers temps. Il mène toujours au\n{TAG:64} Jour de Lavos {TAG:65}, mais...{WAIT_KEY}\nC'est comme si une force énorme s'y déversait d'une\nautre dimension lointaine... des ténèbres profondes\ndu temps...{WAIT_KEY}\nOn dirait qu'elle ressemble {TAG:3C} celle de Lavos, mais plus\nredoutable encore. Pourtant, j'y décèle une sorte de\ntriste solitude...{WAIT_KEY}\nUne nouvelle et terrible créature vous attend peut-être\ndans une autre dimension.{WAIT_KEY}\nSi vous êtes prêts {TAG:3C} l'affronter, allez voir ce qu'il en\nest. Cependant, je ne vous le recommande guère.",
-    "translation": "Старик: Видите ли, здешнее ведро в последнее\nвремя ведёт себя... странно. Оно связано с Днём\nЛавоса, но... теперь там есть кое-что ещё.{WAIT_KEY}\nКолоссальная мощь струится в него из далёкого\nплана бытия, лежащего далеко за сумрачными\nпределами Затмения Времён.{WAIT_KEY}\nЭта сила схожа с силой Лавоса, но не равна ей —\nпугающее присутствие. И всё же я ощущаю там\nглубокую тоску и одиночество.{WAIT_KEY}\nВполне возможно, там вас ждёт ещё один грозный\nвраг. Дерзнёте бросить вызов — ступайте, но\nодобрить такое безрассудство я не могу."
+    "translation": "Старик: Видите ли, здешнее ведро в последнее\nвремя ведёт себя... странно. Оно связано с Днём\nЛавоса, но... теперь там есть кое-что ещё.{WAIT_KEY}\nКолоссальная мощь струится в него из далёкого\nплана бытия, лежащего далеко за сумрачными\nпределами Затмения Времён.{WAIT_KEY}\nЭта сила схожа с силой Лавоса, но иная по сути —\nпугающее присутствие. И всё же я ощущаю там\nглубокую тоску и одиночество.{WAIT_KEY}\nВполне возможно, там вас ждёт ещё один грозный\nвраг. Дерзнёте бросить вызов — ступайте, но\nодобрить такое безрассудство я не могу."
   },
   {
     "id": 253,

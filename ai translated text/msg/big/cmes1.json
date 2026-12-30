@@ -87,7 +87,7 @@
     "id": 14,
     "original_en": "Johnny: All right, listen up and let Johnny tell you\nhow it's done!{WAIT_KEY}\nThe gas is on auto, so there's only one speed—fast!\nUse the +Control Pad to steer up and down.{WAIT_KEY}\nPress the B Button for a Turbo Boost.\nI'll give you 3 of them. The \"B\" icons in\nthe bottom right corner show how many\nyou've got left.{WAIT_KEY}\nHeads up, though!\nAfter you use one, you can't use another\nuntil the gauge above the icons refills.{WAIT_KEY}\nYou can check your position from the\nfinish line at the bottom of the screen.\nNow show me what you've got, babe!",
     "original_fr": "Johnny : îcoute bien ce que le grand Johnny a {TAG:3C} te\ndire !{WAIT_KEY}\nL'accélérateur est toujours activé, alors tu iras\ntoujours vers l'avant, pas besoin de t'inquiéter.\nAppuie vers le haut ou le bas sur la manette +\npour te déplacer.{WAIT_KEY}\nAppuie sur le bouton B pour utiliser une accélération\nturbo. Tu peux en utiliser trois, comme l'indiquent les\nicônes en bas {TAG:3C} droite de l'écran.{WAIT_KEY}\nMais attention ! Après avoir utilisé une accélération\nturbo, tu devras attendre que la jauge au-dessus de\nl'icône soit remplie pour en utiliser une autre.{WAIT_KEY}\nGarde l'{TAG:61}il sur ta position au bas de l'écran.\nAlors, montre-moi ce dont tu es capable !",
-    "translation": "Джонни: Слушай сюда — Джонни научит, как надо\nрулить!{WAIT_KEY}\nГаз на авто, скорость одна — запредельная!\nИспользуй кнопку направления вверх и вниз.{WAIT_KEY}\nЖми кнопку B для турбо-ускорения. Я даю 3 штуки.\nЗначки «B» в правом нижнем углу показывают\nостаток.{WAIT_KEY}\nНо гляди в оба! После одного турбо нельзя включить\nследующее, пока не заполнится шкала над\nзначками.{WAIT_KEY}\nРасстояние до финиша смотри внизу экрана. А\nтеперь покажи, на что способен, детка!"
+    "translation": "Джонни: Слушай сюда — Джонни научит, как надо\nрулить!{WAIT_KEY}\nГаз на авто, скорость одна — запредельная!\nУправляй движением вверх и вниз +Крестовиной.{WAIT_KEY}\nЖми кнопку B для турбо-ускорения. Я даю 3 штуки.\nЗначки «B» в правом нижнем углу показывают\nостаток.{WAIT_KEY}\nНо гляди в оба! После одного турбо нельзя включить\nследующее, пока не заполнится шкала над\nзначками.{WAIT_KEY}\nРасстояние до финиша смотри внизу экрана. А\nтеперь покажи, на что способен, детка!"
   },
   {
     "id": 15,
@@ -135,7 +135,7 @@
     "id": 22,
     "original_en": "1st{GLYPH:141}{TAG:38}{GLYPH:367} pts.\n2nd{TAG:38}{GLYPH:367} pts.\n3rd{TAG:70}{TAG:38}{GLYPH:367} pts.",
     "original_fr": "Première place{TAG:38}{GLYPH:128}{GLYPH:367} points\nDeuxième place{TAG:38}{TAG:7E}{GLYPH:367} points\nTroisième place{TAG:38}{GLYPH:142}{GLYPH:367} points",
-    "translation": "1-е{GLYPH:141}{TAG:38}{GLYPH:367} очк. 2-е{TAG:38}{GLYPH:367} очк. 3-е{TAG:70}{TAG:38}{GLYPH:367} очк."
+    "translation": "1-е{GLYPH:141}{TAG:38}{GLYPH:367} очк.\n2-е{TAG:38}{GLYPH:367} очк.\n3-е{TAG:70}{TAG:38}{GLYPH:367} очк."
   },
   {
     "id": 23,

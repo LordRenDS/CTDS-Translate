@@ -129,19 +129,19 @@
     "id": 21,
     "original_en": "Slash: And you, without Cyrus...",
     "original_fr": "Soja : Mais sans Cyrus...",
-    "translation": "Слэш: А тебе, без Сайруса..."
+    "translation": "Слэш: А без Сайруса у тебя..."
   },
   {
     "id": 22,
     "original_en": "Slash: You've no hope!",
     "original_fr": "Soja : ... pourras-tu me vaincre ?",
-    "translation": "Слэш: Ни на что не стоит надеяться!"
+    "translation": "Слэш: Нет ни единого шанса!"
   },
   {
     "id": 23,
     "original_en": "Slash: Unbelievable!\nBut to fall fighting for Lord {MAGUS}...",
     "original_fr": "Soja : Bravo...! Je m'avoue vaincu...",
-    "translation": "Слэш: Невероятно!.. Но пасть в бою за дело, что\nведёт Владыка {MAGUS}..."
+    "translation": "Слэш: Невероятно!.. Но пасть в бою, служа\nтакому владыке, как {MAGUS}..."
   },
   {
     "id": 24,
@@ -537,7 +537,7 @@
     "id": 89,
     "original_en": "{FROG}: There are things I'd never have obtained!",
     "original_fr": "{FROG} : ... que j'ai pu obtenir ceci !",
-    "translation": "{FROG}: Мне никогда бы не обрести то, чем я\nвладею ныне!"
+    "translation": "{FROG}: Я бы никогда не обрёл то, чем владею\nныне!"
   },
   {
     "id": 90,
@@ -981,7 +981,7 @@
     "id": 163,
     "original_en": "Spekkio: Now there's a weird fellow.\nLooks like his power is water.\nAnd a frog—who'd have guessed?",
     "original_fr": "Specchio : Quelle étrange créature que voil{TAG:3C} !{WAIT_KEY}\nComme vous pouvez le deviner par son apparence, son\nélément est l'eau.",
-    "translation": "Спеккио: А вот и занятный малый. Похоже, твоя\nстихия — вода. Да ещё и лягушка... кто бы мог\nподумать?"
+    "translation": "Спеккио: А вот и занятный малый. Похоже, его\nстихия — вода. Да ещё и лягушка... кто бы мог\nподумать?"
   },
   {
     "id": 164,
