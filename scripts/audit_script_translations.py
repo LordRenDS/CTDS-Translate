@@ -317,6 +317,18 @@ BANNED_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
         re.compile(r"\bмастерств\w*[^.!?]{0,60}\bвладел\w*\b", re.IGNORECASE),
         "awkward calque pairing 'мастерство' with 'владел' found (use 'умел' / 'достигал' / 'обладал')",
     ),
+    (
+        re.compile(r"\bверн(?:уть|ул\w*|ёт|ём|ёте|ут|и|ите)\b[^.!?]{0,60}\bу\s+[А-Яа-яЁё]", re.IGNORECASE),
+        "awkward verb government 'вернуть ... у ...' found (use 'забрать/отнять у')",
+    ),
+    (
+        re.compile(r"\bкоролевств[аоуе]м?\b[^.!?]{0,60}[.!?]\s*(?:Храните|Берегите|Защищайте)\s+её\b", re.IGNORECASE),
+        "gender mismatch: feminine pronoun 'её' referring to neuter 'королевство' (use 'его')",
+    ),
+    (
+        re.compile(r"\b(?:нам|мне|тебе|вам|ему|ей|им)\s+должно\b", re.IGNORECASE),
+        "archaic/ambiguous impersonal '<dat> должно' construction found (use 'мы должны' / 'я должен' / 'мне нужно')",
+    ),
 )
 
 CYRILLIC_CHAR_RE: re.Pattern[str] = re.compile(r"[А-Яа-яЁё]")
@@ -348,10 +360,13 @@ FEMININE_PAST_VERBS: re.Pattern[str] = re.compile(
 
 _MASC_1P_VERB_STEMS = (
     r"(?:был|видел|сказал|пошёл|думал|хотел|забыл|слышал|слыхал|"
-    r"решил|пришёл|смог|знал|нашёл|ждал|понял|взял|отдал|просил|спросил)"
+    r"решил|пришёл|смог|знал|нашёл|ждал|понял|взял|отдал|просил|спросил|"
+    r"подумал|увидел|услышал|узнал|поверил|боялся|пытался|надеялся|ошибался|"
+    r"привык|мог|успел|захотел|попытался|собрался|стал|сделал|вспомнил|"
+    r"почувствовал|пережил|потерял|остался|вернулся|отправился|решился)"
 )
 MASCULINE_1P_VERBS: re.Pattern[str] = re.compile(
-    rf"(?:\bя\s+(?:(?:не|так|очень|уже|тоже|сразу)\s+)?{_MASC_1P_VERB_STEMS}\b|\b{_MASC_1P_VERB_STEMS}\s+я\b)",
+    rf"(?:\bя\s+(?:(?:не|так|очень|уже|тоже|сразу|сперва|сначала|всегда|никогда|просто|даже)\s+)?{_MASC_1P_VERB_STEMS}\b|\b{_MASC_1P_VERB_STEMS}\s+я\b)",
     re.IGNORECASE,
 )
 
@@ -371,6 +386,8 @@ KNOWN_MALE_BLOCKS: set[tuple[str, int]] = {
 }
 
 KNOWN_FEMALE_BLOCKS: set[tuple[str, int]] = {
+    ("mess0.json", 54),
+    ("mess0", 54),
     ("mest5.json", 114),
     ("mest5", 114),
     ("mesk0.json", 171),
@@ -1045,6 +1062,52 @@ def audit_tech_consistency(
                         f"[ques0.json #53] Quiz option missing canonical tech name '{tru}' "
                         f"for '{en_name}' (from tech.json #{tid})"
                     )
+
+    # 7. Tech description parity & singular/plural ally target parity (tec_mes.json)
+    tec_mes_path = root_path / "msg" / "big" / "tec_mes.json"
+    if tec_mes_path.is_file():
+        desc_groups: dict[tuple[str, str], list[tuple[int, str]]] = {}
+        for idx, entry in enumerate(_load_json_entries(tec_mes_path)):
+            tid = entry.get("id", idx)
+            if not isinstance(tid, int):
+                continue
+            en_desc = str(entry.get("original_en") or "").strip()
+            ru_desc = str(entry.get(field) or "").strip()
+            if not en_desc or not ru_desc:
+                continue
+
+            if re.search(r"\b(?:an|one|single|a\s+fallen)\s+ally\b", en_desc, re.IGNORECASE) and re.search(
+                r"\b(?:союзникам|союзников|всех\s+союзн|всем\s+союзн|отряду|отряда)\b",
+                ru_desc,
+                re.IGNORECASE,
+            ):
+                violations.append(
+                    f"[tec_mes.json #{tid}] Singular/plural target mismatch: "
+                    f"EN='{en_desc}' vs RU='{ru_desc}'"
+                )
+            if (
+                re.search(r"\ball\s+allies\b", en_desc, re.IGNORECASE)
+                and re.search(r"\b(?:союзнику|союзника)\b", ru_desc, re.IGNORECASE)
+                and not re.search(r"\b(?:союзникам|союзников|всем|всех|отряд\w*)\b", ru_desc, re.IGNORECASE)
+            ):
+                violations.append(
+                    f"[tec_mes.json #{tid}] Singular/plural target mismatch: "
+                    f"EN='{en_desc}' vs RU='{ru_desc}'"
+                )
+
+            if tid in tech_by_id:
+                clean_en_tech = tech_by_id[tid][0]
+                key = (clean_en_tech.lower(), en_desc.lower())
+                desc_groups.setdefault(key, []).append((tid, ru_desc))
+
+        for (tech_en_low, en_desc_low), items in sorted(desc_groups.items()):
+            distinct_ru = {ru for _, ru in items}
+            if len(distinct_ru) > 1:
+                details = ", ".join(f"#{tid} '{ru}'" for tid, ru in items)
+                violations.append(
+                    f"[tec_mes.json] Inconsistent Russian descriptions for identical EN tech "
+                    f"'{tech_en_low}' ('{en_desc_low}'): {details}"
+                )
 
     return violations
 

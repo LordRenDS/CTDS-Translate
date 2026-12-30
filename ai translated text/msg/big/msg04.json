@@ -9,7 +9,7 @@
     "id": 1,
     "original_en": "Cyrus: I am. It's long past time we reclaimed the Badge\nfrom the Frog King.{WAIT_KEY}\nAnd I need to see that sword with my own eyes.",
     "original_fr": "Cyrus : Oui, Votre Majesté. Je crois qu'il est grand\ntemps que quelqu'un aille récupérer la médaille qu'a\nvolée cette grenouille dorée de malheur...{WAIT_KEY}\nEn outre, je veux essayer de confirmer moi-même\nl'existence de cette épée légendaire...",
-    "translation": "Сайрус: Да, Ваше Величество. Пора нам вернуть\nЗнак героя у Короля Лягушек.{WAIT_KEY}\nК тому же я должен воочию узреть тот легендар-\nный меч."
+    "translation": "Сайрус: Да, Ваше Величество. Пора нам забрать\nЗнак героя у Короля Лягушек.{WAIT_KEY}\nК тому же я должен воочию узреть тот легендар-\nный меч."
   },
   {
     "id": 2,
@@ -45,7 +45,7 @@
     "id": 7,
     "original_en": "Cyrus: I trust the kingdom's protection to you.\nSee that she is kept safe from her enemies.",
     "original_fr": "Cyrus : Protégez le royaume en mon absence.",
-    "translation": "Сайрус: Вверяю защиту королевства вашим\nклинкам. Храните её от врагов!"
+    "translation": "Сайрус: Вверяю защиту королевства вашим\nклинкам. Храните его от врагов!"
   },
   {
     "id": 8,

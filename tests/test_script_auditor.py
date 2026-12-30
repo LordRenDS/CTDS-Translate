@@ -1587,4 +1587,121 @@ def test_wait_key_missing_newline_flagged():
         )
 
 
+def test_detects_mess0_54_female_npc_prefixed_masc_verb() -> None:
+    """Flags masculine prefixed 1st-person past verb in female block mess0.json #54."""
+    bad = {
+        "id": 54,
+        "translation": "У Таты Знак героя!{WAIT_KEY}\nСперва я подумал, что это подделка.",
+    }
+    v_bad = audit_script_entry(bad, file_path="ai translated text/msg/big/mess0.json")
+    assert any("gender mismatch" in v.lower() for v in v_bad), v_bad
+
+    good = {
+        "id": 54,
+        "translation": "У Таты Знак героя!{WAIT_KEY}\nСперва я подумала, что это подделка.",
+    }
+    assert audit_script_entry(good, file_path="ai translated text/msg/big/mess0.json") == []
+
+
+def test_detects_awkward_vernut_u_government() -> None:
+    """Flags 'вернуть ... у <кого-то>' and accepts 'забрать ... у <кого-то>'."""
+    bad = {
+        "id": 1,
+        "translation": "Сайрус: Пора нам вернуть\nЗнак героя у Короля Лягушек.",
+    }
+    v_bad = audit_script_entry(bad)
+    assert any("вернуть" in v.lower() for v in v_bad), v_bad
+
+    good = {
+        "id": 1,
+        "translation": "Сайрус: Пора нам забрать\nЗнак героя у Короля Лягушек.",
+    }
+    assert audit_script_entry(good) == []
+
+
+def test_detects_kingdom_feminine_pronoun_mismatch() -> None:
+    """Flags feminine 'её' referring to neuter 'королевство'."""
+    bad = {
+        "id": 7,
+        "translation": "Сайрус: Вверяю защиту королевства вашим клинкам. Храните её от врагов!",
+    }
+    v_bad = audit_script_entry(bad)
+    assert any("королевство" in v.lower() for v in v_bad), v_bad
+
+    good = {
+        "id": 7,
+        "translation": "Сайрус: Вверяю защиту королевства вашим клинкам. Храните его от врагов!",
+    }
+    assert audit_script_entry(good) == []
+
+
+def test_detects_archaic_dative_dolzhno() -> None:
+    """Flags archaic/ambiguous '<dat> должно' constructions while allowing 'мы должны' / 'мне нужно' / 'не должно'."""
+    bad_53 = {
+        "id": 53,
+        "translation": "{FROG}: То, что нам\nдолжно сразить, сокрыто внутри.",
+    }
+    v_53 = audit_script_entry(bad_53)
+    assert any("должно" in v.lower() for v in v_53), v_53
+
+    bad_96 = {
+        "id": 96,
+        "translation": "{FROG}: Мне должно как-то совладать с сим устройством?",
+    }
+    v_96 = audit_script_entry(bad_96)
+    assert any("должно" in v.lower() for v in v_96), v_96
+
+    for good_text in (
+        "{FROG}: То, что мы\nдолжны сразить, сокрыто внутри.",
+        "{FROG}: Мне нужно как-то совладать с сим устройством?",
+        "{FROG}: Никому не должно погибать в столь юные лета.",
+    ):
+        assert audit_script_entry({"id": 1, "translation": good_text}) == []
+
+
+def test_audit_tech_consistency_checks_tec_mes_parity_and_ally_number(tmp_path: Path) -> None:
+    """Flags inconsistent RU descriptions for identical EN tech+desc and singular/plural ally mismatches."""
+    big_dir = tmp_path / "msg" / "big"
+    big_dir.mkdir(parents=True)
+
+    tech_data = [
+        {"id": 15, "original_en": "™Cure II", "translation": "™Лечение II"},
+        {"id": 39, "original_en": "™Cure II", "translation": "™Лечение II"},
+    ]
+    tec_mes_bad = [
+        {
+            "id": 15,
+            "original_en": "Restore a large amount of HP to an ally.",
+            "translation": "Восстановить много ОЗ союзнику.",
+        },
+        {
+            "id": 39,
+            "original_en": "Restore a large amount of HP to an ally.",
+            "translation": "Восстановить много ОЗ союзникам.",
+        },
+    ]
+    (big_dir / "tech.json").write_text(json.dumps(tech_data, ensure_ascii=False), encoding="utf-8")
+    (big_dir / "tec_mes.json").write_text(json.dumps(tec_mes_bad, ensure_ascii=False), encoding="utf-8")
+
+    violations = audit_tech_consistency(tmp_path)
+    assert any("singular/plural" in v.lower() and "#39" in v for v in violations), violations
+    assert any("inconsistent" in v.lower() or "differ" in v.lower() or "cure ii" in v.lower() for v in violations), violations
+
+    tec_mes_good = [
+        {
+            "id": 15,
+            "original_en": "Restore a large amount of HP to an ally.",
+            "translation": "Восстановить много ОЗ союзнику.",
+        },
+        {
+            "id": 39,
+            "original_en": "Restore a large amount of HP to an ally.",
+            "translation": "Восстановить много ОЗ союзнику.",
+        },
+    ]
+    (big_dir / "tec_mes.json").write_text(json.dumps(tec_mes_good, ensure_ascii=False), encoding="utf-8")
+    assert audit_tech_consistency(tmp_path) == []
+
+
+
 
