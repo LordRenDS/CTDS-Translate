@@ -40,3 +40,21 @@ def test_exception_instantiation() -> None:
     base_err = CtdsError("General CTDS error")
     assert str(base_err) == "General CTDS error"
     assert isinstance(base_err, Exception)
+
+
+def test_cli_direct_script_execution_help() -> None:
+    """Ensure `python src/cli.py --help` works without PYTHONPATH set."""
+    import os
+    import subprocess
+    import sys
+
+    env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+    res = subprocess.run(
+        [sys.executable, "src/cli.py", "--help"],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        env=env,
+    )
+    assert res.returncode == 0, res.stderr
+    assert "Chrono Trigger DS" in res.stdout
