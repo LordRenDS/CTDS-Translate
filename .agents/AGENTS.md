@@ -51,18 +51,21 @@ The repository maintains three strictly isolated text directory trees with disti
 
 When working with AI-assisted translations, always pass `--json-dir "ai translated text"`:
 
+> **Canonical CLI Invocation**: Always invoke via `.\.venv\Scripts\python.exe -m src.cli <command>` (direct `src/cli.py` also works via project-root `sys.path` guard, but `-m src.cli` is canonical).
+> **Skill Trigger**: When running CTDS translation, text validation/reflow, graphics/NCER, banner, font, or ROM build pipelines, read `.agents/skills/ctds-translation-pipeline/SKILL.md` and follow it.
+
 ```powershell
 # Validate and reflow AI translation:
-python src/cli.py validate-text-length --json-dir "ai translated text" --fix
+.\.venv\Scripts\python.exe -m src.cli validate-text-length --json-dir "ai translated text" --fix
 
 # Audit AI translation for QA violations:
-python src/cli.py audit-scripts --json-dir "ai translated text"
+.\.venv\Scripts\python.exe -m src.cli audit-scripts --json-dir "ai translated text"
 
-# Insert AI translation into ROM data:
-python src/cli.py insert-text --json-dir "ai translated text"
+# Insert AI translation into ROM data (strips unused French slot by default):
+.\.venv\Scripts\python.exe -m src.cli insert-text --json-dir "ai translated text"
 
 # Rebuild Russian test ROM:
-python src/cli.py build-rom --extracted "extracted rom" --base "rom/Chrono Trigger (Europe) (En,Fr).nds" --out "rom/Chrono Trigger (Russian).nds"
+.\.venv\Scripts\python.exe -m src.cli build-rom --extracted "extracted rom" --base "rom/Chrono Trigger (Europe) (En,Fr).nds" --out "rom/Chrono Trigger (Russian).nds"
 ```
 
 ---
@@ -91,7 +94,7 @@ Every modification to code, fonts, graphics, or dialogue scripts must be verifie
 ### 3.2. Text Validation & Dialogue Budgeting
 - Before committing translated JSON scripts, run:
   ```powershell
-  python src/cli.py validate-text-length --json-dir "ai translated text" --fix
+  .\.venv\Scripts\python.exe -m src.cli validate-text-length --json-dir "ai translated text" --fix
   ```
 - Use `--file` for single files and optional flags `--paginate`, `--force`, or `--carry geo|syllable` as required by the script structure.
 
@@ -103,7 +106,7 @@ Every modification to code, fonts, graphics, or dialogue scripts must be verifie
 - Every defect pattern reported during playtesting must be permanently codified in `scripts/audit_script_translations.py` and covered by an automated test in `tests/test_script_auditor.py`.
 - Ephemeral scratch scripts in `<brain-dir>/scratch/` must never substitute permanent tooling.
 - Before committing fixes for any reported issue, the agent must run:
-  1. `python src/cli.py audit-scripts --json-dir "ai translated text"` (must return 0 violations).
+  1. `.\.venv\Scripts\python.exe -m src.cli audit-scripts --json-dir "ai translated text"` (must return 0 violations).
   2. Relevant domain tests: `pytest -m translation` for text/glossary edits, or `pytest -m "translation or text"` when validator/codec code changed (100% pass rate; escalate to `pytest -m "not slow"` or full `pytest` only if errors appear).
 
 ---
@@ -139,8 +142,8 @@ Modifying Nintendo DS 2D backgrounds and sprite sheets requires strict adherence
 
 Dialogue scripts contain executable virtual machine bytecode and are displayed through a proportional Variable Width Font (VWF) engine:
 
-### 5.1. Calibrated Window Presets (24 Presets)
-The script validator enforces line width and vertical page limits defined in `WINDOW_PRESETS`:
+### 5.1. Calibrated Window Presets (29 Presets)
+The script validator enforces line width and vertical page limits defined in `WINDOW_PRESETS` (`src/text/presets.py`):
 
 | Preset Name | Max Width (px) | Max Lines | Reflow | Font Type | Description |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -168,17 +171,23 @@ The script validator enforces line width and vertical page limits defined in `WI
 | `menu` | **200** | **2** | `False` | `big` | General menu strings fallback (`menu.json`) |
 | `system_big` | **200** | **2** | `False` | `big` | Large system UI messages (`big/system.json`) |
 | `small_system` | **130** | **1** | `False` | `small` | Compact UI and status bar strings (`small/system.json`) |
+| `extra_button` | **95** | **1** | `False` | `big` | Extra mode button labels (`extra.json`) |
+| `extra_desc` | **224** | **2** | `True` | `big` | Extra mode description boxes (`extra.json`) |
+| `zukan_stat_label` | **48** | **1** | `False` | `big` | Bestiary stat column labels (`zukan.json`) |
+| `zukan_discovered` | **65** | **1** | `False` | `big` | Bestiary discovered counter label (`zukan.json`) |
+| `status_tutorial` | **210** | **3** | `False` | `big` | Status screen tutorial hints |
 
-### 5.2. Dynamic Variable Tokens & VWF Reservation
+### 5.2. Dynamic Variable Tokens & VWF Reservation (`src/text/metrics.py`)
 - Script tokens substituted at runtime:
-  `{CRONO}`, `{MARLE}`, `{LUCCA}`, `{ROBO}`, `{FROG}`, `{AYLA}`, `{MAGUS}`, `{EPOCH}`.
-- **Strict Reservation Width**: Dynamic character tokens must **never** be stripped or evaluated as 0-width formatting codes. The VWF engine reserves **`30px`** for each hero token (`DEFAULT_HERO_NAME_WIDTH_PX = 30`) to ensure text boxes never overflow regardless of player name configuration.
+  `{CRONO}`, `{MARLE}`, `{LUCCA}`, `{ROBO}`, `{FROG}`, `{AYLA}`, `{MAGUS}`, `{EPOCH}` (plus `HERO_GLYPH_IDS = {386, 387, 388, 389, 392}`).
+- **Strict Reservation Width**: Dynamic character tokens must **never** be stripped or evaluated as 0-width formatting codes. The VWF engine reserves **`30px`** for each hero token (`DEFAULT_HERO_NAME_WIDTH_PX = 30`), measures runtime substitution glyphs via `DYNAMIC_GLYPH_WIDTHS_PX`, and accounts for `{TAG:38}` width.
 
 ### 5.3. Immutability of VM Opcodes & Bytecode Tags
 Control codes are executable VM commands. The following tags must be preserved byte-for-byte with identical casing, spacing, and parameters:
 - `{PAGE}`: Pagination / dialogue box clear.
 - `\n`: Hard line break within dialogue window.
-- `{WAIT_KEY}`: Script pause until user button press.
+- `{WAIT_KEY}`: Script pause until user button press. Must keep a trailing `\n` unless at EOF or followed by `{GLYPH:384}` (prevents premature DS word-wrap lookahead across sub-pages).
+- `{GLYPH:407}` / `{GLYPH:408}`: Auto-scroll/advance delimiters. Must keep a trailing `\n` before following text (prevents dropping the first character).
 - `{EVENT_SYNC:XX}`: Synchronization barrier with field cutscene events.
 - `{SOUND:XX}`: Sound effect trigger.
 - Color directives: `{COLOR 0}`, `{COLOR 1}`, etc.
@@ -198,11 +207,14 @@ $$\text{Target Choice 2 Line} = \text{EN Prompt Line Count} + 2$$
 - Sibling workspace located at `d:\Workspace\Programing\Python\CTDS_NCER_editor`.
 - Dedicated graphical desktop editor for Nitro Cell Resource (NCER) cell composition, OAM visual layout manipulation, sprite sheet re-packing, and JSON descriptor editing.
 
-### 6.2. Workspace CLI (`python src/cli.py`)
-All core pipeline commands are centralized in `src/cli.py`:
-- `build-graphics` / `dump-graphics`: Background screens and cell-sheet sprite graphics.
-- `validate-text-length`: Proportional VWF calculation, line wrap reflow, and dialogue budgeting.
-- `build-font` / `dump-font`: Proprietary 2bpp `.fnt` font serialization and PNG rasterization.
-- `inject-cyrillic-font`: Injects authentic 2bpp pixel-art Cyrillic glyphs into all ROM font archives.
-- `unpack` / `dump-text` / `insert-text` / `build-rom`: Complete ROM extraction, text serialization, and ROM synthesis.
+### 6.2. Workspace CLI (`.\.venv\Scripts\python.exe -m src.cli`)
+All 19 core pipeline commands are centralized in `src/cli.py` (orchestrated end-to-end by `full-build.ps1`):
+- `build-graphics` (`insert-graphics`) / `dump-graphics`: Background screens and cell-sheet sprite graphics.
+- `validate-text-length` (`validate-text-lenght`): Proportional VWF calculation, line wrap reflow (`--carry geo|syllable|smart_syllable`), and dialogue budgeting.
+- `audit-scripts`: Static QA auditor across all 75 JSON files (choices, sub-pages, glossary, gender, uniqueness, wait-tag newlines).
+- `build-font` / `dump-font` / `inject-cyrillic-font`: Proprietary 2bpp `.fnt` font serialization, PNG rasterization, and Cyrillic glyph injection.
+- `dump-banner` / `build-banner` (`insert-banner`): NDS `banner.bin` parser, 32x32 icon codec, and CRC-16 builder.
+- `patch-name-entry`: Patches `overlay9_0012.bin` and `arm9.bin` for the Russian 6-page keyboard layout and default character names.
+- `unpack` / `dump-text` / `insert-text` / `build-rom`: Complete ROM extraction, text serialization (`insert-text` strips the unused French slot by default), and ROM synthesis.
+- `create-patch`: Generates and SHA-256-verifies VCDIFF (`.xdelta`) distribution patches.
 - `roundtrip`: Automated integrity verification of the entire extraction and reconstruction pipeline.
